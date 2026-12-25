@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 择校报告 · 考研学习台</title>
+<style>
+  :root{ --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+         --brand:#2f6b4f; --brand-soft:#d4e4d9;
+         --amber:#8a6320; --amber-soft:#f6ecd0; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:22px 20px 70px}
+
+  .bar{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+  .bar a{font-size:13px;color:var(--sub);text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+  .bar a:hover{color:var(--brand)}
+  .bar .ttl{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;font-weight:700}
+  .bar .step{margin-left:auto;font-size:12px;color:var(--sub)}
+  .bar .step a{color:var(--brand);text-decoration:underline}
+
+  .lede{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+  .lede h2{font-family:"Noto Serif SC",serif;font-size:17px;margin-bottom:6px}
+  .lede p{font-size:13px;color:var(--sub);line-height:1.8}
+  .lede p b{color:var(--brand)}
+
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px}
+  .card h3{font-size:13.5px;font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .card h3 .idx{width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;
+    font-size:11.5px;display:grid;place-items:center;font-weight:600}
+  .card h3 .tip{font-weight:400;color:var(--sub);font-size:11.5px;margin-left:auto}
+
+  .frow{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+  .fitem{display:flex;flex-direction:column;gap:5px;flex:1;min-width:140px}
+  .fitem label{font-size:12.5px;color:var(--sub)}
+  .fitem label b{color:var(--brand);font-weight:600}
+  .fitem input,.fitem select{padding:11px 13px;font-size:14px;border:1.5px solid var(--line);
+    border-radius:10px;background:#fffef9;outline:none;color:var(--ink);font-family:inherit;transition:.15s}
+  .fitem input:focus,.fitem select:focus{border-color:var(--brand)}
+  .fitem input.num{font-size:19px;font-weight:700;font-family:"Noto Serif SC",serif;text-align:center}
+  .fitem .unit{font-size:11.5px;color:#a9b0a2}
+
+  /* 专业搜索 */
+  .msr{position:relative}
+  .msr input{width:100%;padding:13px 16px;font-size:15px;border:2px solid var(--brand);border-radius:12px;background:#fffef9;outline:none;color:var(--ink)}
+  .mdrop{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:20;background:var(--panel);
+    border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 28px rgba(47,58,50,.14);
+    max-height:300px;overflow:auto;display:none}
+  .mdrop .mi{padding:11px 15px;cursor:pointer;display:flex;align-items:center;gap:10px;border-bottom:1px solid #efe9d8}
+  .mdrop .mi:last-child{border-bottom:none}
+  .mdrop .mi:hover{background:var(--brand-soft)}
+  .mdrop .mi .nm{font-size:14px;font-weight:600}
+  .mdrop .mi .cd{font-size:11.5px;color:#a9b0a2;font-family:ui-monospace,monospace}
+  .mdrop .mi .sc{margin-left:auto;font-size:11.5px;color:var(--sub)}
+  .picked{display:none;align-items:center;gap:10px;background:var(--brand-soft);border-radius:10px;padding:11px 14px;margin-top:10px}
+  .picked .nm{font-weight:700;font-size:14px}
+  .picked .meta{font-size:12px;color:var(--brand)}
+  .picked button{margin-left:auto;background:none;border:none;color:var(--brand);font-size:12.5px;cursor:pointer;text-decoration:underline}
+
+  .fastrow{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--sub);
+    background:var(--amber-soft);border:1px solid #e8d9a8;border-radius:10px;padding:11px 14px;margin-bottom:12px;line-height:1.7}
+  .fastrow input{width:16px;height:16px;accent-color:var(--brand)}
+  .fastrow b{color:#5f4710}
+
+  .go{width:100%;margin-top:4px;padding:15px;font-size:15.5px;font-weight:600;letter-spacing:.5px;
+    background:var(--brand);color:#fff;border:none;border-radius:12px;cursor:pointer;transition:.15s}
+  .go:hover{background:#265a42}
+  .go:disabled{background:#b9c4bc;cursor:not-allowed}
+
+  .prog{display:none}
+  .steps{display:flex;gap:8px;margin:14px 0}
+  .stp{flex:1;text-align:center;padding:11px 6px;border-radius:10px;border:1px solid var(--line);
+    background:#fffef9;font-size:12.5px;color:var(--sub);transition:.2s}
+  .stp .ic{display:block;font-size:17px;margin-bottom:4px}
+  .stp.run{border-color:var(--brand);color:var(--brand);background:var(--brand-soft);font-weight:600}
+  .stp.ok{border-color:var(--brand);color:#fff;background:var(--brand)}
+  .ptxt{font-size:12.5px;color:var(--sub);text-align:center}
+  .spin{display:inline-block;width:13px;height:13px;border:2px solid var(--brand-soft);
+    border-top-color:var(--brand);border-radius:50%;animation:sp 0.9s linear infinite;vertical-align:-2px;margin-right:6px}
+  @keyframes sp{to{transform:rotate(360deg)}}
+
+  .err{display:none;border-radius:11px;padding:12px 15px;font-size:13px;line-height:1.75;margin-bottom:14px;
+    background:#fdeceb;border:1px solid #f2c1bb;color:#a02c1f}
+
+  .viewer{display:none}
+  .vbar{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+  .vbar .ok{font-size:14px;font-weight:700;color:var(--brand)}
+  .vbar .acts{margin-left:auto;display:flex;gap:8px}
+  .vbar .acts button,.vbar .acts a{background:#fffef9;border:1px solid var(--line);color:var(--sub);
+    border-radius:9px;padding:8px 14px;font-size:12.5px;cursor:pointer;text-decoration:none}
+  .vbar .acts button:hover,.vbar .acts a:hover{border-color:var(--brand);color:var(--brand)}
+  .vbar .acts .pri{background:var(--brand);color:#fff;border-color:var(--brand)}
+  iframe.rpt{width:100%;height:78vh;border:1px solid var(--line);border-radius:12px;background:#fff}
+  .note{font-size:11.5px;color:#a9b0a2;margin-top:8px;line-height:1.7}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <a href="./首页.html">‹ 返回首页</a>
+    <span class="ttl">AI 择校报告</span>
+    <span class="step">只要冲稳保速查？<a href="./择校.html">进 AI 择校速查 ›</a></span>
+  </div>
+
+  <div class="lede">
+    <h2>填一张信息卡，生成你的《考研全程规划报告》</h2>
+    <p>报告基于<b>真实数据</b>生成：2027 研招网招生目录、近三年复试分数线、2026 最新复试线、
+       学科评估与报录比。共 <b>14 页</b>：考情总览 / 个人定位 / 冲稳保志愿池 / 地区策略 /
+       初试攻略 / 时间轴 / 复试与调剂预案 / 风险双轨规划。<b>全专业支持</b>：
+       学硕/专硕均可，初试科目与满分按目录自动识别。所有数字可追溯来源，<b>不使用任何编造数据</b>。</p>
+  </div>
+
+  <div class="card" id="formCard">
+    <h3><span class="idx">1</span>目标专业<span class="tip">搜专业名或代码，全专业支持</span></h3>
+    <div class="frow">
+      <div class="fitem" style="flex:2">
+        <label><b>报考专业</b></label>
+        <div class="msr">
+          <input id="fKw" placeholder="输入专业名或代码，如：计算机 / 035101 / 会计" autocomplete="off">
+          <div class="mdrop" id="mDrop"></div>
+        </div>
+        <div class="picked" id="picked">
+          <span class="nm" id="pkName"></span>
+          <span class="meta" id="pkMeta"></span>
+          <button id="pkClear" type="button">重选</button>
+        </div>
+      </div>
+      <div class="fitem">
+        <label><b>备考周期</b></label>
+        <select id="fPeriod">
+          <option value="3">约 3 个月</option>
+          <option value="6">约 6 个月</option>
+          <option value="12" selected>约 12 个月</option>
+          <option value="18">约 18 个月</option>
+        </select>
+      </div>
+    </div>
+
+    <h3 style="margin-top:18px"><span class="idx">2</span>预估分数<span class="tip" id="scoreTip">先选专业，按目录自动列出科目</span></h3>
+    <div class="frow">
+      <div class="fitem">
+        <label><b>预估总分</b></label>
+        <input class="num" id="fTotal" type="number" min="1" placeholder="—">
+        <span class="unit" id="totalUnit">满分 —</span>
+      </div>
+    </div>
+    <div class="frow" id="subjRow"></div>
+
+    <h3 style="margin-top:18px"><span class="idx">3</span>个人背景<span class="tip">用于定位评估，可简填</span></h3>
+    <div class="frow">
+      <div class="fitem"><label>本科院校</label><input id="fUg" placeholder="如：广东财经大学"></div>
+      <div class="fitem"><label>本科专业</label><input id="fUgM" placeholder="如：会计学"></div>
+    </div>
+    <div class="frow">
+      <div class="fitem">
+        <label>英语基础</label>
+        <select id="fEngLv">
+          <option value="四级未过">四级未过</option>
+          <option value="四级已过" selected>四级已过</option>
+          <option value="六级已过">六级已过</option>
+          <option value="六级 500+">六级 500+</option>
+        </select>
+      </div>
+      <div class="fitem">
+        <label>数学基础</label>
+        <select id="fMathLv">
+          <option value="薄弱">薄弱</option>
+          <option value="一般" selected>一般</option>
+          <option value="扎实">扎实</option>
+          <option value="不考数学">不考数学</option>
+        </select>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fitem"><label>地区偏好</label><input id="fRegion" placeholder="如：广东优先，全国可调剂"></div>
+      <div class="fitem"><label>目标院校（选填）</label><input id="fTarget" placeholder="如：东北大学，留空由 AI 推荐"></div>
+    </div>
+    <div class="frow">
+      <div class="fitem">
+        <label>学硕 / 专硕倾向</label>
+        <select id="fDegPref">
+          <option value="不限" selected>不限</option>
+          <option value="学硕">学硕</option>
+          <option value="专硕">专硕</option>
+        </select>
+      </div>
+      <div class="fitem">
+        <label>A / B 区偏好</label>
+        <select id="fRegionAB">
+          <option value="不限" selected>不限</option>
+          <option value="A区">A 区</option>
+          <option value="B区">B 区</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="fastrow">
+      <input type="checkbox" id="fFast">
+      <label for="fFast" style="cursor:pointer"><b>快速模式</b>：跳过 AI 逐章撰写（约 1 分钟出报告，章节点评为数据模板文案）；
+        不勾选则由 AI 撰写全部 14 章点评（约 1-3 分钟，文案更贴合你的情况）</label>
+    </div>
+
+    <button class="go" id="btnGo">生成我的择校报告</button>
+  </div>
+
+  <div class="card prog" id="progCard">
+    <h3><span class="idx">⏳</span>报告生成中</h3>
+    <div class="steps">
+      <div class="stp" id="st1"><span class="ic">📊</span>取数</div>
+      <div class="stp" id="st2"><span class="ic">🧭</span>分析定位</div>
+      <div class="stp" id="st3"><span class="ic">✍️</span>撰写文案</div>
+      <div class="stp" id="st4"><span class="ic">📄</span>排版渲染</div>
+    </div>
+    <div class="ptxt"><span class="spin"></span><span id="pmsg">正在排队…</span></div>
+  </div>
+
+  <div class="err" id="errBox"></div>
+
+  <div class="viewer" id="viewer">
+    <div class="vbar">
+      <span class="ok">✅ 报告已生成</span>
+      <div class="acts">
+        <a id="btnOpen" class="pri" href="#" target="_blank" rel="noopener">新窗口打开</a>
+        <button id="btnPrint">打印 / 存 PDF</button>
+        <button id="btnAgain">重新填一份</button>
+      </div>
+    </div>
+    <iframe class="rpt" id="rptFrame" title="考研规划报告"></iframe>
+    <div class="note">报告数据为公开渠道整理的历年复试线，仅供择校参考，最终以院校官方公告为准。任务不保留：服务重启后需重新生成。</div>
+  </div>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+let timer = null, picked = null, struct = null, debounce = null;
+
+function showErr(msg){ $("errBox").style.display = "block"; $("errBox").innerHTML = "⚠️ " + msg; }
+function clearErr(){ $("errBox").style.display = "none"; }
+
+/* ---------- 专业搜索 ---------- */
+$("fKw").addEventListener("input", () => {
+  clearTimeout(debounce);
+  const kw = $("fKw").value.trim();
+  if (!kw){ $("mDrop").style.display = "none"; return; }
+  debounce = setTimeout(async () => {
+    try{
+      const r = await fetch("/api/report/majors?kw=" + encodeURIComponent(kw));
+      const d = await r.json();
+      const items = d.items || [];
+      if (!items.length){ $("mDrop").style.display = "none"; return; }
+      $("mDrop").innerHTML = items.map((m, i) =>
+        `<div class="mi" data-i="${i}"><span class="nm">${m.name}</span>` +
+        `<span class="cd">${m.code}</span><span class="sc">${m.schools} 所招生</span></div>`).join("");
+      $("mDrop").style.display = "block";
+      $("mDrop").querySelectorAll(".mi").forEach(el => {
+        el.onclick = () => pickMajor(items[+el.dataset.i]);
+      });
+    }catch(e){ /* 服务未启动时静默，提交时会统一报错 */ }
+  }, 250);
+});
+document.addEventListener("click", e => {
+  if (!e.target.closest(".msr")) $("mDrop").style.display = "none";
+});
+
+async function pickMajor(m){
+  $("mDrop").style.display = "none";
+  const r = await fetch("/api/report/exam_struct?code=" + m.code);
+  const d = await r.json();
+  if (!r.ok){ showErr(d.error || "该专业无法生成报告"); return; }
+  picked = m; struct = d;
+  $("fKw").value = "";
+  $("fKw").placeholder = m.name + "（" + m.code + "）";
+  $("picked").style.display = "flex";
+  $("pkName").textContent = m.name;
+  $("pkMeta").textContent = m.code + " · 初试 " + d.subjects.length + " 门 · 满分 " + d.full_total;
+  // 动态科目分数栏
+  $("totalUnit").textContent = "满分 " + d.full_total;
+  $("fTotal").max = d.full_total;
+  $("subjRow").innerHTML = d.subjects.map((s, i) =>
+    `<div class="fitem"><label>${s.name}</label>` +
+    `<input class="num subj" data-name="${s.name}" data-full="${s.full}" type="number" min="0" max="${s.full}" placeholder="—">` +
+    `<span class="unit">满分 ${s.full}</span></div>`).join("");
+  $("scoreTip").textContent = "按模考水平填，单科之和应≈总分";
+}
+$("pkClear").onclick = () => {
+  picked = null; struct = null;
+  $("picked").style.display = "none";
+  $("fKw").value = ""; $("fKw").placeholder = "输入专业名或代码，如：计算机 / 035101 / 会计";
+  $("subjRow").innerHTML = "";
+  $("totalUnit").textContent = "满分 —";
+  $("scoreTip").textContent = "先选专业，按目录自动列出科目";
+};
+
+/* ---------- 进度 ---------- */
+const STEP_LABEL = {L1:"正在汇总招生目录与历年分数线…", L2:"正在做分数定位与冲稳保分档…",
+                    L3:"正在逐章撰写报告文案（AI）…", L4:"正在排版渲染 14 页报告…", done:"完成"};
+const STEP_IDX = {L1:1, L2:2, L3:3, L4:4};
+function paintSteps(step){
+  const cur = STEP_IDX[step] || 0;
+  for (let i = 1; i <= 4; i++)
+    $("st" + i).className = "stp" + (i < cur ? " ok" : i === cur ? " run" : "");
+  $("pmsg").textContent = STEP_LABEL[step] || ("当前阶段：" + step);
+}
+async function poll(job){
+  try{
+    const r = await fetch("/api/report/status?job=" + encodeURIComponent(job));
+    const d = await r.json();
+    if (!r.ok){ showErr(d.error || "任务查询失败"); stopPoll(); backToForm(); return; }
+    if (d.state === "done"){
+      stopPoll();
+      ["st1","st2","st3","st4"].forEach(i => $(i).className = "stp ok");
+      $("progCard").style.display = "none";
+      $("viewer").style.display = "block";
+      $("rptFrame").src = d.url;
+      $("btnOpen").href = d.url;
+      return;
+    }
+    if (d.state === "error"){
+      showErr("生成失败：" + (d.error || "未知错误") + "。可勾选「快速模式」重试。");
+      stopPoll(); backToForm(); return;
+    }
+    paintSteps(d.step);
+  }catch(e){
+    showErr("无法连接本地服务：请先启动 AI代理（启动学习台_联网AI.bat）。");
+    stopPoll(); backToForm();
+  }
+}
+function stopPoll(){ if (timer){ clearInterval(timer); timer = null; } }
+function backToForm(){
+  $("progCard").style.display = "none";
+  $("formCard").style.display = "block";
+  $("btnGo").disabled = false;
+}
+
+/* ---------- 提交 ---------- */
+$("btnGo").onclick = async () => {
+  clearErr();
+  if (!picked) return showErr("请先搜索并选择报考专业");
+  const total = parseInt($("fTotal").value, 10);
+  if (!total || total < 1 || total > struct.full_total)
+    return showErr("请填预估总分（1-" + struct.full_total + "）");
+  const subs = [...document.querySelectorAll("input.subj")].map(el => ({
+    name: el.dataset.name,
+    est: el.value === "" ? null : parseInt(el.value, 10)
+  }));
+  for (const x of subs){
+    if (x.est !== null && (isNaN(x.est) || x.est < 0 || x.est > struct.full_total))
+      return showErr("单科分数格式有误");
+  }
+  const filled = subs.filter(x => x.est !== null);
+  if (filled.length === subs.length && Math.abs(filled.reduce((a, b) => a + b.est, 0) - total) > 40)
+    return showErr("单科之和与总分差超过 40 分，请核对");
+
+  const body = {
+    target_code: picked.code, target_name: picked.name,
+    period_months: parseInt($("fPeriod").value, 10),
+    est_total: total, est_subjects: subs,
+    ug_school: $("fUg").value.trim(), ug_major: $("fUgM").value.trim(),
+    region_pref: $("fRegion").value.trim(),
+    profile: "英语基础：" + $("fEngLv").value + "；数学基础：" + $("fMathLv").value,
+    target_school: $("fTarget").value.trim(),
+    deg_pref: $("fDegPref").value,
+    region_ab: $("fRegionAB").value,
+    fast: $("fFast").checked,
+  };
+  $("btnGo").disabled = true;
+  try{
+    const r = await fetch("/api/report/generate", {
+      method: "POST", headers: {"Content-Type": "application/json"},
+      body: JSON.stringify(body)});
+    const d = await r.json();
+    if (!r.ok){ showErr(d.error || "提交失败"); $("btnGo").disabled = false; return; }
+    $("formCard").style.display = "none";
+    $("viewer").style.display = "none";
+    $("progCard").style.display = "block";
+    paintSteps("L1");
+    timer = setInterval(() => poll(d.job), 2000);
+    poll(d.job);
+  }catch(e){
+    showErr("无法连接本地服务：请先启动 AI代理（启动学习台_联网AI.bat），再从首页进入本页。");
+    $("btnGo").disabled = false;
+  }
+};
+
+$("btnPrint").onclick = () => {
+  const f = $("rptFrame");
+  if (f && f.contentWindow) f.contentWindow.print();
+};
+$("btnAgain").onclick = () => {
+  $("viewer").style.display = "none";
+  $("formCard").style.display = "block";
+  $("btnGo").disabled = false;
+  window.scrollTo({top: 0, behavior: "smooth"});
+};
+</script>
+</body>
+</html>

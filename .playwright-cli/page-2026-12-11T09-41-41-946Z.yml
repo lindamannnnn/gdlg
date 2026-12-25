@@ -1,0 +1,28 @@
+- generic [ref=f2e2]:
+  - heading [level=1] [ref=f2e3]:
+    - text: 考研专业库
+    - link "← 返回首页" [ref=f2e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=f2e5]:
+    - generic [ref=f2e9]:
+      - generic [ref=f2e10]: 一级学科 / 类别
+      - combobox [ref=f2e11]:
+        - option "全部" [selected]
+    - generic [ref=f2e12]:
+      - generic [ref=f2e13]: 学位类别
+      - generic [ref=f2e14]:
+        - button "全部" [ref=f2e15] [cursor=pointer]
+        - button "学硕" [ref=f2e16] [cursor=pointer]
+        - button "专硕" [ref=f2e17] [cursor=pointer]
+    - generic [ref=f2e18]:
+      - generic [ref=f2e19]: 关键词
+      - textbox "专业名称或代码，如：会计 / 125300" [ref=f2e20]: zzz不存在
+    - generic [ref=f2e21]:
+      - button "查询" [active] [ref=f2e22] [cursor=pointer]
+      - button "重置" [ref=f2e23] [cursor=pointer]
+  - generic [ref=f2e28]: 共 0 个专业
+  - generic [ref=f2e24]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。招生人数为专业级口径、不含推免。点卡片进入专业详情：五段式介绍、招生院校、分数线参考。
+  - generic [ref=f2e291]: 没有符合条件的专业——换个关键词或放宽筛选试试
+  - generic [ref=f2e25]:
+    - button "‹ 上一页" [disabled] [ref=f2e26]
+    - button "下一页 ›" [disabled] [ref=f2e27]

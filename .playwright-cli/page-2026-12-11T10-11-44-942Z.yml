@@ -1,0 +1,403 @@
+- generic [ref=e2]:
+  - heading [level=1] [ref=e3]:
+    - text: 考研招生计划查询
+    - link "← 返回首页" [ref=e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=e5]: 全国硕士研究生招生专业目录 · 拟招人数 / 学位类别 / 学习方式 一站查询
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: 院校名称
+      - textbox "如：大连理工大学" [ref=e9]
+    - generic [ref=e10]:
+      - generic [ref=e11]: 专业 / 一级学科
+      - textbox "如：计算机科学与技术 / 125300" [ref=e12]: 会计
+    - generic [ref=e13]:
+      - generic [ref=e14]: 省份
+      - combobox [ref=e15]:
+        - option "全部省份" [selected]
+        - option "上海"
+        - option "云南"
+        - option "内蒙"
+        - option "北京"
+        - option "吉林"
+        - option "四川"
+        - option "天津"
+        - option "宁夏"
+        - option "安徽"
+        - option "山东"
+        - option "山西"
+        - option "广东"
+        - option "广西"
+        - option "新疆"
+        - option "江苏"
+        - option "江西"
+        - option "河北"
+        - option "河南"
+        - option "浙江"
+        - option "海南"
+        - option "湖北"
+        - option "湖南"
+        - option "甘肃"
+        - option "福建"
+        - option "西藏"
+        - option "贵州"
+        - option "辽宁"
+        - option "重庆"
+        - option "陕西"
+        - option "青海"
+        - option "黑龙江"
+    - generic [ref=e16]:
+      - generic [ref=e17]: 年份
+      - generic [ref=e18]: 2027 年
+    - generic [ref=e19]:
+      - generic [ref=e20]: 学位类别
+      - combobox [ref=e21]:
+        - option "全部" [selected]
+        - option "学硕"
+        - option "专硕"
+    - generic [ref=e22]:
+      - generic [ref=e23]: 学习方式
+      - combobox [ref=e24]:
+        - option "全部"
+        - option "全日制"
+        - option "非全日制" [selected]
+    - generic [ref=e25]:
+      - button "查询" [active] [ref=e26] [cursor=pointer]
+      - button "重置" [ref=e27] [cursor=pointer]
+  - generic [ref=e28]: 📌 数据来源于研招网 2027 官方招生目录（2026-12 采集）。拟招人数（含/不含推免）以院校官方公告为准。
+  - generic [ref=e43]: 共 228 条招生计划 · 第 1 / 12 页
+  - table [ref=e30]:
+    - rowgroup [ref=e31]:
+      - row [ref=e32]:
+        - columnheader "院校" [ref=e33]
+        - columnheader "专业（代码）" [ref=e34]
+        - columnheader "招生院系" [ref=e35]
+        - columnheader "学位类别" [ref=e36]
+        - columnheader "拟招人数" [ref=e37]
+        - columnheader "学习方式" [ref=e38]
+        - columnheader "考试方式" [ref=e39]
+    - rowgroup [ref=e44]:
+      - row [ref=e2567]:
+        - cell "北京航空航天大学 10006" [ref=e2568]:
+          - link "北京航空航天大学" [ref=e2570] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=182
+          - generic [ref=e2571]: "10006"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2572]:
+          - link "会计" [ref=e2574] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2575]: 125300 · 专业学位 · 不区分研究方向
+        - cell "经济管理学院 管理类综合能力 · 英语（二）" [ref=e2576]:
+          - text: 经济管理学院
+          - generic [ref=e2577]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2578]
+        - cell "120 人" [ref=e2580]
+        - cell "非全日制" [ref=e2582]
+        - cell "统考" [ref=e2584]
+      - row [ref=e2585]:
+        - cell "天津大学 10056" [ref=e2586]:
+          - link "天津大学" [ref=e2588] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=242
+          - generic [ref=e2589]: "10056"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2590]:
+          - link "会计" [ref=e2592] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2593]: 125300 · 专业学位 · 不区分研究方向
+        - cell "管理与经济学部 管理类综合能力 · 英语（二）" [ref=e2594]:
+          - text: 管理与经济学部
+          - generic [ref=e2595]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2596]
+        - cell "85 人" [ref=e2598]
+        - cell "非全日制" [ref=e2600]
+        - cell "统考" [ref=e2602]
+      - row [ref=e2603]:
+        - cell "东北财经大学 10173" [ref=e2604]:
+          - link "东北财经大学" [ref=e2606] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=322
+          - generic [ref=e2607]: "10173"
+        - cell "会计 125300 · 专业学位 · 财务与会计精英人才" [ref=e2608]:
+          - link "会计" [ref=e2610] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2611]: 125300 · 专业学位 · 财务与会计精英人才
+        - cell "会计学院 管理类综合能力 · 英语（二）" [ref=e2612]:
+          - text: 会计学院
+          - generic [ref=e2613]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2614]
+        - cell "80 人" [ref=e2616]
+        - cell "非全日制" [ref=e2618]
+        - cell "统考" [ref=e2620]
+      - row [ref=e2621]:
+        - cell "浙江工商大学 10353" [ref=e2622]:
+          - link "浙江工商大学" [ref=e2624] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=470
+          - generic [ref=e2625]: "10353"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2626]:
+          - link "会计" [ref=e2628] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2629]: 125300 · 专业学位 · 不区分研究方向
+        - cell "会计学院 管理类综合能力 · 英语（二）" [ref=e2630]:
+          - text: 会计学院
+          - generic [ref=e2631]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2632]
+        - cell "79 人" [ref=e2634]
+        - cell "非全日制" [ref=e2636]
+        - cell "统考" [ref=e2638]
+      - row [ref=e2639]:
+        - cell "上海国家会计学院 80402" [ref=e2640]:
+          - link "上海国家会计学院" [ref=e2642] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=1186
+          - generic [ref=e2643]: "80402"
+        - cell "会计 125300 · 专业学位 · 会计与财务管理" [ref=e2644]:
+          - link "会计" [ref=e2646] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2647]: 125300 · 专业学位 · 会计与财务管理
+        - cell "会计系 管理类综合能力 · 英语（二）" [ref=e2648]:
+          - text: 会计系
+          - generic [ref=e2649]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2650]
+        - cell "60 人" [ref=e2652]
+        - cell "非全日制" [ref=e2654]
+        - cell "统考" [ref=e2656]
+      - row [ref=e2657]:
+        - cell "南京林业大学 10298" [ref=e2658]:
+          - link "南京林业大学" [ref=e2660] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=274
+          - generic [ref=e2661]: "10298"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2662]:
+          - link "会计" [ref=e2664] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2665]: 125300 · 专业学位 · 不区分研究方向
+        - cell "经济管理学院 管理类综合能力 · 英语（二）" [ref=e2666]:
+          - text: 经济管理学院
+          - generic [ref=e2667]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2668]
+        - cell "50 人" [ref=e2670]
+        - cell "非全日制" [ref=e2672]
+        - cell "统考" [ref=e2674]
+      - row [ref=e2675]:
+        - cell "太原理工大学 10112" [ref=e2676]:
+          - link "太原理工大学" [ref=e2678] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=309
+          - generic [ref=e2679]: "10112"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2680]:
+          - link "会计" [ref=e2682] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2683]: 125300 · 专业学位 · 不区分研究方向
+        - cell "经济与管理学院 管理类综合能力 · 英语（二）" [ref=e2684]:
+          - text: 经济与管理学院
+          - generic [ref=e2685]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2686]
+        - cell "50 人" [ref=e2688]
+        - cell "非全日制" [ref=e2690]
+        - cell "统考" [ref=e2692]
+      - row [ref=e2693]:
+        - cell "山东财经大学 10456" [ref=e2694]:
+          - link "山东财经大学" [ref=e2696] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=1191
+          - generic [ref=e2697]: "10456"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2698]:
+          - link "会计" [ref=e2700] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2701]: 125300 · 专业学位 · 不区分研究方向
+        - cell "会计学院 管理类综合能力 · 英语（二）" [ref=e2702]:
+          - text: 会计学院
+          - generic [ref=e2703]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2704]
+        - cell "50 人" [ref=e2706]
+        - cell "非全日制" [ref=e2708]
+        - cell "统考" [ref=e2710]
+      - row [ref=e2711]:
+        - cell "华中科技大学 10487" [ref=e2712]:
+          - link "华中科技大学" [ref=e2714] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=37
+          - generic [ref=e2715]: "10487"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2716]:
+          - link "会计" [ref=e2718] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2719]: 125300 · 专业学位 · 不区分研究方向
+        - cell "管理学院 管理类综合能力 · 英语（二）" [ref=e2720]:
+          - text: 管理学院
+          - generic [ref=e2721]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2722]
+        - cell "45 人" [ref=e2724]
+        - cell "非全日制" [ref=e2726]
+        - cell "统考" [ref=e2728]
+      - row [ref=e2729]:
+        - cell "青岛大学 11065" [ref=e2730]:
+          - link "青岛大学" [ref=e2732] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=459
+          - generic [ref=e2733]: "11065"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2734]:
+          - link "会计" [ref=e2736] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2737]: 125300 · 专业学位 · 不区分研究方向
+        - cell "商学院 管理类综合能力 · 英语（二）" [ref=e2738]:
+          - text: 商学院
+          - generic [ref=e2739]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2740]
+        - cell "21 人" [ref=e2742]
+        - cell "非全日制" [ref=e2744]
+        - cell "统考" [ref=e2746]
+      - row [ref=e2747]:
+        - cell "南开大学 10055" [ref=e2748]:
+          - link "南开大学" [ref=e2750] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=243
+          - generic [ref=e2751]: "10055"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2752]:
+          - link "会计" [ref=e2754] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2755]: 125300 · 专业学位 · 不区分研究方向
+        - cell "商学院 管理类综合能力 · 英语（二）" [ref=e2756]:
+          - text: 商学院
+          - generic [ref=e2757]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2758]
+        - cell "40 人" [ref=e2760]
+        - cell "非全日制" [ref=e2762]
+        - cell "统考" [ref=e2764]
+      - row [ref=e2765]:
+        - cell "沈阳化工大学 10149" [ref=e2766]:
+          - link "沈阳化工大学" [ref=e2768] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=335
+          - generic [ref=e2769]: "10149"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2770]:
+          - link "会计" [ref=e2772] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2773]: 125300 · 专业学位 · 不区分研究方向
+        - cell "经济与管理学院 管理类综合能力 · 俄语 · 管理类综合能力 · 日语 · 管理类综合能力 · 英语（二）" [ref=e2774]:
+          - text: 经济与管理学院
+          - generic [ref=e2775]: 管理类综合能力 · 俄语 · 管理类综合能力 · 日语 · 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2776]
+        - cell "40 人" [ref=e2778]
+        - cell "非全日制" [ref=e2780]
+        - cell "统考" [ref=e2782]
+      - row [ref=e2783]:
+        - cell "深圳大学 10590" [ref=e2784]:
+          - link "深圳大学" [ref=e2786] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=228
+          - generic [ref=e2787]: "10590"
+        - cell "会计 125300 · 专业学位 · 不区分方向" [ref=e2788]:
+          - link "会计" [ref=e2790] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2791]: 125300 · 专业学位 · 不区分方向
+        - cell "经济学院 管理类综合能力 · 英语（二）" [ref=e2792]:
+          - text: 经济学院
+          - generic [ref=e2793]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2794]
+        - cell "36 人" [ref=e2796]
+        - cell "非全日制" [ref=e2798]
+        - cell "统考" [ref=e2800]
+      - row [ref=e2801]:
+        - cell "东北财经大学 10173" [ref=e2802]:
+          - link "东北财经大学" [ref=e2804] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=322
+          - generic [ref=e2805]: "10173"
+        - cell "会计 125300 · 专业学位 · 澳洲注册会计师" [ref=e2806]:
+          - link "会计" [ref=e2808] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2809]: 125300 · 专业学位 · 澳洲注册会计师
+        - cell "国际商学院 管理类综合能力 · 英语（二）" [ref=e2810]:
+          - text: 国际商学院
+          - generic [ref=e2811]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2812]
+        - cell "35 人" [ref=e2814]
+        - cell "非全日制" [ref=e2816]
+        - cell "统考" [ref=e2818]
+      - row [ref=e2819]:
+        - cell "西安财经大学 11560" [ref=e2820]:
+          - link "西安财经大学" [ref=e2822] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=1061
+          - generic [ref=e2823]: "11560"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2824]:
+          - link "会计" [ref=e2826] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2827]: 125300 · 专业学位 · 不区分研究方向
+        - cell "非全日制教育中心 管理类综合能力 · 英语（二）" [ref=e2828]:
+          - text: 非全日制教育中心
+          - generic [ref=e2829]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2830]
+        - cell "33 人" [ref=e2832]
+        - cell "非全日制" [ref=e2834]
+        - cell "统考" [ref=e2836]
+      - row [ref=e2837]:
+        - cell "中国矿业大学(北京) 11413" [ref=e2838]:
+          - link "中国矿业大学(北京)" [ref=e2840] [cursor=pointer]:
+            - /url: ./院校详情.html?dwdm=11413
+          - generic [ref=e2841]: "11413"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2842]:
+          - link "会计" [ref=e2844] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2845]: 125300 · 专业学位 · 不区分研究方向
+        - cell "MBA中心(管理学院) 管理类综合能力 · 英语（二）" [ref=e2846]:
+          - text: MBA中心(管理学院)
+          - generic [ref=e2847]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2848]
+        - cell "30 人" [ref=e2850]
+        - cell "非全日制" [ref=e2852]
+        - cell "统考" [ref=e2854]
+      - row [ref=e2855]:
+        - cell "北京理工大学 10007" [ref=e2856]:
+          - link "北京理工大学" [ref=e2858] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=184
+          - generic [ref=e2859]: "10007"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2860]:
+          - link "会计" [ref=e2862] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2863]: 125300 · 专业学位 · 不区分研究方向
+        - cell "管理学院 管理类综合能力 · 英语（二）" [ref=e2864]:
+          - text: 管理学院
+          - generic [ref=e2865]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2866]
+        - cell "30 人" [ref=e2868]
+        - cell "非全日制" [ref=e2870]
+        - cell "统考" [ref=e2872]
+      - row [ref=e2873]:
+        - cell "河南大学 10475" [ref=e2874]:
+          - link "河南大学" [ref=e2876] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=109
+          - generic [ref=e2877]: "10475"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2878]:
+          - link "会计" [ref=e2880] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2881]: 125300 · 专业学位 · 不区分研究方向
+        - cell "商学院 管理类综合能力 · 英语（二）" [ref=e2882]:
+          - text: 商学院
+          - generic [ref=e2883]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2884]
+        - cell "22 人" [ref=e2886]
+        - cell "非全日制" [ref=e2888]
+        - cell "统考" [ref=e2890]
+      - row [ref=e2891]:
+        - cell "渤海大学 10167" [ref=e2892]:
+          - link "渤海大学" [ref=e2894] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=83
+          - generic [ref=e2895]: "10167"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2896]:
+          - link "会计" [ref=e2898] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2899]: 125300 · 专业学位 · 不区分研究方向
+        - cell "经济学院 管理类综合能力 · 英语（二）" [ref=e2900]:
+          - text: 经济学院
+          - generic [ref=e2901]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2902]
+        - cell "27 人" [ref=e2904]
+        - cell "非全日制" [ref=e2906]
+        - cell "统考" [ref=e2908]
+      - row [ref=e2909]:
+        - cell "西北工业大学 10699" [ref=e2910]:
+          - link "西北工业大学" [ref=e2912] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=149
+          - generic [ref=e2913]: "10699"
+        - cell "会计 125300 · 专业学位 · 不区分研究方向" [ref=e2914]:
+          - link "会计" [ref=e2916] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125300
+          - generic [ref=e2917]: 125300 · 专业学位 · 不区分研究方向
+        - cell "管理学院 管理类综合能力 · 英语（二）" [ref=e2918]:
+          - text: 管理学院
+          - generic [ref=e2919]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e2920]
+        - cell "30 人" [ref=e2922]
+        - cell "非全日制" [ref=e2924]
+        - cell "统考" [ref=e2926]
+  - generic [ref=e40]:
+    - button "‹ 上一页" [disabled] [ref=e41]
+    - generic [ref=e405]: 第 1 / 12 页
+    - button "下一页 ›" [ref=e42] [cursor=pointer]

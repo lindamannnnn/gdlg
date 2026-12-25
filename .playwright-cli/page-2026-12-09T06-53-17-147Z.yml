@@ -1,0 +1,40 @@
+- generic [ref=f2e4]:
+  - generic [ref=f2e5]:
+    - heading [level=1] [ref=f2e6]:
+      - link "中国研究生招生信息网" [ref=f2e7] [cursor=pointer]:
+        - /url: https://yz.chsi.com.cn/
+    - generic [ref=f2e8]:
+      - link "首页" [ref=f2e9] [cursor=pointer]:
+        - /url: https://yz.chsi.com.cn/
+      - link "帮助中心" [ref=f2e11] [cursor=pointer]:
+        - /url: https://yz.chsi.com.cn/help/
+      - link "联系我们" [ref=f2e13] [cursor=pointer]:
+        - /url: https://www.chsi.com.cn/about/contact.shtml
+  - generic [ref=f2e15]:
+    - generic [ref=f2e16]:
+      - heading "登录" [level=2] [ref=f2e17]
+      - heading [level=3] [ref=f2e18]:
+        - text: 请使用
+        - link "学信网账号" [ref=f2e19] [cursor=pointer]:
+          - /url: /account/help/index.jsp?keywords=学信网账号可以做什么
+        - text: 进行登录
+    - generic [ref=f2e21]:
+      - textbox "账号" [ref=f2e24]
+      - textbox "密码" [ref=f2e27]
+      - button "登录" [ref=f2e29] [cursor=pointer]
+      - generic [ref=f2e30]:
+        - link "找回密码" [ref=f2e31] [cursor=pointer]:
+          - /url: https://account.chsi.com.cn/account/password!retrive
+        - link "注册" [ref=f2e32] [cursor=pointer]:
+          - /url: https://account.chsi.com.cn/account/preregister.action?from=yz-home
+      - generic [ref=f2e33]:
+        - generic [ref=f2e34]: 其他登录方式
+        - link [ref=f2e36] [cursor=pointer]:
+          - /url: https://open.weixin.qq.com/connect/qrconnect?appid=wx48c86c599b9add59&redirect_uri=https%3A%2F%2Faccount.chsi.com.cn%2Fpassport%2Flogin%3Fclient_name%3Dwechat&response_type=code&scope=snsapi_login&state=HY8Cbz7quS#wechat_redirect
+        - link [ref=f2e39] [cursor=pointer]:
+          - /url: https://openauth.alipay.com/oauth2/publicAppAuthorize.htm?app_id=2018120362389757&redirect_uri=https%3A%2F%2Faccount.chsi.com.cn%2Fpassport%2Flogin%3Fclient_name%3Dalipay&state=pvBYBvjVRn&scope=auth_user
+  - generic [ref=f2e42]:
+    - text: Copyright © 2003-2026
+    - link "学信网" [ref=f2e43] [cursor=pointer]:
+      - /url: https://www.chsi.com.cn/
+    - text: All Rights Reserved

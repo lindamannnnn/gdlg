@@ -1,0 +1,79 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - button "← 返回" [ref=e3] [cursor=pointer]
+    - heading "英语一 · 真题语篇刷题" [level=1] [ref=e4]
+    - navigation [ref=e5]:
+      - button "选篇" [ref=e6] [cursor=pointer]
+      - button "错题本" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - button "2010" [ref=e10] [cursor=pointer]
+      - button "2011" [ref=e11] [cursor=pointer]
+      - button "2012" [ref=e12] [cursor=pointer]
+      - button "2013" [ref=e13] [cursor=pointer]
+      - button "2014" [ref=e14] [cursor=pointer]
+      - button "2015" [ref=e15] [cursor=pointer]
+      - button "2016" [ref=e16] [cursor=pointer]
+      - button "2017" [ref=e17] [cursor=pointer]
+      - button "2018" [ref=e18] [cursor=pointer]
+      - button "2019" [ref=e19] [cursor=pointer]
+      - button "2020" [ref=e20] [cursor=pointer]
+      - button "2021" [ref=e21] [cursor=pointer]
+      - button "2022" [ref=e22] [cursor=pointer]
+      - button "2023" [ref=e23] [cursor=pointer]
+      - button "2024" [ref=e24] [cursor=pointer]
+      - button "2025" [ref=e25] [cursor=pointer]
+      - button "2026" [ref=e26] [cursor=pointer]
+    - generic [ref=e27]:
+      - generic [ref=e28]: 2026 年真题
+      - generic [ref=e29]: 6 篇 · 45 题
+      - generic [ref=e30]: 尚未开始
+    - generic [ref=e31]:
+      - button "🧩 完形填空 未做 20 题 · 整篇统判 · 判分后看解析" [ref=e32] [cursor=pointer]:
+        - generic [ref=e33]:
+          - generic [ref=e34]: 🧩
+          - generic [ref=e35]: 完形填空
+          - generic [ref=e36]: 未做
+        - generic [ref=e37]: 20 题 · 整篇统判 · 判分后看解析
+      - button "📖 阅读理解 · Text 1 未做 5 题 · 整篇统判 · 判分后看解析" [ref=e38] [cursor=pointer]:
+        - generic [ref=e39]:
+          - generic [ref=e40]: 📖
+          - generic [ref=e41]: 阅读理解 · Text 1
+          - generic [ref=e42]: 未做
+        - generic [ref=e43]: 5 题 · 整篇统判 · 判分后看解析
+      - button "📖 阅读理解 · Text 2 未做 5 题 · 整篇统判 · 判分后看解析" [ref=e44] [cursor=pointer]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: 📖
+          - generic [ref=e47]: 阅读理解 · Text 2
+          - generic [ref=e48]: 未做
+        - generic [ref=e49]: 5 题 · 整篇统判 · 判分后看解析
+      - button "📖 阅读理解 · Text 3 未做 5 题 · 整篇统判 · 判分后看解析" [ref=e50] [cursor=pointer]:
+        - generic [ref=e51]:
+          - generic [ref=e52]: 📖
+          - generic [ref=e53]: 阅读理解 · Text 3
+          - generic [ref=e54]: 未做
+        - generic [ref=e55]: 5 题 · 整篇统判 · 判分后看解析
+      - button "📖 阅读理解 · Text 4 未做 5 题 · 整篇统判 · 判分后看解析" [ref=e56] [cursor=pointer]:
+        - generic [ref=e57]:
+          - generic [ref=e58]: 📖
+          - generic [ref=e59]: 阅读理解 · Text 4
+          - generic [ref=e60]: 未做
+        - generic [ref=e61]: 5 题 · 整篇统判 · 判分后看解析
+      - button "🔗 新题型 未做 5 题 · 整篇统判 · 判分后看解析" [ref=e62] [cursor=pointer]:
+        - generic [ref=e63]:
+          - generic [ref=e64]: 🔗
+          - generic [ref=e65]: 新题型
+          - generic [ref=e66]: 未做
+        - generic [ref=e67]: 5 题 · 整篇统判 · 判分后看解析
+      - button "🔄 翻译（自评） 未做 5 句英译汉 · 写译文后对照参考（非官方）自评" [ref=e68] [cursor=pointer]:
+        - generic [ref=e69]:
+          - generic [ref=e70]: 🔄
+          - generic [ref=e71]: 翻译（自评）
+          - generic [ref=e72]: 未做
+        - generic [ref=e73]: 5 句英译汉 · 写译文后对照参考（非官方）自评
+      - button "✍️ 写作（自评） 未做 小作文 + 大作文 · 写完后对照范文（非官方参考）自评" [ref=e74] [cursor=pointer]:
+        - generic [ref=e75]:
+          - generic [ref=e76]: ✍️
+          - generic [ref=e77]: 写作（自评）
+          - generic [ref=e78]: 未做
+        - generic [ref=e79]: 小作文 + 大作文 · 写完后对照范文（非官方参考）自评

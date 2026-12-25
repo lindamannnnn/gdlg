@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>院校详情 · 考研学习台</title>
+<style>
+  :root{ --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+         --brand:#2f6b4f; --brand-soft:#d4e4d9; --amber:#8a6320; --amber-soft:#f6ecd0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 20px 60px; }
+  .crumb { font-size:12.5px; color:var(--sub); }
+  .crumb a { color:var(--brand); text-decoration:none; }
+  .crumb a:hover { text-decoration:underline; }
+
+  /* 头部卡 */
+  .hero { margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:16px; padding:20px 22px; }
+  .hrow { display:flex; gap:14px; align-items:center; }
+  .hrow img { width:64px; height:64px; border-radius:14px; object-fit:contain; background:#fff; border:1px solid var(--line); }
+  .hname { font-size:22px; font-weight:700; font-family:"Noto Serif SC",serif; }
+  .hsub { font-size:12.5px; color:var(--sub); margin-top:4px; }
+  .htags { margin-top:8px; }
+  .htags span { display:inline-block; font-size:11px; border-radius:5px; padding:1px 7px; margin:0 4px 4px 0; }
+  .tg-985 { background:#fde8e4; color:#b03a2e; }
+  .tg-211 { background:#fdf1dc; color:#b07d2a; }
+  .tg-syl { background:#e6e0f2; color:#5c4d8a; }
+  .tg-zhx { background:#e0ecf9; color:#2c5d8f; }
+  .tg-tm  { background:var(--brand-soft); color:var(--brand); }
+
+  .stats { margin-top:16px; display:grid; grid-template-columns:repeat(5,1fr); gap:10px; }
+  .stat { background:#f7f5ec; border:1px solid #ece9dc; border-radius:12px; padding:10px 6px; text-align:center; }
+  .stat .v { font-size:19px; font-weight:700; color:var(--brand); font-family:"Noto Serif SC",serif; }
+  .stat .v small { font-size:11px; font-weight:400; color:var(--sub); }
+  .stat .k { font-size:11px; color:var(--sub); margin-top:3px; }
+
+  .infoline { margin-top:14px; font-size:12.5px; color:var(--sub); line-height:2; }
+  .infoline b { color:var(--ink); font-weight:600; margin-left:14px; }
+  .infoline b:first-child { margin-left:0; }
+  .infoline a { color:var(--brand); text-decoration:none; word-break:break-all; }
+
+  .intro { margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:14px 18px; }
+  .intro h3 { font-size:14px; color:var(--ink); display:flex; justify-content:space-between; align-items:center; }
+  .intro .toggle { font-size:12px; color:var(--brand); cursor:pointer; font-weight:400; }
+  .intro .body { margin-top:8px; font-size:13px; color:#4a5549; line-height:1.9; white-space:pre-wrap; }
+  .intro.folded .body { display:none; }
+
+  /* 页签 */
+  .tabs { margin-top:18px; display:flex; gap:8px; }
+  .tab { padding:10px 22px; border-radius:10px 10px 0 0; background:#ece9dc; color:var(--sub); font-size:14px; cursor:pointer; border:1px solid var(--line); border-bottom:none; }
+  .tab.on { background:var(--brand); color:#fff; font-weight:600; }
+  .tab .n { font-size:11.5px; opacity:.8; margin-left:4px; }
+  .tabbody { background:var(--panel); border:1px solid var(--line); border-radius:0 12px 12px 12px; padding:14px 16px; }
+
+  .tbar { display:flex; gap:12px; flex-wrap:wrap; align-items:center; font-size:13px; margin-bottom:10px; }
+  .tbar label { color:var(--sub); margin-right:4px; }
+  .tbar select, .tbar input { padding:5px 8px; border:1px solid var(--line); border-radius:8px; background:#fffef9; color:var(--ink); font-size:13px; }
+  .tbar .cnt { margin-left:auto; color:var(--sub); font-size:12.5px; }
+  .tbar .cnt b { color:var(--brand); }
+
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; padding:9px 10px; background:#f0ede0; color:var(--sub); font-weight:600; font-size:12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  td { padding:9px 10px; border-bottom:1px solid #ece9dc; vertical-align:middle; }
+  tr.row:hover { background:#f6f4ea; }
+  .mcode { color:#a9b0a2; font-size:11.5px; margin-left:4px; }
+  .deg { font-size:11.5px; border-radius:4px; padding:1px 6px; white-space:nowrap; }
+  .deg.zy { background:#e0ecf9; color:#2c5d8f; }
+  .deg.xs { background:var(--brand-soft); color:var(--brand); }
+  .num { font-weight:700; color:var(--brand); font-family:"Noto Serif SC",serif; }
+  .seats { font-size:12px; color:var(--amber); }
+  .empty { text-align:center; color:#a9b0a2; padding:36px 0; font-size:14px; }
+  .pager { margin-top:12px; display:flex; gap:10px; align-items:center; justify-content:center; font-size:13px; }
+  .pager button { background:#fffef9; border:1px solid var(--line); border-radius:8px; padding:5px 13px; cursor:pointer; color:var(--brand); }
+  .pager button:disabled { opacity:.4; cursor:not-allowed; }
+  .pager span { color:var(--sub); }
+  .note { margin-top:10px; font-size:12px; color:var(--amber); background:var(--amber-soft); border:1px solid #e8d9a8; border-radius:10px; padding:8px 12px; }
+  .offline { text-align:center; color:var(--amber); padding:40px 20px; font-size:14px; line-height:2; }
+
+  @media (max-width:860px){ .stats{grid-template-columns:repeat(3,1fr);} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="crumb"><a href="./首页.html">首页</a> › <a href="./院校库.html">院校库</a> › <span id="crumbName">…</span></div>
+
+  <div id="main" style="display:none">
+    <!-- 头部卡 -->
+    <div class="hero">
+      <div class="hrow">
+        <img id="hLogo" alt="" style="display:none" onerror="this.style.display='none'">
+        <div>
+          <div class="hname" id="hName"></div>
+          <div class="hsub" id="hSub"></div>
+          <div class="htags" id="hTags"></div>
+        </div>
+      </div>
+      <div class="stats" id="stats"></div>
+      <div class="infoline" id="infoline"></div>
+    </div>
+
+    <!-- 简介 -->
+    <div class="intro folded" id="introBox" style="display:none">
+      <h3>院校简介 <span class="toggle" id="introToggle">点击展开 ▾</span></h3>
+      <div class="body" id="introBody"></div>
+    </div>
+
+    <!-- 页签 -->
+    <div class="tabs">
+      <div class="tab on" id="tabMajors" onclick="switchTab('majors')">招生专业<span class="n" id="tabMajorsN"></span></div>
+      <div class="tab" id="tabLines" onclick="switchTab('lines')">历年分数线<span class="n" id="tabLinesN"></span></div>
+      <div class="tab" id="tabEval" onclick="switchTab('eval')">学科评估<span class="n" id="tabEvalN"></span></div>
+    </div>
+    <div class="tabbody">
+      <!-- 招生专业 -->
+      <div id="paneMajors">
+        <div class="tbar">
+          <div><label>学位</label><select id="mDeg"><option>全部</option><option>专硕</option><option>学硕</option></select></div>
+          <div><label>搜索</label><input id="mKw" placeholder="专业名/代码/院系"></div>
+          <span class="cnt" id="mCnt"></span>
+        </div>
+        <table>
+          <thead><tr><th>专业</th><th>门类</th><th>学位</th><th>院系</th><th>学习方式</th><th>拟招人数</th></tr></thead>
+          <tbody id="mBody"></tbody>
+        </table>
+        <div class="empty" id="mEmpty" style="display:none"></div>
+        <div class="note" style="margin-top:12px">📌 数据来自<b>研招网 2027 官方招生目录</b>（2026-12 采集）。拟招人数为专业级口径，不含推免。</div>
+      </div>
+      <!-- 历年分数线 -->
+      <div id="paneLines" style="display:none">
+        <div class="tbar">
+          <div><label>年份</label><select id="lYear"><option>全部</option></select></div>
+          <div><label>搜索</label><input id="lKw" placeholder="专业/代码/院系"></div>
+          <span class="cnt" id="lCnt"></span>
+        </div>
+        <table>
+          <thead><tr><th>年份</th><th>专业</th><th>院系</th><th>学位</th><th>总分</th><th>政治</th><th>外语</th><th>业务一</th><th>业务二</th></tr></thead>
+          <tbody id="lBody"></tbody>
+        </table>
+        <div class="empty" id="lEmpty" style="display:none"></div>
+        <div class="pager">
+          <button id="lPrev">‹ 上一页</button><span id="lPageInfo"></span><button id="lNext">下一页 ›</button>
+        </div>
+        <div class="note" style="margin-top:12px">📌 2017—2026 历年复试线（校线/院线，含单科线），来源历年官方数据整理。</div>
+      </div>
+      <!-- 学科评估 -->
+      <div id="paneEval" style="display:none">
+        <div class="cnt" id="evalSum" style="margin-bottom:10px"></div>
+        <table>
+          <thead><tr><th>学科</th><th>代码</th><th>评估等级</th></tr></thead>
+          <tbody id="evalBody"></tbody>
+        </table>
+        <div class="empty" id="evalEmpty" style="display:none"></div>
+        <div class="note" style="margin-top:12px">📌 教育部<b>第四轮学科评估</b>结果（第五轮未完整公开，行业通用此口径）。仅列参评并获等级的学科。</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="offline" id="offline" style="display:none">
+    院校详情需要本机代理提供数据服务。<br>
+    请运行 <code>启动学习台_联网AI.bat</code>（或 <code>python AI代理.py</code>）后刷新本页。
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const API = "";
+let D = null;            // 详情数据
+let majors = [];         // 2027 专业列表
+let lPage = 1, lTotal = 0;
+const LSIZE = 30;
+
+function esc(s){ return String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+function ctagHtml(t){
+  const cls = {"985":"tg-985","211":"tg-211","双一流":"tg-syl","自划线":"tg-zhx","推免":"tg-tm"}[t] || "tg-tm";
+  return `<span class="${cls}">${t}</span>`;
+}
+async function jget(url){
+  const r = await fetch(url);
+  if(!r.ok) throw new Error("http " + r.status);
+  return r.json();
+}
+function statBox(v, k, small){
+  return `<div class="stat"><div class="v">${v}${small?`<small> ${small}</small>`:""}</div><div class="k">${k}</div></div>`;
+}
+
+async function boot(){
+  const q = new URLSearchParams(location.search);
+  const sid = q.get("school_id"), dwdm = q.get("dwdm");
+  if(!sid && !dwdm){ $("#offline").style.display=""; $("#offline").innerHTML="缺少参数：请从 <a href='./院校库.html'>院校库</a> 点进来"; return; }
+  try{
+    D = await jget(API + "/api/qing/school_detail?" + (sid ? "school_id="+encodeURIComponent(sid) : "dwdm="+encodeURIComponent(dwdm)));
+  }catch(e){
+    $("#offline").style.display="";
+    if(String(e.message).includes("404")){
+      $("#offline").innerHTML = "未找到该院校，可能是链接有误。<br>请回 <a href='./院校库.html' style='color:var(--brand)'>院校库</a> 重新选择。";
+    }
+    return;
+  }
+  renderHero();
+  renderEval();
+  if(D.dwdm){ loadMajors(); }
+  else{ $("#mEmpty").textContent = "该单位 2027 研招网目录未收录招生数据"; $("#mEmpty").style.display=""; $("#tabMajorsN").textContent = " 0"; }
+  $("#main").style.display = "";
+  if(q.get("tab") === "lines"){ switchTab("lines"); }
+  if(q.get("tab") === "eval"){ switchTab("eval"); }
+}
+
+function renderHero(){
+  document.title = D.dwmc + " · 院校详情";
+  $("#crumbName").textContent = D.dwmc;
+  if(D.logo){ $("#hLogo").src = D.logo; $("#hLogo").style.display = ""; }
+  $("#hName").textContent = D.dwmc;
+  $("#hSub").textContent = [D.prov, D.region_ab, D.school_type].filter(Boolean).join(" · ");
+  $("#hTags").innerHTML = (D.tags||[]).map(ctagHtml).join("");
+  const S = [];
+  S.push(statBox(D.rank_ruanke||"—", "软科"));
+  S.push(statBox(D.rank_xiaoyou||"—", "校友会"));
+  S.push(statBox(D.rank_qs||"—", "QS"));
+  S.push(statBox(D.rank_us||"—", "US News"));
+  S.push(statBox(D.master_points, "硕士点"));
+  S.push(statBox(D.doctor_points, "博士点"));
+  S.push(statBox(D.major_count, "招生专业"));
+  S.push(statBox((D.enroll_count||0).toLocaleString(), "招生人数"));
+  S.push(statBox(D.adjust_count||"—", "调剂信息"));
+  if(D.dwdm && (D.xs_subjects + D.zy_subjects) > 0){
+    S.push(statBox(`<small>学硕</small> ${D.xs_subjects} <small>· 专硕</small> ${D.zy_subjects}`, "招生学科"));
+  }else{
+    S.push(statBox("—", "招生学科"));
+  }
+  $("#stats").innerHTML = S.join("");
+  // 信息行
+  const parts = [];
+  if(D.create_date) parts.push(`<b>建校</b> ${esc(D.create_date)}`);
+  if(D.belongs_to) parts.push(`<b>主管部门</b> ${esc(D.belongs_to)}`);
+  if(D.space) parts.push(`<b>占地(亩)</b> ${esc(D.space)}`);
+  if(D.address) parts.push(`<b>地址</b> ${esc(D.address)}`);
+  if(D.phone) parts.push(`<b>电话</b> ${esc(D.phone)}`);
+  if(D.email) parts.push(`<b>邮箱</b> ${esc(D.email)}`);
+  if(D.site) parts.push(`<b>官网</b> ` + D.site.split(/[;；]\s*/).filter(Boolean).map(u=>`<a href="${u.trim()}" target="_blank" rel="noopener">${esc(u.trim())}</a>`).join(" "));
+  $("#infoline").innerHTML = parts.join("　");
+  if(D.intro){
+    $("#introBox").style.display = "";
+    $("#introBody").textContent = D.intro;
+  }
+}
+$("#introToggle").onclick = ()=>{
+  const box = $("#introBox");
+  const folded = box.classList.toggle("folded");
+  $("#introToggle").textContent = folded ? "点击展开 ▾" : "点击收起 ▴";
+};
+
+/* ---------- 招生专业 ---------- */
+async function loadMajors(){
+  const d = await jget(API + "/api/yzw/school_detail?dwdm=" + encodeURIComponent(D.dwdm));
+  majors = d.majors || [];
+  $("#tabMajorsN").textContent = " " + majors.length;
+  renderMajors();
+}
+let mDeb = null;
+$("#mDeg").addEventListener("change", renderMajors);
+$("#mKw").addEventListener("input", ()=>{ clearTimeout(mDeb); mDeb = setTimeout(renderMajors, 200); });
+function renderMajors(){
+  const deg = $("#mDeg").value, kw = $("#mKw").value.trim();
+  const list = majors.filter(m =>
+    (deg==="全部" || m.deg===deg) &&
+    (!kw || m.zymc.includes(kw) || m.zydm.includes(kw) || (m.yxsmc||"").includes(kw)));
+  $("#mCnt").innerHTML = `共 <b>${list.length}</b> 个专业（2027 目录）`;
+  $("#mEmpty").style.display = list.length ? "none" : "";
+  if(!majors.length) $("#mEmpty").textContent = "该单位 2027 研招网目录未收录招生数据";
+  else if(!list.length) $("#mEmpty").textContent = "没有符合条件的专业";
+  $("#mBody").innerHTML = list.map(m=>`
+    <tr class="row">
+      <td><b>${esc(m.zymc)}</b><span class="mcode">${m.zydm}</span></td>
+      <td style="color:var(--sub);font-size:12px">${esc(m.mlmc||"")}${m.yjxkmc && m.yjxkmc!==m.mlmc ? " · "+esc(m.yjxkmc) : ""}</td>
+      <td><span class="deg ${m.deg==="专硕"?"zy":"xs"}">${m.deg}</span></td>
+      <td style="font-size:12.5px">${esc(m.yxsmc)||"—"}</td>
+      <td style="font-size:12px;color:var(--sub)">${esc(m.xxfs)||"—"}</td>
+      <td class="seats">${esc(m.seats)||"—"}</td>
+    </tr>`).join("");
+}
+
+/* ---------- 历年分数线 ---------- */
+let linesLoaded = false, lDeb = null;
+function switchTab(t){
+  $("#tabMajors").classList.toggle("on", t==="majors");
+  $("#tabLines").classList.toggle("on", t==="lines");
+  $("#tabEval").classList.toggle("on", t==="eval");
+  $("#paneMajors").style.display = t==="majors" ? "" : "none";
+  $("#paneLines").style.display = t==="lines" ? "" : "none";
+  $("#paneEval").style.display = t==="eval" ? "" : "none";
+  if(t==="lines" && !linesLoaded){ linesLoaded = true; loadLines(); }
+}
+function renderEval(){
+  const ev = D.evals || [];
+  $("#tabEvalN").textContent = ev.length ? " " + ev.length : "";
+  if(!ev.length){
+    $("#evalEmpty").textContent = "该校未参评教育部第四轮学科评估（或未取得等级）";
+    $("#evalEmpty").style.display = "";
+    return;
+  }
+  const cnt = {A:0, B:0, C:0};
+  ev.forEach(e=>{ const g=(e.rate||"")[0]; if(cnt[g]!=null) cnt[g]++; });
+  $("#evalSum").innerHTML = `共 <b>${ev.length}</b> 个参评学科：<b style="color:#c0392b">A 类 ${cnt.A}</b> · B 类 ${cnt.B} · C 类 ${cnt.C}`;
+  const color = r => r[0]==="A" ? "#c0392b" : r[0]==="B" ? "#b9770e" : "#666";
+  $("#evalBody").innerHTML = ev.map(e=>
+    `<tr><td>${esc(e.code_name)}</td><td>${esc(e.code)}</td>
+     <td><b style="color:${color(e.rate)}">${esc(e.rate)}</b></td></tr>`).join("");
+}
+$("#lYear").addEventListener("change", ()=>{ lPage=1; loadLines(); });
+$("#lKw").addEventListener("input", ()=>{ clearTimeout(lDeb); lDeb = setTimeout(()=>{ lPage=1; loadLines(); }, 250); });
+$("#lPrev").onclick = ()=>{ if(lPage>1){ lPage--; loadLines(); } };
+$("#lNext").onclick = ()=>{ if(lPage*LSIZE < lTotal){ lPage++; loadLines(); } };
+async function loadLines(){
+  const p = new URLSearchParams({ school: D.dwmc, page: lPage, size: LSIZE,
+    year: $("#lYear").value, kw: $("#lKw").value.trim() });
+  const d = await jget(API + "/api/qing/school_lines?" + p);
+  lTotal = d.total;
+  if(d.old_name){ $("#lCnt").innerHTML = `共 <b>${d.total}</b> 条<span style="color:var(--amber)">（更名前「${esc(d.old_name)}」时期数据）</span>`; }
+  else{ $("#lCnt").innerHTML = `共 <b>${d.total}</b> 条`; }
+  if($("#lYear").options.length <= 1){
+    $("#lYear").innerHTML = `<option>全部</option>` + (d.years||[]).map(y=>`<option>${y}</option>`).join("");
+    $("#tabLinesN").textContent = " " + d.total;
+  }
+  $("#lPageInfo").textContent = `第 ${lPage} / ${Math.max(1, Math.ceil(d.total/LSIZE))} 页`;
+  $("#lPrev").disabled = lPage <= 1;
+  $("#lNext").disabled = lPage * LSIZE >= d.total;
+  $("#lEmpty").style.display = d.total ? "none" : "";
+  if(!d.total){
+    $("#lEmpty").textContent = ($("#lKw").value.trim() || $("#lYear").value!=="全部")
+      ? "没有符合条件的分数线——换个关键词或年份试试"
+      : "该校暂无历史分数线数据（军校、港澳/中外合办、新建院校等无公开校线）";
+  }
+  $("#lBody").innerHTML = d.items.map(r=>`
+    <tr class="row">
+      <td style="color:var(--sub)">${r.year}</td>
+      <td><b>${esc(r.major)}</b><span class="mcode">${esc(r.code||"")}</span></td>
+      <td style="font-size:12.5px">${esc(r.college)||"—"}</td>
+      <td><span class="deg ${r.degree_type==="专硕"?"zy":"xs"}">${esc(r.degree_type||"—")}</span></td>
+      <td class="num">${r.total ?? "—"}</td>
+      <td>${r.pol ?? "—"}</td><td>${r.eng ?? "—"}</td>
+      <td>${r.sub1 ?? "—"}</td><td>${r.sub2 ?? "—"}</td>
+    </tr>`).join("");
+}
+
+boot();
+</script>
+</body>
+</html>

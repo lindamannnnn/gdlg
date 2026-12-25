@@ -1,0 +1,50 @@
+- generic [ref=f2e2]:
+  - heading [level=1] [ref=f2e3]:
+    - text: 考研招生计划查询
+    - link "← 返回首页" [ref=f2e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=f2e5]: 全国硕士研究生招生专业目录 · 拟招人数 / 学位类别 / 学习方式 一站查询
+  - generic [ref=f2e6]:
+    - generic [ref=f2e7]:
+      - generic [ref=f2e8]: 院校名称
+      - textbox "如：大连理工大学" [ref=f2e9]
+    - generic [ref=f2e10]:
+      - generic [ref=f2e11]: 专业 / 一级学科
+      - textbox "如：计算机科学与技术 / 125300" [ref=f2e12]: 会计
+    - generic [ref=f2e13]:
+      - generic [ref=f2e14]: 省份
+      - combobox [ref=f2e15]:
+        - option "全部省份" [selected]
+    - generic [ref=f2e16]:
+      - generic [ref=f2e17]: 年份
+      - generic [ref=f2e18]: 2027 年
+    - generic [ref=f2e19]:
+      - generic [ref=f2e20]: 学位类别
+      - combobox [ref=f2e21]:
+        - option "全部" [selected]
+        - option "学硕"
+        - option "专硕"
+    - generic [ref=f2e22]:
+      - generic [ref=f2e23]: 学习方式
+      - combobox [ref=f2e24]:
+        - option "全部"
+        - option "全日制"
+        - option "非全日制" [selected]
+    - generic [ref=f2e25]:
+      - button "查询" [ref=f2e26] [cursor=pointer]
+      - button "重置" [ref=f2e27] [cursor=pointer]
+  - generic [ref=f2e28]: 📌 数据来源于研招网 2027 官方招生目录（2026-12 采集）。拟招人数（含/不含推免）以院校官方公告为准。
+  - table [ref=f2e30]:
+    - rowgroup [ref=f2e31]:
+      - row [ref=f2e32]:
+        - columnheader "院校" [ref=f2e33]
+        - columnheader "专业（代码）" [ref=f2e34]
+        - columnheader "招生院系" [ref=f2e35]
+        - columnheader "学位类别" [ref=f2e36]
+        - columnheader "拟招人数" [ref=f2e37]
+        - columnheader "学习方式" [ref=f2e38]
+        - columnheader "考试方式" [ref=f2e39]
+    - rowgroup
+  - generic [ref=f2e40]:
+    - button "‹ 上一页" [ref=f2e41] [cursor=pointer]
+    - button "下一页 ›" [ref=f2e42] [cursor=pointer]

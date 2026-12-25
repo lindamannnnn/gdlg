@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>分数线查询 · 考研学习台</title>
+<style>
+  :root{ --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+         --brand:#2f6b4f; --brand-soft:#d4e4d9; --amber:#8a6320; --amber-soft:#f6ecd0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 20px 60px; }
+  h1 { font-size:20px; font-weight:700; font-family:"Noto Serif SC","Songti SC",serif; }
+  h1 a { font-size:12px; color:var(--sub); font-weight:400; text-decoration:none; margin-left:10px; }
+  h1 a:hover { color:var(--brand); }
+
+  .searchbox { margin-top:16px; display:flex; gap:10px; }
+  .searchbox input { flex:1; padding:12px 16px; font-size:15px; border:2px solid var(--brand); border-radius:12px; background:#fffef9; outline:none; color:var(--ink); }
+  .chips { margin-top:10px; display:flex; gap:8px; flex-wrap:wrap; font-size:12px; color:var(--sub); align-items:center; }
+  .chips button { background:var(--brand-soft); color:var(--brand); border:none; border-radius:999px; padding:5px 12px; font-size:12.5px; cursor:pointer; }
+
+  .filters { margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:12px 14px; display:flex; gap:14px; flex-wrap:wrap; align-items:center; font-size:13px; }
+  .filters label { color:var(--sub); margin-right:4px; }
+  .filters select { padding:5px 8px; border:1px solid var(--line); border-radius:8px; background:#fffef9; color:var(--ink); font-size:13px; }
+  .count { margin-left:auto; color:var(--sub); font-size:12.5px; }
+  .count b { color:var(--brand); }
+
+  .note { margin-top:12px; font-size:12px; color:var(--amber); background:var(--amber-soft); border:1px solid #e8d9a8; border-radius:10px; padding:8px 12px; }
+  .note b { color:#7a5d12; }
+
+  .tbl { margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; padding:10px 12px; background:#f0ede0; color:var(--sub); font-weight:600; font-size:12px; border-bottom:1px solid var(--line); white-space:nowrap; }
+  td { padding:10px 12px; border-bottom:1px solid #ece9dc; vertical-align:middle; }
+  tr.row:hover { background:#f6f4ea; }
+  .school b { font-size:13.5px; }
+  .lvl span { display:inline-block; font-size:10.5px; background:var(--brand-soft); color:var(--brand); border-radius:5px; padding:0 5px; margin:2px 2px 0 0; }
+  .lvl span.self { background:#e6e0f2; color:#5c4d8a; }
+  .lvl span.b { background:#eee9d8; color:#8a6320; }
+  .mname { color:var(--ink); }
+  .mcode { color:#a9b0a2; font-size:11.5px; margin-left:4px; }
+  .mnote { color:#8a7a4a; font-size:11px; margin-top:2px; line-height:1.4; max-width:220px; }
+  .deg { font-size:11.5px; color:var(--sub); }
+  .yr { font-size:11.5px; color:#a9b0a2; }
+  .total { font-size:16px; font-weight:700; font-family:"Noto Serif SC",serif; }
+  .subscores { font-size:11.5px; color:var(--sub); margin-top:2px; }
+  .diff { font-size:12px; font-weight:600; }
+  .diff.hi { color:#8a4a2a; } .diff.md { color:#8a6320; } .diff.lo { color:#2f6b4f; }
+  .seats { color:var(--sub); }
+  .trend { color:var(--brand); cursor:pointer; font-size:12px; white-space:nowrap; }
+  .trend:hover { text-decoration:underline; }
+
+  tr.expand td { background:#f8f6ee; padding:14px 18px; }
+  .exp-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .exp-head b { font-size:13px; }
+  .exp-head .lg { font-size:11.5px; color:var(--sub); white-space:nowrap; }
+  /* 行展开趋势（折线图） */
+  .spark { margin-top:14px; padding-top:12px; border-top:1px dashed #ddd8c8; }
+  .spark svg { display:block; width:100%; height:auto; }
+  .spark .axis { font-size:10.5px; fill:var(--sub); }
+  .spark .val { font-size:10.5px; fill:#1e4d38; font-weight:600; }
+  .spark .valn { font-size:9.5px; fill:#a89a6f; }
+  .expand .tip { font-size:11.5px; color:var(--sub); margin-top:10px; }
+
+  .pager { margin-top:12px; display:flex; gap:10px; align-items:center; justify-content:center; font-size:13px; }
+  .pager button { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:6px 14px; cursor:pointer; color:var(--brand); }
+  .pager button:disabled { opacity:.4; cursor:not-allowed; }
+  .pager span { color:var(--sub); }
+
+  .empty { text-align:center; color:#a9b0a2; padding:36px 0; font-size:14px; }
+  .offline { text-align:center; color:var(--amber); padding:40px 20px; font-size:14px; line-height:2; }
+  .offline code { background:var(--amber-soft); padding:2px 8px; border-radius:6px; }
+
+  /* 顶部 tab：复试线查询 / 国家线 */
+  .tabs { margin-top:14px; display:flex; gap:8px; }
+  .tabs button { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px 18px; font-size:13.5px; cursor:pointer; color:var(--sub); }
+  .tabs button.on { background:var(--brand); border-color:var(--brand); color:#f7f5ec; font-weight:600; }
+
+  /* 国家线视图 */
+  .nat-cats { margin-top:14px; display:flex; gap:8px; flex-wrap:wrap; }
+  .nat-cats button { background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:5px 13px; font-size:12.5px; cursor:pointer; color:var(--ink); }
+  .nat-cats button.on { background:var(--brand-soft); border-color:var(--brand); color:var(--brand); font-weight:600; }
+  .nat-cats .seg { display:flex; gap:8px; flex-wrap:wrap; }
+  .nat-cats .seg-t { font-size:12px; color:var(--sub); align-self:center; margin:0 2px 0 8px; }
+  .ab { font-size:11.5px; color:var(--sub); }
+  td.nat-a { background:#f6f9f4; }
+  .up { color:#8a4a2a; font-weight:600; } .down { color:#2f6b4f; font-weight:600; } .flat { color:var(--sub); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>分数线查询<a href="./首页.html">← 返回首页</a></h1>
+
+  <div class="tabs">
+    <button id="tabFs" class="on" onclick="showView('fs')">院校复试线</button>
+    <button id="tabNat" onclick="showView('nat')">国家线（2021—2026 官方）</button>
+  </div>
+
+  <div id="viewNat" style="display:none">
+    <div class="filters">
+      <div><label>年份</label><select id="nYear"></select></div>
+      <div><label>考区</label><select id="nAB"><option value="A">A区（21省市）</option><option value="B">B区（10省区）</option></select></div>
+      <span class="count" id="nCount"></span>
+    </div>
+    <div class="nat-cats" id="nCats"></div>
+    <div class="note">📌 国家线 = 教育部划定的复试最低门槛（总分与单科须同时过线）。<b>A 区</b>：北京、天津、河北、山西、辽宁、吉林、黑龙江、上海、江苏、浙江、安徽、福建、江西、山东、河南、湖北、湖南、广东、重庆、四川、陕西；<b>B 区</b>：内蒙古、广西、海南、贵州、云南、西藏、甘肃、青海、宁夏、新疆。数据来源：教育部历年官方文件。</div>
+    <div class="tbl">
+      <table>
+        <thead><tr>
+          <th>学科门类 / 专业类别</th><th id="nThTotal">总分</th><th>单科(满分=100)</th><th>单科(满分&gt;100)</th><th>较上一年</th><th>近六年走势</th>
+        </tr></thead>
+        <tbody id="nBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="viewFs">
+  <div class="searchbox">
+    <input id="kw" placeholder="搜学校或专业名，如：会计 / 武汉大学 / 125300" autofocus>
+  </div>
+  <div class="chips">
+    热门：
+    <button onclick="setKw('会计')">会计</button>
+    <button onclick="setKw('计算机')">计算机</button>
+    <button onclick="setKw('金融')">金融</button>
+    <button onclick="setKw('审计')">审计</button>
+    <button onclick="setKw('武汉大学')">武汉大学</button>
+    <button onclick="setKw('中山大学')">中山大学</button>
+  </div>
+
+  <div class="filters">
+    <div><label>年份</label><select id="fYear"></select></div>
+    <div><label>地区</label><select id="fRegion"></select></div>
+    <div><label>层级</label><select id="fLevel"><option>全部</option><option>985</option><option>211</option><option>双一流</option><option>自划线</option></select></div>
+    <div><label>学位</label><select id="fDeg"><option>全部</option><option>专硕</option><option>学硕</option></select></div>
+    <div><label>考区</label><select id="fAB"><option>全部</option><option>A区</option><option>B区</option></select></div>
+    <div><label>每页</label><select id="fSize"><option>50</option><option selected>100</option><option>200</option></select></div>
+    <span class="count" id="count"></span>
+  </div>
+
+  <div class="note">📌 本页为<b>复试分数线</b>（进复试的门槛），不等于最终录取线；差值 = 该校线 − 当年国家线，越大竞争越激烈。数据来源：公开渠道整理（2017—2026），以院校官网公告为准。</div>
+
+  <div class="tbl" id="tblWrap" style="display:none">
+    <table>
+      <thead><tr>
+        <th>学校</th><th>学院</th><th>专业</th><th>学位</th><th>年份</th><th>总分线</th><th>单科线</th><th>差值</th><th>招生</th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+  <div class="pager" id="pager" style="display:none">
+    <button id="prev">‹ 上一页</button>
+    <span id="pageInfo"></span>
+    <button id="next">下一页 ›</button>
+  </div>
+  <div class="empty" id="empty" style="display:none">没有符合条件的记录——换个关键词、年份或放宽筛选试试</div>
+  <div class="empty" id="guide">
+    <div style="font-size:15px;color:var(--ink);margin-bottom:8px">输入学校或专业名开始查询</div>
+    <div style="font-size:12.5px;color:var(--sub);line-height:2">例：「会计」「武汉大学」「125300」<br>
+    也可以直接改动上方的地区 / 层级 / 学位 / 考区筛选来浏览</div>
+  </div>
+  <div class="offline" id="offline" style="display:none">
+    分数线查询需要本机代理提供数据服务。<br>
+    请运行 <code>启动学习台_联网AI.bat</code>（或 <code>python AI代理.py</code>）后刷新本页。
+  </div>
+  </div><!-- /viewFs -->
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const API = "";
+let page = 1, total = 0, nat = {};
+function pageSize(){ return +$("#fSize").value || 100; }
+
+async function jget(url){
+  const r = await fetch(url);
+  if(!r.ok) throw new Error("http " + r.status);
+  return r.json();
+}
+
+async function boot(){
+  try{
+    const meta = await jget(API + "/api/fenshu/meta");
+    $("#fYear").innerHTML = meta.years.map((y,i)=>`<option ${i===0?"selected":""}>${y}</option>`).join("") + `<option>全部</option>`;
+    $("#fRegion").innerHTML = `<option>全部</option>` + meta.regions.map(r=>`<option>${r}</option>`).join("");
+    $("#tblWrap").style.display = "";
+    $("#pager").style.display = "";
+    query();
+  }catch(e){
+    $("#offline").style.display = "";
+  }
+}
+
+function setKw(v){ $("#kw").value = v; page = 1; query(); }
+let deb = null;
+$("#kw").addEventListener("input", ()=>{ clearTimeout(deb); deb = setTimeout(()=>{ page = 1; query(); }, 250); });
+["fYear","fRegion","fLevel","fDeg","fAB","fSize"].forEach(id=>$("#"+id).addEventListener("change", ()=>{ page = 1; query(); }));
+$("#prev").onclick = ()=>{ if(page>1){ page--; query(); } };
+$("#next").onclick = ()=>{ if(page*pageSize() < total){ page++; query(); } };
+
+function diffCls(d){ return d>=40?"hi":d>=1?"md":"lo"; }
+function diffTxt(d){ if(d===null||d===undefined) return "—"; return d>0?("+"+d):String(d); }
+function esc(s){ return String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+
+function isDefaultQuery(){
+  return !$("#kw").value.trim()
+    && $("#fRegion").value === "全部" && $("#fLevel").value === "全部"
+    && $("#fDeg").value === "全部" && $("#fAB").value === "全部"
+    // 与首屏默认年份（= meta.years[0]，当前 2026）比对；原先按系统年-1 硬算，
+    // 数据最新年一变就恒假 → 引导态失效、首屏糊全量 4w+ 条（Y1/Y5 案）
+    && $("#fYear").value === $("#fYear").options[0].value;
+}
+
+async function query(){
+  // 搜索驱动：无关键词且全部筛选默认时，不糊全量数据，显示引导态
+  if(isDefaultQuery()){
+    $("#guide").style.display = "";
+    $("#tblWrap").style.display = "none";
+    $("#pager").style.display = "none";
+    $("#empty").style.display = "none";
+    $("#count").textContent = "";
+    return;
+  }
+  $("#guide").style.display = "none";
+  $("#tblWrap").style.display = "";
+  $("#pager").style.display = "";
+  const size = pageSize();
+  const p = new URLSearchParams({
+    year: $("#fYear").value, region: $("#fRegion").value, level: $("#fLevel").value,
+    deg: $("#fDeg").value, ab: $("#fAB").value, kw: $("#kw").value.trim(),
+    page, size
+  });
+  const d = await jget(API + "/api/fenshu/query?" + p);
+  total = d.total; nat = d.national || {};
+  const from = total ? (page-1)*size + 1 : 0;
+  const to = Math.min(page*size, total);
+  $("#count").innerHTML = `共 <b>${total}</b> 条 · 当前第 ${from}—${to} 条`;
+  $("#pageInfo").textContent = `第 ${page} / ${Math.max(1, Math.ceil(total/size))} 页`;
+  $("#prev").disabled = page <= 1;
+  $("#next").disabled = page * size >= total;
+  $("#empty").style.display = total ? "none" : "";
+  $("#tbody").innerHTML = d.items.map((r,i)=>`
+    <tr class="row" data-i="${i}" data-s="${esc(r.school)}" data-m="${esc(r.major)}" data-c="${esc(r.code||"")}" data-cl="${esc(r.college||"")}">
+      <td class="school"><b>${esc(r.school)}</b><div class="lvl">${(r.tags||[]).map(t=>`<span>${t}</span>`).join("")}${r.self?'<span class="self">自划线</span>':""}${r.ab?`<span class="b">${r.ab}</span>`:""}</div></td>
+      <td>${esc(r.college)||"—"}</td>
+      <td><span class="mname">${esc(r.major)}</span><span class="mcode">${esc(r.code)}</span>${r.note?`<div class="mnote">${esc(r.note)}</div>`:""}</td>
+      <td class="deg">${r.deg||"—"}</td>
+      <td class="yr">${r.year}</td>
+      <td><span class="total">${r.total ?? "—"}</span></td>
+      <td><div class="subscores">${[r.pol?`政治 ${r.pol}`:"", r.eng!=null?`外语 ${r.eng}`:"", r.s1!=null?`业务一 ${r.s1}`:"", r.s2?`业务二 ${r.s2}`:""].filter(Boolean).join(" · ")||"—"}</div></td>
+      <td><span class="diff ${diffCls(r.diff)}">${diffTxt(r.diff)}</span></td>
+      <td class="seats">${r.seats ?? "—"}</td>
+      <td><span class="trend" onclick="toggle(this)">历年趋势 ▾</span></td>
+    </tr>`).join("");
+}
+
+async function toggle(el){
+  const tr = el.closest("tr");
+  const next = tr.nextElementSibling;
+  if(next && next.classList.contains("expand")){ next.remove(); el.textContent = "历年趋势 ▾"; return; }
+  el.textContent = "加载中…";
+  const d = await jget(API + "/api/fenshu/trend?school=" + encodeURIComponent(tr.dataset.s) + "&major=" + encodeURIComponent(tr.dataset.m) + (tr.dataset.c ? "&code=" + encodeURIComponent(tr.dataset.c) : "") + (tr.dataset.cl ? "&college=" + encodeURIComponent(tr.dataset.cl) : ""));
+  el.textContent = "收起 ▴";
+  const ser = d.series || [];
+  if(!ser.length){
+    tr.after(Object.assign(document.createElement("tr"), {className:"expand", innerHTML:`<td colspan="10"><div class="empty">该校该专业暂无多年数据</div></td>`}));
+    return;
+  }
+  // 国家线按门类不同：优先用该条记录自带的差值反推（精确到本门类），
+  // 反推不了的年份不画灰线，不拿别的门类充数
+  const natOf = y => {
+    const it = ser.find(x=>x.year===y);
+    return (it && it.diff != null && it.total != null) ? it.total - it.diff : null;
+  };
+  // ---- SVG 折线图：绿实线=复试线，灰虚线=国家线 ----
+  const vals = ser.map(x=>x.total).filter(v=>v!=null);
+  const nats = ser.map(x=>natOf(x.year)).filter(v=>v!=null);
+  const lo = Math.min(...vals, ...nats) - 10, hi = Math.max(...vals, ...nats) + 14;
+  const W = 640, H = 130, padL = 34, padR = 16, padT = 16, padB = 22;
+  const n = ser.length;
+  const X = i => n===1 ? W/2 : padL + i*(W-padL-padR)/(n-1);
+  const Y = v => padT + (hi - v)/(hi - lo)*(H-padT-padB);
+  const pts = ser.map((x,i)=>({ x:X(i), y:Y(x.total), v:x.total, yr:x.year }));
+  const line = pts.map(p=>`${p.x},${p.y}`).join(" ");
+  // 国家线：只在连续两年都有值的位置连线段
+  let natSegs = "";
+  for(let i=0;i<n-1;i++){
+    const a = natOf(ser[i].year), b = natOf(ser[i+1].year);
+    if(a!=null && b!=null) natSegs += `<line x1="${X(i)}" y1="${Y(a)}" x2="${X(i+1)}" y2="${Y(b)}" stroke="#c9c2a8" stroke-width="2" stroke-dasharray="5 4"/>`;
+  }
+  const natDots = ser.map((x,i)=>{ const v=natOf(x.year); return v==null?"":`<circle cx="${X(i)}" cy="${Y(v)}" r="3" fill="#c9c2a8"/><text class="valn" x="${X(i)}" y="${Y(v)+13}" text-anchor="middle">${v}</text>`; }).join("");
+  const dots = pts.map(p=>`<circle cx="${p.x}" cy="${p.y}" r="3.5" fill="#2f6b4f"/><text class="val" x="${p.x}" y="${p.y-8}" text-anchor="middle">${p.v}</text>`).join("");
+  const years = pts.map(p=>`<text class="axis" x="${p.x}" y="${H-6}" text-anchor="middle">${p.yr}</text>`).join("");
+  // 横向参考线（最高/最低）
+  const grid = `<line x1="${padL}" y1="${Y(hi-14)}" x2="${W-padR}" y2="${Y(hi-14)}" stroke="#ece9dc"/>` +
+               `<line x1="${padL}" y1="${Y(lo+10)}" x2="${W-padR}" y2="${Y(lo+10)}" stroke="#ece9dc"/>`;
+  const chart = `<svg viewBox="0 0 ${W} ${H}">${grid}${natSegs}${natDots}<polyline points="${line}" fill="none" stroke="#2f6b4f" stroke-width="2.5" stroke-linejoin="round"/>${dots}${years}</svg>`;
+  const first = ser[0], last = ser[ser.length-1];
+  // 仅 1 年时 first===last，「基本持平(290→290)」是废话且误导（Y1 案）
+  const dir = ser.length < 2 ? "仅 1 年数据，无法判断趋势"
+    : last.total > first.total ? "整体上升" : last.total < first.total ? "稳中有降" : "基本持平";
+  // 特殊标注行（如「仅非全日制」「C线」白名单行）必须显示出来，否则会误导全日制考生
+  const notes = ser.filter(x=>x.note).map(x=>`${x.year} 年：${x.note}`);
+  const famTip = (d.families && d.families.length>1) ? `<div class="tip">注意：该专业名下存在多个代码族（${d.families.join("、")}），本图展示 ${d.code} 一族。</div>` : "";
+  // 展示族的数据来源学院标注：单一学院（尤其中外合作/国际类）必须亮明身份，
+  // 否则「中外合作中心 264」会被当成主流方向线（杭电 0854 案）；
+  // 多学院拼合则提示序列仅供量级参考（南邮多学院塌缩案）
+  const collTip = d.college
+    ? `<div class="tip" style="color:#a02c1f">数据来源：本图全部年份均为「${esc(d.college)}」的线${/中外合作|国际|联合|海外/.test(d.college) ? "，这不是该校主流方向的院线，请注意区分" : ""}。</div>`
+    : (d.colleges && d.colleges.length>1 ? `<div class="tip">各年线值来自不同学院（${d.colleges.map(esc).join("、")}），按年取最高值拼合，仅供量级参考，报考需落到具体学院。</div>` : "");
+  // 同 4 位族下其他方向族的最新线（主流方向被隐藏案）
+  const altTip = (d.alt_families && d.alt_families.length)
+    ? `<div class="tip">该校该专业另有 ${d.alt_families.length} 个方向族：${d.alt_families.slice(0,6).map(a=>`${esc(a.fam)} ${esc(a.major)}（${a.year}=${a.line}）`).join("、")}${d.alt_families.length>6?" 等":""}。查方向线请用对应专业名/代码检索。</div>`
+    : "";
+  const tr2 = document.createElement("tr");
+  tr2.className = "expand";
+  tr2.innerHTML = `<td colspan="10">
+    <div class="exp-head">
+      <b>${esc(tr.dataset.s)} · ${esc(tr.dataset.m)}</b>
+      <span class="lg">绿线 = 复试线 ｜ 灰虚线 = 国家线（2021—2026 官方口径）</span>
+    </div>
+    <div class="spark">${chart}</div>
+    ${notes.map(t=>`<div class="tip" style="color:#a02c1f">${esc(t)}</div>`).join("")}
+    ${collTip}
+    ${famTip}
+    ${altTip}
+    <div class="tip">判读：${ser.length < 2 ? dir : `${ser.length} 年数据，${dir}（${first.total} → ${last.total}）`}。复试线 ≠ 录取线，仍需结合报录比。</div>
+  </td>`;
+  tr.after(tr2);
+}
+
+boot();
+
+/* ============ 国家线 tab ============ */
+let NAT = null, nCat = "";
+function showView(v){
+  $("#viewFs").style.display = v==="fs" ? "" : "none";
+  $("#viewNat").style.display = v==="nat" ? "" : "none";
+  $("#tabFs").classList.toggle("on", v==="fs");
+  $("#tabNat").classList.toggle("on", v==="nat");
+  if(v==="nat" && !NAT) loadNat();
+}
+async function loadNat(){
+  try{
+    NAT = await jget(API + "/api/yzw/national");
+    const years = new Set();
+    Object.values(NAT.xs).concat(Object.values(NAT.zs)).forEach(o=>Object.keys(o).forEach(y=>years.add(y)));
+    const ys = [...years].sort().reverse();
+    $("#nYear").innerHTML = ys.map((y,i)=>`<option ${i===0?"selected":""}>${y}</option>`).join("");
+    const cats = [...Object.keys(NAT.xs).map(k=>({k, t:"xs"})), ...Object.keys(NAT.zs).map(k=>({k, t:"zs"}))];
+    nCat = "会计(MPAcc)";
+    $("#nCats").innerHTML =
+      `<span class="seg-t">学硕</span><div class="seg">` +
+      cats.filter(c=>c.t==="xs").map(c=>`<button data-c="${c.k}" onclick="setNatCat('${c.k}')">${c.k}</button>`).join("") +
+      `</div><span class="seg-t">专硕</span><div class="seg">` +
+      cats.filter(c=>c.t==="zs").map(c=>`<button data-c="${c.k}" onclick="setNatCat('${c.k}')">${c.k}</button>`).join("") + `</div>`;
+    $("#nYear").addEventListener("change", renderNat);
+    $("#nAB").addEventListener("change", renderNat);
+    renderNat();
+  }catch(e){
+    $("#nBody").innerHTML = `<tr><td colspan="6" class="empty">国家线数据加载失败：请确认本机代理已启动</td></tr>`;
+  }
+}
+function setNatCat(c){ nCat = c; renderNat(); }
+function renderNat(){
+  if(!NAT) return;
+  document.querySelectorAll("#nCats button").forEach(b=>b.classList.toggle("on", b.dataset.c===nCat));
+  const y = $("#nYear").value, ab = $("#nAB").value, off = ab==="A"?0:3;
+  const src = NAT.xs[nCat] ? NAT.xs[nCat] : NAT.zs[nCat];
+  const cur = src && src[y];
+  // 主表：当前类别所有年份行（从新到旧）
+  const rows = Object.keys(src||{}).sort().reverse().map(yr=>{
+    const v = src[yr];
+    const prevY = String(+yr-1), pv = src[prevY];
+    let chg = "—", cls = "flat";
+    if(pv){ const d = v[off]-pv[off]; chg = d>0?"+"+d:String(d); cls = d>0?"up":d<0?"down":"flat"; }
+    const spark = sparkline(src, off, yr);
+    return `<tr class="row">
+      <td><b>${nCat}</b> <span class="ab">${yr} 年 · ${ab}区</span></td>
+      <td class="nat-a"><span class="total">${v[off]}</span></td>
+      <td>${v[off+1]}</td><td>${v[off+2]}</td>
+      <td class="${cls}">${chg}</td>
+      <td>${spark}</td>
+    </tr>`;
+  }).join("");
+  $("#nThTotal").textContent = "总分";
+  $("#nCount").innerHTML = `当前类别：<b>${nCat}</b>（数据来源：教育部官方文件，2026 年为最新）`;
+  $("#nBody").innerHTML = rows || `<tr><td colspan="6" class="empty">该类别暂无 ${y} 年数据</td></tr>`;
+}
+function sparkline(src, off, curYr){
+  const ys = Object.keys(src).sort();
+  const vs = ys.map(y=>src[y][off]);
+  if(vs.length < 2) return "—";
+  const lo = Math.min(...vs), hi = Math.max(...vs), W = 120, H = 30, pad = 4;
+  const X = i => pad + i*(W-2*pad)/(vs.length-1);
+  const Y = v => hi===lo ? H/2 : pad + (hi-v)/(hi-lo)*(H-2*pad);
+  const pts = vs.map((v,i)=>`${X(i)},${Y(v)}`).join(" ");
+  const dots = vs.map((v,i)=>`<circle cx="${X(i)}" cy="${Y(v)}" r="${ys[i]===curYr?4:2.5}" fill="${ys[i]===curYr?"#8a4a2a":"#2f6b4f"}"/>`).join("");
+  const labels = ys.map((y,i)=>`<text x="${X(i)}" y="${H+10}" font-size="8.5" fill="#a9b0a2" text-anchor="middle">${y.slice(2)}</text>`).join("");
+  return `<svg width="${W}" height="${H+14}" viewBox="0 0 ${W} ${H+14}"><polyline points="${pts}" fill="none" stroke="#2f6b4f" stroke-width="1.8"/>${dots}${labels}</svg>`;
+}
+</script>
+</body>
+</html>

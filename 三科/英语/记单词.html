@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>英语学习台 · 记单词</title>
+<link rel="stylesheet" href="./词汇工具.css?v=11271139">
+</head>
+<body>
+<header>
+  <h1>英语学习台 · 记单词 <b>每日任务版</b></h1>
+  <span class="spacer"></span>
+  <span class="muted" style="font-size:12px">零服务端 · 双击即开 · 不联网</span>
+  <a class="btn" href="../../考研学习台.html?v=english&amp;mod=vocab">返回主台</a>
+</header>
+<main class="stage" id="stage"></main>
+
+<script src="../资源/ts-fsrs.umd.js"></script>
+<script src="./词汇数据.js"></script>
+<!-- 开源正式词库（2026-11-08 接入）：KyleBing BSD-3-Clause + ECDICT MIT，去重 5,047 词。
+     本文件会覆盖上面的 P1 演示词表；注释掉本行即可回退演示版。 -->
+<script src="./词汇数据_v2.js?v=11262044"></script>
+<script src="./词汇工具.js?v=11281650"></script>
+</body>
+</html>

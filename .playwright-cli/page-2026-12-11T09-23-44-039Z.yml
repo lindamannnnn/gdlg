@@ -1,0 +1,289 @@
+- generic [ref=e2]:
+  - heading [level=1] [ref=e3]:
+    - text: 考研专业库
+    - link "← 返回首页" [ref=e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]: 一级学科 / 类别
+      - combobox [ref=e8]:
+        - option "全部" [selected]
+    - generic [ref=e9]:
+      - generic [ref=e10]: 学位类别
+      - generic [ref=e11]:
+        - button "全部" [ref=e12] [cursor=pointer]
+        - button "学硕" [ref=e13] [cursor=pointer]
+        - button "专硕" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - generic [ref=e16]: 关键词
+      - textbox "专业名称或代码，如：会计 / 125300" [ref=e17]
+    - generic [ref=e18]:
+      - button "查询" [ref=e19] [cursor=pointer]
+      - button "重置" [active] [ref=e20] [cursor=pointer]
+  - generic [ref=e25]: 共 1,391 个专业 · 第 1 / 70 页
+  - generic [ref=e21]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。招生人数为专业级口径、不含推免。点卡片进入专业详情：五段式介绍、招生院校、分数线参考。
+  - generic [ref=e26]:
+    - generic [ref=e330] [cursor=pointer]:
+      - generic [ref=e331]:
+        - generic [ref=e332]: 马克思主义理论
+        - generic [ref=e333]: "030500"
+        - generic [ref=e334]: 学术型硕士
+      - generic [ref=e335]: 法学 › 马克思主义理论 · 学术型硕士
+      - generic [ref=e336]:
+        - generic [ref=e337]:
+          - generic [ref=e338]: "326"
+          - generic [ref=e339]: 招生院校
+        - generic [ref=e340]:
+          - generic [ref=e341]: 8,260
+          - generic [ref=e342]: 招生人数
+    - generic [ref=e343] [cursor=pointer]:
+      - generic [ref=e344]:
+        - generic [ref=e345]: 会计
+        - generic [ref=e346]: "125300"
+        - generic [ref=e347]: 专业型硕士
+      - generic [ref=e348]: 会计 · 专业型硕士
+      - generic [ref=e349]:
+        - generic [ref=e350]:
+          - generic [ref=e351]: "326"
+          - generic [ref=e352]: 招生院校
+        - generic [ref=e353]:
+          - generic [ref=e354]: 16,531
+          - generic [ref=e355]: 招生人数
+    - generic [ref=e356] [cursor=pointer]:
+      - generic [ref=e357]:
+        - generic [ref=e358]: 计算机技术
+        - generic [ref=e359]: "085404"
+        - generic [ref=e360]: 专业型硕士
+      - generic [ref=e361]: 电子信息 · 专业型硕士
+      - generic [ref=e362]:
+        - generic [ref=e363]:
+          - generic [ref=e364]: "320"
+          - generic [ref=e365]: 招生院校
+        - generic [ref=e366]:
+          - generic [ref=e367]: 13,738
+          - generic [ref=e368]: 招生人数
+    - generic [ref=e369] [cursor=pointer]:
+      - generic [ref=e370]:
+        - generic [ref=e371]: 公共管理
+        - generic [ref=e372]: "125200"
+        - generic [ref=e373]: 专业型硕士
+      - generic [ref=e374]: 公共管理 · 专业型硕士
+      - generic [ref=e375]:
+        - generic [ref=e376]:
+          - generic [ref=e377]: "312"
+          - generic [ref=e378]: 招生院校
+        - generic [ref=e379]:
+          - generic [ref=e380]: 27,433
+          - generic [ref=e381]: 招生人数
+    - generic [ref=e382] [cursor=pointer]:
+      - generic [ref=e383]:
+        - generic [ref=e384]: 设计
+        - generic [ref=e385]: "135700"
+        - generic [ref=e386]: 专业型硕士
+      - generic [ref=e387]: 设计 · 专业型硕士
+      - generic [ref=e388]:
+        - generic [ref=e389]:
+          - generic [ref=e390]: "307"
+          - generic [ref=e391]: 招生院校
+        - generic [ref=e392]:
+          - generic [ref=e393]: 6,793
+          - generic [ref=e394]: 招生人数
+    - generic [ref=e395] [cursor=pointer]:
+      - generic [ref=e396]:
+        - generic [ref=e397]: 工商管理
+        - generic [ref=e398]: "125100"
+        - generic [ref=e399]: 专业型硕士
+      - generic [ref=e400]: 工商管理 · 专业型硕士
+      - generic [ref=e401]:
+        - generic [ref=e402]:
+          - generic [ref=e403]: "300"
+          - generic [ref=e404]: 招生院校
+        - generic [ref=e405]:
+          - generic [ref=e406]: 44,561
+          - generic [ref=e407]: 招生人数
+    - generic [ref=e408] [cursor=pointer]:
+      - generic [ref=e409]:
+        - generic [ref=e410]: 法律（法学）
+        - generic [ref=e411]: "035102"
+        - generic [ref=e412]: 专业型硕士
+      - generic [ref=e413]: 法律 · 专业型硕士
+      - generic [ref=e414]:
+        - generic [ref=e415]:
+          - generic [ref=e416]: "292"
+          - generic [ref=e417]: 招生院校
+        - generic [ref=e418]:
+          - generic [ref=e419]: 7,821
+          - generic [ref=e420]: 招生人数
+    - generic [ref=e421] [cursor=pointer]:
+      - generic [ref=e422]:
+        - generic [ref=e423]: 英语笔译
+        - generic [ref=e424]: "055101"
+        - generic [ref=e425]: 专业型硕士
+      - generic [ref=e426]: 翻译 · 专业型硕士
+      - generic [ref=e427]:
+        - generic [ref=e428]:
+          - generic [ref=e429]: "275"
+          - generic [ref=e430]: 招生院校
+        - generic [ref=e431]:
+          - generic [ref=e432]: 5,841
+          - generic [ref=e433]: 招生人数
+    - generic [ref=e434] [cursor=pointer]:
+      - generic [ref=e435]:
+        - generic [ref=e436]: 计算机科学与技术
+        - generic [ref=e437]: "081200"
+        - generic [ref=e438]: 学术型硕士
+      - generic [ref=e439]: 工学 › 计算机科学与技术 · 学术型硕士
+      - generic [ref=e440]:
+        - generic [ref=e441]:
+          - generic [ref=e442]: "274"
+          - generic [ref=e443]: 招生院校
+        - generic [ref=e444]:
+          - generic [ref=e445]: 6,288
+          - generic [ref=e446]: 招生人数
+    - generic [ref=e447] [cursor=pointer]:
+      - generic [ref=e448]:
+        - generic [ref=e449]: 法律（非法学）
+        - generic [ref=e450]: "035101"
+        - generic [ref=e451]: 专业型硕士
+      - generic [ref=e452]: 法律 · 专业型硕士
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - generic [ref=e455]: "273"
+          - generic [ref=e456]: 招生院校
+        - generic [ref=e457]:
+          - generic [ref=e458]: 7,950
+          - generic [ref=e459]: 招生人数
+    - generic [ref=e460] [cursor=pointer]:
+      - generic [ref=e461]:
+        - generic [ref=e462]: 数学
+        - generic [ref=e463]: "070100"
+        - generic [ref=e464]: 学术型硕士
+      - generic [ref=e465]: 理学 › 数学 · 学术型硕士
+      - generic [ref=e466]:
+        - generic [ref=e467]:
+          - generic [ref=e468]: "267"
+          - generic [ref=e469]: 招生院校
+        - generic [ref=e470]:
+          - generic [ref=e471]: 6,738
+          - generic [ref=e472]: 招生人数
+    - generic [ref=e473] [cursor=pointer]:
+      - generic [ref=e474]:
+        - generic [ref=e475]: 人工智能
+        - generic [ref=e476]: "085410"
+        - generic [ref=e477]: 专业型硕士
+      - generic [ref=e478]: 电子信息 · 专业型硕士
+      - generic [ref=e479]:
+        - generic [ref=e480]:
+          - generic [ref=e481]: "264"
+          - generic [ref=e482]: 招生院校
+        - generic [ref=e483]:
+          - generic [ref=e484]: 5,909
+          - generic [ref=e485]: 招生人数
+    - generic [ref=e486] [cursor=pointer]:
+      - generic [ref=e487]:
+        - generic [ref=e488]: 金融
+        - generic [ref=e489]: "025100"
+        - generic [ref=e490]: 专业型硕士
+      - generic [ref=e491]: 金融 · 专业型硕士
+      - generic [ref=e492]:
+        - generic [ref=e493]:
+          - generic [ref=e494]: "251"
+          - generic [ref=e495]: 招生院校
+        - generic [ref=e496]:
+          - generic [ref=e497]: 8,743
+          - generic [ref=e498]: 招生人数
+    - generic [ref=e499] [cursor=pointer]:
+      - generic [ref=e500]:
+        - generic [ref=e501]: 应用统计
+        - generic [ref=e502]: "025200"
+        - generic [ref=e503]: 专业型硕士
+      - generic [ref=e504]: 应用统计 · 专业型硕士
+      - generic [ref=e505]:
+        - generic [ref=e506]:
+          - generic [ref=e507]: "243"
+          - generic [ref=e508]: 招生院校
+        - generic [ref=e509]:
+          - generic [ref=e510]: 6,251
+          - generic [ref=e511]: 招生人数
+    - generic [ref=e512] [cursor=pointer]:
+      - generic [ref=e513]:
+        - generic [ref=e514]: 新闻与传播
+        - generic [ref=e515]: "055200"
+        - generic [ref=e516]: 专业型硕士
+      - generic [ref=e517]: 新闻与传播 · 专业型硕士
+      - generic [ref=e518]:
+        - generic [ref=e519]:
+          - generic [ref=e520]: "240"
+          - generic [ref=e521]: 招生院校
+        - generic [ref=e522]:
+          - generic [ref=e523]: 6,207
+          - generic [ref=e524]: 招生人数
+    - generic [ref=e525] [cursor=pointer]:
+      - generic [ref=e526]:
+        - generic [ref=e527]: 材料与化工
+        - generic [ref=e528]: "085600"
+        - generic [ref=e529]: 专业型硕士
+      - generic [ref=e530]: 材料与化工 · 专业型硕士
+      - generic [ref=e531]:
+        - generic [ref=e532]:
+          - generic [ref=e533]: "237"
+          - generic [ref=e534]: 招生院校
+        - generic [ref=e535]:
+          - generic [ref=e536]: 9,447
+          - generic [ref=e537]: 招生人数
+    - generic [ref=e538] [cursor=pointer]:
+      - generic [ref=e539]:
+        - generic [ref=e540]: 国际中文教育
+        - generic [ref=e541]: "045300"
+        - generic [ref=e542]: 专业型硕士
+      - generic [ref=e543]: 国际中文教育 · 专业型硕士
+      - generic [ref=e544]:
+        - generic [ref=e545]:
+          - generic [ref=e546]: "233"
+          - generic [ref=e547]: 招生院校
+        - generic [ref=e548]:
+          - generic [ref=e549]: 4,222
+          - generic [ref=e550]: 招生人数
+    - generic [ref=e551] [cursor=pointer]:
+      - generic [ref=e552]:
+        - generic [ref=e553]: 材料科学与工程
+        - generic [ref=e554]: "080500"
+        - generic [ref=e555]: 学术型硕士
+      - generic [ref=e556]: 工学 › 材料科学与工程 · 学术型硕士
+      - generic [ref=e557]:
+        - generic [ref=e558]:
+          - generic [ref=e559]: "230"
+          - generic [ref=e560]: 招生院校
+        - generic [ref=e561]:
+          - generic [ref=e562]: 6,082
+          - generic [ref=e563]: 招生人数
+    - generic [ref=e564] [cursor=pointer]:
+      - generic [ref=e565]:
+        - generic [ref=e566]: 生物与医药
+        - generic [ref=e567]: "086000"
+        - generic [ref=e568]: 专业型硕士
+      - generic [ref=e569]: 生物与医药 · 专业型硕士
+      - generic [ref=e570]:
+        - generic [ref=e571]:
+          - generic [ref=e572]: "227"
+          - generic [ref=e573]: 招生院校
+        - generic [ref=e574]:
+          - generic [ref=e575]: 7,516
+          - generic [ref=e576]: 招生人数
+    - generic [ref=e577] [cursor=pointer]:
+      - generic [ref=e578]:
+        - generic [ref=e579]: 电子信息
+        - generic [ref=e580]: "085400"
+        - generic [ref=e581]: 专业型硕士
+      - generic [ref=e582]: 电子信息 · 专业型硕士
+      - generic [ref=e583]:
+        - generic [ref=e584]:
+          - generic [ref=e585]: "224"
+          - generic [ref=e586]: 招生院校
+        - generic [ref=e587]:
+          - generic [ref=e588]: 8,242
+          - generic [ref=e589]: 招生人数
+  - generic [ref=e22]:
+    - button "‹ 上一页" [disabled] [ref=e23]
+    - generic [ref=e287]: 第 1 / 70 页
+    - button "下一页 ›" [ref=e24] [cursor=pointer]

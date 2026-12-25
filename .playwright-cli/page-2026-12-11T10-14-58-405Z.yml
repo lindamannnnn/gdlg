@@ -1,0 +1,403 @@
+- generic [ref=e2]:
+  - heading [level=1] [ref=e3]:
+    - text: 考研招生计划查询
+    - link "← 返回首页" [ref=e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=e5]: 全国硕士研究生招生专业目录 · 拟招人数 / 学位类别 / 学习方式 一站查询
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: 院校名称
+      - textbox "如：大连理工大学" [ref=e9]
+    - generic [ref=e10]:
+      - generic [ref=e11]: 专业 / 一级学科
+      - textbox "如：计算机科学与技术 / 125300" [ref=e12]
+    - generic [ref=e13]:
+      - generic [ref=e14]: 省份
+      - combobox [ref=e15]:
+        - option "全部省份" [selected]
+        - option "上海"
+        - option "云南"
+        - option "内蒙"
+        - option "北京"
+        - option "吉林"
+        - option "四川"
+        - option "天津"
+        - option "宁夏"
+        - option "安徽"
+        - option "山东"
+        - option "山西"
+        - option "广东"
+        - option "广西"
+        - option "新疆"
+        - option "江苏"
+        - option "江西"
+        - option "河北"
+        - option "河南"
+        - option "浙江"
+        - option "海南"
+        - option "湖北"
+        - option "湖南"
+        - option "甘肃"
+        - option "福建"
+        - option "西藏"
+        - option "贵州"
+        - option "辽宁"
+        - option "重庆"
+        - option "陕西"
+        - option "青海"
+        - option "黑龙江"
+    - generic [ref=e16]:
+      - generic [ref=e17]: 年份
+      - generic [ref=e18]: 2027 年
+    - generic [ref=e19]:
+      - generic [ref=e20]: 学位类别
+      - combobox [ref=e21]:
+        - option "全部" [selected]
+        - option "学硕"
+        - option "专硕"
+    - generic [ref=e22]:
+      - generic [ref=e23]: 学习方式
+      - combobox [ref=e24]:
+        - option "全部" [selected]
+        - option "全日制"
+        - option "非全日制"
+    - generic [ref=e25]:
+      - button "查询" [ref=e26] [cursor=pointer]
+      - button "重置" [ref=e27] [cursor=pointer]
+  - generic [ref=e28]: 📌 数据来源于研招网 2027 官方招生目录（2026-12 采集）。拟招人数（含/不含推免）以院校官方公告为准。
+  - generic [ref=e43]: 共 120,720 条招生计划 · 第 1 / 6036 页
+  - table [ref=e30]:
+    - rowgroup [ref=e31]:
+      - row [ref=e32]:
+        - columnheader "院校" [ref=e33]
+        - columnheader "专业（代码）" [ref=e34]
+        - columnheader "招生院系" [ref=e35]
+        - columnheader "学位类别" [ref=e36]
+        - columnheader "拟招人数" [ref=e37]
+        - columnheader "学习方式" [ref=e38]
+        - columnheader "考试方式" [ref=e39]
+    - rowgroup [ref=e44]:
+      - row [ref=e45]:
+        - cell "吉林大学 10183" [ref=e46]:
+          - link "吉林大学" [ref=e48] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=359
+          - generic [ref=e49]: "10183"
+        - cell "工商管理 125100 · 专业学位 · 不区分研究方向" [ref=e50]:
+          - link "工商管理" [ref=e52] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e53]: 125100 · 专业学位 · 不区分研究方向
+        - cell "工商管理硕士（MBA）教育中心 管理类综合能力 · 俄语 · 管理类综合能力 · 日语 · 管理类综合能力 · 英语（二）" [ref=e54]:
+          - text: 工商管理硕士（MBA）教育中心
+          - generic [ref=e55]: 管理类综合能力 · 俄语 · 管理类综合能力 · 日语 · 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e56]
+        - cell "670 人" [ref=e58]
+        - cell "非全日制" [ref=e60]
+        - cell "统考" [ref=e62]
+      - row [ref=e63]:
+        - cell "中国科学技术大学 10358" [ref=e64]:
+          - link "中国科学技术大学" [ref=e66] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=160
+          - generic [ref=e67]: "10358"
+        - cell "软件工程 085405 · 专业学位 · 常规班" [ref=e68]:
+          - link "软件工程" [ref=e70] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=085405
+          - generic [ref=e71]: 085405 · 专业学位 · 常规班
+        - cell "软件学院 思想政治理论 · 英语（二） · 数学（二） · 计算机学科专业基础" [ref=e72]:
+          - text: 软件学院
+          - generic [ref=e73]: 思想政治理论 · 英语（二） · 数学（二） · 计算机学科专业基础
+        - cell "专业型硕士" [ref=e74]
+        - cell "449 人" [ref=e76]
+        - cell "全日制" [ref=e78]
+        - cell "统考" [ref=e80]
+      - row [ref=e81]:
+        - cell "浙江大学 10335" [ref=e82]:
+          - link "浙江大学" [ref=e84] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=171
+          - generic [ref=e85]: "10335"
+        - cell "工商管理 125100 · 专业学位 · MBA" [ref=e86]:
+          - link "工商管理" [ref=e88] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e89]: 125100 · 专业学位 · MBA
+        - cell "管理学院 管理类综合能力 · 英语（二）" [ref=e90]:
+          - text: 管理学院
+          - generic [ref=e91]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e92]
+        - cell "590 人" [ref=e94]
+        - cell "非全日制" [ref=e96]
+        - cell "统考" [ref=e98]
+      - row [ref=e99]:
+        - cell "电子科技大学 10614" [ref=e100]:
+          - link "电子科技大学" [ref=e102] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=222
+          - generic [ref=e103]: "10614"
+        - cell "电子信息 085400 · 专业学位 · 不区分招生方向" [ref=e104]:
+          - link "电子信息" [ref=e106] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=085400
+          - generic [ref=e107]: 085400 · 专业学位 · 不区分招生方向
+        - cell "信息与通信工程学院 思想政治理论 · 英语（一） · 数学（一） · 信号与系统" [ref=e108]:
+          - text: 信息与通信工程学院
+          - generic [ref=e109]: 思想政治理论 · 英语（一） · 数学（一） · 信号与系统
+        - cell "专业型硕士" [ref=e110]
+        - cell "229 人" [ref=e112]
+        - cell "全日制" [ref=e114]
+        - cell "统考" [ref=e116]
+      - row [ref=e117]:
+        - cell "武汉理工大学 10497" [ref=e118]:
+          - link "武汉理工大学" [ref=e120] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=126
+          - generic [ref=e121]: "10497"
+        - cell "材料科学与工程 080500 · 学术学位 · 材料学" [ref=e122]:
+          - link "材料科学与工程" [ref=e124] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=080500
+          - generic [ref=e125]: 080500 · 学术学位 · 材料学
+        - cell "材料科学与工程学院 思想政治理论 · 英语（一） · 数学（二） · 材料科学与工程 · 思想政治理论 · 日语 · 数学（二） · 材料科学与工程" [ref=e126]:
+          - text: 材料科学与工程学院
+          - generic [ref=e127]: 思想政治理论 · 英语（一） · 数学（二） · 材料科学与工程 · 思想政治理论 · 日语 · 数学（二） · 材料科学与工程
+        - cell "学术型硕士" [ref=e128]
+        - cell "204 人" [ref=e130]
+        - cell "全日制" [ref=e132]
+        - cell "统考" [ref=e134]
+      - row [ref=e135]:
+        - cell "湖南大学 10532" [ref=e136]:
+          - link "湖南大学" [ref=e138] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=121
+          - generic [ref=e139]: "10532"
+        - cell "工商管理 125100 · 专业学位 · 工商管理" [ref=e140]:
+          - link "工商管理" [ref=e142] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e143]: 125100 · 专业学位 · 工商管理
+        - cell "工商管理学院 管理类综合能力 · 英语（二）" [ref=e144]:
+          - text: 工商管理学院
+          - generic [ref=e145]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e146]
+        - cell "450 人" [ref=e148]
+        - cell "非全日制" [ref=e150]
+        - cell "统考" [ref=e152]
+      - row [ref=e153]:
+        - cell "山东大学 10422" [ref=e154]:
+          - link "山东大学" [ref=e156] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=292
+          - generic [ref=e157]: "10422"
+        - cell "工商管理 125100 · 专业学位 · 工商管理（MBA-综合管理方向）" [ref=e158]:
+          - link "工商管理" [ref=e160] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e161]: 125100 · 专业学位 · 工商管理（MBA-综合管理方向）
+        - cell "MBA教育中心 管理类综合能力 · 英语（二）" [ref=e162]:
+          - text: MBA教育中心
+          - generic [ref=e163]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e164]
+        - cell "390 人" [ref=e166]
+        - cell "非全日制" [ref=e168]
+        - cell "统考" [ref=e170]
+      - row [ref=e171]:
+        - cell "北京航空航天大学 10006" [ref=e172]:
+          - link "北京航空航天大学" [ref=e174] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=182
+          - generic [ref=e175]: "10006"
+        - cell "公共管理 125200 · 专业学位 · 不区分研究方向" [ref=e176]:
+          - link "公共管理" [ref=e178] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125200
+          - generic [ref=e179]: 125200 · 专业学位 · 不区分研究方向
+        - cell "人文社会科学学院 管理类综合能力 · 英语（二）" [ref=e180]:
+          - text: 人文社会科学学院
+          - generic [ref=e181]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e182]
+        - cell "385 人" [ref=e184]
+        - cell "非全日制" [ref=e186]
+        - cell "统考" [ref=e188]
+      - row [ref=e189]:
+        - cell "浙江大学 10335" [ref=e190]:
+          - link "浙江大学" [ref=e192] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=171
+          - generic [ref=e193]: "10335"
+        - cell "工程管理 125601 · 专业学位 · 制造工程管理 、建设工程管理 、信息工程管理、标准化、金融工程管理方向" [ref=e194]:
+          - link "工程管理" [ref=e196] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125601
+          - generic [ref=e197]: 125601 · 专业学位 · 制造工程管理 、建设工程管理 、信息工程管理、标准化、金融工程管理方向
+        - cell "工程师学院 管理类综合能力 · 英语（二）" [ref=e198]:
+          - text: 工程师学院
+          - generic [ref=e199]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e200]
+        - cell "375 人" [ref=e202]
+        - cell "非全日制" [ref=e204]
+        - cell "统考" [ref=e206]
+      - row [ref=e207]:
+        - cell "电子科技大学 10614" [ref=e208]:
+          - link "电子科技大学" [ref=e210] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=222
+          - generic [ref=e211]: "10614"
+        - cell "工商管理 125100 · 专业学位 · 科技创新与产业创新MBA(非全)" [ref=e212]:
+          - link "工商管理" [ref=e214] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e215]: 125100 · 专业学位 · 科技创新与产业创新MBA(非全)
+        - cell "经济与管理学院 管理类综合能力 · 英语（二）" [ref=e216]:
+          - text: 经济与管理学院
+          - generic [ref=e217]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e218]
+        - cell "364 人" [ref=e220]
+        - cell "非全日制" [ref=e222]
+        - cell "统考" [ref=e224]
+      - row [ref=e225]:
+        - cell "上海交通大学 10248" [ref=e226]:
+          - link "上海交通大学" [ref=e228] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=267
+          - generic [ref=e229]: "10248"
+        - cell "工商管理 125100 · 专业学位 · MBA-上海" [ref=e230]:
+          - link "工商管理" [ref=e232] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e233]: 125100 · 专业学位 · MBA-上海
+        - cell "安泰经济与管理学院 管理类综合能力 · 英语（二）" [ref=e234]:
+          - text: 安泰经济与管理学院
+          - generic [ref=e235]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e236]
+        - cell "433 人" [ref=e238]
+        - cell "非全日制" [ref=e240]
+        - cell "统考" [ref=e242]
+      - row [ref=e243]:
+        - cell "西南大学 10635" [ref=e244]:
+          - link "西南大学" [ref=e246] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=925
+          - generic [ref=e247]: "10635"
+        - cell "工商管理 125100 · 专业学位 · 不区分研究方向" [ref=e248]:
+          - link "工商管理" [ref=e250] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e251]: 125100 · 专业学位 · 不区分研究方向
+        - cell "经济管理学院 管理类综合能力 · 英语（二）" [ref=e252]:
+          - text: 经济管理学院
+          - generic [ref=e253]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e254]
+        - cell "345 人" [ref=e256]
+        - cell "非全日制" [ref=e258]
+        - cell "统考" [ref=e260]
+      - row [ref=e261]:
+        - cell "西南财经大学 10651" [ref=e262]:
+          - link "西南财经大学" [ref=e264] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=209
+          - generic [ref=e265]: "10651"
+        - cell "金融 025100 · 专业学位 · 不区分研究方向" [ref=e266]:
+          - link "金融" [ref=e268] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=025100
+          - generic [ref=e269]: 025100 · 专业学位 · 不区分研究方向
+        - cell "金融学院 思想政治理论 · 英语（二） · 数学（三） · 金融学综合" [ref=e270]:
+          - text: 金融学院
+          - generic [ref=e271]: 思想政治理论 · 英语（二） · 数学（三） · 金融学综合
+        - cell "专业型硕士" [ref=e272]
+        - cell "172 人" [ref=e274]
+        - cell "全日制" [ref=e276]
+        - cell "统考" [ref=e278]
+      - row [ref=e279]:
+        - cell "电子科技大学 10614" [ref=e280]:
+          - link "电子科技大学" [ref=e282] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=222
+          - generic [ref=e283]: "10614"
+        - cell "公共管理 125200 · 专业学位 · 不区分招生方向(非全)" [ref=e284]:
+          - link "公共管理" [ref=e286] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125200
+          - generic [ref=e287]: 125200 · 专业学位 · 不区分招生方向(非全)
+        - cell "公共管理学院 管理类综合能力 · 英语（二）" [ref=e288]:
+          - text: 公共管理学院
+          - generic [ref=e289]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e290]
+        - cell "333 人" [ref=e292]
+        - cell "非全日制" [ref=e294]
+        - cell "统考" [ref=e296]
+      - row [ref=e297]:
+        - cell "昆明理工大学 10674" [ref=e298]:
+          - link "昆明理工大学" [ref=e300] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=578
+          - generic [ref=e301]: "10674"
+        - cell "工商管理 125100 · 专业学位 · 综合管理方向" [ref=e302]:
+          - link "工商管理" [ref=e304] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e305]: 125100 · 专业学位 · 综合管理方向
+        - cell "管理与经济学院 管理类综合能力 · 英语（二）" [ref=e306]:
+          - text: 管理与经济学院
+          - generic [ref=e307]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e308]
+        - cell "330 人" [ref=e310]
+        - cell "非全日制" [ref=e312]
+        - cell "统考" [ref=e314]
+      - row [ref=e315]:
+        - cell "清华大学 10003" [ref=e316]:
+          - link "清华大学" [ref=e318] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=5
+          - generic [ref=e319]: "10003"
+        - cell "工商管理 125100 · 专业学位 · 高级管理人员工商管理硕士（EMBA）" [ref=e320]:
+          - link "工商管理" [ref=e322] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e323]: 125100 · 专业学位 · 高级管理人员工商管理硕士（EMBA）
+        - cell "经济管理学院 管理类综合能力 · 英语（二）" [ref=e324]:
+          - text: 经济管理学院
+          - generic [ref=e325]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e326]
+        - cell "321 人" [ref=e328]
+        - cell "非全日制" [ref=e330]
+        - cell "统考" [ref=e332]
+      - row [ref=e333]:
+        - cell "华中科技大学 10487" [ref=e334]:
+          - link "华中科技大学" [ref=e336] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=37
+          - generic [ref=e337]: "10487"
+        - cell "工商管理 125100 · 专业学位 · 工商管理" [ref=e338]:
+          - link "工商管理" [ref=e340] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125100
+          - generic [ref=e341]: 125100 · 专业学位 · 工商管理
+        - cell "管理学院 管理类综合能力 · 英语（二）" [ref=e342]:
+          - text: 管理学院
+          - generic [ref=e343]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e344]
+        - cell "410 人" [ref=e346]
+        - cell "非全日制" [ref=e348]
+        - cell "统考" [ref=e350]
+      - row [ref=e351]:
+        - cell "浙江大学 10335" [ref=e352]:
+          - link "浙江大学" [ref=e354] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=171
+          - generic [ref=e355]: "10335"
+        - cell "公共管理 125200 · 专业学位 · 不区分方向" [ref=e356]:
+          - link "公共管理" [ref=e358] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=125200
+          - generic [ref=e359]: 125200 · 专业学位 · 不区分方向
+        - cell "公共管理学院 管理类综合能力 · 英语（二）" [ref=e360]:
+          - text: 公共管理学院
+          - generic [ref=e361]: 管理类综合能力 · 英语（二）
+        - cell "专业型硕士" [ref=e362]
+        - cell "315 人" [ref=e364]
+        - cell "非全日制" [ref=e366]
+        - cell "统考" [ref=e368]
+      - row [ref=e369]:
+        - cell "郑州大学 10459" [ref=e370]:
+          - link "郑州大学" [ref=e372] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=25
+          - generic [ref=e373]: "10459"
+        - cell "材料与化工 085600 · 专业学位 · 不区分研究方向" [ref=e374]:
+          - link "材料与化工" [ref=e376] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=085600
+          - generic [ref=e377]: 085600 · 专业学位 · 不区分研究方向
+        - cell "材料科学与工程学院 思想政治理论 · 英语（一） · 数学（二） · 材料科学基础" [ref=e378]:
+          - text: 材料科学与工程学院
+          - generic [ref=e379]: 思想政治理论 · 英语（一） · 数学（二） · 材料科学基础
+        - cell "专业型硕士" [ref=e380]
+        - cell "298 人" [ref=e382]
+        - cell "全日制" [ref=e384]
+        - cell "统考" [ref=e386]
+      - row [ref=e387]:
+        - cell "北京邮电大学 10013" [ref=e388]:
+          - link "北京邮电大学" [ref=e390] [cursor=pointer]:
+            - /url: ./院校详情.html?school_id=123
+          - generic [ref=e391]: "10013"
+        - cell "通信工程（含宽带网络、移动通信等） 085402 · 专业学位 · 不区分研究方向" [ref=e392]:
+          - link "通信工程（含宽带网络、移动通信等）" [ref=e394] [cursor=pointer]:
+            - /url: ./专业详情.html?zydm=085402
+          - generic [ref=e395]: 085402 · 专业学位 · 不区分研究方向
+        - cell "信息与通信工程学院 思想政治理论 · 英语（一） · 数学（一） · 通信原理" [ref=e396]:
+          - text: 信息与通信工程学院
+          - generic [ref=e397]: 思想政治理论 · 英语（一） · 数学（一） · 通信原理
+        - cell "专业型硕士" [ref=e398]
+        - cell "178 人" [ref=e400]
+        - cell "全日制" [ref=e402]
+        - cell "统考" [ref=e404]
+  - generic [ref=e40]:
+    - button "‹ 上一页" [disabled] [ref=e41]
+    - generic [ref=e405]: 第 1 / 6036 页
+    - button "下一页 ›" [ref=e42] [cursor=pointer]

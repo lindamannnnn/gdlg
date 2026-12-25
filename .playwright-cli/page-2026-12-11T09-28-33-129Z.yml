@@ -1,0 +1,14 @@
+- generic [ref=f7e2]:
+  - generic [ref=f7e3]:
+    - link "首页" [ref=f7e4] [cursor=pointer]:
+      - /url: ./首页.html
+    - text: ›
+    - link "专业库" [ref=f7e5] [cursor=pointer]:
+      - /url: ./专业库.html
+    - text: › …
+  - generic [ref=f7e6]:
+    - text: 专业详情需要本机代理提供数据服务。 请运行
+    - code [ref=f7e7]: 启动学习台_联网AI.bat
+    - text: （或
+    - code [ref=f7e8]: python AI代理.py
+    - text: ）后刷新本页。

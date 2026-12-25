@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考研英语一 · 真题语篇刷题</title>
+<style>
+:root{
+  --bg:#f4f1e8;--panel:#fdfcf7;--line:#ddd8c8;--line2:#e8e4d5;--ink:#2f3a32;--sub:#7d867a;--mute:#9aa394;
+  --brand:#2f6b4f;--brand-soft:#d4e4d9;--brand-line:#b9d6ca;
+  --ok:#2f8a4f;--ok-soft:#dcefe2;--bad:#c0392b;--bad-soft:#f5dede;
+  --amber:#8a6320;--amber-soft:#fdf4e3;--amber-line:#e8d5ac;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+button{font-family:inherit}
+.wrap{max-width:1060px;margin:0 auto;padding:18px 18px 60px}
+.embed header .back{display:none}
+
+/* 顶栏 */
+header{display:flex;align-items:center;gap:12px;background:var(--panel);border-bottom:1px solid var(--line);padding:10px 18px;position:sticky;top:0;z-index:20}
+header .back{background:none;border:none;font-size:13px;color:var(--sub);cursor:pointer;padding:4px 8px;border-radius:7px}
+header .back:hover{color:var(--brand);background:var(--brand-soft)}
+header h1{font-size:15px;font-weight:700}
+header .spacer{flex:1}
+.hnav{display:flex;gap:14px}
+.hbtn{background:none;border:none;font-size:13.5px;color:var(--sub);cursor:pointer;padding:4px 2px;border-bottom:2px solid transparent}
+.hbtn.on{color:var(--brand);font-weight:600;border-bottom-color:var(--brand)}
+.hbtn:hover{color:var(--brand)}
+
+/* 选篇首页 */
+.years{display:flex;gap:6px;flex-wrap:nowrap;overflow-x:auto;margin:16px 0 14px;padding-bottom:4px}
+.ychip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:4px 12px;font-size:12px;color:var(--sub);cursor:pointer;flex:none}
+.ychip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.ysummary{display:flex;align-items:baseline;gap:12px;margin:2px 0 12px;font-size:13px;color:var(--sub)}
+.ysummary b{font-size:15px;color:var(--ink)}
+.plist{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:860px){.plist{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.plist{grid-template-columns:1fr}}
+.pcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;cursor:pointer;text-align:left;transition:border-color .15s,transform .15s}
+.pcard:hover{border-color:var(--brand);transform:translateY(-2px)}
+.pcard .phead{display:flex;align-items:center;gap:8px}
+.pcard .pic{font-size:16px}
+.pcard b{font-size:13.5px}
+.pcard .pn{font-size:12px;color:var(--sub);margin-top:7px}
+.pcard .pst{font-size:11.5px;font-weight:600;margin-left:auto;flex:none}
+.pst.none{color:var(--mute)} .pst.part{color:var(--amber)} .pst.done{color:var(--ok)}
+
+/* 做题会话：左文右题。右侧题目区（题号格+题目+翻页+交卷）跟随页面向下滚动，
+   全程不做 sticky/fixed 吸附——往下拉时它跟左栏一起走 */
+.sess{display:grid;grid-template-columns:1.1fr 1fr;gap:14px;align-items:start}
+@media (max-width:860px){.sess{grid-template-columns:1fr}}
+.passage{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.qside{position:static !important;top:auto !important;bottom:auto !important;
+  max-height:none !important;overflow:visible !important;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px 16px;
+  box-shadow:0 2px 14px rgba(47,93,80,.06)}
+.qside .qnav{margin-bottom:12px}
+.qside .qctl{display:flex;gap:8px;margin-top:12px}
+.qside .submitrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
+.passage .pttl{font-size:13px;font-weight:700;color:var(--brand);margin-bottom:10px}
+.ptext{font-size:14.5px;line-height:2;white-space:pre-wrap;color:#333b34}
+.ptext .blank{display:inline-block;min-width:26px;text-align:center;color:var(--brand);font-weight:700;border-bottom:2px solid var(--brand);margin:0 2px}
+.qs{display:flex;flex-direction:column;gap:12px}
+.qcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.qcard .qno{font-size:12px;color:var(--mute);margin-bottom:4px}
+.qcard .qstem{font-size:14px;font-weight:600;line-height:1.7;margin-bottom:10px}
+/* 大作文配图 */
+.promptimg{margin:2px 0 14px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+.promptimg img{width:100%;max-width:560px;height:auto;display:block;margin:0 auto;border-radius:4px}
+@media (max-width:620px){.promptimg{padding:8px}.promptimg img{max-width:100%}}
+.imgmiss{padding:18px;color:#8a8a8a;font-size:13px;background:#fafafa;border:1px dashed var(--line);border-radius:8px}
+.opt{display:block;width:100%;text-align:left;border:1px solid var(--line);background:#fbfaf5;border-radius:9px;padding:9px 12px;margin:6px 0;font-size:13.5px;cursor:pointer;line-height:1.55;color:var(--ink)}
+.opt:hover{border-color:var(--brand-line)}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.opt.right{border-color:var(--ok);background:var(--ok-soft)}
+.opt.wrong{border-color:var(--bad);background:var(--bad-soft)}
+.opt:disabled{cursor:default}
+.opt .k{font-weight:700;margin-right:6px}
+.qnav{display:grid;grid-template-columns:repeat(auto-fill,34px);gap:6px;margin-bottom:12px}
+.qn{width:34px;height:34px;border:1px solid var(--line);border-radius:8px;background:var(--panel);font-size:12.5px;color:var(--sub);cursor:pointer}
+.qn:hover{border-color:var(--brand-line)}
+.qn.cur{border-color:var(--brand);color:var(--brand);font-weight:700;box-shadow:0 0 0 1px var(--brand)}
+.qn.done{background:var(--brand-soft);color:var(--brand)}
+.qn.ok{background:var(--ok-soft);color:var(--ok);border-color:var(--ok)}
+.qn.no{background:var(--bad-soft);color:var(--bad);border-color:var(--bad)}
+.qctl{margin:10px 0 0}
+.submitrow{padding:12px 0 4px}
+.btn{display:inline-block;padding:9px 22px;border:1px solid var(--line);background:var(--panel);border-radius:9px;cursor:pointer;font-size:13.5px;color:var(--ink)}
+.btn.primary{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.btn:disabled{opacity:.45;cursor:default}
+
+/* 判分与解析模式 */
+.scorebar{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 18px;display:flex;align-items:center;gap:14px;margin-bottom:14px;flex-wrap:wrap}
+.scorebar .sc{font-size:22px;font-weight:800;color:var(--brand)}
+.scorebar .sub2{font-size:12.5px;color:var(--sub)}
+.analysis{margin-top:10px;border-top:1px dashed var(--line2);padding-top:9px;font-size:13px;color:#4b5563;line-height:1.75}
+.analysis .atag{display:inline-block;background:var(--amber-soft);color:var(--amber);font-size:11px;border-radius:5px;padding:0 7px;margin-right:6px}
+.analysis .ans-line{font-weight:700;margin-bottom:4px}
+.errpick{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.errpick .elabel{font-size:11.5px;color:var(--mute)}
+.echip{border:1px solid var(--line);background:#fbfaf5;border-radius:999px;padding:3px 11px;font-size:12px;color:var(--sub);cursor:pointer}
+.echip.on{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+.qcard.right-mark{border-left:3px solid var(--ok)}
+.qcard.wrong-mark{border-left:3px solid var(--bad)}
+
+.selfta{width:100%;min-height:64px;border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-size:13.5px;font-family:inherit;resize:vertical;background:#fbfaf5;color:var(--ink)}
+.samplepair{margin:7px 0;padding-bottom:7px;border-bottom:1px dashed var(--line2)}
+/* 错题本 */
+.wlist{display:flex;flex-direction:column;gap:10px}
+.wcard{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 16px}
+.wcard .wt{font-size:13.5px;font-weight:600}
+.wcard .wm{font-size:12px;color:var(--sub);margin-top:3px}
+.wcard .wrow{display:flex;align-items:center;gap:10px;margin-top:9px;flex-wrap:wrap}
+.rcbar{display:inline-flex;gap:4px}
+.rcbar i{width:22px;height:6px;border-radius:3px;background:var(--line)}
+.rcbar i.hit{background:var(--ok)}
+.etag{display:inline-block;font-size:11px;padding:1px 8px;border-radius:5px;background:var(--bad-soft);color:var(--bad)}
+.statline{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin:12px 0}
+.statline b{color:var(--ink)}
+.empty{border:1px dashed var(--brand-line);background:var(--brand-soft);border-radius:10px;padding:16px;font-size:13px;color:var(--brand);text-align:center}
+.tiny{font-size:11.5px;color:var(--mute)}
+</style>
+</head>
+<body>
+<header>
+  <button class="back" id="btnBack">← 返回</button>
+  <h1>英语一 · 真题语篇刷题</h1>
+  <span class="spacer"></span>
+  <nav class="hnav">
+    <button class="hbtn on" data-v="home">选篇</button>
+    <button class="hbtn" data-v="wrong">错题本</button>
+  </nav>
+</header>
+<main class="wrap" id="stage"></main>
+
+<script src="../数据/公共.js"></script>
+<script src="../数据/英语.js"></script>
+<script src="../数据/真题_英语一.js"></script>
+<script src="../数据/真题_英语一_新题型.js"></script>
+<script src="../数据/真题_英语一_主观题.js"></script>
+<script src="../数据/解析_英语一.js"></script>
+<script src="../数据/解析_英语一_2010.js"></script>
+<script src="../数据/解析_英语一_2011.js"></script>
+<script src="../数据/解析_英语一_2012.js"></script>
+<script src="../数据/解析_英语一_2013.js"></script>
+<script src="../数据/解析_英语一_2014.js"></script>
+<script src="../数据/解析_英语一_2015.js"></script>
+<script src="../数据/解析_英语一_2016.js"></script>
+<script src="../数据/解析_英语一_2017.js"></script>
+<script src="../数据/解析_英语一_2018.js"></script>
+<script src="../数据/解析_英语一_2019.js"></script>
+<script src="../数据/解析_英语一_2020.js"></script>
+<script src="../数据/解析_英语一_2021.js"></script>
+<script src="../数据/解析_英语一_2022.js"></script>
+<script src="../数据/解析_英语一_2023.js"></script>
+<script src="../数据/解析_英语一_2024.js"></script>
+<script src="../数据/解析_英语一_2025.js"></script>
+<script src="../数据/解析_英语一_2026.js"></script>
+<script>
+(function(){
+'use strict';
+var LS='ky_engquiz_v1';
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function $(s){return document.querySelector(s);}
+function qa(s){return document.querySelectorAll(s);}
+
+/* ---------- 数据：把题目按「语篇」组织 ---------- */
+var E=window.KY_QUIZ&&window.KY_QUIZ.english;
+var PASSAGES=[];   /* {year, ptype, ptypeCn, title, material, questions[]} */
+(function build(){
+  if(!E) return;
+  var byMat={};
+  E.chapters.forEach(function(ch){
+    var ym=(ch.title.match(/(\d{4})/)||[])[1]; if(!ym) return;
+    ch.questions.forEach(function(q){
+      if(!q.material) return;
+      if(q.paperType==='readingB') return;   /* 旧的 12 题残缺新题型已被 真题_英语一_新题型.js 全量替代 */
+
+      var key=ym+'|'+(q.material.length)+'|'+String(q.material).slice(0,40);
+      var p=byMat[key];
+      if(!p){
+        var pt=q.paperType||'';
+        var cn=pt==='cloze'?'完形填空':pt==='readingA'?'阅读理解':pt==='readingB'?'新题型':'其他';
+        /* 阅读第几篇：用 point 字段「阅读 Text N」识别 */
+        var tm=(String(q.point||'').match(/Text\s*(\d)/)||[])[1];
+        var name=cn+(tm?' · Text '+tm:'');
+        p={year:ym,ptype:pt,ptypeCn:cn,title:ym+' · '+name,material:q.material,questions:[]};
+        byMat[key]=p; PASSAGES.push(p);
+      }
+      p.questions.push(q);
+    });
+  });
+  /* 新题型（Part B）全量补齐：17 年，官方裁决答案 */
+  (window.KY_ENG_PARTB||[]).forEach(function(pb){
+    PASSAGES.push({year:pb.year, ptype:'readingB', ptypeCn:'新题型',
+      title:pb.year+' · 新题型（'+pb.subtype+'）', material:pb.material, questions:pb.questions});
+  });
+  PASSAGES.forEach(function(p){ p.questions.sort(function(a,b){return (a.no||a.blankNo||0)-(b.no||b.blankNo||0);}); });
+  PASSAGES.sort(function(a,b){ return a.year===b.year ? 0 : (a.year<b.year?-1:1); });
+})();
+
+/* ---------- 状态 ---------- */
+function blank(){return {ans:{}, rc:{}, err:{}, donePass:{}, self:{}, drafts:{}};}
+var S=(function(){try{var o=JSON.parse(localStorage.getItem(LS)||'null');if(!o)return blank();var b=blank();for(var k in b) if(!(k in o)) o[k]=b[k];return o;}catch(e){return blank();}})();
+function save(){try{localStorage.setItem(LS,JSON.stringify(S));}catch(e){}}
+
+var view='home', curYear=null, curP=null, judged=false, curQi=0;
+
+/* ---------- 选篇首页 ---------- */
+function years(){var ys=[];PASSAGES.forEach(function(p){if(ys.indexOf(p.year)<0)ys.push(p.year);});return ys;}
+function pStatus(p){
+  var total=p.questions.length, done=0, right=0;
+  p.questions.forEach(function(q){var a=S.ans[q.id];if(a){done++;if(a.c)right++;}});
+  return {total:total,done:done,right:right};
+}
+function homeHTML(){
+  var ys=years();
+  if(!curYear) curYear=ys[ys.length-1];
+  var list=PASSAGES.filter(function(p){return p.year===curYear;});
+  var doneCnt=list.filter(function(p){var st=pStatus(p);return st.done===st.total;}).length;
+  var rightCnt=list.reduce(function(a,p){return a+pStatus(p).right;},0);
+  var totalCnt=list.reduce(function(a,p){return a+pStatus(p).total;},0);
+  var icons={cloze:'🧩',readingA:'📖',readingB:'🔗'};
+  return '<div class="years">'+ys.map(function(y){return '<button class="ychip'+(y===curYear?' on':'')+'" data-act="year" data-id="'+y+'">'+y+'</button>';}).join('')+'</div>'
+    +'<div class="ysummary"><b>'+curYear+' 年真题</b><span>'+list.length+' 篇 · '+totalCnt+' 题</span><span>'+(doneCnt?'已做完 '+doneCnt+' 篇 · 累计对 '+rightCnt+'/'+totalCnt:'尚未开始')+'</span></div>'
+    +'<div class="plist">'+list.map(function(p,i){
+        var st=pStatus(p);
+        var cls=st.done===0?'none':(st.done<st.total?'part':'done');
+        var txt=st.done===0?'未做':(st.done<st.total?'已做 '+st.done+'/'+st.total:('对 '+st.right+'/'+st.total));
+        return '<button class="pcard" data-act="open" data-id="'+PASSAGES.indexOf(p)+'">'
+          +'<div class="phead"><span class="pic">'+(icons[p.ptype]||'📄')+'</span><b>'+esc(p.ptypeCn)+(p.title.match(/Text \d/)?(' · '+p.title.match(/Text \d/)[0]):'')+'</b>'
+          +'<span class="pst '+cls+'">'+txt+'</span></div>'
+          +'<div class="pn">'+st.total+' 题 · 整篇统判 · 判分后看解析</div></button>';
+      }).join('')
+      +(function(){
+        var tr=(window.KY_ENG_SUBJ||{}).translation||[], wr=(window.KY_ENG_SUBJ||{}).writing||[];
+        var trY=tr.find(function(x){return x.year===curYear;}), wrY=wr.find(function(x){return x.year===curYear;});
+        var extra='';
+        if(trY&&trY.sentences.length){
+          var done=trY.sentences.filter(function(x2){return (S.self||{})['tr'+curYear+'-'+x2.no]==='ok';}).length;
+          extra+='<button class="pcard" data-act="subj" data-id="tr"><div class="phead"><span class="pic">🔄</span><b>翻译（自评）</b>'
+            +'<span class="pst '+(done===5?'done':done?'part':'none')+'">'+(done?'已评 '+done+'/5':'未做')+'</span></div>'
+            +'<div class="pn">5 句英译汉 · 写译文后对照参考（非官方）自评</div></button>';
+        }
+        if(wrY&&(wrY.partA.directions||wrY.partB.directions)){
+          var wd=(S.self||{})['wr'+curYear+'-a']?1:0, wd2=(S.self||{})['wr'+curYear+'-b']?1:0;
+          extra+='<button class="pcard" data-act="subj" data-id="wr"><div class="phead"><span class="pic">✍️</span><b>写作（自评）</b>'
+            +'<span class="pst '+(wd+wd2===2?'done':wd+wd2?'part':'none')+'">'+(wd+wd2?'已练 '+(wd+wd2)+'/2':'未做')+'</span></div>'
+            +'<div class="pn">小作文 + 大作文 · 写完后对照范文（非官方参考）自评</div></button>';
+        }
+        return extra;
+      })()+'</div>';
+}
+
+/* ---------- 材料渲染 ---------- */
+function materialHTML(p){
+  var t=esc(p.material);
+  if(p.ptype==='cloze'){
+    /* 完形：把文中独立数字(1-20)高亮为空位标记 */
+    t=t.replace(/(^|\s)(\d{1,2})(?=\s|$|[.,;:!?])/gm,function(m,sp,n){
+      var v=+n; if(v>=1&&v<=20) return sp+'<span class="blank">'+n+'</span>';
+      return m;
+    });
+  }
+  return t;
+}
+
+/* ---------- 做题会话（OJ 式：单题 + 题号导航） ---------- */
+function qStateCls(q, i){
+  var a=S.ans[q.id];
+  if(judged){ return a&&a.c ? 'ok' : 'no'; }
+  return a&&a.p ? 'done' : '';
+}
+function oneQcard(q){
+  var a=S.ans[q.id];
+  var cardCls=judged?(a&&a.c?'right-mark':'wrong-mark'):'';
+  var opts=q.opts.map(function(o){
+    var cls='opt';
+    if(judged){
+      if(o.k===q.answer) cls+=' right';
+      else if(a&&a.p===o.k) cls+=' wrong';
+    }else if(a&&a.p===o.k) cls+=' sel';
+    return '<button class="'+cls+'" data-act="pick" data-id="'+esc(q.id)+'" data-k="'+o.k+'"'+(judged?' disabled':'')+'><span class="k">'+o.k+'.</span>'+esc(o.t)+'</button>';
+  }).join('');
+  var extra='';
+  if(judged){
+    var correct=a&&a.c;
+    var errChips='';
+    if(!correct){
+      var cur=S.err[q.id]||'';
+      errChips='<div class="errpick"><span class="elabel">错因：</span>'
+        +['词汇不认识','长难句没读懂','定位错误','陷阱踩坑'].map(function(e2){
+            return '<button class="echip'+(cur===e2?' on':'')+'" data-act="err" data-id="'+esc(q.id)+'" data-v="'+e2+'">'+e2+'</button>';
+          }).join('')+'</div>';
+    }
+    var ex=(window.KY_ENG_EXPL||{})[q.id];
+    var anBody = ex
+      ? '<span class="atag">'+esc(ex.type)+'</span><br>📍 定位句：<i style="color:var(--brand)">'+esc(ex.locate)+'</i><br>'+esc(ex.why)
+      : '<span class="atag">解析补全中</span>'+esc(q.analysis||'本题自研解析尚未生成，请先对照答案复盘定位句。');
+    extra='<div class="analysis"><div class="ans-line">'+(correct?'<span style="color:var(--ok)">✓ 答对了</span>':'<span style="color:var(--bad)">✗ 正确答案 '+esc(q.answer)+'</span>')+'</div>'
+      +anBody+errChips+'</div>';
+  }
+  var qno=q.blankNo?('第 '+q.blankNo+' 空'):('第 '+(q.no!=null?q.no:(curQi+1))+' 题');
+  return '<div class="qcard '+cardCls+'"><div class="qno">'+qno+'</div><div class="qstem">'+esc(q.stem)+'</div>'+opts+extra+'</div>';
+}
+function sessHTML(){
+  var p=curP;
+  if(curQi>=p.questions.length) curQi=0;
+  var q=p.questions[curQi];
+  var answered=p.questions.filter(function(x){return S.ans[x.id]&&S.ans[x.id].p;}).length;
+  var nav='<div class="qnav">'+p.questions.map(function(x,i){
+    return '<button class="qn '+(i===curQi?'cur ':'')+qStateCls(x,i)+'" data-act="jump" data-i="'+i+'">'+(x.blankNo||(x.no!=null?x.no:i+1))+'</button>';
+  }).join('')+'</div>';
+  var head='<div class="scorebar"><b style="font-size:15px">'+esc(p.title)+'</b><span class="sub2">'+p.questions.length+' 题 · 已答 '+answered+'/'+p.questions.length+'</span>'
+    +(judged?'<span class="sc">'+p.questions.filter(function(x){return S.ans[x.id]&&S.ans[x.id].c;}).length+' / '+p.questions.length+'</span><span class="sub2">解析模式</span>':'')
+    +'<span class="spacer"></span></div>';
+  var body='<div class="sess">'
+    +'<div class="passage"><div class="pttl">阅读原文</div><div class="ptext">'+materialHTML(p)+'</div></div>'
+    +'<div class="qside">'+nav+oneQcard(q)
+    +'<div class="qctl">'
+    +'<button class="btn" data-act="prevq"'+(curQi===0?' disabled':'')+'>← 上一题</button>'
+    +'<button class="btn" data-act="nextq" style="margin-left:8px"'+(curQi>=p.questions.length-1?' disabled':'')+'>下一题 →</button>'
+    +'</div>'
+    +'<div class="submitrow">'
+    +(judged
+      ? '<button class="btn" data-act="back2">返回选篇</button> <button class="btn primary" data-act="redo">重做本篇</button>'
+      : '<button class="btn primary" data-act="judge"'+(answered<p.questions.length?' disabled title="答完本篇所有题再交卷"':'')+'>交卷判分</button> <span class="tiny">整篇做完统一判分 · 判分后进入解析模式</span>')
+    +'</div></div></div>';
+  return head+body;
+}
+
+/* ---------- 主观题自评（翻译/写作） ---------- */
+var curSubj=null;
+var REVEAL={};
+function subjHTML(){
+  var kind=curSubj.kind, year=curSubj.year;
+  var coll=(window.KY_ENG_SUBJ||{})[kind==='tr'?'translation':'writing']||[];
+  var data=null;
+  for(var i=0;i<coll.length;i++) if(coll[i].year===year) data=coll[i];
+  if(!data) return '<div class="empty">该年数据缺失</div>';
+  if(kind==='tr'){
+    var rows=data.sentences.map(function(sen){
+      var key='tr'+year+'-'+sen.no;
+      var revealed=REVEAL[key];
+      var mark=(S.self||{})[key];
+      var draft=((S.drafts||{})[key])||'';
+      var ref='';
+      if(revealed){
+        ref='<div class="analysis"><span class="atag">参考译文 · 非官方</span><br><b>'+esc(sen.zh)+'</b>'
+          +(sen.trunk&&sen.trunk['主干翻译']?'<br><span class="tiny">主干：'+esc(sen.trunk['主语']||'')+' / '+esc(sen.trunk['谓语']||'')+' —— '+esc(sen.trunk['主干翻译'])+'</span>':'')
+          +(sen.components&&sen.components.length?'<br><span class="tiny">成分：'+sen.components.map(function(c){return esc(c.t)+'「'+esc(c.src)+'」='+esc(c.zh);}).join('；')+'</span>':'')
+          +'<div style="margin-top:8px"><button class="btn primary" data-act="selfok" data-id="'+key+'">译得不错 ✓</button> <button class="btn" data-act="selfno" data-id="'+key+'">要再练 ↻</button></div></div>';
+      }
+      return '<div class="qcard"><div class="qno">第 '+sen.no+' 题（翻译）</div>'
+        +'<div class="qstem" style="font-weight:400">'+esc(sen.en)+'</div>'
+        +'<textarea class="selfta" placeholder="写下你的译文…" data-selfkey="'+key+'">'+esc(draft)+'</textarea>'
+        +'<div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">'
+        +'<button class="btn" data-act="reveal" data-id="'+key+'">'+(revealed?'收起参考':'查看参考译文')+'</button>'
+        +(mark?'<span class="pst '+(mark==='ok'?'done':'part')+'">'+(mark==='ok'?'✓ 自评达标':'↻ 待再练')+'</span>':'')
+        +'</div>'+ref+'</div>';
+    }).join('');
+    return '<div class="scorebar"><b style="font-size:15px">'+year+' · 翻译（自评模式）</b><span class="sub2">先自己写，再看参考</span></div>'
+      +'<div class="sess"><div class="passage"><div class="pttl">阅读原文（划线句即考题）</div><div class="ptext">'+esc(data.material)+'</div></div>'
+      +'<div class="qs">'+rows+'<div class="submitrow"><button class="btn" data-act="back2">返回选篇</button></div></div></div>';
+  }
+  var parts=[['a','Part A · 小作文（10 分，约 100 词）',data.partA],['b','Part B · 大作文（20 分，160-200 词）',data.partB]];
+  var rows2='';
+  parts.forEach(function(pp){
+    var key='wr'+year+'-'+pp[0], d=pp[2];
+    if(!d||!d.directions) return;
+    var revealed=REVEAL[key], mark=(S.self||{})[key];
+    var draft=((S.drafts||{})[key])||'';
+    var ref='';
+    if(revealed&&d.sample&&d.sample.length){
+      ref='<div class="analysis"><span class="atag">参考范文 · 非官方</span>'
+        +d.sample.map(function(sen){return '<div class="samplepair"><div>'+esc(sen.en)+'</div><div class="tiny">'+esc(sen.cn)+'</div></div>';}).join('')
+        +'<div style="margin-top:8px"><button class="btn primary" data-act="selfok" data-id="'+key+'">写完了 ✓</button> <button class="btn" data-act="selfno" data-id="'+key+'">要再练 ↻</button></div></div>';
+    }
+    rows2+='<div class="qcard"><div class="qno">'+pp[1]+'</div>'
+      +'<div class="qstem" style="font-weight:400;white-space:pre-wrap">'+esc(d.directions)+'</div>'
+      +(d.image
+        ?'<figure class="promptimg"><img src="'+esc(d.image)+'?v=11281730" alt="'+esc(d.imageAlt||'作文配图')+'" loading="lazy"'
+         +' onerror="this.parentNode.innerHTML=\'<div class=&quot;imgmiss&quot;>配图未能加载：'+esc(d.image)+'</div>\'">'
+         +'</figure>'
+        :'')
+      +'<textarea class="selfta" style="min-height:150px" placeholder="在这里写你的作文…" data-selfkey="'+key+'">'+esc(draft)+'</textarea>'
+      +'<div style="margin-top:8px;display:flex;gap:8px;flex-wrap:wrap;align-items:center">'
+      +'<button class="btn" data-act="reveal" data-id="'+key+'">'+(revealed?'收起范文':'查看参考范文')+'</button>'
+      +(mark?'<span class="pst '+(mark==='ok'?'done':'part')+'">'+(mark==='ok'?'✓ 已完成':'↻ 待再练')+'</span>':'')
+      +'</div>'+ref+'</div>';
+  });
+  return '<div class="scorebar"><b style="font-size:15px">'+year+' · 写作（自评模式）</b><span class="sub2">先自己写，再看范文</span></div>'
+    +'<div class="qs">'+rows2+'<div class="submitrow"><button class="btn" data-act="back2">返回选篇</button></div></div>';
+}
+
+/* ---------- 错题本 ---------- */
+var ERRS=['词汇不认识','长难句没读懂','定位错误','陷阱踩坑'];
+function wrongList(){
+  var out=[];
+  PASSAGES.forEach(function(p){ p.questions.forEach(function(q){
+    var a=S.ans[q.id];
+    if(a&&!a.c&&(S.rc[q.id]||0)<2) out.push({p:p,q:q,a:a});
+  });});
+  return out;
+}
+function wrongHTML(){
+  var list=wrongList();
+  if(!list.length) return '<div class="empty">错题本是空的 🎉<br><span class="tiny">做错的题会自动进来；同一题重练两轮全对就清零移出。</span></div>';
+  var stat={};ERRS.forEach(function(e){stat[e]=0;});
+  list.forEach(function(x){var e=S.err[x.q.id];if(e)stat[e]=(stat[e]||0)+1;});
+  return '<div class="statline">'+ERRS.map(function(e){return '<span>'+e+' <b>'+(stat[e]||0)+'</b></span>';}).join('')
+    +'<span class="tiny">共 '+list.length+' 题 · 两轮全对自动清零</span></div>'
+    +'<div class="wlist">'+list.map(function(x){
+      var rc=S.rc[x.q.id]||0;
+      return '<div class="wcard"><div class="wt">'+esc(x.p.title)+' · '+(x.q.blankNo?('第 '+x.q.blankNo+' 空'):('第 '+x.q.no+' 题'))+'</div>'
+        +'<div class="wm">'+esc(x.q.stem.slice(0,80))+'</div>'
+        +'<div class="wrow"><span class="etag">'+esc(S.err[x.q.id]||'未标错因')+'</span>'
+        +'<span class="rcbar" title="重练清零进度"><i class="'+(rc>=1?'hit':'')+'"></i><i class="'+(rc>=2?'hit':'')+'"></i></span>'
+        +'<span class="tiny">重练对 '+rc+'/2</span>'
+        +'<button class="btn" data-act="reopen" data-id="'+PASSAGES.indexOf(x.p)+'">回到本篇</button>'
+        +'<button class="btn primary" data-act="retry" data-id="'+esc(x.q.id)+'">重练本题</button>'
+        +(RETRY[x.q.id]?'<div style="width:100%;margin-top:8px">'+retryHTML(x)+'</div>':'')
+        +'</div></div>';
+    }).join('')+'</div>';
+}
+/* 错题本内即时重练（不离开本页） */
+var RETRY={};  /* qid -> {answered, correct} */
+function retryHTML(x){
+  var q=x.q, r=RETRY[q.id]||{};
+  return q.opts.map(function(o){
+    var cls='opt';
+    if(r.answered){ if(o.k===q.answer)cls+=' right'; else if(r.picked===o.k)cls+=' wrong'; }
+    return '<button class="'+cls+'" data-act="retryans" data-id="'+esc(q.id)+'" data-k="'+o.k+'"'+(r.answered?' disabled':'')+'><span class="k">'+o.k+'.</span>'+esc(o.t)+'</button>';
+  }).join('')+(r.answered?'<div class="tiny" style="margin-top:6px">'+(r.correct?'✓ 对了！清零进度 +1':'✗ 还是错，解析见本篇 · 清零进度不增')+'</div>':'');
+}
+
+/* ---------- 渲染 ---------- */
+function render(){
+  var st=$('#stage');
+  st.innerHTML = view==='sess'?sessHTML() : view==='subj'?subjHTML() : view==='wrong'?wrongHTML() : homeHTML();
+  qa('.hbtn').forEach(function(b){b.classList.toggle('on',b.dataset.v===view||(view==='sess'&&b.dataset.v==='home'));});
+  reportHeight();
+}
+function reportHeight(){try{parent.postMessage({type:'sk3-height',h:document.documentElement.scrollHeight},'*');}catch(e){}}
+
+/* ---------- 交互 ---------- */
+document.addEventListener('blur',function(e){
+  var el=e.target;
+  if(el&&el.classList&&el.classList.contains('selfta')&&el.dataset.selfkey){
+    S.drafts=S.drafts||{}; S.drafts[el.dataset.selfkey]=el.value; save();
+  }
+},true);
+
+document.addEventListener('click',function(e){
+  var el=e.target.closest('[data-act]'); if(!el) return;
+  var act=el.dataset.act, id=el.dataset.id;
+  if(act==='year'){curYear=id;render();return;}
+  if(act==='subj'){curSubj={kind:id,year:curYear};REVEAL={};view='subj';render();window.scrollTo(0,0);return;}
+  if(act==='reveal'){REVEAL[id]=!REVEAL[id];render();return;}
+  if(act==='selfok'||act==='selfno'){S.self[id]=act==='selfok'?'ok':'again';save();render();return;}
+  if(act==='open'){curP=PASSAGES[+id];curQi=0;judged=curP.questions.every(function(q){return S.ans[q.id]&&S.ans[q.id].p;});view='sess';render();window.scrollTo(0,0);return;}
+  if(act==='jump'){curQi=+el.dataset.i;render();return;}
+  if(act==='prevq'){if(curQi>0){curQi--;render();}return;}
+  if(act==='nextq'){if(curQi<curP.questions.length-1){curQi++;render();}return;}
+  if(act==='pick'){
+    if(judged)return;
+    var a=S.ans[id]||{};a.p=el.dataset.k;S.ans[id]=a;save();
+    /* 局部更新选中态即可，不整页重绘（保持滚动位置） */
+    var card=el.closest('.qcard');
+    card.querySelectorAll('.opt').forEach(function(o){o.classList.remove('sel');});
+    el.classList.add('sel');
+    var answered=curP.questions.filter(function(q){return S.ans[q.id]&&S.ans[q.id].p;}).length;
+    var sb=document.querySelector('.scorebar .sub2'); if(sb)sb.textContent=curP.questions.length+' 题 · 已答 '+answered+'/'+curP.questions.length;
+    var jb=document.querySelector('[data-act=judge]'); if(jb&&answered>=curP.questions.length){jb.disabled=false;jb.title='';}
+    return;
+  }
+  if(act==='judge'){
+    curP.questions.forEach(function(q){
+      var a=S.ans[q.id]; if(!a)return;
+      a.c=(a.p===q.answer)?1:0;
+      if(a.c){ /* 答对的重练词也推进清零 */ }
+    });
+    judged=true; save(); render(); window.scrollTo(0,0); return;
+  }
+  if(act==='err'){ S.err[id]=el.dataset.v; save(); render(); return; }
+  if(act==='redo'){
+    curP.questions.forEach(function(q){ delete S.ans[q.id]; });
+    judged=false; save(); render(); window.scrollTo(0,0); return;
+  }
+  if(act==='back2'){ view='home'; render(); return; }
+  if(act==='reopen'){ curP=PASSAGES[+id]; judged=true; view='sess'; render(); window.scrollTo(0,0); return; }
+  if(act==='retry'){ RETRY[id]={answered:false}; render(); return; }
+  if(act==='retryans'){
+    var q=null;PASSAGES.forEach(function(p){p.questions.forEach(function(x){if(x.id===id)q=x;});});
+    if(!q)return;
+    var r=RETRY[id]||{}; r.answered=true; r.picked=el.dataset.k; r.correct=(el.dataset.k===q.answer);
+    RETRY[id]=r;
+    if(r.correct){ S.rc[id]=(S.rc[id]||0)+1; if(S.rc[id]>=2){ delete S.ans[id]; delete S.err[id]; delete S.rc[id]; delete RETRY[id]; } }
+    else { S.rc[id]=0; }
+    save(); render(); return;
+  }
+});
+document.querySelectorAll('.hbtn').forEach(function(b){
+  b.onclick=function(){ view=b.dataset.v; judged=false; render(); };
+});
+$('#btnBack').onclick=function(){
+  if(view==='sess'){view='home';render();}
+  else if(location.search.indexOf('embed=1')<0){ location.href='../../考研学习台.html?v=english'; }
+  else { parent.postMessage({type:'sk3-back'},'*'); }
+};
+
+if(location.search.indexOf('embed=1')>=0){
+  document.body.classList.add('embed');
+  if(window.ResizeObserver) new ResizeObserver(reportHeight).observe(document.body);
+  window.addEventListener('load',reportHeight);
+  setTimeout(reportHeight,300); setTimeout(reportHeight,1200);
+}
+render();
+})();
+</script>
+</body>
+</html>

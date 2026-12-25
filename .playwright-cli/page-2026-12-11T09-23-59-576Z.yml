@@ -1,0 +1,454 @@
+- generic [ref=e2]:
+  - heading [level=1] [ref=e3]:
+    - text: 考研专业库
+    - link "← 返回首页" [ref=e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=e5]:
+    - generic [ref=e314]:
+      - generic [ref=e315]: 门类
+      - combobox [ref=e316]:
+        - option "全部门类" [selected]
+        - option "哲学"
+        - option "经济学"
+        - option "法学"
+        - option "教育学"
+        - option "文学"
+        - option "历史学"
+        - option "理学"
+        - option "工学"
+        - option "农学"
+        - option "医学"
+        - option "军事学"
+        - option "管理学"
+        - option "艺术学"
+        - option "交叉学科"
+    - generic [ref=e6]:
+      - generic [ref=e7]: 一级学科
+      - combobox [ref=e8]:
+        - option "全部一级学科" [selected]
+        - option "哲学（12）"
+        - option "理论经济学（16）"
+        - option "应用经济学（28）"
+        - option "统计学（2）"
+        - option "法学（28）"
+        - option "政治学（16）"
+        - option "社会学（11）"
+        - option "民族学（9）"
+        - option "马克思主义理论（16）"
+        - option "公安学（7）"
+        - option "中共党史党建学（1）"
+        - option "纪检监察学（1）"
+        - option "国家安全学（1）"
+        - option "区域国别学（1）"
+        - option "教育学（23）"
+        - option "心理学（6）"
+        - option "体育学（12）"
+        - option "中国语言文学（22）"
+        - option "外国语言文学（24）"
+        - option "新闻传播学（15）"
+        - option "区域国别学（1）"
+        - option "考古学（2）"
+        - option "中国史（11）"
+        - option "世界史（3）"
+        - option "区域国别学（1）"
+        - option "数学（11）"
+        - option "物理学（16）"
+        - option "化学（12）"
+        - option "天文学（4）"
+        - option "地理学（12）"
+        - option "大气科学（9）"
+        - option "海洋科学（11）"
+        - option "地球物理学（5）"
+        - option "地质学（9）"
+        - option "生物学（25）"
+        - option "系统科学（5）"
+        - option "科学技术史（1）"
+        - option "生态学（4）"
+        - option "统计学（9）"
+        - option "集成电路科学与工程（1）"
+        - option "心理学（3）"
+        - option "力学（2）"
+        - option "材料科学与工程（3）"
+        - option "电子科学与技术（4）"
+        - option "计算机科学与技术（2）"
+        - option "环境科学与工程（4）"
+        - option "生物医学工程（1）"
+        - option "基础医学（6）"
+        - option "公共卫生与预防医学（2）"
+        - option "药学（6）"
+        - option "中药学（1）"
+        - option "遥感科学与技术（1）"
+        - option "智能科学与技术（1）"
+        - option "纳米科学与工程（1）"
+        - option "力学（11）"
+        - option "机械工程（17）"
+        - option "光学工程（3）"
+        - option "仪器科学与技术（7）"
+        - option "材料科学与工程（17）"
+        - option "冶金工程（8）"
+        - option "动力工程及工程热物理（13）"
+        - option "电气工程（12）"
+        - option "电子科学与技术（10）"
+        - option "信息与通信工程（12）"
+        - option "控制科学与工程（12）"
+        - option "计算机科学与技术（13）"
+        - option "建筑学（6）"
+        - option "土木工程（14）"
+        - option "水利工程（10）"
+        - option "测绘科学与技术（6）"
+        - option "化学工程与技术（14）"
+        - option "地质资源与地质工程（16）"
+        - option "矿业工程（11）"
+        - option "石油与天然气工程（10）"
+        - option "纺织科学与工程（9）"
+        - option "轻工技术与工程（7）"
+        - option "交通运输工程（18）"
+        - option "船舶与海洋工程（12）"
+        - option "航空宇航科学与技术（11）"
+        - option "兵器科学与技术（8）"
+        - option "核科学与技术（6）"
+        - option "农业工程（11）"
+        - option "林业工程（11）"
+        - option "环境科学与工程（10）"
+        - option "生物医学工程（6）"
+        - option "食品科学与工程（14）"
+        - option "城乡规划学（1）"
+        - option "软件工程（4）"
+        - option "生物工程（6）"
+        - option "安全科学与工程（7）"
+        - option "公安技术（6）"
+        - option "网络空间安全（1）"
+        - option "管理科学与工程（5）"
+        - option "设计学（1）"
+        - option "集成电路科学与工程（1）"
+        - option "智能科学与技术（1）"
+        - option "作物学（14）"
+        - option "园艺学（11）"
+        - option "农业资源与环境（10）"
+        - option "植物保护（9）"
+        - option "畜牧学（8）"
+        - option "兽医学（7）"
+        - option "林学（14）"
+        - option "水产（6）"
+        - option "草学（1）"
+        - option "水土保持与荒漠化防治学（1）"
+        - option "科学技术史（1）"
+        - option "环境科学与工程（2）"
+        - option "食品科学与工程（6）"
+        - option "基础医学（21）"
+        - option "临床医学（33）"
+        - option "口腔医学（3）"
+        - option "公共卫生与预防医学（17）"
+        - option "中医学（25）"
+        - option "中西医结合（10）"
+        - option "药学（19）"
+        - option "中药学（10）"
+        - option "特种医学（2）"
+        - option "护理学（1）"
+        - option "法医学（1）"
+        - option "生物医学工程（1）"
+        - option "军事思想与军事历史（1）"
+        - option "战略学（1）"
+        - option "联合作战学（1）"
+        - option "军兵种作战学（1）"
+        - option "军队指挥学（1）"
+        - option "军队政治工作学（1）"
+        - option "军事后勤学（1）"
+        - option "军事装备学（1）"
+        - option "军事管理学（1）"
+        - option "军事训练学（1）"
+        - option "军事智能（1）"
+        - option "国家安全学（1）"
+        - option "管理科学与工程（15）"
+        - option "工商管理学（19）"
+        - option "农林经济管理（10）"
+        - option "公共管理学（16）"
+        - option "信息资源管理（7）"
+        - option "艺术学（3）"
+        - option "设计学（1）"
+        - option "集成电路科学与工程（1）"
+        - option "国家安全学（1）"
+        - option "设计学（3）"
+        - option "遥感科学与技术（2）"
+        - option "智能科学与技术（4）"
+        - option "纳米科学与工程（1）"
+        - option "区域国别学（1）"
+    - generic [ref=e9]:
+      - generic [ref=e10]: 学位类别
+      - generic [ref=e11]:
+        - button "全部" [ref=e12] [cursor=pointer]
+        - button "学硕" [active] [ref=e13] [cursor=pointer]
+        - button "专硕" [ref=e14] [cursor=pointer]
+    - generic [ref=e15]:
+      - generic [ref=e16]: 关键词
+      - textbox "专业名称或代码，如：会计 / 125300" [ref=e17]
+    - generic [ref=e18]:
+      - button "查询" [ref=e19] [cursor=pointer]
+      - button "重置" [ref=e20] [cursor=pointer]
+  - generic [ref=e25]: 共 1,147 个专业 · 第 1 / 58 页
+  - generic [ref=e21]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。招生人数为专业级口径、不含推免。点卡片进入专业详情：五段式介绍、招生院校、分数线参考。
+  - generic [ref=e26]:
+    - generic [ref=e590] [cursor=pointer]:
+      - generic [ref=e591]:
+        - generic [ref=e592]: 马克思主义理论
+        - generic [ref=e593]: "030500"
+        - generic [ref=e594]: 学术型硕士
+      - generic [ref=e595]: 法学 › 马克思主义理论 · 学术型硕士
+      - generic [ref=e596]:
+        - generic [ref=e597]:
+          - generic [ref=e598]: "326"
+          - generic [ref=e599]: 招生院校
+        - generic [ref=e600]:
+          - generic [ref=e601]: 8,260
+          - generic [ref=e602]: 招生人数
+    - generic [ref=e603] [cursor=pointer]:
+      - generic [ref=e604]:
+        - generic [ref=e605]: 计算机科学与技术
+        - generic [ref=e606]: "081200"
+        - generic [ref=e607]: 学术型硕士
+      - generic [ref=e608]: 工学 › 计算机科学与技术 · 学术型硕士
+      - generic [ref=e609]:
+        - generic [ref=e610]:
+          - generic [ref=e611]: "274"
+          - generic [ref=e612]: 招生院校
+        - generic [ref=e613]:
+          - generic [ref=e614]: 6,288
+          - generic [ref=e615]: 招生人数
+    - generic [ref=e616] [cursor=pointer]:
+      - generic [ref=e617]:
+        - generic [ref=e618]: 数学
+        - generic [ref=e619]: "070100"
+        - generic [ref=e620]: 学术型硕士
+      - generic [ref=e621]: 理学 › 数学 · 学术型硕士
+      - generic [ref=e622]:
+        - generic [ref=e623]:
+          - generic [ref=e624]: "267"
+          - generic [ref=e625]: 招生院校
+        - generic [ref=e626]:
+          - generic [ref=e627]: 6,738
+          - generic [ref=e628]: 招生人数
+    - generic [ref=e629] [cursor=pointer]:
+      - generic [ref=e630]:
+        - generic [ref=e631]: 材料科学与工程
+        - generic [ref=e632]: "080500"
+        - generic [ref=e633]: 学术型硕士
+      - generic [ref=e634]: 工学 › 材料科学与工程 · 学术型硕士
+      - generic [ref=e635]:
+        - generic [ref=e636]:
+          - generic [ref=e637]: "230"
+          - generic [ref=e638]: 招生院校
+        - generic [ref=e639]:
+          - generic [ref=e640]: 6,082
+          - generic [ref=e641]: 招生人数
+    - generic [ref=e642] [cursor=pointer]:
+      - generic [ref=e643]:
+        - generic [ref=e644]: 机械工程
+        - generic [ref=e645]: "080200"
+        - generic [ref=e646]: 学术型硕士
+      - generic [ref=e647]: 工学 › 机械工程 · 学术型硕士
+      - generic [ref=e648]:
+        - generic [ref=e649]:
+          - generic [ref=e650]: "223"
+          - generic [ref=e651]: 招生院校
+        - generic [ref=e652]:
+          - generic [ref=e653]: 5,761
+          - generic [ref=e654]: 招生人数
+    - generic [ref=e655] [cursor=pointer]:
+      - generic [ref=e656]:
+        - generic [ref=e657]: 化学
+        - generic [ref=e658]: "070300"
+        - generic [ref=e659]: 学术型硕士
+      - generic [ref=e660]: 理学 › 化学 · 学术型硕士
+      - generic [ref=e661]:
+        - generic [ref=e662]:
+          - generic [ref=e663]: "218"
+          - generic [ref=e664]: 招生院校
+        - generic [ref=e665]:
+          - generic [ref=e666]: 8,038
+          - generic [ref=e667]: 招生人数
+    - generic [ref=e668] [cursor=pointer]:
+      - generic [ref=e669]:
+        - generic [ref=e670]: 管理科学与工程
+        - generic [ref=e671]: "120100"
+        - generic [ref=e672]: 学术型硕士
+      - generic [ref=e673]: 管理学 › 管理科学与工程 · 学术型硕士
+      - generic [ref=e674]:
+        - generic [ref=e675]:
+          - generic [ref=e676]: "210"
+          - generic [ref=e677]: 招生院校
+        - generic [ref=e678]:
+          - generic [ref=e679]: 2,672
+          - generic [ref=e680]: 招生人数
+    - generic [ref=e681] [cursor=pointer]:
+      - generic [ref=e682]:
+        - generic [ref=e683]: 应用经济学
+        - generic [ref=e684]: "020200"
+        - generic [ref=e685]: 学术型硕士
+      - generic [ref=e686]: 经济学 › 应用经济学 · 学术型硕士
+      - generic [ref=e687]:
+        - generic [ref=e688]:
+          - generic [ref=e689]: "208"
+          - generic [ref=e690]: 招生院校
+        - generic [ref=e691]:
+          - generic [ref=e692]: 2,619
+          - generic [ref=e693]: 招生人数
+    - generic [ref=e694] [cursor=pointer]:
+      - generic [ref=e695]:
+        - generic [ref=e696]: 工商管理学
+        - generic [ref=e697]: "120200"
+        - generic [ref=e698]: 学术型硕士
+      - generic [ref=e699]: 管理学 › 工商管理学 · 学术型硕士
+      - generic [ref=e700]:
+        - generic [ref=e701]:
+          - generic [ref=e702]: "198"
+          - generic [ref=e703]: 招生院校
+        - generic [ref=e704]:
+          - generic [ref=e705]: 2,398
+          - generic [ref=e706]: 招生人数
+    - generic [ref=e707] [cursor=pointer]:
+      - generic [ref=e708]:
+        - generic [ref=e709]: 控制科学与工程
+        - generic [ref=e710]: "081100"
+        - generic [ref=e711]: 学术型硕士
+      - generic [ref=e712]: 工学 › 控制科学与工程 · 学术型硕士
+      - generic [ref=e713]:
+        - generic [ref=e714]:
+          - generic [ref=e715]: "195"
+          - generic [ref=e716]: 招生院校
+        - generic [ref=e717]:
+          - generic [ref=e718]: 4,199
+          - generic [ref=e719]: 招生人数
+    - generic [ref=e720] [cursor=pointer]:
+      - generic [ref=e721]:
+        - generic [ref=e722]: 生物学
+        - generic [ref=e723]: "071000"
+        - generic [ref=e724]: 学术型硕士
+      - generic [ref=e725]: 理学 › 生物学 · 学术型硕士
+      - generic [ref=e726]:
+        - generic [ref=e727]:
+          - generic [ref=e728]: "192"
+          - generic [ref=e729]: 招生院校
+        - generic [ref=e730]:
+          - generic [ref=e731]: 6,306
+          - generic [ref=e732]: 招生人数
+    - generic [ref=e733] [cursor=pointer]:
+      - generic [ref=e734]:
+        - generic [ref=e735]: 物理学
+        - generic [ref=e736]: "070200"
+        - generic [ref=e737]: 学术型硕士
+      - generic [ref=e738]: 理学 › 物理学 · 学术型硕士
+      - generic [ref=e739]:
+        - generic [ref=e740]:
+          - generic [ref=e741]: "190"
+          - generic [ref=e742]: 招生院校
+        - generic [ref=e743]:
+          - generic [ref=e744]: 4,992
+          - generic [ref=e745]: 招生人数
+    - generic [ref=e746] [cursor=pointer]:
+      - generic [ref=e747]:
+        - generic [ref=e748]: 信息与通信工程
+        - generic [ref=e749]: "081000"
+        - generic [ref=e750]: 学术型硕士
+      - generic [ref=e751]: 工学 › 信息与通信工程 · 学术型硕士
+      - generic [ref=e752]:
+        - generic [ref=e753]:
+          - generic [ref=e754]: "180"
+          - generic [ref=e755]: 招生院校
+        - generic [ref=e756]:
+          - generic [ref=e757]: 3,897
+          - generic [ref=e758]: 招生人数
+    - generic [ref=e759] [cursor=pointer]:
+      - generic [ref=e760]:
+        - generic [ref=e761]: 环境科学与工程
+        - generic [ref=e762]: "083000"
+        - generic [ref=e763]: 学术型硕士
+      - generic [ref=e764]: 工学 › 环境科学与工程 · 学术型硕士
+      - generic [ref=e765]:
+        - generic [ref=e766]:
+          - generic [ref=e767]: "176"
+          - generic [ref=e768]: 招生院校
+        - generic [ref=e769]:
+          - generic [ref=e770]: 2,512
+          - generic [ref=e771]: 招生人数
+    - generic [ref=e772] [cursor=pointer]:
+      - generic [ref=e773]:
+        - generic [ref=e774]: 设计学
+        - generic [ref=e775]: "140300"
+        - generic [ref=e776]: 学术型硕士
+      - generic [ref=e777]: 交叉学科 › 设计学 · 学术型硕士
+      - generic [ref=e778]:
+        - generic [ref=e779]:
+          - generic [ref=e780]: "163"
+          - generic [ref=e781]: 招生院校
+        - generic [ref=e782]:
+          - generic [ref=e783]: 1,661
+          - generic [ref=e784]: 招生人数
+    - generic [ref=e785] [cursor=pointer]:
+      - generic [ref=e786]:
+        - generic [ref=e787]: 艺术学
+        - generic [ref=e788]: "130100"
+        - generic [ref=e789]: 学术型硕士
+      - generic [ref=e790]: 艺术学 › 艺术学 · 学术型硕士
+      - generic [ref=e791]:
+        - generic [ref=e792]:
+          - generic [ref=e793]: "158"
+          - generic [ref=e794]: 招生院校
+        - generic [ref=e795]:
+          - generic [ref=e796]: 1,357
+          - generic [ref=e797]: 招生人数
+    - generic [ref=e798] [cursor=pointer]:
+      - generic [ref=e799]:
+        - generic [ref=e800]: 公共管理学
+        - generic [ref=e801]: "120400"
+        - generic [ref=e802]: 学术型硕士
+      - generic [ref=e803]: 管理学 › 公共管理学 · 学术型硕士
+      - generic [ref=e804]:
+        - generic [ref=e805]:
+          - generic [ref=e806]: "156"
+          - generic [ref=e807]: 招生院校
+        - generic [ref=e808]:
+          - generic [ref=e809]: 2,595
+          - generic [ref=e810]: 招生人数
+    - generic [ref=e811] [cursor=pointer]:
+      - generic [ref=e812]:
+        - generic [ref=e813]: 化学工程与技术
+        - generic [ref=e814]: "081700"
+        - generic [ref=e815]: 学术型硕士
+      - generic [ref=e816]: 工学 › 化学工程与技术 · 学术型硕士
+      - generic [ref=e817]:
+        - generic [ref=e818]:
+          - generic [ref=e819]: "155"
+          - generic [ref=e820]: 招生院校
+        - generic [ref=e821]:
+          - generic [ref=e822]: 3,862
+          - generic [ref=e823]: 招生人数
+    - generic [ref=e824] [cursor=pointer]:
+      - generic [ref=e825]:
+        - generic [ref=e826]: 法学
+        - generic [ref=e827]: "030100"
+        - generic [ref=e828]: 学术型硕士
+      - generic [ref=e829]: 法学 › 法学 · 学术型硕士
+      - generic [ref=e830]:
+        - generic [ref=e831]:
+          - generic [ref=e832]: "146"
+          - generic [ref=e833]: 招生院校
+        - generic [ref=e834]:
+          - generic [ref=e835]: 2,761
+          - generic [ref=e836]: 招生人数
+    - generic [ref=e837] [cursor=pointer]:
+      - generic [ref=e838]:
+        - generic [ref=e839]: 土木工程
+        - generic [ref=e840]: "081400"
+        - generic [ref=e841]: 学术型硕士
+      - generic [ref=e842]: 工学 › 土木工程 · 学术型硕士
+      - generic [ref=e843]:
+        - generic [ref=e844]:
+          - generic [ref=e845]: "141"
+          - generic [ref=e846]: 招生院校
+        - generic [ref=e847]:
+          - generic [ref=e848]: 2,083
+          - generic [ref=e849]: 招生人数
+  - generic [ref=e22]:
+    - button "‹ 上一页" [disabled] [ref=e23]
+    - generic [ref=e287]: 第 1 / 58 页
+    - button "下一页 ›" [ref=e24] [cursor=pointer]

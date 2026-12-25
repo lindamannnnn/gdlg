@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研招生计划查询 · 考研学习台</title>
+<style>
+  :root{ --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+         --brand:#2f6b4f; --brand-soft:#d4e4d9; --amber:#8a6320; --amber-soft:#f6ecd0; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 20px 60px; }
+  h1 { font-size:20px; font-weight:700; font-family:"Noto Serif SC","Songti SC",serif; }
+  h1 a { font-size:12px; color:var(--sub); font-weight:400; text-decoration:none; margin-left:10px; }
+  h1 a:hover { color:var(--brand); }
+  .subtitle { margin-top:6px; font-size:12.5px; color:var(--sub); }
+
+  /* 筛选条 */
+  .bar { margin-top:14px; background:var(--panel); border:1px solid var(--line); border-radius:14px;
+         padding:16px 18px; display:flex; gap:16px; flex-wrap:wrap; align-items:flex-end; }
+  .fld label { display:block; font-size:12px; color:var(--sub); margin-bottom:5px; }
+  .fld select, .fld input { padding:8px 10px; border:1px solid var(--line); border-radius:9px;
+         background:#fffef9; color:var(--ink); font-size:13px; min-width:130px; outline:none; }
+  .fld input:focus, .fld select:focus { border-color:var(--brand); }
+  .fld .fixed { padding:8px 10px; border:1px solid var(--line); border-radius:9px;
+         background:#f0ede0; color:var(--sub); font-size:13px; min-width:130px; }
+  .acts { display:flex; gap:8px; margin-left:auto; }
+  .acts .go { background:var(--brand); color:#f7f5ec; border:none; border-radius:9px; padding:9px 24px; font-size:13.5px; cursor:pointer; font-weight:600; }
+  .acts .go:hover { filter:brightness(1.08); }
+  .acts .rst { background:var(--panel); color:var(--sub); border:1px solid var(--line); border-radius:9px; padding:9px 18px; font-size:13.5px; cursor:pointer; }
+  .acts .rst:hover { color:var(--brand); border-color:var(--brand); }
+
+  .note { margin-top:10px; font-size:12px; color:var(--amber); background:var(--amber-soft); border:1px solid #e8d9a8; border-radius:10px; padding:8px 12px; }
+  .count { margin-top:14px; font-size:13px; color:var(--sub); }
+  .count b { color:var(--brand); }
+
+  /* 结果表 */
+  .tbl { margin-top:12px; background:var(--panel); border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th { text-align:left; padding:10px 12px; background:var(--brand); color:#f7f5ec; font-weight:600; font-size:12.5px; white-space:nowrap; }
+  td { padding:12px; border-bottom:1px solid #ece9dc; vertical-align:middle; }
+  tr.row:hover { background:#f6f4ea; }
+  .logo { width:34px; height:34px; border-radius:8px; object-fit:contain; background:#fff; border:1px solid var(--line); vertical-align:middle; margin-right:8px; }
+  .sname { font-weight:700; font-size:13.5px; }
+  .sname a { color:var(--ink); text-decoration:none; }
+  .sname a:hover { color:var(--brand); text-decoration:underline; }
+  .scode { color:#a9b0a2; font-size:11px; }
+  .mname { font-weight:700; font-size:13.5px; }
+  .mname a { color:var(--ink); text-decoration:none; }
+  .mname a:hover { color:var(--brand); text-decoration:underline; }
+  .msub { color:#a9b0a2; font-size:11.5px; margin-top:2px; }
+  .chip { display:inline-block; font-size:11px; border-radius:5px; padding:1px 8px; white-space:nowrap; }
+  .chip.zy { background:#e0ecf9; color:#2c5d8f; }
+  .chip.xs { background:var(--brand-soft); color:var(--brand); }
+  .chip.xx { background:#f0ede0; color:var(--sub); }
+  .seats { font-size:18px; font-weight:700; color:var(--brand); font-family:"Noto Serif SC",serif; white-space:nowrap; }
+  .seats small { font-size:11px; font-weight:400; color:var(--sub); }
+  .seats-none { color:#a9b0a2; font-size:12px; }
+  .kskm { font-size:11.5px; color:var(--sub); max-width:200px; }
+  .empty { text-align:center; color:#a9b0a2; padding:36px 0; font-size:14px; }
+  .pager { margin-top:14px; display:flex; gap:10px; align-items:center; justify-content:center; font-size:13px; }
+  .pager button { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:6px 14px; cursor:pointer; color:var(--brand); }
+  .pager button:disabled { opacity:.4; cursor:not-allowed; }
+  .pager span { color:var(--sub); }
+  .offline { text-align:center; color:var(--amber); padding:40px 20px; font-size:14px; line-height:2; }
+  .offline code { background:var(--amber-soft); padding:2px 8px; border-radius:6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>考研招生计划查询<a href="./首页.html">← 返回首页</a></h1>
+  <div class="subtitle">全国硕士研究生招生专业目录 · 拟招人数 / 学位类别 / 学习方式 一站查询</div>
+
+  <div class="bar">
+    <div class="fld">
+      <label>院校名称</label>
+      <input id="fSchool" placeholder="如：大连理工大学">
+    </div>
+    <div class="fld">
+      <label>专业 / 一级学科</label>
+      <input id="fMajor" placeholder="如：计算机科学与技术 / 125300">
+    </div>
+    <div class="fld">
+      <label>省份</label>
+      <select id="fProv"><option value="">全部省份</option></select>
+    </div>
+    <div class="fld">
+      <label>年份</label>
+      <div class="fixed">2027 年</div>
+    </div>
+    <div class="fld">
+      <label>学位类别</label>
+      <select id="fDeg"><option value="">全部</option><option value="xs">学硕</option><option value="zyxw">专硕</option></select>
+    </div>
+    <div class="fld">
+      <label>学习方式</label>
+      <select id="fXxfs"><option value="">全部</option><option value="1">全日制</option><option value="2">非全日制</option></select>
+    </div>
+    <div class="acts">
+      <button class="go" id="btnGo">查询</button>
+      <button class="rst" id="btnRst">重置</button>
+    </div>
+  </div>
+
+  <div class="note">📌 数据来源于<b>研招网 2027 官方招生目录</b>（2026-12 采集）。拟招人数（含/不含推免）以院校官方公告为准。</div>
+  <div class="count" id="count"></div>
+
+  <div class="tbl">
+    <table>
+      <thead><tr>
+        <th>院校</th><th>专业（代码）</th><th>招生院系</th><th>学位类别</th>
+        <th>拟招人数</th><th>学习方式</th><th>考试方式</th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+    <div class="empty" id="empty" style="display:none">没有符合条件的招生计划——换个关键词或放宽筛选试试</div>
+  </div>
+
+  <div class="pager">
+    <button id="prev">‹ 上一页</button>
+    <span id="pageInfo"></span>
+    <button id="next">下一页 ›</button>
+  </div>
+
+  <div class="offline" id="offline" style="display:none">
+    招生计划查询需要本机代理提供数据服务。<br>
+    请运行 <code>启动学习台_联网AI.bat</code>（或 <code>python AI代理.py</code>）后刷新本页。
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const API = "";
+let page = 1, total = 0, fixedDwdm = "", fixedZydm = "";
+const SIZE = 20;
+
+function esc(s){ return String(s??"").replace(/[&<>"]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
+async function jget(url){
+  const r = await fetch(url);
+  if(!r.ok) throw new Error("http " + r.status);
+  return r.json();
+}
+
+async function boot(){
+  try{
+    const d = await jget(API + "/api/yzw/plans?page=1&size=10");
+    $("#fProv").innerHTML = `<option value="">全部省份</option>` +
+      (d.provs||[]).map(p=>`<option>${p}</option>`).join("");
+    const q = new URLSearchParams(location.search);
+    if(q.get("school")) $("#fSchool").value = q.get("school");
+    if(q.get("major")) $("#fMajor").value = q.get("major");
+    if(q.get("prov")) $("#fProv").value = q.get("prov");
+    if(q.get("xwlx")) $("#fDeg").value = q.get("xwlx");
+    if(q.get("xxfs")) $("#fXxfs").value = q.get("xxfs");
+    // 兼容院校库/专业详情带过来的固定筛选
+    fixedDwdm = q.get("dwdm") || "";
+    fixedZydm = q.get("zydm") || "";
+    query();
+  }catch(e){
+    $("#offline").style.display = "";
+    $(".bar").style.display = "none";
+  }
+}
+
+$("#btnGo").onclick = ()=>{ page=1; query(); };
+$("#btnRst").onclick = ()=>{
+  $("#fSchool").value = ""; $("#fMajor").value = ""; $("#fProv").value = "";
+  $("#fDeg").value = ""; $("#fXxfs").value = ""; page=1; query();
+};
+["fSchool","fMajor"].forEach(id=>$("#"+id).addEventListener("keydown", e=>{ if(e.key==="Enter"){ page=1; query(); } }));
+["fProv","fDeg","fXxfs"].forEach(id=>$("#"+id).addEventListener("change", ()=>{ page=1; query(); }));
+$("#prev").onclick = ()=>{ if(page>1){ page--; query(); } };
+$("#next").onclick = ()=>{ if(page*SIZE < total){ page++; query(); } };
+
+async function query(){
+  const p = new URLSearchParams({
+    school: $("#fSchool").value.trim(), major: $("#fMajor").value.trim(),
+    prov: $("#fProv").value, xwlx: $("#fDeg").value, xxfs: $("#fXxfs").value,
+    dwdm: fixedDwdm, zydm: fixedZydm,
+    page, size: SIZE
+  });
+  const d = await jget(API + "/api/yzw/plans?" + p);
+  total = d.total;
+  // 兼容链接（?dwdm=&zydm=）进入时，把固定筛选回填到输入框，让学生看到当前条件
+  if(d.items.length){
+    if(fixedDwdm && !$("#fSchool").value) $("#fSchool").value = d.items[0].dwmc;
+    if(fixedZydm && !$("#fMajor").value) $("#fMajor").value = d.items[0].zymc;
+  }
+  const pages = Math.max(1, Math.ceil(total/SIZE));
+  $("#count").innerHTML = total
+    ? `共 <b>${total.toLocaleString()}</b> 条招生计划 · 第 ${page} / ${pages} 页`
+    : `共 <b>0</b> 条招生计划`;
+  $("#pageInfo").textContent = total ? `第 ${page} / ${pages} 页` : "";
+  $("#prev").disabled = page <= 1;
+  $("#next").disabled = page >= pages;
+  $("#empty").style.display = total ? "none" : "";
+  $("#tbody").innerHTML = d.items.map(r=>{
+    const logo = r.logo ? `<img class="logo" src="${esc(r.logo)}" alt="" onerror="this.style.display='none'">` : "";
+    const schoolHref = r.school_id ? `./院校详情.html?school_id=${encodeURIComponent(r.school_id)}`
+                                   : `./院校详情.html?dwdm=${encodeURIComponent(r.dwdm)}`;
+    const degChip = r.deg==="专硕" ? `<span class="chip zy">专业型硕士</span>` : `<span class="chip xs">学术型硕士</span>`;
+    let seats = `<span class="seats-none">—</span>`;
+    if(r.seats_text){
+      const m = String(r.seats_text).match(/(\d+)/);
+      seats = m ? `<span class="seats">${m[1]}<small> 人</small></span>` : `<span class="seats-none">${esc(r.seats_text)}</span>`;
+    }
+    const kskm = (r.kskm||[]).length ? `<div class="kskm">${esc(r.kskm.join(" · "))}</div>` : "";
+    return `<tr class="row">
+      <td>${logo}<span class="sname"><a href="${schoolHref}">${esc(r.dwmc)}</a></span><div class="scode">${r.dwdm}</div></td>
+      <td><span class="mname"><a href="./专业详情.html?zydm=${encodeURIComponent(r.zydm)}">${esc(r.zymc)}</a></span>
+          <div class="msub">${r.zydm} · ${r.deg==="专硕"?"专业学位":"学术学位"}${r.yjfxmc ? " · " + esc(r.yjfxmc) : ""}</div></td>
+      <td style="font-size:12.5px">${esc(r.yxsmc)||"—"}${kskm}</td>
+      <td>${degChip}</td>
+      <td>${seats}</td>
+      <td><span class="chip xx">${esc(r.xxfs)||"—"}</span></td>
+      <td style="font-size:12.5px">${esc(r.ksfsmc)||"统考"}</td>
+    </tr>`;
+  }).join("");
+}
+
+boot();
+</script>
+</body>
+</html>

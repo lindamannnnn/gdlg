@@ -1,0 +1,84 @@
+- generic [ref=f1e2]:
+  - heading [level=1] [ref=f1e3]:
+    - text: 考研招生计划查询
+    - link "← 返回首页" [ref=f1e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=f1e5]: 全国硕士研究生招生专业目录 · 拟招人数 / 学位类别 / 学习方式 一站查询
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - generic [ref=f1e8]: 院校名称
+      - textbox "如：大连理工大学" [ref=f1e9]: 阿巴阿巴大学
+    - generic [ref=f1e10]:
+      - generic [ref=f1e11]: 专业 / 一级学科
+      - textbox "如：计算机科学与技术 / 125300" [ref=f1e12]
+    - generic [ref=f1e13]:
+      - generic [ref=f1e14]: 省份
+      - combobox [ref=f1e15]:
+        - option "全部省份" [selected]
+        - option "上海"
+        - option "云南"
+        - option "内蒙"
+        - option "北京"
+        - option "吉林"
+        - option "四川"
+        - option "天津"
+        - option "宁夏"
+        - option "安徽"
+        - option "山东"
+        - option "山西"
+        - option "广东"
+        - option "广西"
+        - option "新疆"
+        - option "江苏"
+        - option "江西"
+        - option "河北"
+        - option "河南"
+        - option "浙江"
+        - option "海南"
+        - option "湖北"
+        - option "湖南"
+        - option "甘肃"
+        - option "福建"
+        - option "西藏"
+        - option "贵州"
+        - option "辽宁"
+        - option "重庆"
+        - option "陕西"
+        - option "青海"
+        - option "黑龙江"
+    - generic [ref=f1e16]:
+      - generic [ref=f1e17]: 年份
+      - generic [ref=f1e18]: 2027 年
+    - generic [ref=f1e19]:
+      - generic [ref=f1e20]: 学位类别
+      - combobox [ref=f1e21]:
+        - option "全部" [selected]
+        - option "学硕"
+        - option "专硕"
+    - generic [ref=f1e22]:
+      - generic [ref=f1e23]: 学习方式
+      - combobox [ref=f1e24]:
+        - option "全部" [selected]
+        - option "全日制"
+        - option "非全日制"
+    - generic [ref=f1e25]:
+      - button "查询" [active] [ref=f1e26] [cursor=pointer]
+      - button "重置" [ref=f1e27] [cursor=pointer]
+  - generic [ref=f1e28]: 📌 数据来源于研招网 2027 官方招生目录（2026-12 采集）。拟招人数（含/不含推免）以院校官方公告为准。
+  - generic [ref=f1e43]: 共 0 条招生计划
+  - generic [ref=f1e29]:
+    - table [ref=f1e30]:
+      - rowgroup [ref=f1e31]:
+        - row [ref=f1e32]:
+          - columnheader "院校" [ref=f1e33]
+          - columnheader "专业（代码）" [ref=f1e34]
+          - columnheader "招生院系" [ref=f1e35]
+          - columnheader "学位类别" [ref=f1e36]
+          - columnheader "拟招人数" [ref=f1e37]
+          - columnheader "学习方式" [ref=f1e38]
+          - columnheader "考试方式" [ref=f1e39]
+      - rowgroup
+    - generic [ref=f1e82]: 没有符合条件的招生计划——换个关键词或放宽筛选试试
+  - generic [ref=f1e40]:
+    - button "‹ 上一页" [disabled] [ref=f1e41]
+    - button "下一页 ›" [disabled] [ref=f1e42]

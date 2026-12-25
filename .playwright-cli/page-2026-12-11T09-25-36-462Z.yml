@@ -1,0 +1,90 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - link "首页" [ref=f1e4] [cursor=pointer]:
+      - /url: ./首页.html
+    - text: ›
+    - link "专业库" [ref=f1e5] [cursor=pointer]:
+      - /url: ./专业库.html
+    - text: › 马克思主义理论
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - generic [ref=f1e8]: 马克思主义理论030500
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]: 学硕
+        - text: 法学 · 马克思主义理论 ｜ 31 个省份有招生
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]:
+          - generic [ref=f1e13]: 学硕
+          - generic [ref=f1e14]: 学位类型
+        - generic [ref=f1e15]:
+          - generic [ref=f1e16]: "326"
+          - generic [ref=f1e17]: 招生院校
+        - generic [ref=f1e18]:
+          - generic [ref=f1e19]: 8,260
+          - generic [ref=f1e20]: 招生人数
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]: "1159"
+          - generic [ref=f1e23]: 招生计划条目
+      - generic [ref=f1e24]:
+        - text: 常见考试科目（各校略有差异，以目标院校当年目录为准）
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]: 思想政治理论
+          - generic [ref=f1e27]: 英语（一）
+          - generic [ref=f1e28]: 马克思主义原理
+          - generic [ref=f1e29]: 中国特色社会主义
+    - generic [ref=f1e30]:
+      - heading "专业介绍" [level=3] [ref=f1e31]
+      - generic [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - generic [ref=f1e34]: 是什么
+          - generic [ref=f1e35]: 马克思主义理论是法学门类下的学术型硕士一级学科，主要研究马克思主义基本原理、发展历史及其中国化理论成果，兼具理论性与意识形态属性。
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: 学什么
+          - generic [ref=f1e38]: 核心课程包括马克思主义经典著作研读、马克思主义发展史、中国化马克思主义理论、思想政治教育原理与方法等，各校按二级方向有所侧重。
+        - generic [ref=f1e39]:
+          - generic [ref=f1e40]: 考什么
+          - generic [ref=f1e41]: 全国统考公共课为思想政治理论（101）和英语一（201），专业课通常为两门自命题科目，具体科目以目标院校当年招生目录为准。
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: 适合谁
+          - generic [ref=f1e44]: 适合对理论学习与文本研究有兴趣、具备一定哲学社会科学基础、有志于从事思政教育或理论宣传工作的考生，跨专业报考需提前补足基础。
+        - generic [ref=f1e45]:
+          - generic [ref=f1e46]: 就业方向
+          - generic [ref=f1e47]: 毕业生多进入高校或中小学从事思政课教学、党政机关与企事业单位从事党建宣传和理论研究工作，也可继续攻读博士学位。
+    - generic [ref=f1e48]:
+      - generic [ref=f1e49] [cursor=pointer]: 招生院校 326
+      - generic [ref=f1e50] [cursor=pointer]: 分数线参考 0
+    - generic [ref=f1e2747]:
+      - generic [ref=f1e2748]:
+        - generic [ref=f1e2749]:
+          - text: 学位
+          - combobox [ref=f1e2750]:
+            - option "学硕" [selected]
+            - option "专硕"
+            - option "全部"
+        - generic [ref=f1e2751]:
+          - text: 年份
+          - combobox [ref=f1e2752]:
+            - option "全部" [selected]
+        - generic [ref=f1e2753]:
+          - text: 搜索
+          - textbox "学校 / 院系" [ref=f1e2754]
+        - generic [ref=f1e2755]: 共 0 条
+      - table [ref=f1e2756]:
+        - rowgroup [ref=f1e2757]:
+          - row [ref=f1e2758]:
+            - columnheader "年份" [ref=f1e2759]
+            - columnheader "学校" [ref=f1e2760]
+            - columnheader "专业 / 线" [ref=f1e2761]
+            - columnheader "学位" [ref=f1e2762]
+            - columnheader "总分" [ref=f1e2763]
+            - columnheader "政治" [ref=f1e2764]
+            - columnheader "外语" [ref=f1e2765]
+            - columnheader "业务一" [ref=f1e2766]
+            - columnheader "业务二" [ref=f1e2767]
+        - rowgroup
+      - generic [ref=f1e3104]: 该专业暂无历史分数线数据
+      - generic [ref=f1e3099]:
+        - button "‹ 上一页" [disabled] [ref=f1e3100]
+        - generic [ref=f1e3101]: 第 1 / 1 页
+        - button "下一页 ›" [disabled] [ref=f1e3102]
+      - generic [ref=f1e3103]: 📌 含 2026 年及 2017—2025 历年数据。按专业码匹配：优先专业院线，同时纳入所属一级学科线与门类校线供参考。

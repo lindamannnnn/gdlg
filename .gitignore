@@ -1,0 +1,25 @@
+# ===== 密钥与登录态（绝不入库）=====
+.deepseek_key
+数据/AI模型.js
+.yzw_cookie.txt
+yzw_auth.json
+yzw_auth_v2.json
+qing_auth.json
+
+# ===== 数据与大文件（本地保留，可重建）=====
+数据/
+tests/
+2025考研复试分数线/
+历年考研复试分数线/
+全国择校择专业数据库/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# ===== 系统垃圾 =====
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store
+*cookie*

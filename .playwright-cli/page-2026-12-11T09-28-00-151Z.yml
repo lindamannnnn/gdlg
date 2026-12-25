@@ -1,0 +1,120 @@
+- generic [ref=f4e2]:
+  - heading [level=1] [ref=f4e3]:
+    - text: 考研专业库
+    - link "← 返回首页" [ref=f4e4] [cursor=pointer]:
+      - /url: ./首页.html
+  - generic [ref=f4e5]:
+    - generic [ref=f4e6]:
+      - generic [ref=f4e7]: 专业类别
+      - combobox [ref=f4e8]:
+        - option "全部专业类别" [selected]
+        - option "应用伦理（1）"
+        - option "null（1）"
+        - option "金融（1）"
+        - option "应用统计（1）"
+        - option "税务（1）"
+        - option "国际商务（1）"
+        - option "保险（1）"
+        - option "资产评估（1）"
+        - option "数字经济（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "法律（3）"
+        - option "社会工作（1）"
+        - option "警务（1）"
+        - option "知识产权（1）"
+        - option "国际事务（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "教育（21）"
+        - option "体育（5）"
+        - option "国际中文教育（1）"
+        - option "应用心理（1）"
+        - option "null（1）"
+        - option "翻译（23）"
+        - option "新闻与传播（1）"
+        - option "出版（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "博物馆（1）"
+        - option "气象（1）"
+        - option "null（2）"
+        - option "建筑（1）"
+        - option "城乡规划（1）"
+        - option "电子信息（13）"
+        - option "机械（11）"
+        - option "材料与化工（7）"
+        - option "资源与环境（7）"
+        - option "能源动力（8）"
+        - option "土木水利（7）"
+        - option "生物与医药（5）"
+        - option "交通运输（6）"
+        - option "风景园林（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "农业（9）"
+        - option "兽医（1）"
+        - option "林业（1）"
+        - option "食品与营养（1）"
+        - option "临床医学（27）"
+        - option "口腔医学（1）"
+        - option "公共卫生（1）"
+        - option "护理（1）"
+        - option "药学（1）"
+        - option "中药（1）"
+        - option "中医（11）"
+        - option "医学技术（1）"
+        - option "针灸（1）"
+        - option "null（1）"
+        - option "联合作战指挥（1）"
+        - option "军兵种作战指挥（1）"
+        - option "作战指挥保障（1）"
+        - option "战时政治工作（1）"
+        - option "后勤与装备保障（1）"
+        - option "军事训练与管理（1）"
+        - option "工商管理（1）"
+        - option "公共管理（1）"
+        - option "会计（1）"
+        - option "旅游管理（1）"
+        - option "图书情报（1）"
+        - option "工程管理（5）"
+        - option "审计（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "音乐（1）"
+        - option "舞蹈（1）"
+        - option "戏剧与影视（1）"
+        - option "戏曲与曲艺（1）"
+        - option "美术与书法（1）"
+        - option "设计（1）"
+        - option "null（1）"
+        - option "文物（1）"
+        - option "密码（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+        - option "null（1）"
+    - generic [ref=f4e9]:
+      - generic [ref=f4e10]: 学位类别
+      - generic [ref=f4e11]:
+        - button "全部" [ref=f4e12] [cursor=pointer]
+        - button "学硕" [ref=f4e13] [cursor=pointer]
+        - button "专硕" [ref=f4e14] [cursor=pointer]
+    - generic [ref=f4e15]:
+      - generic [ref=f4e16]: 关键词
+      - textbox "专业名称或代码，如：会计 / 125300" [ref=f4e17]: zzz不存在
+    - generic [ref=f4e18]:
+      - button "查询" [active] [ref=f4e19] [cursor=pointer]
+      - button "重置" [ref=f4e20] [cursor=pointer]
+  - generic [ref=f4e21]: 共 0 个专业 · 第 0 / 1 页
+  - generic [ref=f4e22]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。招生人数为专业级口径、不含推免。点卡片进入专业详情：五段式介绍、招生院校、分数线参考。
+  - generic [ref=f4e548]: 没有符合条件的专业——换个关键词或放宽筛选试试
+  - generic [ref=f4e284]:
+    - button "‹ 上一页" [disabled] [ref=f4e285]
+    - generic [ref=f4e286]: 第 0 / 1 页
+    - button "下一页 ›" [disabled] [ref=f4e287]

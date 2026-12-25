@@ -1,0 +1,413 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - link "首页" [ref=f1e4] [cursor=pointer]:
+      - /url: ./首页.html
+    - text: ›
+    - link "专业库" [ref=f1e5] [cursor=pointer]:
+      - /url: ./专业库.html
+    - text: › 马克思主义理论
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - generic [ref=f1e8]: 马克思主义理论030500
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]: 学硕
+        - text: 法学 · 马克思主义理论 ｜ 31 个省份有招生
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]:
+          - generic [ref=f1e13]: 学硕
+          - generic [ref=f1e14]: 学位类型
+        - generic [ref=f1e15]:
+          - generic [ref=f1e16]: "326"
+          - generic [ref=f1e17]: 招生院校
+        - generic [ref=f1e18]:
+          - generic [ref=f1e19]: 8,260
+          - generic [ref=f1e20]: 招生人数
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]: "1159"
+          - generic [ref=f1e23]: 招生计划条目
+      - generic [ref=f1e24]:
+        - text: 常见考试科目（各校略有差异，以目标院校当年目录为准）
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]: 思想政治理论
+          - generic [ref=f1e27]: 英语（一）
+          - generic [ref=f1e28]: 马克思主义原理
+          - generic [ref=f1e29]: 中国特色社会主义
+    - generic [ref=f1e30]:
+      - heading "专业介绍" [level=3] [ref=f1e31]
+      - generic [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - generic [ref=f1e34]: 是什么
+          - generic [ref=f1e35]: 马克思主义理论是法学门类下的学术型硕士一级学科，主要研究马克思主义基本原理、发展历史及其中国化理论成果，兼具理论性与意识形态属性。
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: 学什么
+          - generic [ref=f1e38]: 核心课程包括马克思主义经典著作研读、马克思主义发展史、中国化马克思主义理论、思想政治教育原理与方法等，各校按二级方向有所侧重。
+        - generic [ref=f1e39]:
+          - generic [ref=f1e40]: 考什么
+          - generic [ref=f1e41]: 全国统考公共课为思想政治理论（101）和英语一（201），专业课通常为两门自命题科目，具体科目以目标院校当年招生目录为准。
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: 适合谁
+          - generic [ref=f1e44]: 适合对理论学习与文本研究有兴趣、具备一定哲学社会科学基础、有志于从事思政教育或理论宣传工作的考生，跨专业报考需提前补足基础。
+        - generic [ref=f1e45]:
+          - generic [ref=f1e46]: 就业方向
+          - generic [ref=f1e47]: 毕业生多进入高校或中小学从事思政课教学、党政机关与企事业单位从事党建宣传和理论研究工作，也可继续攻读博士学位。
+    - generic [ref=f1e48]:
+      - generic [ref=f1e49] [cursor=pointer]: 招生院校 326
+      - generic [ref=f1e50] [cursor=pointer]: 分数线参考 26
+    - generic [ref=f1e52]:
+      - generic [ref=f1e53]:
+        - generic [ref=f1e54]:
+          - text: 省市
+          - combobox [ref=f1e55]:
+            - option "全部"
+            - option "上海"
+            - option "云南"
+            - option "内蒙"
+            - option "北京" [selected]
+            - option "吉林"
+            - option "四川"
+            - option "天津"
+            - option "宁夏"
+            - option "安徽"
+            - option "山东"
+            - option "山西"
+            - option "广东"
+            - option "广西"
+            - option "新疆"
+            - option "江苏"
+            - option "江西"
+            - option "河北"
+            - option "河南"
+            - option "浙江"
+            - option "海南"
+            - option "湖北"
+            - option "湖南"
+            - option "甘肃"
+            - option "福建"
+            - option "西藏"
+            - option "贵州"
+            - option "辽宁"
+            - option "重庆"
+            - option "陕西"
+            - option "青海"
+            - option "黑龙江"
+        - generic [ref=f1e56]:
+          - text: 搜索
+          - textbox "学校名 / 院系" [ref=f1e57]
+        - generic [ref=f1e58]: 共 32 所院校（2027 目录）
+      - table [ref=f1e59]:
+        - rowgroup [ref=f1e60]:
+          - row [ref=f1e61]:
+            - columnheader "招生单位" [ref=f1e62]
+            - columnheader "省市" [ref=f1e63]
+            - columnheader "院系" [ref=f1e64]
+            - columnheader "学习方式" [ref=f1e65]
+            - columnheader "拟招人数" [ref=f1e66]
+        - rowgroup [ref=f1e67]:
+          - row [ref=f1e4051]:
+            - cell "中共北京市委党校89611" [ref=f1e4052]
+            - cell "北京" [ref=f1e4053]
+            - cell "马克思主义学院" [ref=f1e4054]
+            - cell "全日制" [ref=f1e4055]
+            - cell "专业：10(不含推免)" [ref=f1e4056]
+          - row [ref=f1e4057]:
+            - cell "中国人民大学10002 985 双一流 自划线 博士点" [ref=f1e4058]:
+              - text: 中国人民大学10002
+              - generic [ref=f1e4059]:
+                - generic [ref=f1e4060]: "985"
+                - generic [ref=f1e4061]: 双一流
+                - generic [ref=f1e4062]: 自划线
+                - generic [ref=f1e4063]: 博士点
+            - cell "北京" [ref=f1e4064]
+            - cell "马克思主义学院" [ref=f1e4065]
+            - cell "全日制" [ref=f1e4066]
+            - cell "专业：28(不含推免)" [ref=f1e4067]
+          - row [ref=f1e4068]:
+            - cell "中国农业大学10019 985 双一流 自划线 博士点" [ref=f1e4069]:
+              - text: 中国农业大学10019
+              - generic [ref=f1e4070]:
+                - generic [ref=f1e4071]: "985"
+                - generic [ref=f1e4072]: 双一流
+                - generic [ref=f1e4073]: 自划线
+                - generic [ref=f1e4074]: 博士点
+            - cell "北京" [ref=f1e4075]
+            - cell "马克思主义学院" [ref=f1e4076]
+            - cell "全日制" [ref=f1e4077]
+            - cell "专业：9(不含推免)" [ref=f1e4078]
+          - row [ref=f1e4079]:
+            - cell "中国地质大学(北京)11415 双一流 博士点" [ref=f1e4080]:
+              - text: 中国地质大学(北京)11415
+              - generic [ref=f1e4081]:
+                - generic [ref=f1e4082]: 双一流
+                - generic [ref=f1e4083]: 博士点
+            - cell "北京" [ref=f1e4084]
+            - cell "马克思主义学院" [ref=f1e4085]
+            - cell "全日制、非全日制" [ref=f1e4086]
+            - cell "专业：29(不含推免)" [ref=f1e4087]
+          - row [ref=f1e4088]:
+            - cell "中国政法大学10053 双一流 博士点" [ref=f1e4089]:
+              - text: 中国政法大学10053
+              - generic [ref=f1e4090]:
+                - generic [ref=f1e4091]: 双一流
+                - generic [ref=f1e4092]: 博士点
+            - cell "北京" [ref=f1e4093]
+            - cell "马克思主义学院" [ref=f1e4094]
+            - cell "全日制" [ref=f1e4095]
+            - cell "研究方向：4(不含推免)" [ref=f1e4096]
+          - row [ref=f1e4097]:
+            - cell "中国石油大学(北京)11414 双一流 博士点" [ref=f1e4098]:
+              - text: 中国石油大学(北京)11414
+              - generic [ref=f1e4099]:
+                - generic [ref=f1e4100]: 双一流
+                - generic [ref=f1e4101]: 博士点
+            - cell "北京" [ref=f1e4102]
+            - cell "马克思主义学院、克拉玛依校区" [ref=f1e4103]
+            - cell "全日制、非全日制" [ref=f1e4104]
+            - cell "专业：15(不含推免)" [ref=f1e4105]
+          - row [ref=f1e4106]:
+            - cell "中国科学院大学14430 双一流 博士点" [ref=f1e4107]:
+              - text: 中国科学院大学14430
+              - generic [ref=f1e4108]:
+                - generic [ref=f1e4109]: 双一流
+                - generic [ref=f1e4110]: 博士点
+            - cell "北京" [ref=f1e4111]
+            - cell "马克思主义学院" [ref=f1e4112]
+            - cell "全日制" [ref=f1e4113]
+            - cell "专业：3(不含推免)" [ref=f1e4114]
+          - row [ref=f1e4115]:
+            - cell "中央民族大学10052 985 双一流 博士点" [ref=f1e4116]:
+              - text: 中央民族大学10052
+              - generic [ref=f1e4117]:
+                - generic [ref=f1e4118]: "985"
+                - generic [ref=f1e4119]: 双一流
+                - generic [ref=f1e4120]: 博士点
+            - cell "北京" [ref=f1e4121]
+            - cell "马克思主义学院" [ref=f1e4122]
+            - cell "全日制" [ref=f1e4123]
+            - cell "专业：9(不含推免)" [ref=f1e4124]
+          - row [ref=f1e4125]:
+            - cell "中央财经大学10034 双一流 博士点" [ref=f1e4126]:
+              - text: 中央财经大学10034
+              - generic [ref=f1e4127]:
+                - generic [ref=f1e4128]: 双一流
+                - generic [ref=f1e4129]: 博士点
+            - cell "北京" [ref=f1e4130]
+            - cell "马克思主义学院" [ref=f1e4131]
+            - cell "全日制" [ref=f1e4132]
+            - cell "专业：5(不含推免)" [ref=f1e4133]
+          - row [ref=f1e4134]:
+            - cell "北京中医药大学10026 双一流 博士点" [ref=f1e4135]:
+              - text: 北京中医药大学10026
+              - generic [ref=f1e4136]:
+                - generic [ref=f1e4137]: 双一流
+                - generic [ref=f1e4138]: 博士点
+            - cell "北京" [ref=f1e4139]
+            - cell "马克思主义学院" [ref=f1e4140]
+            - cell "全日制" [ref=f1e4141]
+            - cell "专业：9(不含推免)" [ref=f1e4142]
+          - row [ref=f1e4143]:
+            - cell "北京交通大学10004 双一流 博士点" [ref=f1e4144]:
+              - text: 北京交通大学10004
+              - generic [ref=f1e4145]:
+                - generic [ref=f1e4146]: 双一流
+                - generic [ref=f1e4147]: 博士点
+            - cell "北京" [ref=f1e4148]
+            - cell "马克思主义学院" [ref=f1e4149]
+            - cell "全日制" [ref=f1e4150]
+            - cell "专业：28(不含推免)" [ref=f1e4151]
+          - row [ref=f1e4152]:
+            - cell "北京体育大学10043 双一流 博士点" [ref=f1e4153]:
+              - text: 北京体育大学10043
+              - generic [ref=f1e4154]:
+                - generic [ref=f1e4155]: 双一流
+                - generic [ref=f1e4156]: 博士点
+            - cell "北京" [ref=f1e4157]
+            - cell "不区分院系所" [ref=f1e4158]
+            - cell "全日制" [ref=f1e4159]
+            - cell "专业：13(不含推免)" [ref=f1e4160]
+          - row [ref=f1e4161]:
+            - cell "北京信息科技大学11232 博士点" [ref=f1e4162]:
+              - text: 北京信息科技大学11232
+              - generic [ref=f1e4163]: 博士点
+            - cell "北京" [ref=f1e4165]
+            - cell "马克思主义学院" [ref=f1e4166]
+            - cell "全日制" [ref=f1e4167]
+            - cell "专业：17(不含推免)" [ref=f1e4168]
+          - row [ref=f1e4169]:
+            - cell "北京化工大学10010 双一流 博士点" [ref=f1e4170]:
+              - text: 北京化工大学10010
+              - generic [ref=f1e4171]:
+                - generic [ref=f1e4172]: 双一流
+                - generic [ref=f1e4173]: 博士点
+            - cell "北京" [ref=f1e4174]
+            - cell "马克思主义学院" [ref=f1e4175]
+            - cell "全日制" [ref=f1e4176]
+            - cell "专业：15(不含推免)" [ref=f1e4177]
+          - row [ref=f1e4178]:
+            - cell "北京印刷学院10015 博士点" [ref=f1e4179]:
+              - text: 北京印刷学院10015
+              - generic [ref=f1e4180]: 博士点
+            - cell "北京" [ref=f1e4182]
+            - cell "马克思主义学院" [ref=f1e4183]
+            - cell "全日制" [ref=f1e4184]
+            - cell "专业：8(不含推免)" [ref=f1e4185]
+          - row [ref=f1e4186]:
+            - cell "北京工业大学10005 双一流 博士点" [ref=f1e4187]:
+              - text: 北京工业大学10005
+              - generic [ref=f1e4188]:
+                - generic [ref=f1e4189]: 双一流
+                - generic [ref=f1e4190]: 博士点
+            - cell "北京" [ref=f1e4191]
+            - cell "马克思主义学院" [ref=f1e4192]
+            - cell "全日制" [ref=f1e4193]
+            - cell "专业：9(不含推免)" [ref=f1e4194]
+          - row [ref=f1e4195]:
+            - cell "北京工商大学10011 博士点" [ref=f1e4196]:
+              - text: 北京工商大学10011
+              - generic [ref=f1e4197]: 博士点
+            - cell "北京" [ref=f1e4199]
+            - cell "马克思主义学院" [ref=f1e4200]
+            - cell "全日制" [ref=f1e4201]
+            - cell "专业：13(不含推免)" [ref=f1e4202]
+          - row [ref=f1e4203]:
+            - cell "北京师范大学10027 985 双一流 自划线 博士点" [ref=f1e4204]:
+              - text: 北京师范大学10027
+              - generic [ref=f1e4205]:
+                - generic [ref=f1e4206]: "985"
+                - generic [ref=f1e4207]: 双一流
+                - generic [ref=f1e4208]: 自划线
+                - generic [ref=f1e4209]: 博士点
+            - cell "北京" [ref=f1e4210]
+            - cell "马克思主义学院" [ref=f1e4211]
+            - cell "全日制" [ref=f1e4212]
+            - cell "研究方向：17(不含推免)" [ref=f1e4213]
+          - row [ref=f1e4214]:
+            - cell "北京建筑大学10016 博士点" [ref=f1e4215]:
+              - text: 北京建筑大学10016
+              - generic [ref=f1e4216]: 博士点
+            - cell "北京" [ref=f1e4218]
+            - cell "马克思主义学院" [ref=f1e4219]
+            - cell "全日制" [ref=f1e4220]
+            - cell "专业：27(不含推免)" [ref=f1e4221]
+          - row [ref=f1e4222]:
+            - cell "北京林业大学10022 双一流 博士点" [ref=f1e4223]:
+              - text: 北京林业大学10022
+              - generic [ref=f1e4224]:
+                - generic [ref=f1e4225]: 双一流
+                - generic [ref=f1e4226]: 博士点
+            - cell "北京" [ref=f1e4227]
+            - cell "马克思主义学院" [ref=f1e4228]
+            - cell "全日制" [ref=f1e4229]
+            - cell "专业：8(不含推免)" [ref=f1e4230]
+          - row [ref=f1e4231]:
+            - cell "北京物资学院10037" [ref=f1e4232]
+            - cell "北京" [ref=f1e4233]
+            - cell "马克思主义学院" [ref=f1e4234]
+            - cell "全日制" [ref=f1e4235]
+            - cell "专业：12(不含推免)" [ref=f1e4236]
+          - row [ref=f1e4237]:
+            - cell "北京理工大学10007 985 双一流 自划线 博士点" [ref=f1e4238]:
+              - text: 北京理工大学10007
+              - generic [ref=f1e4239]:
+                - generic [ref=f1e4240]: "985"
+                - generic [ref=f1e4241]: 双一流
+                - generic [ref=f1e4242]: 自划线
+                - generic [ref=f1e4243]: 博士点
+            - cell "北京" [ref=f1e4244]
+            - cell "马克思主义学院" [ref=f1e4245]
+            - cell "全日制、非全日制" [ref=f1e4246]
+            - cell "专业：14(不含推免)" [ref=f1e4247]
+          - row [ref=f1e4248]:
+            - cell "北京科技大学10008 双一流 博士点" [ref=f1e4249]:
+              - text: 北京科技大学10008
+              - generic [ref=f1e4250]:
+                - generic [ref=f1e4251]: 双一流
+                - generic [ref=f1e4252]: 博士点
+            - cell "北京" [ref=f1e4253]
+            - cell "马克思主义学院" [ref=f1e4254]
+            - cell "全日制" [ref=f1e4255]
+            - cell "专业：20(不含推免)" [ref=f1e4256]
+          - row [ref=f1e4257]:
+            - cell "北京联合大学11417 博士点" [ref=f1e4258]:
+              - text: 北京联合大学11417
+              - generic [ref=f1e4259]: 博士点
+            - cell "北京" [ref=f1e4261]
+            - cell "马克思主义学院" [ref=f1e4262]
+            - cell "全日制" [ref=f1e4263]
+            - cell "专业：26(不含推免)" [ref=f1e4264]
+          - row [ref=f1e4265]:
+            - cell "北京航空航天大学10006 985 双一流 自划线 博士点" [ref=f1e4266]:
+              - text: 北京航空航天大学10006
+              - generic [ref=f1e4267]:
+                - generic [ref=f1e4268]: "985"
+                - generic [ref=f1e4269]: 双一流
+                - generic [ref=f1e4270]: 自划线
+                - generic [ref=f1e4271]: 博士点
+            - cell "北京" [ref=f1e4272]
+            - cell "马克思主义学院" [ref=f1e4273]
+            - cell "全日制" [ref=f1e4274]
+            - cell "专业：27(不含推免)" [ref=f1e4275]
+          - row [ref=f1e4276]:
+            - cell "北京语言大学10032 博士点" [ref=f1e4277]:
+              - text: 北京语言大学10032
+              - generic [ref=f1e4278]: 博士点
+            - cell "北京" [ref=f1e4280]
+            - cell "马克思主义学院" [ref=f1e4281]
+            - cell "全日制" [ref=f1e4282]
+            - cell "专业：4(不含推免)" [ref=f1e4283]
+          - row [ref=f1e4284]:
+            - cell "北京邮电大学10013 双一流 博士点" [ref=f1e4285]:
+              - text: 北京邮电大学10013
+              - generic [ref=f1e4286]:
+                - generic [ref=f1e4287]: 双一流
+                - generic [ref=f1e4288]: 博士点
+            - cell "北京" [ref=f1e4289]
+            - cell "马克思主义学院" [ref=f1e4290]
+            - cell "全日制" [ref=f1e4291]
+            - cell "专业：26(不含推免)" [ref=f1e4292]
+          - row [ref=f1e4293]:
+            - cell "北方工业大学10009 博士点" [ref=f1e4294]:
+              - text: 北方工业大学10009
+              - generic [ref=f1e4295]: 博士点
+            - cell "北京" [ref=f1e4297]
+            - cell "马克思主义学院" [ref=f1e4298]
+            - cell "全日制" [ref=f1e4299]
+            - cell "专业：27(不含推免)" [ref=f1e4300]
+          - row [ref=f1e4301]:
+            - cell "华北电力大学10054 双一流 博士点" [ref=f1e4302]:
+              - text: 华北电力大学10054
+              - generic [ref=f1e4303]:
+                - generic [ref=f1e4304]: 双一流
+                - generic [ref=f1e4305]: 博士点
+            - cell "北京" [ref=f1e4306]
+            - cell "马克思主义学院" [ref=f1e4307]
+            - cell "全日制" [ref=f1e4308]
+            - cell "专业：13(不含推免)" [ref=f1e4309]
+          - row [ref=f1e4310]:
+            - cell "国防大学92001 博士点" [ref=f1e4311]:
+              - text: 国防大学92001
+              - generic [ref=f1e4312]: 博士点
+            - cell "北京" [ref=f1e4314]
+            - cell "国家安全学院、政治学院、纪检政法学院" [ref=f1e4315]
+            - cell "全日制" [ref=f1e4316]
+            - cell "专业：2(不含推免)" [ref=f1e4317]
+          - row [ref=f1e4318]:
+            - cell "清华大学10003 985 双一流 自划线 博士点" [ref=f1e4319]:
+              - text: 清华大学10003
+              - generic [ref=f1e4320]:
+                - generic [ref=f1e4321]: "985"
+                - generic [ref=f1e4322]: 双一流
+                - generic [ref=f1e4323]: 自划线
+                - generic [ref=f1e4324]: 博士点
+            - cell "北京" [ref=f1e4325]
+            - cell "马克思主义学院" [ref=f1e4326]
+            - cell "全日制" [ref=f1e4327]
+            - cell "专业：14(不含推免)" [ref=f1e4328]
+          - row [ref=f1e4329]:
+            - cell "首都经济贸易大学10038 博士点" [ref=f1e4330]:
+              - text: 首都经济贸易大学10038
+              - generic [ref=f1e4331]: 博士点
+            - cell "北京" [ref=f1e4333]
+            - cell "马克思主义学院" [ref=f1e4334]
+            - cell "全日制" [ref=f1e4335]
+            - cell "专业：11(不含推免)" [ref=f1e4336]
+      - generic [ref=f1e2746]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。拟招人数为专业级口径，不含推免。点学校可跳转院校详情。

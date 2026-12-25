@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考研学习台 · 2027 届全过程备考演示</title>
+<style>
+:root{
+  --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --line2:#e8e4d5;
+  --ink:#2f3a32; --sub:#7d867a; --mute:#9aa394;
+  --brand:#2f6b4f; --brand-soft:#d4e4d9; --brand-line:#b9d6ca;
+  --amber:#8a6320; --amber-soft:#fdf4e3; --amber-line:#e8d5ac;
+  --blue:#2b5f9e; --blue-soft:#eaf1fa; --blue-line:#c3d7ee;
+  --red:#a8402f; --red-soft:#fdf0ed;
+  --mono:ui-monospace,SFMono-Regular,Consolas,"Cascadia Mono",monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+header{display:flex;align-items:center;gap:14px;padding:10px 20px;background:var(--panel);
+  border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+header h1{margin:0;font-size:17px;white-space:nowrap;letter-spacing:.3px}
+header h1 b{font-size:12px;color:var(--brand);font-weight:500;margin-left:6px}
+#logoLink{color:inherit;text-decoration:none}
+#logoLink:hover{color:var(--brand)}
+.hdrnav{display:flex;align-items:center;gap:10px;margin-left:22px;flex-wrap:wrap}
+.hdrsubj{font-size:14px;font-weight:600}
+.hdrcode{font-size:14px;color:var(--sub);font-weight:400}
+.hsep{color:var(--line);font-size:14px;user-select:none}
+.hbtn{background:none;border:none;padding:2px 2px;font-size:14px;color:var(--sub);cursor:pointer;border-bottom:2px solid transparent}
+.hbtn:hover{color:var(--brand)}
+.hbtn.on{color:var(--brand);font-weight:600;border-bottom-color:var(--brand)}
+.tabs{display:flex;gap:5px;flex-wrap:wrap}
+.tab{padding:6px 13px;border:1px solid var(--line);background:var(--panel);border-radius:999px;
+  cursor:pointer;font:inherit;font-size:13px;color:var(--sub)}
+.tab:hover{border-color:var(--brand-line)}
+.tab.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.spacer{flex:1}
+.btn{padding:7px 13px;border:1px solid var(--line);background:var(--panel);border-radius:8px;
+  cursor:pointer;font:inherit;font-size:13px;color:var(--ink);white-space:nowrap}
+.btn:hover{border-color:var(--brand-line)}
+.btn.ai{background:var(--brand);border-color:var(--brand);color:#fff}
+.pbar{display:none;padding:7px 20px;background:var(--amber-soft);border-bottom:1px solid var(--amber-line);
+  color:var(--amber);font-size:12.5px;text-align:center}
+body.present .pbar{display:block}
+body.present{font-size:15.5px}
+body.present .stage{padding:26px 30px}
+main.stage{max-width:1400px;margin:0 auto;padding:20px 24px 60px}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px 20px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:1000px){.grid2,.grid3{grid-template-columns:1fr}}
+h2.sec{font-size:15px;margin:0 0 14px;font-weight:600;letter-spacing:.2px}
+h2.sec span{font-size:12px;color:var(--mute);font-weight:400;margin-left:8px;letter-spacing:0}
+.muted{color:var(--sub);font-size:12.5px}
+.tag{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;border:1px solid;line-height:1.7}
+.tag.official{color:var(--brand);background:var(--brand-soft);border-color:var(--brand-line)}
+.tag.school{color:var(--blue);background:var(--blue-soft);border-color:var(--blue-line)}
+.tag.custom{color:var(--sub);background:#f4f6f5;border-color:var(--line)}
+.tag.risk{color:var(--red);background:var(--red-soft);border-color:#eec9c1}
+.tag.now{color:var(--amber);background:var(--amber-soft);border-color:var(--amber-line)}
+.tag.milestone{color:#fff;background:var(--brand);border-color:var(--brand)}
+
+/* 总览 */
+.hero{display:flex;gap:18px;align-items:stretch;flex-wrap:wrap}
+.countdown{background:var(--brand);color:#fff;border-radius:12px;padding:20px 26px;min-width:250px;
+  display:flex;flex-direction:column;justify-content:center}
+.countdown .num{font-size:52px;line-height:1.05;font-weight:600;letter-spacing:-1px}
+.countdown .unit{font-size:14px;opacity:.9}
+.countdown .small{font-size:11.5px;opacity:.8;margin-top:8px}
+.kpis{flex:1;display:grid;grid-template-columns:repeat(4,1fr);gap:10px;min-width:420px}
+@media(max-width:760px){.kpis{grid-template-columns:repeat(2,1fr);min-width:0}}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.kpi .v{font-size:24px;font-weight:600;color:var(--brand);line-height:1.2}
+.kpi .l{font-size:11.5px;color:var(--sub);margin-top:3px}
+.notice{margin-top:14px;padding:13px 16px;background:var(--amber-soft);border:1px solid var(--amber-line);
+  border-radius:10px;font-size:13px}
+.notice b{color:var(--amber)}
+.phases{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pchip{padding:8px 12px;border:1px solid var(--line);background:var(--panel);border-radius:9px;
+  cursor:pointer;font-size:12px;text-align:left;min-width:118px}
+.pchip b{display:block;font-size:12.5px;font-weight:600}
+.pchip small{color:var(--sub);font-size:10.5px}
+.pchip.on{background:var(--brand-soft);border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand-line)}
+.pchip.on b{color:var(--brand)}
+.struct{display:flex;gap:10px;flex-wrap:wrap}
+.struct .s{flex:1;min-width:170px;border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfcfc}
+.struct .s b{font-size:13px;color:var(--brand)}
+.struct .s p{margin:5px 0 0;font-size:11.5px;color:var(--sub)}
+
+/* 时间轴 */
+.filters{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.fbtn{padding:5px 12px;border:1px solid var(--line);background:var(--panel);border-radius:999px;
+  cursor:pointer;font-size:12px;color:var(--sub)}
+.fbtn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.phase{margin-bottom:18px}
+.phase-hd{display:flex;align-items:baseline;gap:10px;padding:0 0 8px 4px;border-bottom:2px solid var(--line)}
+.phase-hd b{font-size:14px}
+.phase-hd small{color:var(--sub);font-size:11.5px}
+.phase.current .phase-hd{border-bottom-color:var(--brand)}
+.phase.current .phase-hd b{color:var(--brand)}
+.nodes{margin-left:8px;border-left:2px solid var(--line);padding-left:18px}
+.node{position:relative;padding:12px 0 12px 4px}
+.node:before{content:"";position:absolute;left:-25px;top:19px;width:11px;height:11px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand-line)}
+.node.milestone:before{background:var(--brand);border-color:var(--brand)}
+.node.past{opacity:.62}
+.node.now:before{background:var(--amber);border-color:var(--amber);box-shadow:0 0 0 4px var(--amber-soft)}
+.ncard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 15px}
+.node.now .ncard{border-color:var(--amber);background:var(--panel)df7}
+.nhead{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.ndate{font:11.5px var(--mono);color:var(--sub)}
+.ncard h3{margin:6px 0 0;font-size:14px;font-weight:600}
+.student{margin:7px 0 0;font-size:12.5px;color:var(--ink)}
+.student b{color:var(--brand);font-weight:600}
+details{margin-top:8px}
+summary{cursor:pointer;font-size:11.5px;color:var(--brand);outline:none}
+.detail{font-size:12px;color:var(--sub);background:#f8faf9;border:1px solid var(--line2);
+  border-radius:7px;padding:9px 11px;margin-top:7px}
+.source{font-size:11px;color:var(--mute);margin-top:7px}
+.source a{color:var(--blue);text-decoration:none}
+.source a:hover{text-decoration:underline}
+
+/* 科目 */
+.trackbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.track{padding:9px 14px;border:1px solid var(--line);background:var(--panel);border-radius:10px;cursor:pointer;text-align:left}
+.track b{display:block;font-size:13px}
+.track small{color:var(--sub);font-size:11px}
+.track.on{background:var(--brand-soft);border-color:var(--brand)}
+.track.on b{color:var(--brand)}
+.subjcard{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--panel)}
+.subjcard .hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.subjcard .hd b{font-size:14px}
+.code{font:11.5px var(--mono);color:var(--blue)}
+table{width:100%;border-collapse:collapse;font-size:12.5px;margin-top:10px}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line2)}
+th{color:var(--sub);font-weight:500;background:#fafcfb}
+td.num{text-align:right;font-family:var(--mono)}
+.kinds{display:flex;gap:8px;flex-wrap:wrap}
+.kind{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:#fbfcfc;min-width:140px}
+.kind b{font-size:12.5px}
+.kind p{margin:3px 0 0;font-size:11px;color:var(--sub)}
+
+/* 刷题 */
+.qcard{border:1px solid var(--line);border-radius:10px;padding:15px 17px;background:var(--panel);margin-bottom:12px}
+.qmeta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:11.5px;color:var(--sub)}
+.qstem{font-size:13.5px;margin:9px 0 11px;line-height:1.75}
+.opts{display:flex;flex-direction:column;gap:7px}
+.opt{display:flex;gap:9px;align-items:flex-start;padding:9px 11px;border:1px solid var(--line);
+  border-radius:8px;cursor:pointer;font-size:12.5px;background:var(--panel)}
+.opt:hover{border-color:var(--brand-line)}
+.opt.sel{background:var(--brand-soft);border-color:var(--brand)}
+.opt .k{font-weight:600;color:var(--brand);flex:none}
+.qfoot{margin-top:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.analysis{margin-top:10px;padding:10px 12px;background:#f8faf9;border:1px solid var(--line2);
+  border-radius:8px;font-size:12.5px;color:var(--sub)}
+.analysis b{color:var(--brand)}
+.ok{color:var(--brand);font-size:12.5px;font-weight:600}
+.no{color:var(--red);font-size:12.5px;font-weight:600}
+textarea{width:100%;min-height:86px;padding:10px;border:1px solid var(--line);border-radius:8px;
+  font:inherit;font-size:12.5px;resize:vertical;background:var(--panel);color:var(--ink)}
+
+/* 看板 */
+.task{display:flex;gap:10px;align-items:flex-start;padding:9px 11px;border-bottom:1px solid var(--line2);font-size:12.5px}
+.task:last-child{border-bottom:0}
+.task input{margin-top:3px;accent-color:var(--brand)}
+.task.done span{text-decoration:line-through;color:var(--mute)}
+.task small{color:var(--mute);margin-left:auto;white-space:nowrap;font-size:11px}
+.bar{height:8px;background:var(--line2);border-radius:99px;overflow:hidden;margin:8px 0}
+.bar i{display:block;height:100%;background:var(--brand)}
+.wronglist{font-size:12.5px;color:var(--sub)}
+.wronglist div{padding:6px 0;border-bottom:1px solid var(--line2)}
+
+/* 资料 */
+.level{margin-bottom:14px}
+.level h3{font-size:13px;margin:0 0 7px;color:var(--brand)}
+.lv{display:inline-block;width:42px;text-align:center;padding:1px 0;border-radius:5px;font-size:11px}
+.lv.必需{background:var(--red-soft);color:var(--red)}
+.lv.内容{background:var(--blue-soft);color:var(--blue)}
+.lv.可选{background:#f2f5f4;color:var(--sub)}
+.tree{font:12px/1.9 var(--mono);background:#f8faf9;border:1px solid var(--line2);
+  border-radius:8px;padding:12px 14px;white-space:pre-wrap;color:#3c4b46}
+
+/* 院校与录取 */
+.schoolbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.school{padding:9px 14px;border:1px solid var(--line);background:var(--panel);border-radius:10px;cursor:pointer;text-align:left}
+.school b{display:block;font-size:13px}
+.school small{color:var(--sub);font-size:11px}
+.school.on{background:var(--brand-soft);border-color:var(--brand)}
+.school.on b{color:var(--brand)}
+.emptybox{border:1px dashed var(--brand-line);background:var(--brand-soft);border-radius:10px;
+  padding:13px 16px;font-size:12.5px;color:var(--brand);margin-bottom:14px;line-height:1.8}
+.tag.verified{color:var(--brand);background:var(--brand-soft);border-color:var(--brand-line)}
+.tag.pending{color:var(--amber);background:var(--amber-soft);border-color:var(--amber-line)}
+.tag.unpublished{color:var(--mute);background:#f4f6f5;border-color:var(--line)}
+.lines{display:flex;gap:8px;flex-wrap:wrap}
+.line{border:1px solid var(--line);border-radius:9px;padding:9px 12px;background:#fbfcfc;min-width:190px;flex:1}
+.line b{font-size:12.5px;color:var(--brand)}
+.line p{margin:3px 0 0;font-size:11px;color:var(--sub)}
+.schema{font:11.5px/1.75 var(--mono);background:#f8faf9;border:1px solid var(--line2);
+  border-radius:8px;padding:12px 14px;white-space:pre-wrap;overflow:auto;color:#3c4b46;max-height:420px}
+.statline{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--sub);margin-top:10px}
+.statline b{color:var(--brand)}
+
+/* 三个平级学习台（内嵌，不跳转） */
+.skbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.modnote{border-left:3px solid var(--brand-line);background:var(--brand-soft);border-radius:0 8px 8px 0;
+  padding:7px 11px;font-size:11.5px;color:var(--sub);line-height:1.75;margin-top:9px}
+.skgroup{display:flex;gap:6px;align-items:center;padding:4px 10px;border:1px solid var(--line2);
+  border-radius:999px;background:#fbfcfc}
+.skgroup>span{font-size:11px;color:var(--mute);margin-right:2px}
+.skbtn{padding:7px 15px;border:1px solid var(--line);background:var(--panel);border-radius:999px;
+  cursor:pointer;font:inherit;font-size:13px;color:var(--sub)}
+.skbtn:hover{border-color:var(--brand-line)}
+.skbtn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.skgroup .skbtn{padding:5px 12px;font-size:12px}
+.skframe{width:100%;border:0;display:block;min-height:600px;background:transparent}
+.skhint{border:1px dashed var(--brand-line);background:var(--brand-soft);border-radius:10px;
+  padding:28px;text-align:center;color:var(--brand);font-size:13px;line-height:1.9}
+
+/* AI 抽屉 */
+aside{position:fixed;right:0;top:53px;bottom:0;width:min(420px,94vw);background:var(--panel);
+  border-left:1px solid var(--line);z-index:40;transform:translateX(101%);transition:.22s;
+  display:flex;flex-direction:column;box-shadow:-8px 0 24px rgba(0,0,0,.06)}
+aside.open{transform:none}
+.ai-hd{padding:11px 14px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ai-hd b{font-size:13.5px}
+.ai-hd .spacer{flex:1}
+.ai-hd .btn{padding:5px 10px;font-size:11.5px}
+.ai-state{font-size:10.5px;padding:2px 8px;border-radius:999px;
+  background:var(--amber-soft);color:var(--amber);border:1px solid var(--amber-line)}
+.ai-state.live{background:var(--ok-soft);color:var(--ok);border-color:#bfe3ce}
+.ai-body{flex:1;overflow:auto;padding:14px 15px}
+.quick{display:flex;gap:6px;flex-wrap:wrap;padding:9px 14px;border-top:1px solid var(--line)}
+.quick button{padding:5px 10px;border:1px solid var(--line);background:var(--panel);border-radius:999px;
+  cursor:pointer;font-size:11.5px;color:var(--brand)}
+.bubble{border:1px solid var(--line);border-radius:9px;padding:10px 12px;margin-bottom:9px;font-size:12.5px;white-space:normal}
+.bubble.u{background:var(--brand-soft);border-color:var(--brand-line);white-space:pre-wrap}
+.bubble.a{background:#fafcfb}
+.bubble .who{font-size:10.5px;color:var(--mute);margin-bottom:4px}
+.bubble img{display:block;max-width:100%;border-radius:7px;margin-top:7px;border:1px solid var(--line)}
+.demo-note{font-size:11px;color:var(--amber);background:var(--amber-soft);
+  border:1px solid var(--amber-line);border-radius:7px;padding:8px 10px;margin-bottom:12px;line-height:1.7}
+.ai-imgs{display:flex;gap:7px;flex-wrap:wrap;padding:0 14px 8px}
+.ai-imgs:empty{display:none}
+.thumb{position:relative;width:76px;height:62px;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#f7f9f8}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.thumb button{position:absolute;right:2px;top:2px;width:18px;height:18px;line-height:15px;padding:0;
+  border:0;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;font-size:12px}
+.ai-input{padding:9px 14px 12px;border-top:1px solid var(--line);background:#fbfcfb}
+.ai-input textarea{width:100%;min-height:64px;max-height:170px;padding:9px 10px;border:1px solid var(--line);
+  border-radius:8px;font:inherit;font-size:12.5px;resize:vertical;background:var(--panel);color:var(--ink);outline:none}
+.ai-input textarea:focus{border-color:var(--brand)}
+.ai-tools{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.ai-tools .btn{padding:6px 10px;font-size:11.5px}
+.ai-tools .spacer{flex:1}
+.ai-tools .muted{font-size:10.5px}
+/* 模型设置弹窗 */
+.setmask{position:fixed;inset:0;background:rgba(20,30,25,.45);z-index:60;display:none;
+  align-items:center;justify-content:center;padding:20px}
+.setmask.on{display:flex}
+.setbox{background:var(--panel);border-radius:14px;width:min(560px,100%);max-height:88vh;overflow:auto;padding:18px 20px}
+.setbox h3{margin:0 0 3px;font-size:16px}
+.setbox .sub{font-size:11.5px;color:var(--sub);margin:0 0 14px;line-height:1.75}
+.setrow{display:grid;grid-template-columns:92px 1fr;gap:9px;align-items:center;margin-bottom:9px}
+.setrow>label{font-size:12px;color:var(--sub)}
+.setrow input,.setrow select,.setrow textarea{width:100%;padding:7px 9px;border:1px solid var(--line);
+  border-radius:7px;font:inherit;font-size:12.5px;background:var(--panel);color:var(--ink)}
+.setrow textarea{min-height:58px;resize:vertical;line-height:1.6}
+.setrow .chk{display:flex;gap:7px;align-items:center;font-size:12px;color:var(--ink)}
+.setrow .chk input{width:auto}
+.setacts{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin-top:13px;padding-top:13px;border-top:1px solid var(--line)}
+.setacts .btn{padding:6px 10px;font-size:11.5px}
+.setacts .chk{display:flex;gap:5px;align-items:center;font-size:11px;color:var(--sub)}
+.setacts .chk input{width:auto}
+.setmsg{font-size:11.5px;margin-top:9px;min-height:16px;color:var(--brand);line-height:1.6}
+.setmsg.bad{color:var(--red)}
+/* 屏幕截图后的框选裁剪（对齐 U8 项目 Alt+Z 框选交互） */
+.cropmask{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.82);cursor:crosshair;overflow:hidden}
+.cropmask .cropimg{position:absolute;inset:0;margin:auto;max-width:100vw;max-height:100vh;
+  object-fit:contain;pointer-events:none;user-select:none}
+.crophint{position:absolute;top:16px;left:50%;transform:translateX(-50%);z-index:2;color:#fff;
+  font-size:13px;background:rgba(0,0,0,.6);padding:7px 14px;border-radius:8px}
+.cropbox{position:absolute;border:2px solid #6ee7a8;background:rgba(110,231,168,.12);display:none;pointer-events:none}
+/* ---------- 院校 AI 检索与证据校对 ---------- */
+.aiform{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end}
+.aif{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--sub)}
+.aif input{border:1px solid var(--line);border-radius:8px;padding:7px 9px;font-size:13px;min-width:152px;background:var(--panel);color:var(--ink)}
+.aif input:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.aibtn{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:8px;padding:8px 13px;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.aibtn:hover{filter:brightness(1.08)}
+.aibtn:disabled{opacity:.5;cursor:not-allowed}
+.aibtn.ghost{background:var(--panel);color:var(--brand)}
+.aibtn.mini{padding:4px 9px;font-size:11.5px}
+.aistatus{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0 4px;font-size:12px;color:var(--sub)}
+.aidot{width:8px;height:8px;border-radius:50%;background:var(--brand)}
+.aidot.busy{background:var(--amber);animation:aipulse 1s infinite}
+@keyframes aipulse{50%{opacity:.3}}
+.ailog{font-size:11.5px;color:var(--sub);background:var(--bg);border-radius:8px;padding:8px 10px;margin:8px 0;max-height:132px;overflow:auto}
+.aiextra{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:8px}
+.aick{font-size:12px;color:var(--sub);display:flex;align-items:center;gap:5px}
+.aidocs{margin-top:10px;font-size:12px}
+.aidocs summary{cursor:pointer;color:var(--brand)}
+.aidocs table{margin-top:8px;font-size:11.5px;word-break:break-all}
+.aidocs a{color:var(--brand)}
+.evtoggle{border:none;background:transparent;color:var(--brand);cursor:pointer;font-size:11px;padding:1px 3px;margin-left:5px;white-space:nowrap}
+.evrow>td{padding:0 10px 10px!important;background:transparent}
+.evcard{border-left:3px solid var(--brand);background:var(--bg);border-radius:0 8px 8px 0;padding:9px 11px;font-size:11.5px;line-height:1.65}
+.evcard.warn{border-left-color:var(--amber);background:var(--amber-soft)}
+.evhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;color:var(--sub)}
+.evhead a{color:var(--brand);text-decoration:none;max-width:430px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.evcheck.ok{color:var(--brand)} .evcheck.bad{color:var(--red)}
+.evlabel{margin-top:7px;color:var(--sub)}
+.evquote{margin:4px 0 8px;padding:7px 9px;background:var(--panel);border:1px dashed var(--line);border-radius:6px;white-space:pre-wrap;word-break:break-all;color:var(--ink);font-family:var(--mono);font-size:11.5px}
+.evops{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+.evnote{margin:6px 0 2px;padding:6px 9px;background:var(--blue-soft,#eef4ff);border-radius:6px;color:var(--ink)}
+.aidiag{margin-top:10px;font-size:12px;border:1px solid var(--line);border-radius:8px;padding:8px 11px;background:var(--panel)}
+.aidiag summary{cursor:pointer;color:var(--brand);font-weight:600}
+.diagtable{margin-top:8px;font-size:11.5px;width:100%}
+.diagtable th,.diagtable td{padding:5px 8px;vertical-align:top}
+.diagline{margin-top:9px;padding:7px 9px;background:var(--amber-soft,#fff8e6);border-left:3px solid var(--amber,#d97706);border-radius:0 6px 6px 0;line-height:1.7}
+.diagul{margin:4px 0 0 18px;padding:0}
+.diagul li{margin:3px 0}
+.err{padding:40px;text-align:center;color:var(--red)}
+
+@media print{
+  header{position:static} .btn,.quick,aside,.ai-input,.setmask{display:none!important}
+  .pbar{display:none!important} body{background:var(--panel)}
+  .panel,.ncard,.qcard,.subjcard{break-inside:avoid;box-shadow:none}
+  details{display:block} details>summary{display:none}
+  details .detail{display:block!important}
+  main.stage{max-width:none;padding:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1><a href="./首页.html" id="logoLink" title="返回首页">考研学习台</a></h1>
+  <div class="hdrnav" id="hdrNav"></div>
+  <div class="spacer"></div>
+</header>
+<div class="pbar" id="pbar">汇报模式 · 已放大字号并适配投影；浏览器「打印 / 另存为 PDF」可直接导出汇报稿</div>
+<main class="stage" id="stage"></main>
+<aside id="ai">
+  <div class="ai-hd">
+    <b>考研答疑</b><span class="ai-state" id="aiState">演示态</span>
+    <span class="spacer"></span>
+    <button class="btn" id="btnAISet">模型设置</button>
+    <button class="btn" id="btnAIClose">收起</button>
+  </div>
+  <div class="ai-body" id="aiBody"></div>
+  <div class="quick" id="aiQuick"></div>
+  <div class="ai-imgs" id="aiImgs"></div>
+  <div class="ai-input">
+    <textarea id="aiQ" placeholder="输入问题…  Enter 发送，Shift+Enter 换行；截图可直接 Ctrl+V 粘贴"></textarea>
+    <div class="ai-tools">
+      <button class="btn" id="btnShot">截图</button>
+      <button class="btn" id="btnPickImg">上传图片</button>
+      <span class="muted" id="aiHint">也可拖拽图片进来</span>
+      <span class="spacer"></span>
+      <button class="btn primary" id="btnSend">发送</button>
+    </div>
+  </div>
+  <input type="file" id="aiFile" accept="image/*" multiple hidden>
+</aside>
+
+<div class="setmask" id="setMask">
+  <div class="setbox">
+    <h3>模型设置</h3>
+    <p class="sub">OpenAI 兼容接口，可增删自定义模型。密钥只保存在本机浏览器（localStorage），不会上传到别处。
+      直接以 file:// 打开时，浏览器可能因跨域限制拦截直连；若测试失败，改用允许浏览器直连的网关或本机代理。
+      演示模式不发任何网络请求，适合汇报。</p>
+    <div class="setrow"><label>当前模型</label><select id="setProvider"></select></div>
+    <div class="setrow"><label>显示名称</label><input id="setLabel" placeholder="例如 DeepSeek 官方"></div>
+    <div class="setrow"><label>接口地址</label><input id="setBase" placeholder="https://api.example.com/v1"></div>
+    <div class="setrow"><label>模型 ID</label><input id="setModel" placeholder="例如 deepseek-flash"></div>
+    <div class="setrow"><label>API Key</label><input id="setKey" type="password" placeholder="填入 API Key"></div>
+    <div class="setrow"><label>温度</label><input id="setTemp" type="number" min="0" max="2" step="0.05"></div>
+    <div class="setrow"><label>支持图片</label><label class="chk"><input type="checkbox" id="setVision"> 该模型可读截图 / 图片</label></div>
+    <div class="setrow"><label>系统提示词</label><textarea id="setSys"></textarea></div>
+    <div class="setacts">
+      <button class="btn" id="setAdd">新增模型</button>
+      <button class="btn" id="setDel">删除当前</button>
+      <button class="btn" id="setTest">测试连接</button>
+      <button class="btn" id="setClear">清空本机密钥</button>
+      <label class="chk"><input type="checkbox" id="setDemo"> 演示模式</label>
+      <span style="flex:1"></span>
+      <button class="btn" id="setCancel">取消</button>
+      <button class="btn primary" id="setSave">保存</button>
+    </div>
+    <div class="setmsg" id="setMsg"></div>
+    <p class="sub" style="margin:12px 0 0">提示：本文件夹的 <code>数据/AI模型.js</code> 含本机预置密钥，
+      拷给他人或对外汇报前请删除该文件，或先点「清空本机密钥」。</p>
+  </div>
+</div>
+
+<script src="./数据/考研流程.js"></script>
+<script src="./数据/科目与题库.js"></script>
+<script src="./数据/院校数据.js"></script>
+<script src="./数据/AI模型.js"></script>
+<script src="./数据/院校检索配置.js"></script>
+<script src="./数据/院校AI检索.js"></script>
+<!-- 富文本：AI 答复 / 笔记支持标题、表格、图片、代码块与 LaTeX 公式（本地，不联网） -->
+<link rel="stylesheet" href="./三科/资源/katex.min.css">
+<script src="./三科/资源/katex.min.js"></script>
+<script src="./数据/富文本.js"></script>
+<script>
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const DAY = 86400000;
+const KEY = 'ky_demo_v1';
+let T = window.KY_TIMELINE, S = window.KY_SUBJECTS;
+const EMPTY_SCHOOLS = {meta:{},lineKinds:[],statuses:{},fields:[],sourceHints:[],schools:[],template:{}};
+let C = window.KY_SCHOOLS || EMPTY_SCHOOLS;
+/* 院校 AI 检索状态：独立分桶，不与练习进度 / AI 配置串数据 */
+const SAI_KEY='ky_school_ai_v1';
+let SAI={query:{school:'',major:'',year:2026,domain:''},candidate:null,accepted:{},evOpen:{},
+         busy:false,log:[],phase:'',fetchedAt:'',autoSave:true};
+try{ const _sa=JSON.parse(localStorage.getItem(SAI_KEY)||'null'); if(_sa) Object.assign(SAI,_sa); }catch(e){}
+function saveSAI(){ try{ localStorage.setItem(SAI_KEY,JSON.stringify(SAI)); }catch(e){} }
+let view='overview', filter='all', track='mpacc', schoolId=null, present=false;
+let studyMod={politics:'practice',english:'home',math:'practice'};
+let state = {done:{}, answers:{}, wrong:{}, notes:'', events:[]};
+try{ Object.assign(state, JSON.parse(localStorage.getItem(KEY)||'{}')); }catch(e){}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(state)); }catch(e){} }
+function today(){ const d=new Date(); d.setHours(0,0,0,0); return d; }
+function D(s){ const d=new Date(s+'T00:00:00'); d.setHours(0,0,0,0); return d; }
+function days(){ return Math.ceil((D(T.meta.examDate)-today())/DAY); }
+function inRange(n){ const t=today(); return D(n.start)<=t && t<=D(n.end); }
+function status(n){ const t=today(); if(D(n.end)<t) return 'past'; if(D(n.start)<=t && t<=D(n.end)) return 'now'; return 'future'; }
+function currentPhase(){ const n=T.nodes.find(inRange); if(n) return n.phase;
+  const f=T.nodes.find(x=>D(x.start)>today()); return f?f.phase:'admit'; }
+function phaseName(id){ const p=T.phases.find(x=>x.id===id); return p?p.name:''; }
+function doneCount(){ return Object.values(state.done).filter(Boolean).length; }
+function minutes(){ return state.events.reduce((s,e)=>s+(e.minutes||0),0); }
+function answerStats(){ const a=Object.values(state.answers); return {n:a.length, ok:a.filter(x=>x.correct===true).length}; }
+function curTrack(){ return S.tracks.find(t=>t.id===track)||S.tracks[0]; }
+
+/* ---------------- 总览 ---------------- */
+function vOverview(){
+  const cp=currentPhase(), d=days();
+  const official=T.nodes.filter(n=>n.kind==='official').length;
+  const phases=T.phases.map(p=>`<button class="pchip ${p.id===cp?'on':''}" data-act="phase" data-id="${p.id}">
+      <b>${esc(p.name)}</b><small>${esc(p.span)}</small></button>`).join('');
+  const structs=S.structures.map(s=>`<div class="s"><b>${esc(s.name)} · 总分 ${s.total}</b>
+      <p>${esc(s.applies)}</p><p>${esc(s.note)}</p></div>`).join('');
+  const cur=T.nodes.filter(inRange).map(n=>n.title).join('、')||'阶段衔接期';
+  return `
+  <div class="hero">
+    <div class="countdown">
+      <div class="num">${d>0?d:0}</div>
+      <div class="unit">天后 · 2027 考研初试</div>
+      <div class="small">${esc(T.meta.examDate)} — ${esc(T.meta.examEnd)}　官方确定</div>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><div class="v">${T.nodes.length}</div><div class="l">全过程节点</div></div>
+      <div class="kpi"><div class="v">${official}</div><div class="l">官方确定日期</div></div>
+      <div class="kpi"><div class="v">${T.phases.length}</div><div class="l">备考阶段</div></div>
+      <div class="kpi"><div class="v">${doneCount()}</div><div class="l">已完成任务</div></div>
+    </div>
+  </div>
+  <div class="notice">今天是 <b>${today().toLocaleDateString('zh-CN')}</b>，当前处于 <b>${esc(phaseName(cp))}</b>：
+    ${esc(cur)}。${d>0?`距初试还有 <b>${d} 天</b>，报名已结束，重心是网上确认与冲刺模考。`:'初试日期已过，请切换届次数据。'}</div>
+  <div class="panel" style="margin-top:14px">
+    <h2 class="sec">九个阶段 <span>点任一步跳到时间轴对应位置</span></h2>
+    <div class="phases">${phases}</div>
+  </div>
+  <div class="grid2" style="margin-top:14px">
+    <div class="panel">
+      <h2 class="sec">三类初试科目结构 <span>按专业不同，层级与分值都不同</span></h2>
+      <div class="struct">${structs}</div>
+      <p class="muted" style="margin:12px 0 0">依据：教育部《2027年全国硕士研究生招生工作管理规定》；《光明日报》2026-09-26 第 04 版。
+      这也是考研台与 CPA 台最大的结构差异：不能写死「科目 → 章节」两层。</p>
+    </div>
+    <div class="panel">
+      <h2 class="sec">这个演示台回答什么 <span>向上级汇报的四句话</span></h2>
+      <table>
+        <tr><th>问题</th><th>对应页签</th></tr>
+        <tr><td>一个学生从准备到录取，要走过哪些节点</td><td>全程时间轴</td></tr>
+        <tr><td>目标院校考什么、多少分、招多少人</td><td>院校与录取</td></tr>
+        <tr><td>不同专业的初试科目结构怎么适配</td><td>科目与大纲</td></tr>
+        <tr><td>题、卷、错题、计划、笔记怎么形成闭环</td><td>刷题 / 看板</td></tr>
+        <tr><td>要让它真正跑起来，需要哪些资料</td><td>资料与笔记</td></tr>
+      </table>
+      <p class="muted" style="margin:10px 0 0">外壳沿用现有学习台的分层与数据契约，内容全部由本文件夹内的
+      <code>数据/*.js</code> 提供，替换资料即可换考试，代码不动。</p>
+    </div>
+  </div>`;
+}
+
+/* ---------------- 时间轴 ---------------- */
+function vTimeline(){
+  const cp=currentPhase();
+  const fns=[['all','全部节点'],['official','仅官方确定'],['school','因校而异'],['risk','高风险节点']];
+  const fbar=fns.map(([k,n])=>`<button class="fbtn ${filter===k?'on':''}" data-act="filter" data-id="${k}">${n}</button>`).join('');
+  const groups=T.phases.map(p=>{
+    const ns=T.nodes.filter(n=>n.phase===p.id && (filter==='all' ||
+      (filter==='risk'? n.risk==='high' : n.kind===filter)));
+    if(!ns.length) return '';
+    return `<section class="phase ${p.id===cp?'current':''}" id="ph-${p.id}">
+      <div class="phase-hd"><b>${esc(p.name)}</b><small>${esc(p.span)} · ${esc(p.hint)}</small>
+        ${p.id===cp?'<span class="tag now">当前阶段</span>':''}</div>
+      <div class="nodes">${ns.map(n=>{
+        const st=status(n);
+        return `<div class="node ${st} ${n.milestone?'milestone':''}" id="nd-${n.id}">
+          <div class="ncard">
+            <div class="nhead">
+              <span class="ndate">${esc(n.label)}</span>
+              <span class="tag ${n.kind}">${esc(T.kinds[n.kind].label)}</span>
+              ${n.risk==='high'?'<span class="tag risk">高风险</span>':''}
+              ${n.milestone?'<span class="tag milestone">里程碑</span>':''}
+              ${st==='now'?'<span class="tag now">进行中</span>':st==='past'?'<span class="tag custom">已过</span>':''}
+            </div>
+            <h3>${esc(n.title)}</h3>
+            <p class="student"><b>学生要做：</b>${esc(n.student)}</p>
+            <details><summary>展开详情与出处</summary>
+              <div class="detail">${esc(n.detail)}</div>
+              <div class="source">来源：${esc(n.source)}${n.url?` · <a href="${esc(n.url)}" target="_blank" rel="noopener">原文链接</a>`:''}</div>
+            </details>
+          </div></div>`;
+      }).join('')}</div></section>`;
+  }).join('');
+  return `<div class="panel" style="margin-bottom:14px">
+      <h2 class="sec">全过程时间轴 <span>2027 届 · 检索日 ${esc(T.meta.checkedAt)}</span></h2>
+      <div class="filters">${fbar}<span class="muted" style="margin-left:auto">
+        官方确定 = 教育部 / 研招网确切日期；因校而异 = 院校或省考试机构自定；经验惯例 = 备考周期参考，非官方规定</span></div>
+      <p class="muted">整条链路约 18 个月，从前一年 12 月择校到次年 9 月入学。
+      标「高风险」的三个环节最容易翻车：缴费、网上确认、复试资格。</p>
+    </div>${groups}
+    <div class="panel" style="margin-top:6px">
+      <h2 class="sec">数据来源 <span>汇报时可直接核验</span></h2>
+      <table><tr><th>来源</th><th>用于</th></tr>
+      ${T.sources.map(s=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a></td><td>${esc(s.use)}</td></tr>`).join('')}
+      </table>
+    </div>`;
+}
+
+/* ---------------- 院校与录取 ---------------- */
+function scVal(v){
+  const empty = v===null||v===undefined||v===''||(Array.isArray(v)&&!v.length);
+  return empty?'<span class="muted">—</span>':esc(Array.isArray(v)?v.join(' / '):v);
+}
+function scSrc(s){ return s?esc(s):'<span class="muted">待补出处</span>'; }
+function scStatus(k){
+  const key=k||'unpublished', ok=['verified','pending','unpublished'].includes(key);
+  const o=(C.statuses||{})[key]||{label:'未公开'};
+  return `<span class="tag ${ok?key:'unpublished'}">${esc(o.label)}</span>`;
+}
+function scEmpty(n,msg){
+  return `<tr><td colspan="${n}" style="text-align:center;color:var(--mute);padding:22px">${esc(msg)}</td></tr>`;
+}
+function scLineName(k){ const o=(C.lineKinds||[]).find(x=>x.id===k); return o?o.name:(k||'—'); }
+function curSchool(){ const list=(window.KY_SCHOOL_AI&&KY_SCHOOL_AI.allSchools())||C.schools||[]; return list.find(s=>s.id===schoolId)||list[0]||null; }
+function vSchools(){
+  const list=(window.KY_SCHOOL_AI&&KY_SCHOOL_AI.allSchools())||C.schools||[], cur=curSchool();
+  if(cur) schoolId=cur.id;
+  const bar=list.length
+    ? list.map(s=>`<button class="school ${s.id===schoolId?'on':''}" data-act="school" data-id="${esc(s.id)}">
+        <b>${esc(s.name)}</b><small>${esc(s.college||'')} · ${(s.majors||[]).length} 个专业${s._ai?' · AI 候选':''}</small></button>`).join('')
+    : '<div class="emptybox" style="margin:0">尚未录入院校。在上方填学校与专业，点「一键检索并回填」即可自动填入 ①②③；也可按下方「数据来源指引」人工核对后补进 <code>数据/院校数据.js</code>。</div>';
+  const lines=(C.lineKinds||[]).map(k=>`<div class="line"><b>${esc(k.name)}</b><p>${esc(k.desc)}</p></div>`).join('');
+  const all=[];
+  list.forEach(s=>{ ['majors','scores','admissions'].forEach(g=>(s[g]||[]).forEach(x=>all.push(x))); });
+  const verified=all.filter(x=>x.status==='verified').length;
+
+  const AI=window.KY_SCHOOL_AI;
+  const majors=cur?(cur.majors||[]):[];
+  const majorRows=majors.length?majors.map((m,i)=>`<tr>
+      <td>${scVal(m.year)}</td><td class="code">${scVal(m.code)}</td><td>${scVal(m.name)}</td>
+      <td>${scVal(m.mode)}</td><td>${scVal(m.direction)}</td><td>${scVal(m.examSubjects)}</td>
+      <td class="num">${scVal(m.plan)}</td><td class="num">${scVal(m.exempt)}</td>
+      <td>${scSrc(m.source)}</td><td>${scStatus(m.status)}${AI?AI.tag('majors',i):''}</td></tr>`
+      +(AI?AI.rowExtra('majors',i,10):'')).join('')
+    : scEmpty(10,'尚未录入招生专业与初试科目 · 可用上方 AI 检索自动回填');
+
+  const scores=cur?(cur.scores||[]):[];
+  const scoreRows=scores.length?scores.map((s,i)=>`<tr>
+      <td>${scVal(s.year)}</td><td>${esc(scLineName(s.lineKind))}</td>
+      <td class="num">${scVal(s.total)}</td><td class="num">${scVal(s.single100)}</td>
+      <td class="num">${scVal(s.singleOver100)}</td>
+      <td>${scSrc(s.source)}</td><td>${scStatus(s.status)}${AI?AI.tag('scores',i):''}</td></tr>`
+      +(AI?AI.rowExtra('scores',i,7):'')).join('')
+    : scEmpty(7,'尚未录入分数线 · 可用上方 AI 检索自动回填，请按口径分行');
+
+  const adm=cur?(cur.admissions||[]):[];
+  const admRows=adm.length?adm.map((a,i)=>`<tr>
+      <td>${scVal(a.year)}</td><td class="num">${scVal(a.applied)}</td>
+      <td class="num">${scVal(a.retest)}</td><td class="num">${scVal(a.planned)}</td>
+      <td class="num">${scVal(a.admitted)}</td><td class="num">${scVal(a.minScore)}</td>
+      <td class="num">${scVal(a.ratio)}</td><td>${scSrc(a.source)}</td>
+      <td>${scStatus(a.status)}${AI?AI.tag('admissions',i):''}</td></tr>`
+      +(AI?AI.rowExtra('admissions',i,9):'')).join('')
+    : scEmpty(9,'尚未录入录取情况 · 院校未公布报名人数时显示「未公开」，不自动推算');
+
+  const hintRows=(C.sourceHints||[]).map(h=>`<tr><td>${esc(h.what)}</td>
+      <td>${esc(h.where)}</td><td><span class="tag custom">${esc(h.kind)}</span></td></tr>`).join('');
+
+  return `<div class="panel" style="margin-bottom:14px">
+      <h2 class="sec">院校招生简章与录取情况 <span>人工录入 · 页面只读 · 检索日 ${esc(C.meta&&C.meta.checkedAt||'—')}</span></h2>
+      <div class="schoolbar">${bar}</div>
+      <div class="lines">${lines}</div>
+      <p class="muted" style="margin:12px 0 0">四条线口径不同，不能混用：择校看「专业录取最低分」，判断能否进复试看「院校复试线 / 专业复试线」，
+        「国家线」只是基本资格线。每个数字都必须带<b>年份、出处、核实状态</b>；缺失填 <code>null</code>，界面显示「未录入 / 未公开」，不填估算值。</p>
+      <div class="statline"><span>已录入院校 <b>${list.length}</b> 所</span><span>数据条目 <b>${all.length}</b> 条</span>
+        <span>已核实 <b>${verified}</b> 条</span><span>待核实 <b>${all.length-verified}</b> 条</span></div>
+    </div>
+    ${AI?AI.panelHTML():''}
+    <div class="grid2" style="margin-bottom:14px">
+      <div class="panel"><h2 class="sec">① 招生专业与考试科目 <span>来自招生简章 / 专业目录</span></h2>
+        <table><tr><th>年份</th><th>代码</th><th>专业</th><th>学习方式</th><th>方向</th><th>初试科目</th>
+          <th>拟招</th><th>推免</th><th>出处</th><th>核实</th></tr>${majorRows}</table>
+        <p class="muted" style="margin-top:9px">初试科目要与「科目与大纲」页的 track 对齐；院校自命题科目需单独标注代码。</p>
+      </div>
+      <div class="panel"><h2 class="sec">② 往年分数线 <span>按口径分行，禁止混用</span></h2>
+        <table><tr><th>年份</th><th>线别</th><th>总分</th><th>单科 ≤100</th><th>单科 &gt;100</th>
+          <th>出处</th><th>核实</th></tr>${scoreRows}</table>
+        <p class="muted" style="margin-top:9px">数据齐了以后可在此加 3—5 年趋势图；当前版本只做表格，避免无出处数字被画成曲线。</p>
+      </div>
+    </div>
+    <div class="panel" style="margin-bottom:14px"><h2 class="sec">③ 往年录取情况 <span>只取聚合人数</span></h2>
+      <table><tr><th>年份</th><th>报考</th><th>进复试</th><th>拟录取</th><th>实际录取</th>
+        <th>最低分</th><th>报录比</th><th>出处</th><th>核实</th></tr>${admRows}</table>
+      <p class="muted" style="margin-top:9px">报录比以院校公布口径为准；多数院校不公布报名人数，此时留空显示「未公开」，不自动推算。</p>
+    </div>
+    <div class="panel"><h2 class="sec">数据来源指引 <span>去哪找，不是数据本身</span></h2>
+      <table><tr><th style="width:28%">要补的数据</th><th style="width:58%">权威来源</th><th>性质</th></tr>${hintRows}</table>
+      <p class="muted" style="margin-top:10px">${esc(C.meta&&C.meta.compliance||'')}</p>
+      <div class="demo-note" style="margin:12px 0 0">合规边界：学信网用户协议禁止自动化脚本批量采集；研招网无 robots 文件也不等于允许。
+        本页只呈现院校官方公开文件中已人工核对的数字，不联网抓取，不填无出处的估算值；拟录取名单只统计人数，不存姓名与考生编号。
+        汇报时请按此口径说明数据获取方式。</div>
+    </div>`;
+}
+
+
+/* ---------------- 三个平级学习台（内嵌，不跳转） ----------------
+   三科容器已从「一个页签下的三个按钮」提升为三个平级学习台。
+   每个台有自己的模块条与扩展位，后续可单独设计专属模块，互不影响。 */
+const STUDY={
+  politics:{
+    name:'政治学习台', code:'101 思想政治理论',
+    mods:[['practice','题目练习']],
+    note:'当前只有「题目练习」一个模块，界面与功能参照 CPA 练习器。后续可单独扩展：史纲时间线、马原原理框架、多选错因分布、分析题答题骨架。'
+  },
+  english:{
+    name:'英语学习台', code:'201 英语一',
+    mods:[['practice','题目练习'],['vocab','记单词']],
+    note:'已接入两个模块：题目练习（重点功能）+ 记单词（P1 单人本地版：四题型 / FSRS / 错词本 / 熟词僻义 / 分层配图）。后续可单独扩展：真题精读、长难句拆解、作文功能句库。'
+  },
+  math:{
+    name:'数学学习台', code:'303 数学三',
+    mods:[['practice','题目练习']],
+    note:'当前只有「题目练习」一个模块，公式由本地 KaTeX 渲染。后续可单独扩展：公式速查、解答题步骤分自评、错因三分类、真题三轮。'
+  }
+};
+function vStudy(subj){
+  const c=STUDY[subj]; if(!c) return '';
+  if(studyMod[subj]!=='home' && !c.mods.some(m=>m[0]===studyMod[subj])) studyMod[subj]=c.mods[0][0];
+
+  /* 英语学习台首页：两个卡片入口（做题 / 记单词），不直接进模块 */
+  if(subj==='english' && studyMod[subj]==='home'){
+    const card=(mod,ic,title,desc,stat)=>`
+      <div class="panel" style="cursor:pointer;transition:border-color .15s,transform .15s"
+           data-act="study-mod" data-id="${mod}"
+           onmouseover="this.style.borderColor='var(--brand)';this.style.transform='translateY(-2px)'"
+           onmouseout="this.style.borderColor='';this.style.transform=''">
+        <div style="font-size:26px;margin-bottom:8px">${ic}</div>
+        <div style="font-size:15px;font-weight:600">${title}</div>
+        <div class="muted" style="margin-top:6px;line-height:1.6">${desc}</div>
+        <div style="font-size:12px;color:var(--brand);font-weight:500;margin-top:10px">${stat}</div>
+      </div>`;
+    return `<div class="grid2">
+        ${card('practice','✏️','做题入口','英语一真题练习：完形 / 阅读 Part A / 新题型 / 翻译 / 写作，按真实试卷题型分类，错题本 + 统计','692 道真题（2010—2026）→')}
+        ${card('vocab','🔤','记单词入口','P1 单人本地版：选义 / 语境填空 / 听音辨词 / 拼写 四题型，FSRS 排期，错词本 + 熟词僻义','5047 词开源词库 →')}
+      </div>`;
+  }
+
+  const mod=c.mods.find(m=>m[0]===studyMod[subj])[1];
+  const src=studyMod[subj]==='vocab'
+    ? './三科/英语/记单词.html?embed=1'
+    : (subj==='english' && studyMod[subj]==='practice')
+      ? './三科/英语/刷题.html?embed=1&v=11281730'          /* 英语做题走语篇引擎 */
+      : `./三科/三科学习台.html?embed=1&s=${encodeURIComponent(subj)}`;
+  return `<iframe id="skFrame" class="skframe" title="${esc(c.name)} · ${esc(mod)}" src="${src}" scrolling="no"></iframe>`;
+}
+
+/* ---------------- 科目与大纲 ---------------- */
+function vSubjects(){
+  const t=curTrack();
+  const tbar=S.tracks.map(x=>`<button class="track ${x.id===track?'on':''}" data-act="track" data-id="${x.id}">
+      <b>${esc(x.name)}</b><small>${esc(S.structures.find(s=>s.id===x.structure).name)} · ${esc(x.desc.slice(0,22))}…</small></button>`).join('');
+  const cards=t.subjects.map(s=>`<div class="subjcard" style="margin-bottom:12px">
+      <div class="hd"><b>${esc(s.name)}</b><span class="code">${esc(s.code)} · ${s.score} 分</span></div>
+      <table><tr><th>模块</th><th>分值</th><th>题型</th><th>要点</th></tr>
+      ${s.modules.map(m=>`<tr><td>${esc(m.name)}</td><td class="num">${m.score||'—'}</td>
+        <td>${esc(m.qtypes.join(' / '))}</td><td>${esc(m.topics.join(' / ')||'待大纲导入')}</td></tr>`).join('')}
+      </table></div>`).join('');
+  return `<div class="panel" style="margin-bottom:14px">
+      <h2 class="sec">科目结构 <span>切换 track 看不同专业的科目树</span></h2>
+      <div class="trackbar">${tbar}</div>
+      <p class="muted">${esc(t.desc)}　复试阶段：${esc(t.retest.join(' / '))}</p>
+    </div>
+    <div class="grid2">
+      <div>${cards}</div>
+      <div>
+        <div class="panel" style="margin-bottom:14px">
+          <h2 class="sec">套卷类型 <span>同一个 paper 对象的 kind 取值</span></h2>
+          <div class="kinds">${S.paperKinds.map(k=>`<div class="kind"><b>${esc(k.name)}</b><p>${esc(k.desc)}</p></div>`).join('')}</div>
+        </div>
+        <div class="panel">
+          <h2 class="sec">大纲骨架接入说明</h2>
+          <p class="muted">当前显示的是<b>结构骨架 + 示例模块</b>，尚未导入官方大纲。资料到位后：
+          ① 把官方大纲 PDF 放入 <code>资料/02_考试大纲/</code>；② 抽取成
+          <code>科目 → 章 → 节 → 知识点(kpId)</code> 三级树；③ 题目、卡片、错题、AI 依据全部挂到 kpId。</p>
+          <p class="muted">中注协、教育部均只发布 PDF，没有开放的结构化 API，因此大纲采用「年度版本化 +
+          半自动导入 + 新旧 diff」而不是实时同步。旧 kpId 用别名表保留，避免历史错题失联。</p>
+          <div class="tree">大纲骨架（示意）
+└─ ${esc(t.name)}
+   ${t.subjects.map((s,i)=>`${i===t.subjects.length-1?'└─':'├─'} ${esc(s.code)} ${esc(s.name)} (${s.score}分)
+      ${s.modules.map((m,j)=>`${j===s.modules.length-1?'└─':'├─'} ${esc(m.name)}`).join('\n      ')}`).join('\n   ')}</div>
+        </div>
+      </div>
+    </div>`;
+}
+
+/* ---------------- 刷题 ---------------- */
+function vQuiz(){
+  const qs=S.sampleQuestions.filter(q=>q.track===track || q.track==='academic' && track!=='mpacc');
+  const list=(qs.length?qs:S.sampleQuestions.filter(q=>q.track==='mpacc'));
+  const cards=list.map(q=>{
+    const a=state.answers[q.id];
+    const opts=q.options.length?`<div class="opts">${q.options.map(o=>
+      `<div class="opt ${a&&a.pick===o.k?'sel':''}" data-act="pick" data-id="${q.id}" data-k="${o.k}">
+        <span class="k">${esc(o.k)}.</span><span>${esc(o.t)}</span></div>`).join('')}</div>`:
+      `<textarea data-id="${q.id}" placeholder="在这里写提纲或作答要点（本地保存）">${esc(a?a.text||'':'')}</textarea>`;
+    return `<div class="qcard">
+      <div class="qmeta"><span class="tag custom">示例题 · 非真题</span>
+        <span>${esc(q.subj)}</span><span>·</span><span>${esc(q.module)}</span>
+        <span>·</span><span>${esc(q.type==='longform'?'主观题':'客观题')}</span>
+        <span>·</span><span>${esc(q.level)}</span></div>
+      <div class="qstem">${esc(q.stem)}</div>
+      ${opts}
+      <div class="qfoot">
+        <button class="btn" data-act="submit" data-id="${q.id}">${a?'重新提交':'提交 / 自评'}</button>
+        ${a?`<span class="${a.correct===true?'ok':a.correct===false?'no':''}">${
+          a.correct===true?'回答正确':a.correct===false?'回答错误':'已记录（主观题不自动判分）'}</span>`:''}
+        <span class="muted">作答与错题只保存在本机浏览器</span>
+      </div>
+      ${a?`<div class="analysis"><b>解析 / 采分点：</b>${window.KY_RICH?KY_RICH.render(q.analysis):esc(q.analysis)}</div>`:''}
+    </div>`;
+  }).join('');
+  return `<div class="panel" style="margin-bottom:14px">
+      <h2 class="sec">刷题与套卷 <span>当前 track：${esc(curTrack().name)}</span></h2>
+      <p class="muted">这里演示的是「题型字典驱动渲染 + 作答写入本地状态 + 错题自动归集」这条闭环，
+      题目全部是示例题，不是真题。换成真实题库只需替换 <code>数据/科目与题库.js</code>。</p>
+      <p class="muted">切换 track 请到「科目与大纲」页。主观题（写作、简答）按采分点自评，不做自动判分。</p>
+    </div>${cards}
+    <div class="panel"><h2 class="sec">套卷入口 <span>演示占位</span></h2>
+      <div class="kinds">${S.paperKinds.map(k=>`<div class="kind"><b>${esc(k.name)}</b><p>${esc(k.desc)}</p>
+        <p style="color:var(--mute)">待接入真题后可用</p></div>`).join('')}</div>
+    </div>`;
+}
+
+/* ---------------- 看板 ---------------- */
+function vBoard(){
+  const st=answerStats(), total=T.nodes.length, done=doneCount();
+  const pct=Math.round(done/total*100);
+  const tasks=T.nodes.map(n=>`<label class="task ${state.done[n.id]?'done':''}">
+      <input type="checkbox" data-act="task" data-id="${n.id}" ${state.done[n.id]?'checked':''}>
+      <span>${esc(n.title)}</span><small>${esc(n.label)}</small></label>`).join('');
+  const wrongs=Object.keys(state.wrong).map(id=>{
+    const q=S.sampleQuestions.find(x=>x.id===id); return q?`<div>· ${esc(q.subj)} · ${esc(q.module)} · ${esc(q.stem.slice(0,34))}…</div>`:'';
+  }).join('')||'<div>暂无错题</div>';
+  return `<div class="grid3" style="margin-bottom:14px">
+      <div class="panel"><h2 class="sec">流程任务完成度</h2>
+        <div class="kpi" style="border:0;padding:0"><div class="v">${done} / ${total}</div>
+          <div class="l">已勾选节点（共 ${T.phases.length} 个阶段）</div></div>
+        <div class="bar"><i style="width:${pct}%"></i></div>
+        <p class="muted">完成度 ${pct}% · 与真实备考进度无关，仅演示状态持久化</p></div>
+      <div class="panel"><h2 class="sec">示例题作答</h2>
+        <div class="kpi" style="border:0;padding:0"><div class="v">${st.n}</div><div class="l">已提交题目</div></div>
+        <p class="muted">客观题答对 ${st.ok} 题 · 错题 ${Object.keys(state.wrong).length} 题</p>
+        <p class="muted">正确率：${st.n?Math.round(st.ok/st.n*100):0}%（含主观题，仅演示口径）</p></div>
+      <div class="panel"><h2 class="sec">学习时长</h2>
+        <div class="kpi" style="border:0;padding:0"><div class="v">${minutes()}</div><div class="l">累计分钟</div></div>
+        <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
+          <button class="btn" data-act="time" data-id="25">+25 分钟</button>
+          <button class="btn" data-act="time" data-id="45">+45 分钟</button>
+          <button class="btn" data-act="time" data-id="90">+90 分钟</button></div>
+        <p class="muted" style="margin-top:8px">时长由事件流汇总得出，不单独存字段（事件 ${state.events.length} 条）</p></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h2 class="sec">全流程任务清单 <span>勾选后写入本机 localStorage</span></h2>
+        <div style="max-height:480px;overflow:auto">${tasks}</div></div>
+      <div class="panel"><h2 class="sec">错题本</h2><div class="wronglist">${wrongs}</div>
+        <h2 class="sec" style="margin-top:20px">演示说明</h2>
+        <p class="muted">本页对应「学习状态是跨平台的一层，不属于任何考试容器」这一设计：
+        作答、错题、时长、任务勾选都写在同一份本地状态里，换考试时按前缀分桶即可，不用改页面。</p>
+        <button class="btn" data-act="reset" style="margin-top:8px">清空本演示台的本地状态</button>
+      </div>
+    </div>`;
+}
+
+/* ---------------- 资料与笔记 ---------------- */
+function vResources(){
+  const levels=['必需','内容','可选'];
+  const groups=levels.map(l=>`<div class="level"><h3>${l}</h3>
+    <table><tr><th style="width:26%">资料</th><th style="width:30%">示例 / 内容</th>
+      <th style="width:30%">用来生成什么</th><th style="width:14%">放到哪个目录</th></tr>
+    ${S.checklist.filter(c=>c.level===l).map(c=>`<tr>
+      <td><span class="lv ${l}">${l}</span> ${esc(c.name)}</td>
+      <td>${esc(c.example)}</td><td>${esc(c.use)}</td><td><code>${esc(c.dir)}</code></td></tr>`).join('')}
+    </table></div>`).join('');
+  return `<div class="grid2" style="margin-bottom:14px">
+    <div class="panel"><h2 class="sec">需要准备的资料 <span>按优先级分三档</span></h2>
+      <p class="muted">「必需」决定台子长什么样；「内容」决定学什么；「可选」让演示更真实。
+      资料到位后放进对应目录，我据此替换 <code>数据/*.js</code>，页面逻辑不动。</p>
+      <div class="tree">考研工作台/
+├─ 考研学习台.html      主台（双击即开）
+├─ README.md            打开方式 / 架构对应 / 汇报要点
+├─ 数据/
+│   ├─ 考研流程.js      时间轴节点（含来源）
+│   ├─ 院校数据.js      院校招生与录取（人工录入，当前为空）
+│   └─ 科目与题库.js    科目结构 / 示例题 / 资料清单
+└─ 资料/
+    ├─ 01_院校与专业/
+    ├─ 02_考试大纲/
+    ├─ 03_历年真题/
+    ├─ 04_讲义与教材/
+    └─ 05_笔记与模板/</div>
+    </div>
+    <div class="panel"><h2 class="sec">资料 → 产出对照</h2>
+      <table><tr><th>你给的资料</th><th>生成的模块</th></tr>
+      <tr><td>官方考试大纲</td><td>章节骨架、kpId、新旧 diff</td></tr>
+      <tr><td>历年真题 + 答案</td><td>题库、套卷、题型分值统计</td></tr>
+      <tr><td>招生简章 / 专业目录</td><td>院校专属时间轴节点 + 院校与录取页的专业、科目、拟招人数</td></tr>
+      <tr><td>复试办法 / 拟录取名单</td><td>院校与录取页的分数线、录取人数、源文件核实状态</td></tr>
+      <tr><td>教材 / 讲义</td><td>检索块、知识点卡片、AI 依据</td></tr>
+      <tr><td>模板 / 笔记</td><td>答题模板、主观题自评量规</td></tr>
+      <tr><td>模考成绩 / 错题导出</td><td>看板真实数据与薄弱点</td></tr>
+      </table>
+      <p class="muted" style="margin-top:10px">没有资料也能演示：本台已内置官方时间轴、
+      三类科目结构和示例题，只是标注为示例，不冒充实测数据。</p>
+    </div>
+  </div>
+  <div class="panel" style="margin-bottom:14px"><h2 class="sec">资料清单明细</h2>${groups}</div>
+  <div class="panel"><h2 class="sec">笔记 <span>本地保存 · 支持表格 / 图片 / 公式 / 代码块</span></h2>
+    <div style="display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin-bottom:8px">
+      <button class="btn" data-act="notes-edit">编辑</button>
+      <button class="btn" data-act="notes-preview">预览富文本</button>
+      <span class="muted">用 Markdown 写：# 标题、竖线表格、![](图片)、$E=mc^2$、三反引号代码块</span>
+    </div>
+    <textarea id="notes" placeholder="记录备考要点、院校信息、待办……">${esc(state.notes)}</textarea>
+    <div id="notesView" class="rich-host" hidden style="border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-height:90px"></div>
+    <p class="muted">保存键为 <code>ky_demo_v1</code>，与现有 CPA 台的 <code>cpa_quiz_v1</code> 完全隔离。</p>
+  </div>`;
+}
+
+/* ---------------- 视图调度 ---------------- */
+const VIEWS={overview:vOverview,timeline:vTimeline,schools:vSchools,subjects:vSubjects,
+  politics:()=>vStudy('politics'),english:()=>vStudy('english'),math:()=>vStudy('math'),
+  quiz:vQuiz,board:vBoard,resources:vResources};
+function hdrNavHTML(){
+  const c = STUDY[view]; if(!c) return '';
+  const homeBtn = (view==='english' && studyMod[view]!=='home')
+    ? `<button class="hbtn" data-act="study-mod" data-id="home">← 首页</button><span class="hsep">·</span>` : '';
+  return `<b class="hdrsubj">${esc(c.name)}</b><span class="hdrcode">${esc(c.code)}</span><span class="hsep">·</span>`
+    + homeBtn
+    + c.mods.map(([k,n])=>`<button class="hbtn ${studyMod[view]===k?'on':''}" data-act="study-mod" data-id="${k}">${n}</button>`).join('<span class="hsep">·</span>');
+}
+function render(){
+  if(!T||!S){ $('#stage').innerHTML='<div class="err">数据文件未加载。请确认「数据/考研流程.js」与「数据/科目与题库.js」与本页在同一文件夹内，且使用 Edge / Chrome 打开。</div>'; return; }
+  const hn=$('#hdrNav'); if(hn) hn.innerHTML=hdrNavHTML();
+  $('#stage').innerHTML=VIEWS[view]();
+  if(window.KY_RICH) KY_RICH.mount($('#stage'));
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.v===view));
+}
+function go(v){ view=v; render(); window.scrollTo({top:0,behavior:'smooth'}); }
+
+/* 页签栏已移除：导航走门户首页卡片与 ?v= 深链接 */
+$('#hdrNav').addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]'); if(!el) return;
+  if(el.dataset.act==='study-mod' && STUDY[view]){ studyMod[view]=el.dataset.id; render(); }
+});
+$('#stage').addEventListener('click',e=>{
+  const el=e.target.closest('[data-act]'); if(!el) return;
+  const act=el.dataset.act, id=el.dataset.id;
+  if(act && act.indexOf('ai-')===0){ if(window.KY_SCHOOL_AI) KY_SCHOOL_AI.onAction(act,id,el); return; }
+  if(act==='phase'){ view='timeline'; filter='all'; render();
+    const node=document.getElementById('ph-'+id); if(node) node.scrollIntoView({behavior:'smooth',block:'start'}); return; }
+  if(act==='filter'){ filter=id; render(); return; }
+  if(act==='school'){ schoolId=id; render(); return; }
+  if(act==='study-mod'){ if(STUDY[view]){ studyMod[view]=id; render(); } return; }
+  if(act==='track'){ track=id; render(); return; }
+  if(act==='notes-preview'||act==='notes-edit'){
+    const ta=$('#notes'),v=$('#notesView'); if(!ta||!v) return;
+    if(act==='notes-preview'){
+      v.innerHTML=window.KY_RICH?KY_RICH.render(ta.value||'*（笔记为空）*'):esc(ta.value);
+      if(window.KY_RICH) KY_RICH.mount(v);
+      v.hidden=false; ta.style.display='none';
+    }else{ v.hidden=true; ta.style.display=''; ta.focus(); }
+    return;
+  }
+  if(act==='pick'){ const q=S.sampleQuestions.find(x=>x.id===id); if(!q) return;
+    const a=state.answers[id]||{}; a.pick=el.dataset.k; a.correct=(q.answer===el.dataset.k);
+    state.answers[id]=a; if(a.correct===false) state.wrong[id]=1; else delete state.wrong[id];
+    save(); render(); return; }
+  if(act==='submit'){ const q=S.sampleQuestions.find(x=>x.id===id); if(!q) return;
+    const a=state.answers[id]||{};
+    if(q.type!=='longform'){ if(!a.pick){ alert('先选一个答案'); return; }
+      a.correct=(a.pick===q.answer); if(!a.correct) state.wrong[id]=1; else delete state.wrong[id];
+    }else{ const ta=document.querySelector('textarea[data-id="'+id+'"]'); a.text=ta?ta.value:''; a.correct=null; }
+    a.t=Date.now(); state.answers[id]=a; save(); render(); return; }
+  if(act==='time'){ state.events.push({t:Date.now(),minutes:Number(id)}); save(); render(); return; }
+  if(act==='reset'){ if(confirm('清空本演示台的勾选、作答、错题、时长与笔记？')){
+    state={done:{},answers:{},wrong:{},notes:'',events:[]}; save(); render(); } return; }
+});
+$('#stage').addEventListener('change',e=>{
+  const el=e.target;
+  if(el.id==='aiAutoSave'){ SAI.autoSave=el.checked; saveSAI(); return; }
+  if(el.dataset.act==='task'){ state.done[el.dataset.id]=el.checked; save(); render(); }
+});
+$('#stage').addEventListener('input',e=>{
+  const t=e.target;
+  if(t.id==='notes'){ state.notes=t.value; save(); }
+  const aiMap={aiSchool:'school',aiMajor:'major',aiYear:'year',aiDomain:'domain'};
+  if(aiMap[t.id]){ SAI.query[aiMap[t.id]]=(t.id==='aiYear')?(Number(t.value)||2026):t.value; saveSAI(); }
+});
+$('#stage').addEventListener('blur',e=>{
+  if(e.target.tagName==='TEXTAREA' && e.target.dataset.id){
+    const a=state.answers[e.target.dataset.id]||{}; a.text=e.target.value; state.answers[e.target.dataset.id]=a; save(); }
+},true);
+
+/* ---------------- 汇报模式 ---------------- */
+const _bp=$('#btnPresent'); if(_bp) _bp.onclick=()=>{ present=!present; document.body.classList.toggle('present',present);
+  _bp.textContent=present?'退出汇报模式':'汇报模式';
+  if(present){ go('overview'); } };
+
+/* ---------------- AI 答疑：输入框 + 自定义模型 + 截图提问 ----------------
+ * 截图链路参考「用友U8接入自动化 / 05_学生自查」：
+ *   区域截图 → 自动进图片框 → 图片转 data:image → 随问题组装 image_url → OpenAI 兼容接口
+ * 该工程用 Alt+Z 热键 + SSE 推送；本台是纯静态 file:// 页面，改用浏览器原生
+ * getDisplayMedia 抓屏 + 拖拽框选裁剪，并保留 Ctrl+V 粘贴 / 拖拽 / 选文件三条入口。
+ */
+const AI_CFG_KEY='ky_ai_cfg_v1', AI_LOG_KEY='ky_ai_log_v1', MAX_IMGS=6;
+const DEFAULT_SYS='你是考研备考助教，服务对象是准备全国硕士研究生招生考试的学生。'+
+  '回答要结论先行、分点清楚；涉及政策与流程时区分「官方规定」与「经验建议」，不确定的地方明确说明，不编造日期和数字。'+
+  '当前学习台包含全程时间轴、院校与录取、科目与大纲，以及政治、英语、数学三个平级学习台（英语台含记单词模块：四题型、FSRS、错词本、熟词僻义），另有刷题套卷、计划看板与资料笔记。'+
+  '学生上传截图时，先说明你看到了什么，再讲解题目或指出问题，最后给出可执行的下一步。';
+let aiCfg=loadAiCfg(), aiImgs=[], aiBusy=false;
+let aiLog=[]; try{ aiLog=JSON.parse(localStorage.getItem(AI_LOG_KEY)||'[]'); }catch(e){ aiLog=[]; }
+
+function loadAiCfg(){
+  try{
+    const raw=localStorage.getItem(AI_CFG_KEY);
+    if(raw){ const d=JSON.parse(raw); if(d&&Array.isArray(d.models)&&d.models.length) return d; }
+  }catch(e){}
+  const p=window.KY_AI_PRESET;
+  return p?JSON.parse(JSON.stringify(p)):{active:'',models:[],demo:false};
+}
+function saveAiCfg(){ try{ localStorage.setItem(AI_CFG_KEY,JSON.stringify(aiCfg)); }catch(e){} }
+function saveAiLog(){ try{ localStorage.setItem(AI_LOG_KEY,JSON.stringify(aiLog.slice(-40))); }catch(e){} }
+function activeModel(){ return aiCfg.models.find(m=>m.id===aiCfg.active)||null; }
+function isLive(){ const m=activeModel(); return !aiCfg.demo&&!!(m&&m.base_url&&m.model&&m.api_key); }
+function endpoint(base){
+  const b=String(base||'').trim().replace(/\/+$/,'');
+  return /\/chat\/completions$/.test(b)?b:b+'/chat/completions';
+}
+function extraParams(base,model){
+  /* 项目实测约定：sensenova 要 reasoning_effort:none；DeepSeek / flash-lite 关闭 thinking */
+  const b=String(base||'').toLowerCase(), m=String(model||'').toLowerCase();
+  if(b.includes('sensenova')) return {reasoning_effort:'none'};
+  if(m.includes('deepseek')||m.includes('flash-lite')) return {thinking:{type:'disabled'}};
+  return {};
+}
+/* 通道选择：由启动器以 http://127.0.0.1:8766 打开时走本机代理（同源、无 CORS 预检）；
+   直接双击 file:// 打开时走浏览器直连。2026-11-07 实测：DeepSeek 官方预检 200 且回 ACAO，
+   直连可用（含图片）；SenseNova 的 OPTIONS 返回 404，直连会被浏览器拦，需走代理。 */
+let AI_PROXY=false;   /* 由 /api/health 实测决定，不靠协议猜：预览面板也是 http: 但不是本代理 */
+(async function(){
+  try{
+    const r=await fetch('/api/health',{cache:'no-store'});
+    AI_PROXY = !!(r.ok && (await r.json()).proxy);
+  }catch(e){ AI_PROXY=false; }
+  try{ aiRender(); }catch(e){}
+})();
+function proxyMode(){ return AI_PROXY===true; }
+function channelText(){ return proxyMode()
+  ?'本地代理 127.0.0.1:8766 · 同源转发，5 个模型均可调用（含 SenseNova）'
+  :'浏览器直连 · 建议用 DeepSeek；SenseNova 上游不处理 CORS 预检，会被浏览器拦下'; }
+async function postChat(m,payload,signal){
+  const via=proxyMode();
+  const r=await fetch(via?'/api/chat':endpoint(m.base_url),{method:'POST',signal:signal,
+    headers:via?{'Content-Type':'application/json'}
+      :{'Content-Type':'application/json','Authorization':'Bearer '+m.api_key},
+    body:JSON.stringify(via?{base_url:m.base_url,api_key:m.api_key,model:m.model,payload:payload}:payload)});
+  if(!r.ok){ let t=''; try{ t=(await r.text()).slice(0,220); }catch(e){}
+    throw new Error('HTTP '+r.status+(t?' · '+t:'')); }
+  return await r.json();
+}
+function setMsg(t,bad){ const el=$('#setMsg'); if(!el)return;
+  el.textContent=t; el.classList.toggle('bad',!!bad); }
+function aiHint(t){ const el=$('#aiHint'); if(el) el.textContent=t; }
+
+/* ---------- 对话渲染 ---------- */
+const QUICK=[
+  ['现在该做什么？',()=>`今天是 ${today().toLocaleDateString('zh-CN')}，距 2027 考研初试还有 ${days()} 天，当前阶段为「${phaseName(currentPhase())}」。按时间轴，这一阶段的动作是：${T.nodes.filter(inRange).map(n=>n.title).join('、')||'阶段衔接'}。建议先完成网上确认，再进入按考试时间计时的整套模考。`],
+  ['我的科目考几门？',()=>`当前 track 是「${curTrack().name}」，属于 ${S.structures.find(s=>s.id===curTrack().structure).name} 结构：${curTrack().subjects.map(s=>s.code+' '+s.name+'（'+s.score+'分）').join('、')}。${curTrack().desc}`],
+  ['这个台子怎么扩展？',()=>`外壳（页签、状态、AI 通道）只有一份；换考试时只替换「数据/」里的流程与题库文件，页面代码不动。同一套结构可以接法考、考公。`],
+  ['院校数据从哪来？',()=>`「院校与录取」页的数据由人工录入，不抓取任何网站。学信网用户协议明确禁止自动化脚本批量采集，因此数据一律来自院校研究生院官网的招生简章、专业目录、复试办法与拟录取名单，每个数字都带年份、出处与核实状态。`]
+];
+function aiRender(){
+  const m=activeModel(), live=isLive();
+  const st=$('#aiState');
+  if(st){ st.textContent=live?('已配置 · '+String(m.label).slice(0,12)):(aiCfg.demo?'演示模式':'演示态');
+    st.classList.toggle('live',live); }
+  const note=live?'':`<div class="demo-note">演示态：没有可用的模型配置（或已开启演示模式），下面的回答是本地示例内容，
+    不是模型输出，也不会发送任何网络请求。点右上角「模型设置」选择或新增模型，保存后即可调用真实模型。</div>`;
+  const log=aiLog.length?aiLog.map(x=>`<div class="bubble ${x.r}">
+      <div class="who">${x.r==='u'?'你':'考研答疑'}</div>${x.r==='a'
+        ?(window.KY_RICH?KY_RICH.render(x.t||''):esc(x.t||'').replace(/\n/g,'<br>'))
+        :esc(x.t||'').replace(/\n/g,'<br>')}
+      ${(x.imgs&&x.imgs.length)?x.imgs.map(d=>`<img src="${d}" alt="提问截图">`).join(''):''}</div>`).join('')
+    : '<p class="muted">在下方输入框直接提问；也可以截图后 Ctrl+V 粘贴、拖拽图片进来，或点「截图」框选题目。快捷问题会带上当前时间轴与科目上下文。</p>';
+  const chan=live?`<div style="margin:6px 0;padding:7px 9px;border-radius:8px;background:#f2f6fb;color:#4a5b6d;font-size:12px;line-height:1.6">通道：${channelText()}</div>`:'';
+  $('#aiBody').innerHTML=note+chan+log;
+  if(window.KY_RICH) KY_RICH.mount($('#aiBody'));   /* 渲染 $...$ 公式 */
+  $('#aiBody').scrollTop=99999;
+}
+function demoAnswer(q,imgs){
+  return '【演示态 · 本地示例回答，不是模型输出】\n'+
+    (imgs.length?`已收到 ${imgs.length} 张图片，演示态不解析图片内容。\n`:'')+
+    '你的问题：'+(q||'（只上传了截图）')+'\n\n'+
+    `当前上下文：今天是 ${today().toLocaleDateString('zh-CN')}，距 2027 考研初试还有 ${days()} 天，阶段为「${phaseName(currentPhase())}」；`+
+    `当前科目结构为「${curTrack().name}」。\n`+
+    '配置真实模型后，这里会显示模型结合时间轴、科目与上传截图生成的完整回答。';
+}
+
+/* ---------- 真实模型调用（OpenAI 兼容） ---------- */
+async function callModel(q,imgs){
+  const m=activeModel();
+  const hist=aiLog.filter(x=>!x.pending&&(x.r==='u'||x.r==='a')).slice(-7,-1)
+    .map(x=>({role:x.r==='u'?'user':'assistant',content:String(x.t||'').slice(0,1800)}));
+  const userContent=[{type:'text',text:q||'请看我上传的截图，先说明你看到了什么，再讲解并给出可执行的下一步。'}];
+  imgs.forEach(d=>userContent.push({type:'image_url',image_url:{url:d}}));
+  const payload=Object.assign({
+    model:m.model,
+    messages:[{role:'system',content:m.systemPrompt||DEFAULT_SYS}].concat(hist).concat(
+      [{role:'user',content:imgs.length?userContent:(q||'请提问')}]),
+    temperature:Number(m.temperature)||0.25, max_tokens:2500, stream:false
+  },extraParams(m.base_url,m.model));
+  const ctrl=new AbortController(), timer=setTimeout(()=>ctrl.abort(),90000);
+  let d;
+  try{ d=await postChat(m,payload,ctrl.signal); }
+  finally{ clearTimeout(timer); }
+  const txt=d&&d.choices&&d.choices[0]&&d.choices[0].message&&d.choices[0].message.content;
+  if(typeof txt!=='string') throw new Error('返回格式不是 chat.completions');
+  return txt;
+}
+async function aiSend(){
+  if(aiBusy)return;
+  const ta=$('#aiQ'), q=(ta.value||'').trim();
+  if(!q&&!aiImgs.length){ aiHint('先输入问题，或放一张截图'); return; }
+  aiHint('可粘贴 / 拖拽截图');
+  const imgs=aiImgs.slice();
+  aiLog.push({r:'u',t:q||'[截图提问]',imgs:imgs});
+  ta.value=''; aiImgs=[]; renderImgs(); aiRender();
+  const m=activeModel();
+  if(!isLive()){
+    aiLog.push({r:'a',t:demoAnswer(q,imgs)}); saveAiLog(); aiRender(); return;
+  }
+  if(imgs.length&&m.vision===false){
+    aiLog.push({r:'a',t:'当前模型「'+m.label+'」未勾选「支持图片」，图片不会发送。请在模型设置里换一个支持视觉的模型，或勾选「支持图片」后重试。'});
+    saveAiLog(); aiRender(); return;
+  }
+  aiBusy=true; $('#btnSend').disabled=true;
+  aiLog.push({r:'a',t:'思考中…',pending:true}); aiRender();
+  try{
+    aiLog[aiLog.length-1]={r:'a',t:await callModel(q,imgs)};
+  }catch(e){
+    aiLog[aiLog.length-1]={r:'a',t:'调用失败：'+e.message+
+      '。可在「模型设置」里点「测试连接」排查；若浏览器提示跨域（CORS）或网络不可达，需要改用允许浏览器直连的网关或本机代理。'};
+  }
+  aiBusy=false; $('#btnSend').disabled=false; saveAiLog(); aiRender();
+}
+
+/* ---------- 图片：压缩 / 预览 / 粘贴 / 拖拽 / 选文件 / 屏幕截图 ---------- */
+function compress(src){
+  return new Promise((res,rej)=>{
+    const img=new Image();
+    img.onload=()=>{
+      const max=1600; let w=img.naturalWidth||img.width,h=img.naturalHeight||img.height;
+      if(Math.max(w,h)>max){ const k=max/Math.max(w,h); w=Math.round(w*k); h=Math.round(h*k); }
+      const c=document.createElement('canvas'); c.width=w; c.height=h;
+      c.getContext('2d').drawImage(img,0,0,w,h);
+      res(c.toDataURL('image/jpeg',0.88));
+    };
+    img.onerror=()=>rej(new Error('图片解码失败')); img.src=src;
+  });
+}
+function fileToDataUrl(f){
+  return new Promise((res,rej)=>{
+    const r=new FileReader();
+    r.onload=()=>compress(r.result).then(res).catch(rej);
+    r.onerror=()=>rej(new Error('读取图片失败'));
+    r.readAsDataURL(f);
+  });
+}
+function addImage(d){
+  if(aiImgs.length>=MAX_IMGS){ aiHint('最多 '+MAX_IMGS+' 张，先移除几张'); return; }
+  aiImgs.push(d); renderImgs(); aiHint('已加入 '+aiImgs.length+' 张，输入问题后点发送');
+}
+function renderImgs(){
+  $('#aiImgs').innerHTML=aiImgs.map((d,i)=>`<div class="thumb"><img src="${d}" alt="截图 ${i+1}">
+    <button data-i="${i}" title="移除">×</button></div>`).join('');
+}
+$('#aiImgs').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  aiImgs.splice(Number(b.dataset.i),1); renderImgs(); aiHint('可粘贴 / 拖拽截图');
+});
+document.addEventListener('paste',e=>{
+  if(!$('#ai').classList.contains('open'))return;
+  const items=(e.clipboardData||{}).items||[]; let hit=false;
+  for(const it of items){
+    if(it.type&&it.type.indexOf('image/')===0){
+      const f=it.getAsFile(); if(!f)continue; hit=true;
+      fileToDataUrl(f).then(addImage).catch(err=>aiHint(err.message));
+    }
+  }
+  if(hit)e.preventDefault();
+});
+$('#ai').addEventListener('dragover',e=>e.preventDefault());
+$('#ai').addEventListener('drop',e=>{
+  e.preventDefault();
+  const fs=Array.from(e.dataTransfer.files||[]).filter(f=>f.type.indexOf('image/')===0);
+  fs.slice(0,MAX_IMGS).forEach(f=>fileToDataUrl(f).then(addImage).catch(err=>aiHint(err.message)));
+});
+$('#btnPickImg').onclick=()=>$('#aiFile').click();
+$('#aiFile').onchange=e=>{
+  Array.from(e.target.files||[]).slice(0,MAX_IMGS)
+    .forEach(f=>fileToDataUrl(f).then(addImage).catch(err=>aiHint(err.message)));
+  e.target.value='';
+};
+/* 屏幕捕获 → 全屏冻结 → 拖拽框选 → 松开即截（与 U8 项目 Alt+Z 的交互形态一致） */
+function cropOverlay(dataUrl){
+  return new Promise(resolve=>{
+    const ov=document.createElement('div'); ov.className='cropmask';
+    ov.innerHTML='<div class="crophint">拖拽框选要问的区域，松开即完成；按 Esc 取消</div>'+
+      `<img class="cropimg" src="${dataUrl}"><div class="cropbox" id="cropBox"></div>`;
+    document.body.appendChild(ov);
+    const img=ov.querySelector('.cropimg'), box=ov.querySelector('#cropBox');
+    let sx=0,sy=0,dragging=false,finished=false;
+    const done=v=>{ if(finished)return; finished=true; ov.remove();
+      document.removeEventListener('keydown',onKey); resolve(v); };
+    const onKey=e=>{ if(e.key==='Escape')done(null); };
+    document.addEventListener('keydown',onKey);
+    ov.addEventListener('mousedown',e=>{
+      e.preventDefault(); dragging=true; sx=e.clientX; sy=e.clientY;
+      box.style.display='block'; box.style.left=sx+'px'; box.style.top=sy+'px';
+      box.style.width='0'; box.style.height='0';
+    });
+    ov.addEventListener('mousemove',e=>{
+      if(!dragging)return;
+      box.style.left=Math.min(sx,e.clientX)+'px'; box.style.top=Math.min(sy,e.clientY)+'px';
+      box.style.width=Math.abs(e.clientX-sx)+'px'; box.style.height=Math.abs(e.clientY-sy)+'px';
+    });
+    ov.addEventListener('mouseup',e=>{
+      if(!dragging)return; dragging=false;
+      const r=img.getBoundingClientRect();
+      const x1=Math.max(0,Math.min(sx,e.clientX)-r.left), y1=Math.max(0,Math.min(sy,e.clientY)-r.top);
+      const x2=Math.min(r.width,Math.max(sx,e.clientX)-r.left), y2=Math.min(r.height,Math.max(sy,e.clientY)-r.top);
+      if(x2-x1<20||y2-y1<20){ done(dataUrl); return; }   /* 没框出有效区域就用整屏 */
+      const k=(img.naturalWidth||r.width)/r.width;
+      const c=document.createElement('canvas');
+      c.width=Math.round((x2-x1)*k); c.height=Math.round((y2-y1)*k);
+      c.getContext('2d').drawImage(img,x1*k,y1*k,c.width,c.height,0,0,c.width,c.height);
+      done(c.toDataURL('image/jpeg',0.9));
+    });
+  });
+}
+$('#btnShot').onclick=async()=>{
+  if(!navigator.mediaDevices||!navigator.mediaDevices.getDisplayMedia){
+    aiHint('当前浏览器不支持屏幕捕获，请用 Ctrl+V 粘贴截图或点「上传图片」'); return;
+  }
+  let stream=null;
+  try{
+    stream=await navigator.mediaDevices.getDisplayMedia({video:{cursor:'always'},audio:false});
+    const v=document.createElement('video'); v.srcObject=stream;
+    await v.play(); await new Promise(r=>setTimeout(r,220));
+    const c=document.createElement('canvas'); c.width=v.videoWidth; c.height=v.videoHeight;
+    c.getContext('2d').drawImage(v,0,0);
+    const shot=await cropOverlay(c.toDataURL('image/png'));
+    if(shot){ await compress(shot).then(addImage); aiHint('截图已放进图片框，输入问题后点发送'); }
+    else aiHint('已取消截图');
+  }catch(e){ aiHint('截图取消或失败：'+e.message+'。也可直接 Ctrl+V 粘贴'); }
+  finally{ if(stream)stream.getTracks().forEach(t=>t.stop()); }
+};
+
+/* ---------- 模型设置 ---------- */
+function fillSet(){
+  const sel=$('#setProvider');
+  sel.innerHTML=aiCfg.models.length
+    ? aiCfg.models.map(m=>`<option value="${esc(m.id)}">${esc(m.label)}</option>`).join('')
+    : '<option value="">（暂无模型）</option>';
+  sel.value=aiCfg.active||'';
+  const m=activeModel()||{};
+  $('#setLabel').value=m.label||''; $('#setBase').value=m.base_url||'';
+  $('#setModel').value=m.model||''; $('#setKey').value='';
+  $('#setKey').placeholder=m.api_key?('已保存 '+String(m.api_key).length+' 位，留空表示不修改'):'填入 API Key';
+  $('#setTemp').value=(m.temperature===undefined?0.25:m.temperature);
+  $('#setVision').checked=!!m.vision;
+  $('#setSys').value=m.systemPrompt||DEFAULT_SYS;
+  $('#setDemo').checked=!!aiCfg.demo;
+  setMsg('');
+}
+$('#setProvider').onchange=()=>{ aiCfg.active=$('#setProvider').value; saveAiCfg(); fillSet(); aiRender(); };
+$('#setSave').onclick=()=>{
+  let m=aiCfg.models.find(x=>x.id===$('#setProvider').value);
+  if(!m){ m={id:'custom-'+Date.now()}; aiCfg.models.push(m); }
+  m.label=$('#setLabel').value.trim()||'未命名模型';
+  m.base_url=$('#setBase').value.trim(); m.model=$('#setModel').value.trim();
+  const k=$('#setKey').value.trim(); if(k)m.api_key=k;
+  m.temperature=Number($('#setTemp').value)||0.25;
+  m.vision=$('#setVision').checked;
+  m.systemPrompt=$('#setSys').value.trim()||DEFAULT_SYS;
+  aiCfg.active=m.id; aiCfg.demo=$('#setDemo').checked;
+  saveAiCfg(); fillSet(); aiRender(); setMsg('已保存到本机浏览器');
+};
+$('#setAdd').onclick=()=>{
+  const id='custom-'+Date.now();
+  aiCfg.models.push({id,label:'新模型',base_url:'',model:'',api_key:'',vision:false,
+    temperature:0.25,systemPrompt:DEFAULT_SYS});
+  aiCfg.active=id; saveAiCfg(); fillSet(); aiRender(); setMsg('已新增，填好字段后点「保存」');
+};
+$('#setDel').onclick=()=>{
+  if(aiCfg.models.length<=1){ setMsg('至少保留一个模型',true); return; }
+  aiCfg.models=aiCfg.models.filter(x=>x.id!==aiCfg.active);
+  aiCfg.active=aiCfg.models[0].id; saveAiCfg(); fillSet(); aiRender(); setMsg('已删除当前模型');
+};
+$('#setClear').onclick=()=>{
+  if(!confirm('清空本机保存的全部 API Key？清空后回到演示态，不影响演示与汇报。'))return;
+  aiCfg.models.forEach(m=>{m.api_key='';}); saveAiCfg(); fillSet(); aiRender();
+  setMsg('密钥已清空（本机预置文件仍在，外发前请删除 数据/AI模型.js）');
+};
+$('#setTest').onclick=async()=>{
+  const base=$('#setBase').value.trim(), model=$('#setModel').value.trim();
+  const key=$('#setKey').value.trim()||((activeModel()||{}).api_key||'');
+  if(!base||!model||!key){ setMsg('接口地址、模型 ID、API Key 都要填',true); return; }
+  setMsg('测试中…');
+  const payload=Object.assign({model,messages:[{role:'user',content:'请只回复 OK'}],
+    max_tokens:16,stream:false},extraParams(base,model));
+  try{
+    const d=await postChat({base_url:base,api_key:key,model:model},payload);
+    setMsg('连接成功 · 通道：'+(proxyMode()?'本机代理':'浏览器直连')+' · 返回：'
+      +String((d.choices&&d.choices[0]&&d.choices[0].message&&d.choices[0].message.content)||'(空)').slice(0,50));
+  }catch(e){
+    setMsg('测试失败：'+e.message+'。若提示 Failed to fetch，请改用「启动学习台_联网AI.bat」以代理模式打开，或切换为 DeepSeek。',true);
+  }
+};
+$('#setCancel').onclick=()=>$('#setMask').classList.remove('on');
+$('#setMask').onclick=e=>{ if(e.target.id==='setMask')$('#setMask').classList.remove('on'); };
+
+/* ---------- 入口与快捷键 ---------- */
+$('#aiQuick').innerHTML=QUICK.map((q,i)=>`<button data-i="${i}">${esc(q[0])}</button>`).join('');
+$('#aiQuick').addEventListener('click',e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  const q=QUICK[Number(b.dataset.i)];
+  aiLog.push({r:'u',t:q[0]},{r:'a',t:q[1]()});
+  saveAiLog(); aiRender();
+});
+const _ba=$('#btnAI'); if(_ba) _ba.onclick=()=>{ $('#ai').classList.add('open'); aiRender(); setTimeout(()=>$('#aiQ').focus(),260); };
+$('#btnAIClose').onclick=()=>$('#ai').classList.remove('open');
+$('#btnAISet').onclick=()=>{ fillSet(); $('#setMask').classList.add('on'); };
+$('#btnSend').onclick=aiSend;
+$('#aiQ').onkeydown=e=>{
+  if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){ e.preventDefault(); aiSend(); }
+};
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&$('#setMask').classList.contains('on'))$('#setMask').classList.remove('on');
+});
+fillSet();
+aiRender();
+
+/* 打印 / 导出 PDF 时自动展开时间轴的全部详情，便于汇报留档 */
+window.addEventListener('beforeprint', ()=>{
+  document.querySelectorAll('details').forEach(d=>{ d.open = true; });
+});
+
+/* 支持 ?v=timeline 之类的页签直达，与原学习台一致，方便汇报时定位 */
+/* 内嵌三科页把自身高度报给主台，让 iframe 自适应，避免内部滚动条或大片空白 */
+window.addEventListener('message',e=>{
+  if(!e.data || e.data.type!=='sk3-height') return;
+  const f=document.getElementById('skFrame');
+  if(!f || e.source!==f.contentWindow) return;
+  const h=Number(e.data.h);
+  if(h>200) f.style.height=(h+24)+'px';
+});
+
+(function(){
+  const q = new URLSearchParams(location.search);
+  const s=q.get('s');
+  let v=q.get('v');
+  /* 旧书签 ?v=subjects3 与 ?s=xxx 兼容：映射到三个平级学习台 */
+  if(v==='subjects3') v = (s==='politics'||s==='math')?s:'english';
+  if(!v && s && STUDY[s]) v=s;
+  if(v && VIEWS[v]) view = v;
+  const m=q.get('mod'); if(m && STUDY[view]) studyMod[view]=m;
+})();
+
+/* 主台钩子：让 数据/院校AI检索.js 复用外壳能力，检索逻辑不塞进本文件 */
+window.KY_APP={
+  esc:esc, $:$, render:render,
+  getC:()=>C, setC:(v)=>{ C=v; },
+  getSAI:()=>SAI, saveSAI:saveSAI,
+  getSchoolId:()=>schoolId, setSchoolId:(v)=>{ schoolId=v; },
+  activeModel:activeModel, postChat:postChat, proxyMode:proxyMode, extraParams:extraParams
+};
+
+render();
+</script>
+</body>
+</html>

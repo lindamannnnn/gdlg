@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 择校 · 考研学习台</title>
+<style>
+  :root{ --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+         --brand:#2f6b4f; --brand-soft:#d4e4d9;
+         --chong:#a8452a; --chong-soft:#f6e3dc;
+         --wen:#2f6b4f;   --wen-soft:#d4e4d9;
+         --bao:#3a6b8a;   --bao-soft:#dbe7ef;
+         --amber:#8a6320; --amber-soft:#f6ecd0; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:1080px;margin:0 auto;padding:22px 20px 70px}
+
+  /* 顶部一行返回栏 */
+  .bar{display:flex;align-items:center;gap:12px;margin-bottom:20px}
+  .bar a{font-size:13px;color:var(--sub);text-decoration:none;display:inline-flex;align-items:center;gap:4px}
+  .bar a:hover{color:var(--brand)}
+  .bar .ttl{font-family:"Noto Serif SC","Songti SC",serif;font-size:19px;font-weight:700}
+  .bar .step{margin-left:auto;font-size:12px;color:var(--sub)}
+
+  /* ---------- 第 1 屏：选专业 ---------- */
+  .lede{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px 24px;margin-bottom:16px}
+  .lede h2{font-family:"Noto Serif SC",serif;font-size:17px;margin-bottom:6px}
+  .lede p{font-size:13px;color:var(--sub);line-height:1.8}
+  .lede p b{color:var(--brand)}
+
+  .searchbox{display:flex;gap:10px}
+  .searchbox input{flex:1;padding:13px 16px;font-size:15px;border:2px solid var(--brand);border-radius:12px;background:#fffef9;outline:none;color:var(--ink)}
+  .searchbox input::placeholder{color:#b0b6a9}
+
+  .mls{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+  .mls button{background:#fffef9;border:1px solid var(--line);color:var(--sub);border-radius:999px;
+    padding:6px 13px;font-size:12.5px;cursor:pointer;transition:.15s}
+  .mls button:hover{border-color:var(--brand);color:var(--brand)}
+  .mls button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  .hints{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12px;color:var(--sub)}
+  .hints button{background:var(--brand-soft);color:var(--brand);border:none;border-radius:999px;
+    padding:5px 12px;font-size:12.5px;cursor:pointer}
+  .hints button:hover{background:#c3dacd}
+
+  .mlist{margin-top:16px;display:flex;flex-direction:column;gap:8px}
+  .mrow{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:13px 16px;
+    display:flex;align-items:center;gap:12px;cursor:pointer;transition:.15s}
+  .mrow:hover{border-color:var(--brand);box-shadow:0 2px 10px rgba(47,107,79,.08);transform:translateY(-1px)}
+  .mrow .nm{font-size:14.5px;font-weight:600}
+  .mrow .cd{font-size:11.5px;color:#a9b0a2;font-family:ui-monospace,monospace}
+  .mrow .dg{font-size:11px;padding:1px 7px;border-radius:5px;background:var(--brand-soft);color:var(--brand)}
+  .mrow .dg.xs{background:#eee9d8;color:var(--amber)}
+  .mrow .cov{margin-left:auto;font-size:12px;color:var(--sub)}
+  .mrow .cov b{color:var(--brand)}
+  .empty{padding:30px;text-align:center;color:var(--sub);font-size:13px}
+
+  /* ---------- 第 2 屏：填条件 ---------- */
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px}
+  .card h3{font-size:13.5px;font-weight:600;margin-bottom:12px;display:flex;align-items:center;gap:8px}
+  .card h3 .idx{width:20px;height:20px;border-radius:50%;background:var(--brand);color:#fff;
+    font-size:11.5px;display:grid;place-items:center;font-weight:600}
+  .card h3 .tip{font-weight:400;color:var(--sub);font-size:11.5px;margin-left:auto}
+
+  .picked{display:flex;align-items:center;gap:10px;background:var(--brand-soft);border-radius:10px;padding:11px 14px}
+  .picked .nm{font-weight:700;font-size:14px}
+  .picked .meta{font-size:12px;color:var(--brand)}
+  .picked button{margin-left:auto;background:none;border:none;color:var(--brand);font-size:12.5px;cursor:pointer;text-decoration:underline}
+
+  .scorein{display:flex;align-items:center;gap:12px}
+  .scorein input{width:120px;padding:12px 14px;font-size:22px;font-weight:700;font-family:"Noto Serif SC",serif;
+    text-align:center;border:2px solid var(--brand);border-radius:11px;background:#fffef9;outline:none;color:var(--ink)}
+  .scorein .unit{font-size:13px;color:var(--sub)}
+  .scorein .hint{font-size:12px;color:var(--sub);line-height:1.7}
+
+  .chgrp{display:flex;gap:7px;flex-wrap:wrap}
+  .chgrp button{background:#fffef9;border:1px solid var(--line);color:var(--sub);border-radius:8px;
+    padding:5px 11px;font-size:12.5px;cursor:pointer;transition:.15s}
+  .chgrp button:hover{border-color:var(--brand);color:var(--brand)}
+  .chgrp button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  .go{width:100%;margin-top:6px;padding:15px;font-size:15.5px;font-weight:600;letter-spacing:.5px;
+    background:var(--brand);color:#fff;border:none;border-radius:12px;cursor:pointer;transition:.15s}
+  .go:hover{background:#265a42}
+  .go:disabled{background:#b9c4bc;cursor:not-allowed}
+
+  /* ---------- 第 3 屏：结果 ---------- */
+  .summary{display:flex;align-items:center;gap:14px;flex-wrap:wrap;
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin-bottom:12px}
+  .summary .big{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:700}
+  .summary .sc{font-size:12.5px;color:var(--sub)}
+  .summary .sc b{color:var(--brand);font-size:15px}
+  .summary .acts{margin-left:auto;display:flex;gap:8px}
+  .summary .acts button{background:#fffef9;border:1px solid var(--line);color:var(--sub);border-radius:9px;
+    padding:7px 13px;font-size:12.5px;cursor:pointer}
+  .summary .acts button:hover{border-color:var(--brand);color:var(--brand)}
+
+  .warn{border-radius:11px;padding:11px 14px;font-size:12.5px;line-height:1.75;margin-bottom:16px;
+    background:var(--amber-soft);border:1px solid #e8d9a8;color:#7a5d12}
+  .warn b{color:#5f4710}
+  .warn.red{background:#fdeceb;border-color:#f2c1bb;color:#a02c1f}
+  .warn.red b{color:#8c1d12}
+  .warn.orange{background:#fff4e5;border-color:#f0d3a8;color:#8a5a10}
+  .warn.orange b{color:#6e4708}
+
+  .band{margin-bottom:22px}
+  .band h4{display:flex;align-items:center;gap:9px;font-size:14.5px;margin-bottom:4px}
+  .band h4 .dot{width:9px;height:9px;border-radius:50%}
+  .band h4 .n{font-size:12px;font-weight:400;color:var(--sub)}
+  .band .desc{font-size:12px;color:var(--sub);margin:0 0 11px 18px}
+  .band.c .dot{background:var(--chong)} .band.c h4{color:var(--chong)}
+  .band.w .dot{background:var(--wen)}   .band.w h4{color:var(--wen)}
+  .band.b .dot{background:var(--bao)}   .band.b h4{color:var(--bao)}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(276px,1fr));gap:10px}
+  .sc-card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 15px;
+    cursor:pointer;transition:.15s}
+  .sc-card:hover{border-color:var(--brand);box-shadow:0 3px 12px rgba(47,107,79,.09);transform:translateY(-1px)}
+  .sc-card .top{display:flex;align-items:baseline;gap:8px;margin-bottom:7px}
+  .sc-card .nm{font-size:14.5px;font-weight:700}
+  .sc-card .rg{font-size:11.5px;color:var(--sub)}
+  .sc-card .tags{margin-left:auto;display:flex;gap:3px}
+  .sc-card .tags span{font-size:10px;padding:1px 5px;border-radius:4px;background:var(--brand-soft);color:var(--brand)}
+  .sc-card .tags span.self{background:#e6e0f2;color:#5c4d8a}
+  .sc-card .tags span.bq{background:#eee9d8;color:var(--amber)}
+  .sc-card .nums{display:flex;align-items:baseline;gap:10px;font-size:12px;color:var(--sub)}
+  .sc-card .nums .ln{font-size:16px;font-weight:700;font-family:"Noto Serif SC",serif;color:var(--ink)}
+  .sc-card .nums .mg{font-weight:600}
+  .sc-card .nums .mg.p{color:var(--wen)} .sc-card .nums .mg.n{color:var(--chong)}
+  .sc-card .ser{display:flex;align-items:baseline;gap:9px;margin-top:7px;font-size:11px;color:#a9b0a2;flex-wrap:wrap}
+  .sc-card .ser i{font-style:normal}
+  .sc-card .ser i b{color:#6a746a;font-weight:600;font-size:11.5px}
+  .sc-card .ser em{font-style:normal;margin-left:auto;font-size:10.5px;color:#b8bdb2}
+  .sc-card .rk{margin-top:7px;font-size:11.5px;color:var(--amber);line-height:1.6;
+    padding-top:7px;border-top:1px dashed var(--line)}
+  .sc-card .rk span{display:block}
+  .sc-card .rk span::before{content:"· ";color:#c4b48a}
+  .sc-card .mj{margin-top:3px;font-size:12.5px;color:var(--ink);font-weight:600}
+  .sc-card .mj em{font-style:normal;margin-left:6px;font-size:10.5px;font-weight:400;
+    color:#9aa294;background:#f0f2ec;border-radius:4px;padding:1px 5px}
+  .sc-card .forced{display:inline-block;font-size:10px;background:var(--chong-soft);color:var(--chong);
+    border-radius:4px;padding:1px 5px;margin-left:6px}
+  .sc-card .nfb{display:inline-block;font-size:10px;background:#f6e3c5;color:#8a5a00;
+    border-radius:4px;padding:1px 5px;margin-left:6px}
+  .api-hint{background:#fdf6e3;border:1px solid #e8d9a8;color:#7a5c00;border-radius:10px;
+    padding:10px 14px;font-size:12.5px;line-height:1.7;margin-bottom:14px}
+
+  /* ---------- 第 4 屏：详情 ---------- */
+  .dt-hero{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin-bottom:14px}
+  .dt-hero .nm{font-family:"Noto Serif SC",serif;font-size:22px;font-weight:700}
+  .dt-hero .sb{font-size:13px;color:var(--sub);margin-top:5px}
+  .dt-hero .tags{display:flex;gap:5px;margin-top:11px;flex-wrap:wrap}
+  .dt-hero .tags span{font-size:11px;padding:2px 8px;border-radius:5px;background:var(--brand-soft);color:var(--brand)}
+
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  th{text-align:left;padding:9px 12px;background:#f0ede0;color:var(--sub);font-weight:600;
+    font-size:11.5px;border-bottom:1px solid var(--line);white-space:nowrap}
+  td{padding:9px 12px;border-bottom:1px solid #ece9dc}
+  tr:last-child td{border-bottom:none}
+  td .tot{font-size:15px;font-weight:700;font-family:"Noto Serif SC",serif}
+  .natmark{font-size:10px;background:#eee9d8;color:var(--amber);border-radius:4px;padding:1px 5px;margin-left:5px}
+
+  .risks{list-style:none;display:flex;flex-direction:column;gap:8px}
+  .risks li{font-size:12.5px;line-height:1.75;padding-left:16px;position:relative;color:var(--ink)}
+  .risks li::before{content:"!";position:absolute;left:0;top:0;width:12px;height:12px;border-radius:50%;
+    background:var(--amber);color:#fff;font-size:9px;font-weight:700;display:grid;place-items:center;margin-top:4px}
+
+  .src{font-size:11.5px;color:var(--sub);line-height:1.85}
+  .src b{color:var(--ink)}
+
+  .loading{padding:50px;text-align:center;color:var(--sub);font-size:13px}
+  .spin{width:22px;height:22px;border:2.5px solid var(--line);border-top-color:var(--brand);
+    border-radius:50%;margin:0 auto 12px;animation:sp .8s linear infinite}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .hide{display:none!important}
+
+  @media (max-width:640px){
+    .wrap{padding:16px 14px 60px}
+    .grid{grid-template-columns:1fr}
+    .summary .acts{margin-left:0;width:100%}
+    .summary .acts button{flex:1}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="bar">
+    <a href="首页.html">← 返回</a>
+    <span class="ttl" id="barTtl">AI 择校</span>
+    <span class="step" id="barStep"></span>
+  </div>
+
+  <!-- ========== 第 1 屏：选专业 ========== -->
+  <section id="s1">
+    <div class="lede">
+      <h2>先选你要考的专业</h2>
+      <p>写清楚专业，系统才能拿你的分数去比对的 <b>是同一专业的复试线</b>。同一所学校不同专业线差很大，选错专业结论会全错。</p>
+    </div>
+    <div class="searchbox">
+      <input id="kw" type="text" placeholder="输入专业名或代码，如 会计、计算机、临床医学、1253…" autocomplete="off">
+    </div>
+    <div class="mls" id="mls"></div>
+    <div class="hints" id="hints"></div>
+    <div class="mlist" id="mlist"></div>
+  </section>
+
+  <!-- ========== 第 2 屏：填条件 ========== -->
+  <section id="s2" class="hide">
+    <div class="card">
+      <h3><span class="idx">1</span>已选专业</h3>
+      <div class="picked" id="picked"></div>
+    </div>
+
+    <div class="card">
+      <h3><span class="idx">2</span>你的预估总分<span class="tip">用最近一次模考或目标分</span></h3>
+      <div class="scorein">
+        <input id="score" type="number" min="100" max="500" placeholder="____">
+        <span class="unit">分</span>
+        <div class="hint" id="scoreHint">填总分即可。系统拿它和院校近三年复试线比，<br>算出「线差」再分冲、稳、保。卡片上的「参考线」<br>是近三年加权值（最近年×0.5、前一年×0.3、再前×0.2），<br>不是某一年的真实线；每年真实线见卡片下方小字。</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3><span class="idx">3</span>地区<span class="tip">不选＝全国</span></h3>
+      <div class="chgrp" id="regions"></div>
+    </div>
+
+    <div class="card">
+      <h3><span class="idx">4</span>院校层次<span class="tip">不选＝不限</span></h3>
+      <div class="chgrp" id="levels"></div>
+    </div>
+
+    <div class="card">
+      <h3><span class="idx">5</span>目标校<span class="tip">选填：只看这所学校在不在池子里、落在哪一档</span></h3>
+      <div class="scorein">
+        <input id="tgschool" type="text" placeholder="学校名，如：杭州电子科技大学">
+      </div>
+    </div>
+
+    <button class="go" id="btnGo">生成冲稳保建议</button>
+  </section>
+
+  <!-- ========== 第 3 屏：结果 ========== -->
+  <section id="s3" class="hide">
+    <div class="summary" id="summary"></div>
+    <div class="warn">
+      <b>先看这句：复试线 ≠ 录取分。</b>下面的线是各校官方公布的<b>复试最低分</b>，只是进复试的门槛。
+      热门院校过线人数远超招生计划，实际录取分往往高出 10–40 分。本页结论用于<b>缩小范围</b>，最终要以目标院校研招网的拟录取名单为准。
+    </div>
+    <div id="natwarn"></div>
+    <div id="bands"></div>
+  </section>
+
+  <!-- ========== 第 4 屏：学校详情 ========== -->
+  <section id="s4" class="hide"></section>
+</div>
+
+<script>
+const API = location.origin;
+const MENLEI = [["01","哲学"],["02","经济学"],["03","法学"],["04","教育学"],["05","文学"],
+  ["06","历史学"],["07","理学"],["08","工学"],["09","农学"],["10","医学"],["11","军事学"],
+  ["12","管理学"],["13","艺术学"],["14","交叉学科"]];
+const REGIONS = ["北京","上海","广东","江苏","浙江","山东","四川","湖北","湖南","陕西","河南",
+  "河北","安徽","福建","江西","山西","辽宁","吉林","黑龙江","天津","重庆","云南","贵州",
+  "广西","海南","甘肃","青海","宁夏","新疆","西藏","内蒙古"];
+const LEVELS = ["985","211","双一流","双非","自划线"];
+const HOT = ["会计","计算机","临床医学","金融","法学","新闻传播","学科教学","公共管理","电子信息","机械工程"];
+
+const st = { code:"", name:"", deg:"", score:0, regions:[], levels:[], ml:"", kw:"", data:null };
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?"":s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- 第 1 屏 ---------- */
+function renderMls(){
+  $("mls").innerHTML = MENLEI.map(([k,v]) =>
+    `<button data-ml="${k}" class="${st.ml===k?"on":""}">${v}</button>`).join("");
+  $("mls").querySelectorAll("button").forEach(b => b.onclick = () => {
+    st.ml = st.ml === b.dataset.ml ? "" : b.dataset.ml;
+    renderMls(); loadMajors();
+  });
+}
+function renderHints(){
+  $("hints").innerHTML = `<span>常见：</span>` +
+    HOT.map(h => `<button data-kw="${h}">${h}</button>`).join("");
+  $("hints").querySelectorAll("button").forEach(b => b.onclick = () => {
+    st.kw = b.dataset.kw; $("kw").value = st.kw; st.ml = ""; renderMls(); loadMajors();
+  });
+}
+async function loadMajors(){
+  const q = new URLSearchParams();
+  if (st.kw) q.set("q", st.kw);
+  if (st.ml) q.set("ml", st.ml);
+  q.set("limit", "60");
+  $("mlist").innerHTML = `<div class="loading"><div class="spin"></div>正在查专业目录…</div>`;
+  try{
+    const r = await fetch(`${API}/api/kaoyan/majors?` + q);
+    const d = await r.json();
+    if (d.error) throw new Error(d.error);
+    if (!d.items.length){
+      $("mlist").innerHTML = `<div class="empty">没找到匹配的专业。<br>换个说法试试，比如「会计」写成「会计学」。</div>`;
+      return;
+    }
+    $("mlist").innerHTML = d.items.map(it => `
+      <div class="mrow" data-code="${it.code}" data-name="${esc(it.name)}" data-deg="${esc(it.deg)}">
+        <span class="nm">${esc(it.name)}</span>
+        <span class="cd">${it.code}</span>
+        <span class="dg ${it.deg==="学硕"?"xs":""}">${esc(it.deg||"")}</span>
+        <span class="cov"><b>${it.schools}</b> 所院校 · ${it.n} 条分数线</span>
+      </div>`).join("");
+    $("mlist").querySelectorAll(".mrow").forEach(el => el.onclick = () => {
+      st.code = el.dataset.code; st.name = el.dataset.name; st.deg = el.dataset.deg;
+      toStep2();
+    });
+  }catch(e){
+    $("mlist").innerHTML = `<div class="empty">查不到数据：${esc(e.message)}</div>`;
+  }
+}
+$("kw").addEventListener("input", e => {
+  clearTimeout(window._t);
+  window._t = setTimeout(() => { st.kw = e.target.value.trim(); loadMajors(); }, 300);
+});
+
+/* ---------- 第 2 屏 ---------- */
+function toStep2(){
+  $("picked").innerHTML = `
+    <span class="nm">${esc(st.name)}</span>
+    <span class="meta">代码 ${st.code} · ${esc(st.deg||"")}</span>
+    <button onclick="backTo1()">重新选</button>`;
+  renderRegions(); renderLevels();
+  show("s2"); $("barStep").textContent = "第 2 步 / 共 3 步";
+  setTimeout(() => $("score").focus(), 80);
+}
+window.backTo1 = () => { show("s1"); $("barStep").textContent = ""; };
+
+function renderRegions(){
+  $("regions").innerHTML = REGIONS.map(r =>
+    `<button data-r="${r}" class="${st.regions.includes(r)?"on":""}">${r}</button>`).join("");
+  $("regions").querySelectorAll("button").forEach(b => b.onclick = () => {
+    const r = b.dataset.r;
+    st.regions.includes(r) ? st.regions = st.regions.filter(x=>x!==r) : st.regions.push(r);
+    renderRegions();
+  });
+}
+function renderLevels(){
+  $("levels").innerHTML = LEVELS.map(l =>
+    `<button data-l="${l}" class="${st.levels.includes(l)?"on":""}">${l}</button>`).join("");
+  $("levels").querySelectorAll("button").forEach(b => b.onclick = () => {
+    const l = b.dataset.l;
+    st.levels.includes(l) ? st.levels = st.levels.filter(x=>x!==l) : st.levels.push(l);
+    renderLevels();
+  });
+}
+$("btnGo").onclick = () => {
+  const v = parseInt($("score").value, 10);
+  if (!v || v < 100 || v > 500){ alert("请填一个 100–500 之间的总分"); $("score").focus(); return; }
+  st.score = v; runRecommend();
+};
+
+/* ---------- 第 3 屏 ---------- */
+async function runRecommend(){
+  show("s3"); $("barStep").textContent = "第 3 步 / 共 3 步";
+  $("summary").innerHTML = `<div class="loading"><div class="spin"></div>正在比对近三年复试线…</div>`;
+  $("bands").innerHTML = "";
+  $("natwarn").innerHTML = "";
+  const q = new URLSearchParams({ code: st.code, score: st.score, size: 100 });
+  if (st.regions.length) q.set("region", st.regions.join(","));
+  if (st.levels.length) q.set("level", st.levels.join(","));
+  const tgs = $("tgschool").value.trim();
+  if (tgs) q.set("kw", tgs);
+  try{
+    const d = await (await fetch(`${API}/api/kaoyan/recommend?` + q)).json();
+    if (d.error) throw new Error(d.error);
+    st.data = d;
+    renderNatWarn(d); renderSummary(d); renderBands(d);
+  }catch(e){
+    $("summary").innerHTML = `<div class="empty">生成失败：${esc(e.message)}</div>`;
+  }
+}
+function renderNatWarn(d){
+  const el = $("natwarn");
+  const nr = d.national_ref;
+  if (d.below_line && nr && nr.b){
+    el.innerHTML = `<div class="warn red"><b>分数没过国家线：</b>${nr.year} 年「${esc(nr.category)}」B 区国家线为 <b>${nr.b}</b> 分，你的预估 ${d.score} 分还差 ${nr.b - d.score} 分——没过国家线，任何学校都无法投档。下面的院校列表仅供参考，请先核对预估分，或尽早调整备考/规划路径。</div>`;
+  } else if (d.below_a && nr && nr.a){
+    el.innerHTML = `<div class="warn orange"><b>只够 B 区线：</b>${nr.year} 年「${esc(nr.category)}」A 区国家线为 <b>${nr.a}</b> 分（B 区 ${nr.b} 分），你的预估 ${d.score} 分未过 A 区线——只有 B 区院校可以投档，A 区院校即使列出来也录不了。</div>`;
+  } else {
+    el.innerHTML = "";
+  }
+}
+function renderSummary(d){
+  const fl = [];
+  if (st.regions.length) fl.push(st.regions.join("、"));
+  if (st.levels.length) fl.push(st.levels.join("、"));
+  const tgs = $("tgschool").value.trim();
+  if (tgs) fl.push("目标校：" + tgs);
+  $("summary").innerHTML = `
+    <span class="big">${esc(d.name)}</span>
+    <span class="sc">预估 <b>${d.score}</b> 分 · 依据 ${d.years.join(" / ")} 年复试线 · ${fl.length?"筛选："+fl.join("；"):"全国范围"}</span>
+    <span class="acts">
+      <button onclick="toStep2()">改条件</button>
+      <button onclick="backTo1()">换专业</button>
+    </span>`;
+}
+window.toStep2 = toStep2;
+
+function renderBands(d){
+  const total = (d.counts.chong||0) + (d.counts.wen||0) + (d.counts.bao||0);
+  // 后端引导文案（保组结构性为空等）：渲染在分组之前
+  const hintBar = (d.hints && d.hints.length)
+    ? d.hints.map(h=>`<div class="api-hint">${esc(h)}</div>`).join("") : "";
+  if (!total){
+    $("bands").innerHTML = `<div class="card"><div class="empty">
+      这个专业在分数线库里没有可用的单独划线记录。<br>
+      常见原因：该代码下只有学位点、往年未单独公布专业线，或数据年份太少。<br>
+      建议换个相近专业（如「法律(非法学)」「法律(法学)」要分开选）再试。
+    </div></div>`;
+    return;
+  }
+  const meta = [
+    ["chong","c","冲","线差 +5% 以内：够得着，但不稳，需要复试表现补"],
+    ["wen","w","稳","线差 +5%～12%：正常发挥有较大机会"],
+    ["bao","b","保","线差 +12% 以上：留作兜底，别把全部希望放这里"]
+  ];
+  $("bands").innerHTML = hintBar + meta.map(([k,cls,lb,desc]) => {
+    const arr = d.bands[k] || [];
+    if (!arr.length) return `
+      <div class="band ${cls}">
+        <h4><span class="dot"></span>${lb}<span class="n">（该档没有符合筛选的院校）</span></h4>
+        <p class="desc">${desc}</p>
+      </div>`;
+    return `
+      <div class="band ${cls}">
+        <h4><span class="dot"></span>${lb}<span class="n">共 ${d.counts[k]} 所，显示前 ${arr.length} 所</span></h4>
+        <p class="desc">${desc}</p>
+        <div class="grid">${arr.map(it => cardHTML(it)).join("")}</div>
+      </div>`;
+  }).join("");
+  $("bands").querySelectorAll(".sc-card").forEach(el => el.onclick = () => openSchool(el.dataset.school));
+}
+function cardHTML(it){
+  const tg = [];
+  if (it.tags.includes("985")) tg.push(`<span>985</span>`);
+  if (it.tags.includes("211") && !it.tags.includes("985")) tg.push(`<span>211</span>`);
+  if (it.tags.includes("双一流") && !it.tags.includes("985") && !it.tags.includes("211")) tg.push(`<span>双一流</span>`);
+  if (it.self) tg.push(`<span class="self">自划线</span>`);
+  if (it.ab === "B区") tg.push(`<span class="bq">B区</span>`);
+  const pos = it.margin >= 0;
+  const ser = (it.series||[]).slice().sort((a,b)=>a.y-b.y)
+    .map(p=>`<i>${p.y} <b>${p.line}</b></i>`).join("");
+  return `
+    <div class="sc-card" data-school="${esc(it.school)}">
+      <div class="top">
+        <span class="nm">${esc(it.school)}</span>
+        <span class="rg">${esc(it.region||"")}</span>
+        <span class="tags">${tg.join("")}</span>
+      </div>
+      ${it.major?`<div class="mj">${esc(it.major)}${it.fam?`<em>${esc(it.fam)}</em>`:""}</div>`:""}
+      <div class="nums">
+        <span>参考线 <span class="ln">${it.line}</span></span>
+        <span class="mg ${pos?"p":"n"}" title="超线幅度：你的分数相对参考线的差距（括号内为百分比），分组按它划：+5%内冲、+5~12%稳、+12%以上保">${pos?"+":""}${it.margin} 分（${pos?"+":""}${it.pct}%）</span>
+        ${it.seats?`<span>招 ${it.seats}</span>`:""}
+        ${it.nonfull?`<span class="nfb">非全日制</span>`:""}
+        ${it.forced?`<span class="forced">线无门槛</span>`:""}
+      </div>
+      <div class="ser">${ser}<em>${it.natonly?"历年均执行国家线":("近 "+it.nyear+" 年单独划线")}</em></div>
+      ${it.risks.length?`<div class="rk">${it.risks.slice(0,2).map(r=>`<span>${esc(r)}</span>`).join("")}</div>`:""}
+    </div>`;
+}
+
+/* ---------- 第 4 屏：详情 ---------- */
+async function openSchool(school){
+  show("s4"); $("barStep").textContent = "院校详情";
+  $("s4").innerHTML = `<div class="loading"><div class="spin"></div>正在读 ${esc(school)} 的分数线…</div>`;
+  try{
+    const q = new URLSearchParams({ school, code: st.code });
+    const d = await (await fetch(`${API}/api/kaoyan/school?` + q)).json();
+    if (d.error) throw new Error(d.error);
+    renderSchool(school, d);
+  }catch(e){
+    $("s4").innerHTML = `<div class="empty">读不到：${esc(e.message)}</div>`;
+  }
+}
+function renderSchool(school, d){
+  const it = (st.data?.bands.chong||[]).concat(st.data?.bands.wen||[], st.data?.bands.bao||[])
+    .find(x => x.school === school) || {};
+  const cols = d.colleges || [];
+  const tags = (it.tags||[]).map(t=>`<span>${t}</span>`).join("") + (it.self?`<span>自划线</span>`:"");
+  let html = `
+    <div class="dt-hero">
+      <div class="nm">${esc(school)}</div>
+      <div class="sb">${esc(st.name)}（${st.code}） · ${esc(it.region||"")}${it.ab?" · "+it.ab:""} · 你的分差 ${it.margin>=0?"+":""}${it.margin||0} 分</div>
+      <div class="tags">${tags}</div>
+    </div>`;
+
+  if (it.risks && it.risks.length){
+    html += `<div class="card"><h3>这所学校要注意</h3>
+      <ul class="risks">${it.risks.map(r=>`<li>${esc(r)}</li>`).join("")}</ul></div>`;
+  }
+
+  if (!cols.length){
+    html += `<div class="card"><div class="empty">这个专业在该校没有可用的分数线记录</div></div>`;
+  } else {
+    html += cols.map(c => {
+      const rows = (c.series||[]).slice().sort((a,b)=>b.year-a.year);
+      const body = rows.map(r=>{
+        const sub = [];
+        if (r.pol) sub.push(`政治/管综 ${r.pol}`);
+        if (r.eng) sub.push(`外语 ${r.eng}`);
+        if (r.s1) sub.push(`业务课一 ${r.s1}`);
+        if (r.s2) sub.push(`业务课二 ${r.s2}`);
+        return `<tr>
+          <td>${r.year}</td>
+          <td><span class="tot">${r.total||"—"}</span></td>
+          <td style="font-size:11.5px;color:#7d867a">${sub.join(" · ")||"—"}</td>
+          <td style="font-size:11.5px;color:#7d867a">${esc(r.note||"")}</td>
+        </tr>`;
+      }).join("");
+      return `
+        <div class="card">
+          <h3>${esc(c.college||"不区分院系")}<span class="tip">${esc(c.major||"")}${c.seats?" · 拟招 "+c.seats+" 人":""}</span></h3>
+          <table>
+            <thead><tr><th style="width:70px">年份</th><th style="width:90px">复试线</th><th>单科线</th><th>备注</th></tr></thead>
+            <tbody>${body}</tbody>
+          </table>
+        </div>`;
+    }).join("");
+  }
+
+  html += `<div class="card"><h3>数据从哪来</h3>
+    <div class="src">
+      <b>分数线</b>：本地分数线库（数据来源为各校研究生院官网、研招网公布的复试基本分数线），覆盖 2017–2025 年、1064 所院校。<br>
+      <b>招生人数</b>：各校招生专业目录中的拟招生计划数，不含推免追加。<br>
+      <b>本页不提供的</b>：报录比、实际录取最低分、复试差额比例。这三项本库没有，<b>请务必到目标院校研招网查拟录取名单</b>，那才是真实门槛。<br>
+      <b>免责</b>：本页是缩小范围的工具，不构成报考承诺。分数线每年变动，以官方最新公告为准。
+    </div></div>
+    <button class="go" style="margin-top:4px" onclick="backToResult()">← 回到冲稳保列表</button>`;
+  $("s4").innerHTML = html;
+}
+window.backToResult = () => { show("s3"); $("barStep").textContent = "第 3 步 / 共 3 步"; };
+
+/* ---------- 通用 ---------- */
+function show(id){
+  ["s1","s2","s3","s4"].forEach(k => $(k).classList.toggle("hide", k !== id));
+  window.scrollTo({top:0, behavior:"smooth"});
+}
+
+/* 初始化 */
+renderMls(); renderHints(); loadMajors();
+</script>
+</body>
+</html>

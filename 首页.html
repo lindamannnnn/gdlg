@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>考研学习台 · 首页</title>
+<style>
+  :root{
+    --bg:#f4f1e8; --panel:#fdfcf7; --line:#ddd8c8; --ink:#2f3a32; --sub:#7d867a;
+    --brand:#2f6b4f; --brand-soft:#d4e4d9; --brand-line:#b9d6ca;
+    --amber:#8a6320; --amber-soft:#f6ecd0; --blue:#2b5f9e; --blue-soft:#eaf1fa;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:"Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif; background:var(--bg); color:var(--ink); }
+  .wrap { max-width:960px; margin:0 auto; padding:36px 24px 60px; }
+
+  .top { display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:8px; }
+  .top h1 { font-size:24px; font-weight:700; letter-spacing:.5px; }
+  .top .d { color:var(--sub); font-size:13px; margin-top:6px; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .top .d b { color:var(--brand); }
+
+  .hero { margin-top:20px; background:linear-gradient(135deg,#245c42,#2f6b4f 60%,#3c8463); color:#f7f5ec; border-radius:16px; padding:22px 24px; display:block; text-decoration:none; }
+  .hero .h-tag { font-size:12px; opacity:.92; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero .h-main { font-size:22px; font-weight:700; margin-top:6px; color:#fff; }
+  .hero .h-sub { font-size:13px; opacity:.92; margin-top:6px; color:#eef2e6; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .hero:hover { filter:brightness(1.04); }
+
+  .grid { margin-top:20px; display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+  @media (max-width:760px){ .grid { grid-template-columns:repeat(2, 1fr); } }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; display:block; text-decoration:none; color:inherit; transition:border-color .15s, transform .15s; }
+  .card:hover { border-color:var(--brand); transform:translateY(-2px); }
+  .card .ic { width:34px; height:34px; border-radius:9px; display:flex; align-items:center; justify-content:center; font-size:17px; margin-bottom:10px; }
+  .card b { font-size:14.5px; font-weight:700; color:#243528; }
+  .card .desc { font-size:12px; color:var(--sub); margin-top:4px; line-height:1.5; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .card .stat { font-size:12px; margin-top:8px; color:var(--brand); font-weight:600; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+  .sec { margin-top:26px; font-size:13px; color:#5c6b60; font-weight:700; }
+  .sec span { font-weight:400; color:#9aa394; margin-left:6px; font-size:12px; font-family:"PingFang SC","Microsoft YaHei",sans-serif; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <div>
+      <h1>考研学习台</h1>
+      <div class="d" id="dateLine"></div>
+    </div>
+  </div>
+
+  <a class="hero" href="./择校.html">
+    <div class="h-tag">2027 届考研 · AI 择校</div>
+    <div class="h-main" id="heroMain">告诉我预估分，给你冲稳保三档院校</div>
+    <div class="h-sub">1064 所院校 · 3928 个专业 · 九年复试线，逐校风险审计与数据出处 →</div>
+  </a>
+
+  <div class="sec">三科学习台<span>真题练习 · 错题本 · 统计</span></div>
+  <div class="grid" id="gridSubj"></div>
+
+  <div class="sec">择校与规划<span>院校、大纲、时间轴、看板</span></div>
+  <div class="grid" id="gridPlan"></div>
+
+  <div class="sec">练习与资料<span>套卷、笔记、素材</span></div>
+  <div class="grid" id="gridTool"></div>
+</div>
+
+<script>
+(function(){
+const $ = s=>document.querySelector(s);
+const today = new Date();
+const WEEK = "日一二三四五六"[today.getDay()];
+const exam = new Date("2026-12-19");
+const dd = Math.ceil((exam - today) / 86400000);
+$("#dateLine").innerHTML = `${today.getMonth()+1}月${today.getDate()}日 星期${WEEK} ｜ 距 2026-12-19 初试还有 <b>${dd}</b> 天`;
+
+const SUBJ = [
+  { href:"./考研学习台.html?v=politics", ic:"🏛️", bg:"#d4e4d9", t:"政治学习台",
+    d:"875 道开源真题（2003—2026）：单选/多选/辨析/分析题", stat:"错题本 · 统计 · 章节进度" },
+  { href:"./考研学习台.html?v=english", ic:"📗", bg:"#eaf1fa", t:"英语学习台",
+    d:"692 道英语一真题（2010—2026，带阅读原文）", stat:"完形/阅读/新题型/翻译/写作" },
+  { href:"./考研学习台.html?v=math", ic:"📐", bg:"#f6ecd0", t:"数学学习台",
+    d:"385 道数学三真题（2010—2026），KaTeX 公式排版", stat:"单选/填空/解答 · 自评" },
+  { href:"./三科/英语/记单词.html", ic:"🔤", bg:"#fdf0ed", t:"英语记单词",
+    d:"5047 词开源词库，FSRS 排期 + 错词本 + 熟词僻义", stat:"四题型 · 零服务端" },
+];
+const PLAN = [
+  { href:"./报告.html", ic:"🎯", bg:"#d4e4d9", t:"AI 择校",
+    d:"填一张信息卡，生成 14 页《考研全程规划报告》：考情总览/分数定位/冲稳保志愿池/初试攻略/时间轴/调剂预案，学硕专硕全专业支持", stat:"AI 撰写 · 真实数据" },
+  { href:"./分数线.html", ic:"📈", bg:"#d4e4d9", t:"分数线查询",
+    d:"1064 所学校 · 3928 个专业，2017—2026 十年复试线，含单科线与招生人数", stat:"十年趋势 · 真实数据" },
+  { href:"./院校库.html", ic:"🏛️", bg:"#eaf1fa", t:"考研院校库",
+    d:"硕士招生单位大全：按省市/985/双一流/自划线筛选，逐校查看开设专业", stat:"2027 官方目录 · 931 所已接入" },
+  { href:"./专业库.html", ic:"📚", bg:"#f6ecd0", t:"考研专业库",
+    d:"学硕/专硕专业大全：按门类浏览，逐专业查看全部开设院校", stat:"2027 官方目录 · 1391 个专业" },
+  { href:"./招生计划.html", ic:"🧾", bg:"#ede9fe", t:"招生计划查询",
+    d:"招生人数 · 初试科目 · 研究方向 · 学习方式，按校/专业/院系搜", stat:"2027 官方目录 · 12 万条计划" },
+  { href:"./考研学习台.html?v=schools", ic:"🏫", bg:"#eaf1fa", t:"院校与录取",
+    d:"填学校+专业，AI 检索回填招生目录/分数线/录取，逐条带出处校对", stat:"数据契约 · 待录入" },
+  { href:"./考研学习台.html?v=subjects", ic:"📋", bg:"#d4e4d9", t:"科目与大纲",
+    d:"2/3/4 单元三类初试结构：会计专硕/学硕/示例轨道切换", stat:"结构骨架" },
+  { href:"./考研学习台.html?v=timeline", ic:"⏳", bg:"#f6ecd0", t:"全程时间轴",
+    d:"9 阶段 21 节点：择校到入学，官方/因校而异/经验惯例三级标注", stat:"可信度分级" },
+  { href:"./考研学习台.html?v=board", ic:"📊", bg:"#ede9fe", t:"计划与看板",
+    d:"全流程任务勾选 + 学习时长事件流汇总", stat:"进度视图" },
+];
+const TOOL = [
+  { href:"./考研学习台.html?v=quiz", ic:"✏️", bg:"#d4e4d9", t:"刷题与套卷",
+    d:"按真实试卷题型组卷，客观题自动判分，大题采分点自评", stat:"示例题 + 真题" },
+  { href:"./考研学习台.html?v=resources", ic:"📁", bg:"#eaf1fa", t:"资料与笔记",
+    d:"12 项资料清单：给什么资料 → 生成什么模块 → 放哪个目录", stat:"落地指引" },
+];
+function render(list, el){
+  el.innerHTML = list.map(c=>`
+    <a class="card" href="${c.href}">
+      <div class="ic" style="background:${c.bg}">${c.ic}</div>
+      <b>${c.t}</b>
+      <div class="desc">${c.d}</div>
+      <div class="stat">${c.stat}</div>
+    </a>`).join("");
+}
+render(SUBJ, $("#gridSubj"));
+render(PLAN, $("#gridPlan"));
+render(TOOL, $("#gridTool"));
+})();
+</script>
+</body>
+</html>

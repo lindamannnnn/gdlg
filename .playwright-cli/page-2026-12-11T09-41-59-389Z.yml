@@ -1,0 +1,122 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - link "首页" [ref=f3e4] [cursor=pointer]:
+      - /url: ./首页.html
+    - text: ›
+    - link "专业库" [ref=f3e5] [cursor=pointer]:
+      - /url: ./专业库.html
+    - text: › 伦理学
+  - generic [ref=f3e6]:
+    - generic [ref=f3e7]:
+      - generic [ref=f3e8]: 伦理学010105
+      - generic [ref=f3e9]:
+        - generic [ref=f3e10]: 学硕
+        - text: 哲学 ｜ 19 个省份有招生
+      - generic [ref=f3e11]:
+        - generic [ref=f3e12]:
+          - generic [ref=f3e13]: 学硕
+          - generic [ref=f3e14]: 学位类型
+        - generic [ref=f3e15]:
+          - generic [ref=f3e16]: "29"
+          - generic [ref=f3e17]: 招生院校
+        - generic [ref=f3e18]:
+          - generic [ref=f3e19]: "82"
+          - generic [ref=f3e20]: 招生人数
+        - generic [ref=f3e21]:
+          - generic [ref=f3e22]: "64"
+          - generic [ref=f3e23]: 招生计划条目
+      - generic [ref=f3e24]:
+        - text: 常见考试科目（各校略有差异，以目标院校当年目录为准）
+        - generic [ref=f3e25]:
+          - generic [ref=f3e26]: 思想政治理论
+          - generic [ref=f3e27]: 英语（一）/俄语/日语
+          - generic [ref=f3e28]: 哲学基础
+          - generic [ref=f3e29]: 哲学原典
+    - generic [ref=f3e30]:
+      - heading "专业介绍" [level=3] [ref=f3e31]
+      - generic [ref=f3e32]:
+        - generic [ref=f3e33]:
+          - generic [ref=f3e34]: 是什么
+          - generic [ref=f3e35]: 伦理学是哲学一级学科下的二级学科，研究道德现象、道德本质及道德规范体系，探讨善恶、义务、正义等基本问题，兼具理论性与实践性。
+        - generic [ref=f3e36]:
+          - generic [ref=f3e37]: 学什么
+          - generic [ref=f3e38]: 主要学习伦理学原理、中西伦理思想史、应用伦理学（如生命伦理、科技伦理、环境伦理）及道德心理学等，注重经典研读与理论分析能力的训练。
+        - generic [ref=f3e39]:
+          - generic [ref=f3e40]: 考什么
+          - generic [ref=f3e41]: 全国统考公共课为思想政治理论（101）和英语一（201），专业课通常为哲学基础类科目，具体以目标院校当年招生目录为准。
+        - generic [ref=f3e42]:
+          - generic [ref=f3e43]: 适合谁
+          - generic [ref=f3e44]: 适合对道德哲学有浓厚兴趣、具备较强逻辑思辨与文本阅读能力，并希望从事学术研究或道德教育相关工作的考生。
+        - generic [ref=f3e45]:
+          - generic [ref=f3e46]: 就业方向
+          - generic [ref=f3e47]: 毕业生多进入高校或科研机构从事教学研究，也可在党政机关、企事业单位、媒体及社会组织中从事宣传、伦理审查或管理工作，就业面相对集中于人文社科领域。
+    - generic [ref=f3e48]:
+      - generic [ref=f3e49] [cursor=pointer]: 招生院校 29
+      - generic [ref=f3e50] [cursor=pointer]: 分数线参考
+    - generic [ref=f3e52]:
+      - generic [ref=f3e53]:
+        - generic [ref=f3e54]:
+          - text: 省市
+          - combobox [ref=f3e55]:
+            - option "全部"
+            - option "上海"
+            - option "云南"
+            - option "内蒙"
+            - option "北京" [selected]
+            - option "吉林"
+            - option "安徽"
+            - option "山东"
+            - option "山西"
+            - option "新疆"
+            - option "江苏"
+            - option "河北"
+            - option "湖北"
+            - option "甘肃"
+            - option "贵州"
+            - option "辽宁"
+            - option "重庆"
+            - option "陕西"
+            - option "青海"
+            - option "黑龙江"
+        - generic [ref=f3e56]:
+          - text: 搜索
+          - textbox "学校名 / 院系" [ref=f3e57]
+        - generic [ref=f3e58]: 共 3 所院校（2027 目录）
+      - table [ref=f3e59]:
+        - rowgroup [ref=f3e60]:
+          - row [ref=f3e61]:
+            - columnheader "招生单位" [ref=f3e62]
+            - columnheader "省市" [ref=f3e63]
+            - columnheader "院系" [ref=f3e64]
+            - columnheader "学习方式" [ref=f3e65]
+            - columnheader "拟招人数" [ref=f3e66]
+        - rowgroup [ref=f3e67]:
+          - row [ref=f3e311]:
+            - cell "中国社会科学院大学14596 博士点" [ref=f3e312]:
+              - text: 中国社会科学院大学14596
+              - generic [ref=f3e313]: 博士点
+            - cell "北京" [ref=f3e315]
+            - cell "哲学院" [ref=f3e316]
+            - cell "全日制" [ref=f3e317]
+            - cell "专业：1(不含推免)" [ref=f3e318]
+          - row [ref=f3e319]:
+            - cell "中国科学院大学14430 双一流 博士点" [ref=f3e320]:
+              - text: 中国科学院大学14430
+              - generic [ref=f3e321]:
+                - generic [ref=f3e322]: 双一流
+                - generic [ref=f3e323]: 博士点
+            - cell "北京" [ref=f3e324]
+            - cell "人文学院" [ref=f3e325]
+            - cell "全日制" [ref=f3e326]
+            - cell "专业：1(不含推免)" [ref=f3e327]
+          - row [ref=f3e328]:
+            - cell "首都师范大学10028 双一流 博士点" [ref=f3e329]:
+              - text: 首都师范大学10028
+              - generic [ref=f3e330]:
+                - generic [ref=f3e331]: 双一流
+                - generic [ref=f3e332]: 博士点
+            - cell "北京" [ref=f3e333]
+            - cell "政法学院" [ref=f3e334]
+            - cell "全日制" [ref=f3e335]
+            - cell "专业：2(不含推免)" [ref=f3e336]
+      - generic [ref=f3e310]: 📌 数据来自研招网 2027 官方招生目录（2026-12 采集）。拟招人数为专业级口径，不含推免。点学校可跳转院校详情。

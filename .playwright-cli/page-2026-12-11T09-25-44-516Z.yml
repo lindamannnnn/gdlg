@@ -1,0 +1,456 @@
+- generic [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - link "首页" [ref=f1e4] [cursor=pointer]:
+      - /url: ./首页.html
+    - text: ›
+    - link "专业库" [ref=f1e5] [cursor=pointer]:
+      - /url: ./专业库.html
+    - text: › 马克思主义理论
+  - generic [ref=f1e6]:
+    - generic [ref=f1e7]:
+      - generic [ref=f1e8]: 马克思主义理论030500
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]: 学硕
+        - text: 法学 · 马克思主义理论 ｜ 31 个省份有招生
+      - generic [ref=f1e11]:
+        - generic [ref=f1e12]:
+          - generic [ref=f1e13]: 学硕
+          - generic [ref=f1e14]: 学位类型
+        - generic [ref=f1e15]:
+          - generic [ref=f1e16]: "326"
+          - generic [ref=f1e17]: 招生院校
+        - generic [ref=f1e18]:
+          - generic [ref=f1e19]: 8,260
+          - generic [ref=f1e20]: 招生人数
+        - generic [ref=f1e21]:
+          - generic [ref=f1e22]: "1159"
+          - generic [ref=f1e23]: 招生计划条目
+      - generic [ref=f1e24]:
+        - text: 常见考试科目（各校略有差异，以目标院校当年目录为准）
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]: 思想政治理论
+          - generic [ref=f1e27]: 英语（一）
+          - generic [ref=f1e28]: 马克思主义原理
+          - generic [ref=f1e29]: 中国特色社会主义
+    - generic [ref=f1e30]:
+      - heading "专业介绍" [level=3] [ref=f1e31]
+      - generic [ref=f1e32]:
+        - generic [ref=f1e33]:
+          - generic [ref=f1e34]: 是什么
+          - generic [ref=f1e35]: 马克思主义理论是法学门类下的学术型硕士一级学科，主要研究马克思主义基本原理、发展历史及其中国化理论成果，兼具理论性与意识形态属性。
+        - generic [ref=f1e36]:
+          - generic [ref=f1e37]: 学什么
+          - generic [ref=f1e38]: 核心课程包括马克思主义经典著作研读、马克思主义发展史、中国化马克思主义理论、思想政治教育原理与方法等，各校按二级方向有所侧重。
+        - generic [ref=f1e39]:
+          - generic [ref=f1e40]: 考什么
+          - generic [ref=f1e41]: 全国统考公共课为思想政治理论（101）和英语一（201），专业课通常为两门自命题科目，具体科目以目标院校当年招生目录为准。
+        - generic [ref=f1e42]:
+          - generic [ref=f1e43]: 适合谁
+          - generic [ref=f1e44]: 适合对理论学习与文本研究有兴趣、具备一定哲学社会科学基础、有志于从事思政教育或理论宣传工作的考生，跨专业报考需提前补足基础。
+        - generic [ref=f1e45]:
+          - generic [ref=f1e46]: 就业方向
+          - generic [ref=f1e47]: 毕业生多进入高校或中小学从事思政课教学、党政机关与企事业单位从事党建宣传和理论研究工作，也可继续攻读博士学位。
+    - generic [ref=f1e48]:
+      - generic [ref=f1e49] [cursor=pointer]: 招生院校 326
+      - generic [ref=f1e50] [cursor=pointer]: 分数线参考 1510
+    - generic [ref=f1e2747]:
+      - generic [ref=f1e2748]:
+        - generic [ref=f1e2749]:
+          - text: 学位
+          - combobox [ref=f1e2750]:
+            - option "学硕" [selected]
+            - option "专硕"
+            - option "全部"
+        - generic [ref=f1e2751]:
+          - text: 年份
+          - combobox [ref=f1e2752]:
+            - option "全部"
+            - option "2026"
+            - option "2025"
+            - option "2024" [selected]
+            - option "2023"
+            - option "2022"
+            - option "2021"
+            - option "2020"
+        - generic [ref=f1e2753]:
+          - text: 搜索
+          - textbox "学校 / 院系" [ref=f1e2754]
+        - generic [ref=f1e2755]: 共 1510 条
+      - table [ref=f1e2756]:
+        - rowgroup [ref=f1e2757]:
+          - row [ref=f1e2758]:
+            - columnheader "年份" [ref=f1e2759]
+            - columnheader "学校" [ref=f1e2760]
+            - columnheader "专业 / 线" [ref=f1e2761]
+            - columnheader "学位" [ref=f1e2762]
+            - columnheader "总分" [ref=f1e2763]
+            - columnheader "政治" [ref=f1e2764]
+            - columnheader "外语" [ref=f1e2765]
+            - columnheader "业务一" [ref=f1e2766]
+            - columnheader "业务二" [ref=f1e2767]
+        - rowgroup [ref=f1e2768]:
+          - row [ref=f1e3105]:
+            - cell "2026" [ref=f1e3106]
+            - cell "四川师范大学 马克思主义学院" [ref=f1e3107]:
+              - text: 四川师范大学
+              - generic [ref=f1e3108]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3109]
+            - cell "学硕" [ref=f1e3110]
+            - cell "399" [ref=f1e3111]
+            - cell "40" [ref=f1e3112]
+            - cell "40" [ref=f1e3113]
+            - cell "60" [ref=f1e3114]
+            - cell "60" [ref=f1e3115]
+          - row [ref=f1e3116]:
+            - cell "2026" [ref=f1e3117]
+            - cell "大连海事大学 马克思主义学院" [ref=f1e3118]:
+              - text: 大连海事大学
+              - generic [ref=f1e3119]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3120]
+            - cell "学硕" [ref=f1e3121]
+            - cell "387" [ref=f1e3122]
+            - cell "40" [ref=f1e3123]
+            - cell "40" [ref=f1e3124]
+            - cell "60" [ref=f1e3125]
+            - cell "60" [ref=f1e3126]
+          - row [ref=f1e3127]:
+            - cell "2026" [ref=f1e3128]
+            - cell "苏州大学 马克思主义学院" [ref=f1e3129]:
+              - text: 苏州大学
+              - generic [ref=f1e3130]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3131]
+            - cell "学硕" [ref=f1e3132]
+            - cell "386" [ref=f1e3133]
+            - cell "40" [ref=f1e3134]
+            - cell "40" [ref=f1e3135]
+            - cell "60" [ref=f1e3136]
+            - cell "60" [ref=f1e3137]
+          - row [ref=f1e3138]:
+            - cell "2026" [ref=f1e3139]
+            - cell "暨南大学 马克思主义学院" [ref=f1e3140]:
+              - text: 暨南大学
+              - generic [ref=f1e3141]: 马克思主义学院
+            - cell "马克思主义理论0305" [ref=f1e3142]
+            - cell "学硕" [ref=f1e3143]
+            - cell "382" [ref=f1e3144]
+            - cell "40" [ref=f1e3145]
+            - cell "40" [ref=f1e3146]
+            - cell "60" [ref=f1e3147]
+            - cell "60" [ref=f1e3148]
+          - row [ref=f1e3149]:
+            - cell "2026" [ref=f1e3150]
+            - cell "南京航空航天大学 马克思主义学院" [ref=f1e3151]:
+              - text: 南京航空航天大学
+              - generic [ref=f1e3152]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3153]
+            - cell "学硕" [ref=f1e3154]
+            - cell "380" [ref=f1e3155]
+            - cell "40" [ref=f1e3156]
+            - cell "40" [ref=f1e3157]
+            - cell "60" [ref=f1e3158]
+            - cell "60" [ref=f1e3159]
+          - row [ref=f1e3160]:
+            - cell "2026" [ref=f1e3161]
+            - cell "南京农业大学 马克思主义学院" [ref=f1e3162]:
+              - text: 南京农业大学
+              - generic [ref=f1e3163]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3164]
+            - cell "学硕" [ref=f1e3165]
+            - cell "380" [ref=f1e3166]
+            - cell "40" [ref=f1e3167]
+            - cell "40" [ref=f1e3168]
+            - cell "60" [ref=f1e3169]
+            - cell "60" [ref=f1e3170]
+          - row [ref=f1e3171]:
+            - cell "2026" [ref=f1e3172]
+            - cell "北京师范大学 马克思主义学院" [ref=f1e3173]:
+              - text: 北京师范大学
+              - generic [ref=f1e3174]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3175]
+            - cell "学硕" [ref=f1e3176]
+            - cell "379" [ref=f1e3177]
+            - cell "50" [ref=f1e3178]
+            - cell "50" [ref=f1e3179]
+            - cell "90" [ref=f1e3180]
+            - cell "90" [ref=f1e3181]
+          - row [ref=f1e3182]:
+            - cell "2026" [ref=f1e3183]
+            - cell "南京理工大学 马克思主义学院" [ref=f1e3184]:
+              - text: 南京理工大学
+              - generic [ref=f1e3185]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3186]
+            - cell "学硕" [ref=f1e3187]
+            - cell "379" [ref=f1e3188]
+            - cell "40" [ref=f1e3189]
+            - cell "40" [ref=f1e3190]
+            - cell "60" [ref=f1e3191]
+            - cell "60" [ref=f1e3192]
+          - row [ref=f1e3193]:
+            - cell "2026" [ref=f1e3194]
+            - cell "杭州师范大学 马克思主义学院" [ref=f1e3195]:
+              - text: 杭州师范大学
+              - generic [ref=f1e3196]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3197]
+            - cell "学硕" [ref=f1e3198]
+            - cell "379" [ref=f1e3199]
+            - cell "40" [ref=f1e3200]
+            - cell "40" [ref=f1e3201]
+            - cell "60" [ref=f1e3202]
+            - cell "60" [ref=f1e3203]
+          - row [ref=f1e3204]:
+            - cell "2026" [ref=f1e3205]
+            - cell "北京化工大学 马克思主义学院" [ref=f1e3206]:
+              - text: 北京化工大学
+              - generic [ref=f1e3207]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3208]
+            - cell "学硕" [ref=f1e3209]
+            - cell "377" [ref=f1e3210]
+            - cell "50" [ref=f1e3211]
+            - cell "50" [ref=f1e3212]
+            - cell "90" [ref=f1e3213]
+            - cell "90" [ref=f1e3214]
+          - row [ref=f1e3215]:
+            - cell "2026" [ref=f1e3216]
+            - cell "南京林业大学 马克思主义学院" [ref=f1e3217]:
+              - text: 南京林业大学
+              - generic [ref=f1e3218]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3219]
+            - cell "学硕" [ref=f1e3220]
+            - cell "377" [ref=f1e3221]
+            - cell "40" [ref=f1e3222]
+            - cell "40" [ref=f1e3223]
+            - cell "60" [ref=f1e3224]
+            - cell "60" [ref=f1e3225]
+          - row [ref=f1e3226]:
+            - cell "2026" [ref=f1e3227]
+            - cell "北京师范大学 马克思主义学院" [ref=f1e3228]:
+              - text: 北京师范大学
+              - generic [ref=f1e3229]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3230]
+            - cell "学硕" [ref=f1e3231]
+            - cell "376" [ref=f1e3232]
+            - cell "50" [ref=f1e3233]
+            - cell "50" [ref=f1e3234]
+            - cell "90" [ref=f1e3235]
+            - cell "90" [ref=f1e3236]
+          - row [ref=f1e3237]:
+            - cell "2026" [ref=f1e3238]
+            - cell "北京工业大学 马克思主义学院" [ref=f1e3239]:
+              - text: 北京工业大学
+              - generic [ref=f1e3240]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3241]
+            - cell "学硕" [ref=f1e3242]
+            - cell "376" [ref=f1e3243]
+            - cell "40" [ref=f1e3244]
+            - cell "40" [ref=f1e3245]
+            - cell "60" [ref=f1e3246]
+            - cell "60" [ref=f1e3247]
+          - row [ref=f1e3248]:
+            - cell "2026" [ref=f1e3249]
+            - cell "华中科技大学 马克思主义学院" [ref=f1e3250]:
+              - text: 华中科技大学
+              - generic [ref=f1e3251]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3252]
+            - cell "学硕" [ref=f1e3253]
+            - cell "375" [ref=f1e3254]
+            - cell "60" [ref=f1e3255]
+            - cell "60" [ref=f1e3256]
+            - cell "90" [ref=f1e3257]
+            - cell "90" [ref=f1e3258]
+          - row [ref=f1e3259]:
+            - cell "2026" [ref=f1e3260]
+            - cell "中国政法大学 马克思主义学院" [ref=f1e3261]:
+              - text: 中国政法大学
+              - generic [ref=f1e3262]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3263]
+            - cell "学硕" [ref=f1e3264]
+            - cell "375" [ref=f1e3265]
+            - cell "55" [ref=f1e3266]
+            - cell "50" [ref=f1e3267]
+            - cell "90" [ref=f1e3268]
+            - cell "90" [ref=f1e3269]
+          - row [ref=f1e3270]:
+            - cell "2026" [ref=f1e3271]
+            - cell "长春理工大学 马克思主义学院" [ref=f1e3272]:
+              - text: 长春理工大学
+              - generic [ref=f1e3273]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3274]
+            - cell "学硕" [ref=f1e3275]
+            - cell "374" [ref=f1e3276]
+            - cell "40" [ref=f1e3277]
+            - cell "40" [ref=f1e3278]
+            - cell "60" [ref=f1e3279]
+            - cell "60" [ref=f1e3280]
+          - row [ref=f1e3281]:
+            - cell "2026" [ref=f1e3282]
+            - cell "北京科技大学 马克思主义学院" [ref=f1e3283]:
+              - text: 北京科技大学
+              - generic [ref=f1e3284]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3285]
+            - cell "学硕" [ref=f1e3286]
+            - cell "373" [ref=f1e3287]
+            - cell "40" [ref=f1e3288]
+            - cell "40" [ref=f1e3289]
+            - cell "60" [ref=f1e3290]
+            - cell "60" [ref=f1e3291]
+          - row [ref=f1e3292]:
+            - cell "2026" [ref=f1e3293]
+            - cell "南京林业大学 马克思主义学院" [ref=f1e3294]:
+              - text: 南京林业大学
+              - generic [ref=f1e3295]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3296]
+            - cell "学硕" [ref=f1e3297]
+            - cell "373" [ref=f1e3298]
+            - cell "40" [ref=f1e3299]
+            - cell "40" [ref=f1e3300]
+            - cell "60" [ref=f1e3301]
+            - cell "60" [ref=f1e3302]
+          - row [ref=f1e3303]:
+            - cell "2026" [ref=f1e3304]
+            - cell "北京交通大学 马克思主义学院" [ref=f1e3305]:
+              - text: 北京交通大学
+              - generic [ref=f1e3306]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3307]
+            - cell "学硕" [ref=f1e3308]
+            - cell "372" [ref=f1e3309]
+            - cell "53" [ref=f1e3310]
+            - cell "53" [ref=f1e3311]
+            - cell "110" [ref=f1e3312]
+            - cell "110" [ref=f1e3313]
+          - row [ref=f1e3314]:
+            - cell "2026" [ref=f1e3315]
+            - cell "深圳大学 马克思主义学院" [ref=f1e3316]:
+              - text: 深圳大学
+              - generic [ref=f1e3317]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3318]
+            - cell "学硕" [ref=f1e3319]
+            - cell "371" [ref=f1e3320]
+            - cell "40" [ref=f1e3321]
+            - cell "40" [ref=f1e3322]
+            - cell "60" [ref=f1e3323]
+            - cell "60" [ref=f1e3324]
+          - row [ref=f1e3325]:
+            - cell "2026" [ref=f1e3326]
+            - cell "华中师范大学 马克思主义学院" [ref=f1e3327]:
+              - text: 华中师范大学
+              - generic [ref=f1e3328]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3329]
+            - cell "学硕" [ref=f1e3330]
+            - cell "370" [ref=f1e3331]
+            - cell "40" [ref=f1e3332]
+            - cell "40" [ref=f1e3333]
+            - cell "60" [ref=f1e3334]
+            - cell "60" [ref=f1e3335]
+          - row [ref=f1e3336]:
+            - cell "2026" [ref=f1e3337]
+            - cell "上海大学 马克思主义学院" [ref=f1e3338]:
+              - text: 上海大学
+              - generic [ref=f1e3339]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3340]
+            - cell "学硕" [ref=f1e3341]
+            - cell "370" [ref=f1e3342]
+            - cell "40" [ref=f1e3343]
+            - cell "40" [ref=f1e3344]
+            - cell "60" [ref=f1e3345]
+            - cell "60" [ref=f1e3346]
+          - row [ref=f1e3347]:
+            - cell "2026" [ref=f1e3348]
+            - cell "北京师范大学 马克思主义学院" [ref=f1e3349]:
+              - text: 北京师范大学
+              - generic [ref=f1e3350]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3351]
+            - cell "学硕" [ref=f1e3352]
+            - cell "369" [ref=f1e3353]
+            - cell "50" [ref=f1e3354]
+            - cell "50" [ref=f1e3355]
+            - cell "90" [ref=f1e3356]
+            - cell "90" [ref=f1e3357]
+          - row [ref=f1e3358]:
+            - cell "2026" [ref=f1e3359]
+            - cell "武汉理工大学 马克思主义学院" [ref=f1e3360]:
+              - text: 武汉理工大学
+              - generic [ref=f1e3361]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3362]
+            - cell "学硕" [ref=f1e3363]
+            - cell "369" [ref=f1e3364]
+            - cell "40" [ref=f1e3365]
+            - cell "40" [ref=f1e3366]
+            - cell "90" [ref=f1e3367]
+            - cell "90" [ref=f1e3368]
+          - row [ref=f1e3369]:
+            - cell "2026" [ref=f1e3370]
+            - cell "长安大学 马克思主义学院" [ref=f1e3371]:
+              - text: 长安大学
+              - generic [ref=f1e3372]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3373]
+            - cell "学硕" [ref=f1e3374]
+            - cell "369" [ref=f1e3375]
+            - cell "40" [ref=f1e3376]
+            - cell "40" [ref=f1e3377]
+            - cell "60" [ref=f1e3378]
+            - cell "60" [ref=f1e3379]
+          - row [ref=f1e3380]:
+            - cell "2026" [ref=f1e3381]
+            - cell "浙江农林大学 马克思主义学院" [ref=f1e3382]:
+              - text: 浙江农林大学
+              - generic [ref=f1e3383]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3384]
+            - cell "学硕" [ref=f1e3385]
+            - cell "369" [ref=f1e3386]
+            - cell "40" [ref=f1e3387]
+            - cell "40" [ref=f1e3388]
+            - cell "60" [ref=f1e3389]
+            - cell "60" [ref=f1e3390]
+          - row [ref=f1e3391]:
+            - cell "2026" [ref=f1e3392]
+            - cell "北京师范大学 马克思主义学院" [ref=f1e3393]:
+              - text: 北京师范大学
+              - generic [ref=f1e3394]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3395]
+            - cell "学硕" [ref=f1e3396]
+            - cell "368" [ref=f1e3397]
+            - cell "50" [ref=f1e3398]
+            - cell "50" [ref=f1e3399]
+            - cell "90" [ref=f1e3400]
+            - cell "90" [ref=f1e3401]
+          - row [ref=f1e3402]:
+            - cell "2026" [ref=f1e3403]
+            - cell "中国石油大学（北京） 马克思主义学院" [ref=f1e3404]:
+              - text: 中国石油大学（北京）
+              - generic [ref=f1e3405]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3406]
+            - cell "学硕" [ref=f1e3407]
+            - cell "368" [ref=f1e3408]
+            - cell "40" [ref=f1e3409]
+            - cell "40" [ref=f1e3410]
+            - cell "60" [ref=f1e3411]
+            - cell "60" [ref=f1e3412]
+          - row [ref=f1e3413]:
+            - cell "2026" [ref=f1e3414]
+            - cell "湖南师范大学 马克思主义学院" [ref=f1e3415]:
+              - text: 湖南师范大学
+              - generic [ref=f1e3416]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3417]
+            - cell "学硕" [ref=f1e3418]
+            - cell "367" [ref=f1e3419]
+            - cell "40" [ref=f1e3420]
+            - cell "40" [ref=f1e3421]
+            - cell "60" [ref=f1e3422]
+            - cell "60" [ref=f1e3423]
+          - row [ref=f1e3424]:
+            - cell "2026" [ref=f1e3425]
+            - cell "河南大学 马克思主义学院" [ref=f1e3426]:
+              - text: 河南大学
+              - generic [ref=f1e3427]: 马克思主义学院
+            - cell "马克思主义理论030500" [ref=f1e3428]
+            - cell "学硕" [ref=f1e3429]
+            - cell "367" [ref=f1e3430]
+            - cell "40" [ref=f1e3431]
+            - cell "40" [ref=f1e3432]
+            - cell "60" [ref=f1e3433]
+            - cell "60" [ref=f1e3434]
+      - generic [ref=f1e3099]:
+        - button "‹ 上一页" [disabled] [ref=f1e3100]
+        - generic [ref=f1e3101]: 第 1 / 51 页
+        - button "下一页 ›" [ref=f1e3102] [cursor=pointer]
+      - generic [ref=f1e3103]: 📌 含 2026 年及 2017—2025 历年数据。按专业码匹配：优先专业院线，同时纳入所属一级学科线与门类校线供参考。

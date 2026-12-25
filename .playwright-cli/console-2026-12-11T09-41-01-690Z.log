@@ -1,0 +1,2 @@
+[      44ms] [ERROR] Failed to load resource: the server responded with a status of 404 (File not found) @ http://127.0.0.1:8766/favicon.ico:1
+[      45ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://127.0.0.1:8766/api/qing/major_detail?zydm=999999:1
