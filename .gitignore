@@ -23,3 +23,7 @@ __pycache__/
 Thumbs.db
 .DS_Store
 *cookie*
+
+# 迁移与同步的本地产物
+migrations/_applied.json
+_数据包_临时.tgz
