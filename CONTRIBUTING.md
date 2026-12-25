@@ -17,7 +17,7 @@
 
 ## 2 新人上手三步
 
-1. `git clone https://github.com/lindamannnnn/gdlg.git`
+1. `git clone git@github.com:lindamannnnn/gdlg.git`
 2. **拿数据**：让维护者把你的 SSH 公钥加到服务器，然后在 Git Bash 跑 `bash 同步数据.sh`
    （自动从服务器拉最新 `数据/` 快照，约 1.7G）；离线备用方案是找维护者要网盘压缩包。
    线上版已部署在 `kaoyan.ekkosys.cn`，只使用不开发的人直接访问即可，不用配本地。
