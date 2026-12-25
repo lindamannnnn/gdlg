@@ -8,7 +8,10 @@ qing_auth.json
 
 # ===== 数据与大文件（本地保留，可重建）=====
 数据/
-tests/
+tests/*
+!tests/round12/
+tests/round12/*
+!tests/round12/regression_round12.py
 2025考研复试分数线/
 历年考研复试分数线/
 全国择校择专业数据库/

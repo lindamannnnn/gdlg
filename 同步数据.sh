@@ -8,11 +8,11 @@ KEY="$HOME/.ssh/id_ed25519_ekko"   # 协作者改成自己的私钥路径
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
 echo "== 1/2 从服务器打包最新数据（约 1.7G，几分钟）..."
-ssh -i "$KEY" "$SERVER" "cd /opt/kaoyan && tar czf - 数据" > "$DIR/_数据包_临时.tgz"
+ssh -i "$KEY" "$SERVER" "cd /opt/kaoyan && tar czf - 数据 .deepseek_key" > "$DIR/_数据包_临时.tgz"
 
 echo "== 2/2 解压覆盖本地 数据/ ..."
 tar xzf "$DIR/_数据包_临时.tgz" -C "$DIR"
 rm -f "$DIR/_数据包_临时.tgz"
 
 echo "完成。本地 数据/ 已与服务器一致。"
-echo "注意：数据/AI模型.js 也在包里（含密钥），别提交进 git（.gitignore 已排除）。"
+echo "注意：包里的 数据/AI模型.js 和 .deepseek_key 含密钥，别提交进 git（.gitignore 已排除）。"
