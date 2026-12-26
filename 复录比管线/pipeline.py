@@ -338,7 +338,7 @@ def parse_both_ends_table(table, college='', default_direction=''):
             col['admit'] = j
         elif col['note'] is None and h in ('备注', '说明'):
             col['note'] = j
-        elif col['major'] is None and ('专业' in h and ('名称' in h or h in ('复试专业', '报考专业', '专业', '拟录取专业', '拟录取专业代码及名称'))):
+        elif col['major'] is None and ('专业' in h and ('名称' in h or h in ('复试专业', '报考专业', '专业', '拟录取专业', '录取专业', '拟录取专业代码及名称'))):
             col['major'] = j
         elif col['code'] is None and h in ('专业代码', '报考专业代码'):
             col['code'] = j
@@ -379,8 +379,8 @@ def parse_both_ends_table(table, college='', default_direction=''):
             if cm:
                 code = cm.group(1)
                 major = (cur_major.replace(cm.group(0), '') or '').strip() or cur_major
-        major = re.sub(r'[（(]\s*' + re.escape(code) + r'\s*[）)]', '', major).strip() if code else major
-        major = re.sub(r'\s+', '', major)
+        major = re.sub(r'[（(]?\s*' + re.escape(code) + r'\s*[）)]?', '', major).strip() if code else major
+        major = re.sub(r'\s+', '', major).strip('（）()')
         direction = cur_mode if '非全' in (cur_mode or '') else '全日制' if '全' in (cur_mode or '') else default_direction
         admit_v = _norm(r[col['admit']] if col['admit'] < len(r) else '')
         note_v = _norm(r[col['note']] if col['note'] is not None and col['note'] < len(r) else '')

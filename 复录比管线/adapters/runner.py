@@ -35,7 +35,7 @@ def main(cfg_path):
         import re as _re
         expanded = []
         for src in sources:
-            if not src['url'].lower().endswith(('.htm', '.html')) or _re.search(r'\.(pdf|xlsx?|docx?)($|\?)', src['url'], _re.I):
+            if _re.search(r'\.(pdf|xlsx?|docx?)($|\?)', src['url'], _re.I):
                 expanded.append(src)
                 continue
             try:
@@ -44,6 +44,8 @@ def main(cfg_path):
                 print(f'  expand FAIL {src["url"]}: {e}')
                 continue
             save_raw(SCHOOL, 'page_' + src['url'].replace('https://', '').replace('http://', '').replace('/', '_')[:80] + '.html', html)
+            # 原页面本身保留（内嵌表格也要解析；附件与其重复时按考生编号去重）
+            expanded.append(src)
             base = src['url']
             links = _re.findall(r'(?:href|src)="([^"]+\.(?:pdf|xlsx?|docx?)(?:\?[^"]*)?)"', html, _re.I)
             # VSB 附件下载器链接

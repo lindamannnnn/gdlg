@@ -1,0 +1,44 @@
+[runner] 10 sources -> 5 rows, mig 0029
+https://cse.sysu.edu.cn/article/3477
+https://art.sysu.edu.cn/sites/default/files/2026-03/%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://scst.sysu.edu.cn/node/429
+https://ce.sysu.edu.cn/zh-hans/node/9105
+https://mse.sysu.edu.cn/node/3594
+https://sges.sysu.edu.cn/node/1672
+https://ssa.sysu.edu.cn/node/4045
+https://lingnan.sysu.edu.cn/LNPM/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A2%EF%BC%88%E6%B7%B1%E5%9C%B3%E7%BB%8F%E6%B5%8E%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%892026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://ifcen.sysu.edu.cn/node/1581
+https://cet.sysu.edu.cn/node/1893
+[runner] 10 sources -> 7 rows, mig 0029
+https://cse.sysu.edu.cn/article/3477
+https://art.sysu.edu.cn/sites/default/files/2026-03/%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://scst.sysu.edu.cn/node/429
+https://ce.sysu.edu.cn/zh-hans/node/9105
+https://mse.sysu.edu.cn/node/3594
+https://sges.sysu.edu.cn/node/1672
+https://ssa.sysu.edu.cn/node/4045
+https://lingnan.sysu.edu.cn/LNPM/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A2%EF%BC%88%E6%B7%B1%E5%9C%B3%E7%BB%8F%E6%B5%8E%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%892026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://ifcen.sysu.edu.cn/node/1581
+https://cet.sysu.edu.cn/node/1893
+[runner] 10 sources -> 19 rows, mig 0029
+https://cse.sysu.edu.cn/article/3477
+https://art.sysu.edu.cn/sites/default/files/2026-03/%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://scst.sysu.edu.cn/node/429
+https://ce.sysu.edu.cn/zh-hans/node/9105
+https://mse.sysu.edu.cn/node/3594
+https://sges.sysu.edu.cn/node/1672
+https://ssa.sysu.edu.cn/node/4045
+https://lingnan.sysu.edu.cn/LNPM/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A2%EF%BC%88%E6%B7%B1%E5%9C%B3%E7%BB%8F%E6%B5%8E%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%892026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://ifcen.sysu.edu.cn/node/1581
+https://cet.sysu.edu.cn/node/1893
+[runner] 10 sources -> 19 rows, mig 0029
+https://cse.sysu.edu.cn/article/3477
+https://art.sysu.edu.cn/sites/default/files/2026-03/%E8%89%BA%E6%9C%AF%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://scst.sysu.edu.cn/node/429
+https://ce.sysu.edu.cn/zh-hans/node/9105
+https://mse.sysu.edu.cn/node/3594
+https://sges.sysu.edu.cn/node/1672
+https://ssa.sysu.edu.cn/node/4045
+https://lingnan.sysu.edu.cn/LNPM/sites/default/files/2026-03/%E5%B2%AD%E5%8D%97%E5%AD%A6%E9%99%A2%EF%BC%88%E6%B7%B1%E5%9C%B3%E7%BB%8F%E6%B5%8E%E7%A0%94%E7%A9%B6%E9%99%A2%EF%BC%892026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%A4%8D%E8%AF%95%E7%BB%93%E6%9E%9C.pdf
+https://ifcen.sysu.edu.cn/node/1581
+https://cet.sysu.edu.cn/node/1893
