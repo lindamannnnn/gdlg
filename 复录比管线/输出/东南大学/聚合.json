@@ -1,0 +1,115 @@
+{
+ "stats": {
+  "复试": 456,
+  "拟录取": 351,
+  "统考录取": 372,
+  "调剂": 1
+ },
+ "rows": [
+  {
+   "college": "信息科学与工程学院",
+   "code": "080902",
+   "major": "电路与系统",
+   "fushi": 6,
+   "admit_1v": 3,
+   "tiaoji": 0,
+   "ratio": 2.0
+  },
+  {
+   "college": "信息科学与工程学院",
+   "code": "080904",
+   "major": "电磁场与微波技术",
+   "fushi": 12,
+   "admit_1v": 12,
+   "tiaoji": 0,
+   "ratio": 1.0
+  },
+  {
+   "college": "信息科学与工程学院",
+   "code": "081000",
+   "major": "信息与通信工程",
+   "fushi": 39,
+   "admit_1v": 31,
+   "tiaoji": 0,
+   "ratio": 1.26
+  },
+  {
+   "college": "信息科学与工程学院",
+   "code": "085400",
+   "major": "电子信息",
+   "fushi": 239,
+   "admit_1v": 192,
+   "tiaoji": 0,
+   "ratio": 1.24
+  },
+  {
+   "college": "苏州联合研究生院",
+   "code": "085400",
+   "major": "电子信息",
+   "fushi": 93,
+   "admit_1v": 68,
+   "tiaoji": 0,
+   "ratio": 1.37
+  },
+  {
+   "college": "苏州联合研究生院",
+   "code": "086000",
+   "major": "生物与医药",
+   "fushi": 13,
+   "admit_1v": 13,
+   "tiaoji": 0,
+   "ratio": 1.0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030500",
+   "major": "马克思主义理论",
+   "fushi": 40,
+   "admit_1v": 32,
+   "tiaoji": 0,
+   "ratio": 1.25
+  }
+ ],
+ "problems": [
+  "无表格行 https://arch.seu.edu.cn/2026/0331/c9126a560177/page.htm | 建筑学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://me.seu.edu.cn/2026/0401/c1549a560256/page.htm: fetch fail https://me.seu.edu.cn/2026/0401/c1549a560256/page.htm",
+  "fetch失败 https://power.seu.edu.cn/2026/0402/c9506a560395/page.psp: fetch fail https://power.seu.edu.cn/2026/0402/c9506a560395/page.psp",
+  "无表格行 https://civil.seu.edu.cn/2026/0331/c19887a560115/page.htm | 土木工程学院2026年硕士研究生复试结果公示（全日制）",
+  "无表格行 https://civil.seu.edu.cn/2026/0331/c19887a560119/page.htm | 土木工程学院2026年硕士研究生复试结果公示（非全日制）",
+  "fetch失败 https://electronic.seu.edu.cn/2026/0331/c11484a560159/page.htm: fetch fail https://electronic.seu.edu.cn/2026/0331/c11484a560159/page.htm",
+  "无表格行 https://math.seu.edu.cn/2026/0401/c15558a560346/page.htm | 数学学院2026年硕士研究生复试结果公示",
+  "无表格行 https://automation.seu.edu.cn/2026/0401/c24460a560271/page.htm | 自动化学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://cs.seu.edu.cn/2026/0402/c49475a560419/page.htm: fetch fail https://cs.seu.edu.cn/2026/0402/c49475a560419/page.htm",
+  "无表格行 https://physics.seu.edu.cn/2026/0331/c23142a560173/page.htm | 物理学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://bme.seu.edu.cn/2026/0401/c480a560230/page.htm: fetch fail https://bme.seu.edu.cn/2026/0401/c480a560230/page.htm",
+  "无表格行 https://smse.seu.edu.cn/2026/0331/c54786a560146/page.htm | 2026年材料科学与工程学院硕士研究生复试结果公示",
+  "fetch失败 https://em.seu.edu.cn/2026/0401/c57635a560261/page.htm: fetch fail https://em.seu.edu.cn/2026/0401/c57635a560261/page.htm",
+  "fetch失败 https://ee.seu.edu.cn/2026/0330/c25184a560009/page.htm: fetch fail https://ee.seu.edu.cn/2026/0330/c25184a560009/page.htm",
+  "无表格行 https://sfl.seu.edu.cn/2026/0331/c9828a560166/page.htm | 外国语学院2026年硕士研究生复试结果公示",
+  "无表格行 https://tyx.seu.edu.cn/2026/0401/c2192a560283/page.htm | 体育系2026年硕士研究生复试结果公示",
+  "无表格行 https://chem.seu.edu.cn/2026/0331/c34252a560178/page.htm | 化学化工学院2026年硕士研究生复试结果公示",
+  "无表格行 https://tc.seu.edu.cn/2026/0331/c831a560151/page.htm | 交通学院2026年硕士研究生复试结果公示",
+  "无表格行 https://ins.seu.edu.cn/2026/0331/c26759a560131/page.htm | 仪器科学与工程学院2026年硕士研究生复试结果公示",
+  "无表格行 https://law.seu.edu.cn/2026/0401/c9381a560247/page.htm | 法学院2026年硕士研究生复试结果公示",
+  "无表格行 https://ils.seu.edu.cn/2026/0330/c22919a560029/page.htm | 生命科学与技术学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://gw.seu.edu.cn/2026/0401/c15732a560348/page.htm: fetch fail https://gw.seu.edu.cn/2026/0401/c15732a560348/page.htm",
+  "无表格行 https://med.seu.edu.cn/2026/0401/c8756a560222/page.htm | 医学院2026年硕士研究生复试结果公示",
+  "无表格行 https://rwxy.seu.edu.cn/2026/0401/c12625a560234/page.htm | 人文学院2026年硕士研究生复试结果公示（全日制）",
+  "无表格行 https://arts.seu.edu.cn/2026/0402/c17236a560570/page.htm | 【研究生】艺术学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://cs.seu.edu.cn/2026/0401/c49475a560370/page.htm: fetch fail https://cs.seu.edu.cn/2026/0401/c49475a560370/page.htm",
+  "fetch失败 https://em.seu.edu.cn/2026/0401/c57635a560363/page.htm: fetch fail https://em.seu.edu.cn/2026/0401/c57635a560363/page.htm",
+  "无表格行 https://chem.seu.edu.cn/2026/0401/c34252a560353/page.htm | 雷恩研究生学院化学工程专业2026年硕士研究生复试结果公示",
+  "fetch失败 https://cyber.seu.edu.cn/2026/0401/c66486a560345/page.htm: fetch fail https://cyber.seu.edu.cn/2026/0401/c66486a560345/page.htm",
+  "无表格行 https://stat.seu.edu.cn/2026/0401/c60842a560300/page.htm | 统计与数据科学学院2026年硕士研究生复试结果公示",
+  "无表格行 https://ria.seu.edu.cn/2026/0401/c25319a560347/page.htm | 建筑研究所2026年硕士研究生复试结果公示",
+  "无表格行 https://gjzygcs.seu.edu.cn/2026/0401/c54016a560285/page.htm | 国家卓越工程师学院2026年硕士研究生复试结果公示",
+  "无表格行 https://rwxy.seu.edu.cn/2026/0401/c8807a560235/page.htm | 人文学院MPA中心2026年硕士研究生复试结果公示",
+  "无表格行 https://mba.seu.edu.cn/2026/0331/c6616a560043/page.htm | 东南大学经济管理学院2026年硕士研究生复试结果公示（MBA/EMBA）",
+  "fetch失败 https://em.seu.edu.cn/2026/0401/c57635a560262/page.htm: fetch fail https://em.seu.edu.cn/2026/0401/c57635a560262/page.htm",
+  "无表格行 https://law.seu.edu.cn/2026/0401/c9381a560249/page.htm | 东南大学人权研究院2026年硕士研究生复试结果公示",
+  "无表格行 https://cs.seu.edu.cn/2026/0402/c49475a560433/page.htm | 软件学院2026年硕士研究生复试结果公示",
+  "fetch失败 https://ic.seu.edu.cn/2026/0331/c62523a560067/page.htm: fetch fail https://ic.seu.edu.cn/2026/0331/c62523a560067/page.htm",
+  "复试<录取(撤页失真) 苏州联合研究生院 086100 交通运输 复试14/录取21"
+ ],
+ "tiaoji_pages": []
+}
