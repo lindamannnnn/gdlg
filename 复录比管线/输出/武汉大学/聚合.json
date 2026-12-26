@@ -1,0 +1,65 @@
+{
+ "stats": {
+  "马克思主义学院_00.xlsx": {
+   "tables": 1,
+   "rows": 115,
+   "college": "马克思主义学院"
+  },
+  "护理学院_00.xls": {
+   "tables": 0,
+   "rows": 0,
+   "college": "护理学院"
+  },
+  "政治与公共管理学院_00.xlsx": {
+   "tables": 1,
+   "rows": 84,
+   "college": "政治与公共管理学院"
+  },
+  "政治与公共管理学院_00.pdf": {
+   "tables": 7,
+   "rows": 623,
+   "college": "政治与公共管理学院"
+  },
+  "集成电路学院_00.pdf": {
+   "tables": 1,
+   "rows": 69,
+   "college": "集成电路学院"
+  },
+  "法学院_00.pdf": {
+   "tables": 3,
+   "rows": 164,
+   "college": "法学院"
+  },
+  "法学院_01.pdf": {
+   "tables": 4,
+   "rows": 268,
+   "college": "法学院"
+  },
+  "法学院_02.pdf": {
+   "tables": 1,
+   "rows": 36,
+   "college": "法学院"
+  },
+  "机器人学院_00.pdf": {
+   "tables": 2,
+   "rows": 96,
+   "college": "机器人学院"
+  },
+  "土木建筑工程学院_00.pdf": {
+   "tables": 2,
+   "rows": 34,
+   "college": "土木建筑工程学院"
+  },
+  "电气与自动化学院_00.pdf": {
+   "tables": 5,
+   "rows": 293,
+   "college": "电气与自动化学院"
+  }
+ },
+ "problems": [],
+ "report": [
+  "武汉大学: 复试 959 / 拟录取 823（其中可识别调剂 0）→ 全校复录比 1.17"
+ ],
+ "mig": 28,
+ "rows": 51
+}

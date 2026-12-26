@@ -332,7 +332,9 @@ def parse_both_ends_table(table, college='', default_direction=''):
         elif col['fushi'] is None and (h == '复试成绩' or h == '复试总成绩' or h == '复试总分'):
             col['fushi'] = j
         elif col['admit'] is None and ('是否拟录取' in h or '录取结果' in h or '拟录取情况' in h
-                                       or '录取情况' in h or h == '是否录取' or '是否拟录' in h):
+                                       or '录取情况' in h or h == '是否录取' or '是否拟录' in h
+                                       or '拟录取意见' in h or '录取意见' in h
+                                       or h in ('拟录取', '录取', '是否拟录取（是/否）')):
             col['admit'] = j
         elif col['note'] is None and h in ('备注', '说明'):
             col['note'] = j

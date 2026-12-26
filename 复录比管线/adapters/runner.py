@@ -29,7 +29,59 @@ def main(cfg_path):
     cfg = load_config(cfg_path)
     SCHOOL, CODE = cfg.SCHOOL, cfg.CODE
     all_rows, stats = [], {}
-    for i, src in enumerate(cfg.SOURCES):
+    sources = list(cfg.SOURCES)
+    # 附件展开：HTML 页面里的名单类附件(pdf/xlsx)自动追加为 source
+    if getattr(cfg, 'EXPAND_ATTACHMENTS', False):
+        import re as _re
+        expanded = []
+        for src in sources:
+            if not src['url'].lower().endswith(('.htm', '.html')) or _re.search(r'\.(pdf|xlsx?|docx?)($|\?)', src['url'], _re.I):
+                expanded.append(src)
+                continue
+            try:
+                html = fetch(src['url'], referer=src.get('referer')).decode('utf-8', 'ignore')
+            except Exception as e:
+                print(f'  expand FAIL {src["url"]}: {e}')
+                continue
+            save_raw(SCHOOL, 'page_' + src['url'].replace('https://', '').replace('http://', '').replace('/', '_')[:80] + '.html', html)
+            base = src['url']
+            links = _re.findall(r'(?:href|src)="([^"]+\.(?:pdf|xlsx?|docx?)(?:\?[^"]*)?)"', html, _re.I)
+            # VSB 附件下载器链接
+            links += _re.findall(r'(?:href|src)="([^"]*download\.jsp[^"]*)"', html, _re.I)
+            added = 0
+            for lk in links:
+                if lk.startswith('/'):
+                    from urllib.parse import urlparse
+                    host = urlparse(base)
+                    lk = f'{host.scheme}://{host.netloc}{lk}'
+                elif not lk.startswith('http'):
+                    lk = base.rsplit('/', 1)[0] + '/' + lk
+                if _re.search(r'\.docx?($|\?)', lk, _re.I):
+                    continue  # doc 跳过（多为体检表等）
+                # 立即下载并嗅探类型
+                try:
+                    data = fetch(lk, referer=base)
+                except Exception as e:
+                    print(f'    attach FAIL {lk[:90]}: {e}')
+                    continue
+                if data[:4] == b'%PDF':
+                    ext = '.pdf'
+                elif data[:2] == b'PK':
+                    ext = '.xlsx'
+                elif data[:8].startswith(b'\xd0\xcf\x11\xe0'):
+                    ext = '.xls'   # 老格式，openpyxl 读不了，跳过
+                else:
+                    ext = None
+                if not ext:
+                    continue
+                fn = f"{src.get('college','')}_{added:02d}{ext}"
+                save_raw(SCHOOL, fn, data)
+                expanded.append({'url': lk, 'college': src.get('college', ''),
+                                 'direction': src.get('direction', ''), 'file': fn})
+                added += 1
+            print(f'  expand {src.get("college","")}: +{added} attachments')
+        sources = expanded
+    for i, src in enumerate(sources):
         url = src['url']
         ext = '.pdf' if url.lower().endswith('.pdf') else ('.xlsx' if url.lower().endswith(('.xlsx', '.xlsm')) else '.html')
         fn = src.get('file') or f'src_{i:02d}{ext}'
