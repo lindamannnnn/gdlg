@@ -1,0 +1,35 @@
+{
+ "stats": {
+  "art_艺术.pdf": {
+   "tables": 7,
+   "rows": 49,
+   "college": "艺术学院"
+  },
+  "jjxy_经济.pdf": {
+   "tables": 9,
+   "rows": 261,
+   "college": "经济学院"
+  },
+  "atmos_大气.pdf": {
+   "tables": 5,
+   "rows": 22,
+   "college": "大气科学学院"
+  },
+  "caoye_草业.pdf": {
+   "tables": 3,
+   "rows": 66,
+   "college": "草地农业科技学院"
+  },
+  "laws_法学.pdf": {
+   "tables": 4,
+   "rows": 267,
+   "college": "法学院"
+  }
+ },
+ "problems": [],
+ "report": [
+  "兰州大学: 复试 379 / 拟录取 286（其中可识别调剂 0）→ 全校复录比 1.33"
+ ],
+ "mig": 27,
+ "rows": 15
+}
