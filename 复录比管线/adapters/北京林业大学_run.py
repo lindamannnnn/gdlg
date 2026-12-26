@@ -15,7 +15,7 @@ from pipeline import (fetch, save_raw, log_source, parse_pdf_tables, parse_xlsx_
 
 SCHOOL = '北京林业大学'
 CODE = '10022'
-MIG_NO = 100
+MIG_NO = 102
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(BASE, '原始件', SCHOOL)
 os.makedirs(RAW, exist_ok=True)
@@ -127,7 +127,7 @@ def rows_from_tables(tables, college, kind, rows, trust=False):
         start = 0
         for i, r in enumerate(t[:6]):
             cells = [str(c or '').replace('\n', '').strip() for c in r]
-            if any(('考生编号' in c) or ('准考证' in c) for c in cells):
+            if any(('考生编号' in c) or ('准考证' in c) or ('考试编号' in c) for c in cells):
                 hdr = cells
                 start = i
                 break
@@ -145,7 +145,7 @@ def rows_from_tables(tables, college, kind, rows, trust=False):
                         return i
             return -1
 
-        ci_cand = col('考生编号', '准考证')
+        ci_cand = col('考生编号', '准考证', '考试编号')
         ci_col = col('院系所', '学院')
         ci_code = col('专业代码', '学科代码', '复试专业代码')
         ci_major = col('专业名称', '学科名称', '复试专业名称', '报考专业', '专业')
@@ -158,13 +158,15 @@ def rows_from_tables(tables, college, kind, rows, trust=False):
             cells = [str(c or '').replace('\n', '').strip() for c in r]
             if len(cells) < 4:
                 continue
-            joined = ''.join(cells)
-            m = CAND_RE.search(joined)
+            joined = ' '.join(cells)  # 空格分隔防止数字列粘连破坏 \b 边界
             cand_ok = False
             cand = ''
-            if m and m.group(1) == CODE:
-                cand_ok, cand = True, m.group(0)
-            elif trust:
+            for c in cells:
+                m = CAND_RE.search(c)
+                if m and m.group(1) == CODE:
+                    cand_ok, cand = True, m.group(0)
+                    break
+            if not cand_ok and trust:
                 m2 = CAND_ANY_RE.search(joined)
                 if m2 and (m2.group(0).startswith('1002') or '*' in m2.group(0)):
                     cand_ok, cand = True, m2.group(0)

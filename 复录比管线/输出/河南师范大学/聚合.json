@@ -1,24 +1,24 @@
 {
  "stats": {
   "数学与统计学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 3,
+   "fushi": 102,
+   "admit": 85
   },
   "物理学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 127,
+   "admit": 121
   },
   "化学化工学院": {
-   "atts": 0,
-   "fushi": 0,
+   "atts": 1,
+   "fushi": 67,
    "admit": 0
   },
   "生命科学学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 149,
+   "admit": 129
   },
   "政治与公共管理学院": {
    "atts": 0,
@@ -26,9 +26,9 @@
    "admit": 0
   },
   "计算机与信息工程学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 6,
+   "fushi": 100,
+   "admit": 70
   },
   "文学院": {
    "atts": 0,
@@ -36,9 +36,9 @@
    "admit": 0
   },
   "教育学部": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 187,
+   "admit": 152
   },
   "历史文化学院": {
    "atts": 0,
@@ -46,24 +46,24 @@
    "admit": 0
   },
   "美术学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 76,
+   "admit": 59
   },
   "法学院": {
    "atts": 6,
    "fushi": 46,
-   "admit": 0
+   "admit": 43
   },
   "音乐舞蹈学院": {
-   "atts": 0,
+   "atts": 1,
    "fushi": 0,
    "admit": 0
   },
   "公共管理学院": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 1,
+   "admit": 1
   },
   "环境学院": {
    "atts": 0,
@@ -71,13 +71,13 @@
    "admit": 0
   },
   "地理与旅游学院": {
-   "atts": 1,
-   "fushi": 0,
-   "admit": 0
+   "atts": 2,
+   "fushi": 101,
+   "admit": 98
   },
   "光电工程学院": {
-   "atts": 0,
-   "fushi": 0,
+   "atts": 1,
+   "fushi": 16,
    "admit": 0
   },
   "马克思主义学院": {
@@ -91,9 +91,9 @@
    "admit": 0
   },
   "抗病毒性传染病创新药物全国重点实验室": {
-   "atts": 0,
-   "fushi": 0,
-   "admit": 0
+   "atts": 1,
+   "fushi": 4,
+   "admit": 4
   }
  },
  "problems": [
@@ -104,9 +104,9 @@
   "文章抓取失败 图书与档案信息中心 https://www.htu.edu.cn/lib/2026/0401/c20937a377909/page.htm: HTTP Error 410: "
  ],
  "totals": {
-  "fushi": 46,
-  "admit": 0
+  "fushi": 976,
+  "admit": 762
  },
- "mig": 97,
- "rows": 0
+ "mig": 101,
+ "rows": 59
 }

@@ -1,0 +1,3 @@
+数学科学学院 https://math.bupt.edu.cn/info/1033/1572.htm -> 复试30 拟录取30
+校级拟录取名单总数(含非全日制/专项)=2330; 本适配器一志愿双端录取合计=30
+2026-12-26 19:54 补充: 17个学院复试结果页中16个被瑞数WAF拦截(412 Precondition Failed, python/playwright/蜘蛛UA均不可过), 仅数学科学学院(math.bupt.edu.cn)可采。第三方转载(yanshuoshi)附件需登录且为模板页, 不可用。校级统考拟录取名单Luqugongshimingdan.pdf已下载(2330行, 录取端可用); 复试端其余学院本轮无法采集 → partial。

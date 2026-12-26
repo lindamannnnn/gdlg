@@ -1,0 +1,50 @@
+{
+ "stats": {
+  "信息与通信工程学院042/2674.htm": "FETCH_FAIL",
+  "电子工程学院047/3305.htm": "FETCH_FAIL",
+  "计算机学院(国家示范性软件学院)050/4356.htm": "FETCH_FAIL",
+  "网络空间安全学院110/6226.htm": "FETCH_FAIL",
+  "人工智能学院065/4449.htm": "FETCH_FAIL",
+  "集成电路学院042/1671.htm": "FETCH_FAIL",
+  "智能工程与自动化学院058/1656.htm": "FETCH_FAIL",
+  "经济管理学院053/8901.htm": "FETCH_FAIL",
+  "经济管理学院133/8896.htm": "FETCH_FAIL",
+  "经济管理学院256/8898.htm": "FETCH_FAIL",
+  "经济管理学院236/8899.htm": "FETCH_FAIL",
+  "经济管理学院246/8897.htm": "FETCH_FAIL",
+  "经济管理学院274/8891.htm": "FETCH_FAIL",
+  "数学科学学院|fo/1033/1572.htm": {
+   "fushi": 30,
+   "admit": 30
+  },
+  "物理科学与技术学院055/1928.htm": "FETCH_FAIL",
+  "人文学院062/4217.htm": "FETCH_FAIL",
+  "数字媒体与设计艺术学院065/2278.htm": "FETCH_FAIL",
+  "马克思主义学院014/1420.htm": "FETCH_FAIL"
+ },
+ "problems": [
+  "FETCH_FAIL https://sice.bupt.edu.cn/info/1042/2674.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://see.bupt.edu.cn/info/1047/3305.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://scs.bupt.edu.cn/info/1050/4356.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://scss.bupt.edu.cn/info/1110/6226.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://ai.bupt.edu.cn/info/1065/4449.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://ic.bupt.edu.cn/info/1042/1671.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://iea.bupt.edu.cn/info/1058/1656.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1053/8901.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1133/8896.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1256/8898.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1236/8899.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1246/8897.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sem.bupt.edu.cn/info/1274/8891.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://spst.bupt.edu.cn/info/1055/1928.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sh.bupt.edu.cn/info/1062/4217.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://sdmda.bupt.edu.cn/info/1065/2278.htm HTTP Error 412: Precondition Failed",
+  "FETCH_FAIL https://mtri.bupt.edu.cn/info/1014/1420.htm HTTP Error 412: Precondition Failed"
+ ],
+ "totals": {
+  "fushi": 30,
+  "admit": 30
+ },
+ "mig": 61,
+ "rows": 1
+}

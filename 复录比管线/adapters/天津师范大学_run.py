@@ -16,12 +16,12 @@ from pipeline import (fetch, save_raw, log_source, parse_pdf_tables,
 
 SCHOOL = '天津师范大学'
 CODE = '10065'
-MIG_NO = 98
+MIG_NO = 100
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(BASE, '原始件', SCHOOL)
 os.makedirs(RAW, exist_ok=True)
 
-CAND_RE = re.compile(r'\b(\d{15})\b')
+CAND_RE = re.compile(r'\b(10065\d{7,10})\b')  # 天师大考生编号为12位(10065+7位)
 SKIP_NOTE = ('缺考', '弃考', '未参加', '放弃')
 TITLE_NO = ('博士', '推免', '调剂', '工作办法', '实施方案', '细则', '分数线',
             '资格审查', '体检', '申诉', '安排', '查询', '少干', '少数民族骨干人才计划硕士')
@@ -37,7 +37,8 @@ PAIRS = {
         'luqu': ['https://psych.tjnu.edu.cn/info/1044/3699.htm'],
     },
     '法学院': {
-        'fushi': ['https://fxy.tjnu.edu.cn/info/1134/4589.htm'],
+        # 复试名单附件为扫描件无文本层, 无法解析(记 problem)
+        'fushi': ['https://fxy.tjnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1755920077&wbfileid=4165633'],
         'luqu': ['https://fxy.tjnu.edu.cn/info/1134/4590.htm'],
     },
     '政治与行政学院': {
@@ -50,23 +51,33 @@ PAIRS = {
     },
     '历史文化学院': {
         'fushi': ['https://lswh.tjnu.edu.cn/__local/1/EC/3E/471657C7AA3BA1CC21C4E4B4CD1_A53C8C09_2349E.pdf'],
-        'luqu': ['https://lswh.tjnu.edu.cn/__local/9/F7/B0/4C76AC9EC10F49342E39BD36CB4_648865F0_14BE9.pdf'],
+        # 既有拟录取 PDF 全为调剂批次; 一志愿拟录取公示未找到
+        'luqu': [],
     },
     '教育学部': {
         'fushi': ['https://jyxb.tjnu.edu.cn/__local/F/53/C4/815C5F4651053BABA81200E1BB1_BB477AFC_12E0C8.pdf'],
-        'luqu': ['https://jyxb.tjnu.edu.cn/__local/6/8B/B4/4124D885F92D6D086299FC8838A_4012A8D5_22C211.pdf'],
+        # 拟录取公示(一)(二)PDF 均为扫描件无文本层, 无法解析(记 problem)
+        'luqu': [],
     },
     '化学学院': {
-        'fushi': [],  # 由探针补爬
+        'fushi': [],  # 一志愿复试名单未找到
         'luqu': ['https://hxxy.tjnu.edu.cn/info/1137/5390.htm'],
     },
     '学科交叉中心': {
-        'fushi': [],
+        'fushi': ['https://yjsy.tjnu.edu.cn/info/1265/3954.htm'],
         'luqu': ['https://yjsy.tjnu.edu.cn/info/1265/3955.htm'],
     },
     '生命科学学院': {
-        'fushi': [],
+        'fushi': [],  # 5591 为调剂复试名单(外校前缀), 一志愿复试名单未找到
         'luqu': ['https://smkx.tjnu.edu.cn/info/1126/5579.htm'],
+    },
+    '文学院': {
+        'fushi': ['https://wxy.tjnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1758735428&wbfileid=4165730'],
+        'luqu': [],  # 拟录取名单未找到
+    },
+    '数学科学学院': {
+        'fushi': [],  # 一志愿复试名单未找到
+        'luqu': ['https://sxkx.tjnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1759803358&wbfileid=4177790'],
     },
 }
 
@@ -159,16 +170,19 @@ def norm_major(s):
 
 
 def rows_from_tables(tables, college, kind):
-    """表头驱动解析：支持 复试名单(复试专业代码..) 与 拟录取(专业代码..) 两种表。
-    跨页表无表头时沿用上一表头。仅保留考生编号前5位=10065的行。"""
+    """稳健表解析：表头行前 12 行内找「考生编号」；每行剥离前导空单元格后按表头对齐；
+    考生编号按单元格独立匹配(12~15位,10065前缀)。跨页表无表头时沿用上一表头。"""
     out = []
     last_hdr = None
     for t in tables:
         hdr = None
         start = 0
-        for i, r in enumerate(t[:6]):
+        for i, r in enumerate(t[:12]):
             cells = [str(c or '').replace('\n', '').strip() for c in r]
             if any('考生编号' in c for c in cells):
+                # 剥离前导空列
+                while cells and not cells[0]:
+                    cells = cells[1:]
                 hdr = cells
                 start = i
                 break
@@ -179,41 +193,57 @@ def rows_from_tables(tables, college, kind):
             last_hdr = hdr
         if hdr is None:
             continue
+        n_hdr = len(hdr)
 
         def col(*keys):
-            for i, h in enumerate(hdr):
-                for k in keys:
-                        if k in h:
-                            return i
+            # 名称类字段跳过含「代码」的表头, 防止「报考专业代码」抢配「报考专业」
+            for k in keys:
+                for i, h in enumerate(hdr):
+                    if k in h and not ('代码' in h and '代码' not in k):
+                        return i
             return -1
 
         ci_cand = col('考生编号')
         ci_code = col('专业代码', '报考专业代码')
         ci_major = col('专业名称', '报考专业')
-        ci_name = col('姓名')
+        ci_name = col('姓名', '考生姓名')
         ci_mode = col('学习方式')
-        ci_note = col('备注')
+        ci_note = col('备注', '其他备注说明')
         for r in t[start + 1:]:
             cells = [str(c or '').replace('\n', '').strip() for c in r]
+            while cells and not cells[0] and len(cells) > n_hdr - 1:
+                cells = cells[1:]
             if len(cells) < 4:
                 continue
-            joined = ''.join(cells)
-            m = CAND_RE.search(joined)
-            if not m:
-                continue
-            cand = m.group(1)
-            if not cand.startswith(CODE):
-                continue  # 调剂生对称剔除
-            note = cells[ci_note] if 0 <= ci_note < len(cells) else ''
+            cand = ''
+            ci_off = 0
+            for ci, c in enumerate(cells):
+                m = CAND_RE.search(c)
+                if m:
+                    cand = m.group(1)
+                    # 若考号列位置与表头错位, 按考号位置推算列偏移
+                    if 0 <= ci_cand < n_hdr:
+                        ci_off = ci - ci_cand
+                    break
+            if not cand:
+                continue  # 调剂生(外校前缀)对称剔除
+            def cell(idx):
+                j = idx + ci_off
+                return cells[j] if 0 <= j < len(cells) else ''
+            note = cell(ci_note) if ci_note >= 0 else ''
             if kind == '复试' and any(k in note for k in SKIP_NOTE):
                 continue
             if kind == '拟录取' and ('不录取' in note or '不予' in note):
                 continue
-            code = cells[ci_code] if 0 <= ci_code < len(cells) else ''
+            code = cell(ci_code) if ci_code >= 0 else ''
             code = code if re.match(r'^\d{4,6}[A-Z]?$', code) else ''
-            major = norm_major(cells[ci_major] if 0 <= ci_major < len(cells) else '')
-            name = cells[ci_name] if 0 <= ci_name < len(cells) else ''
-            mode = cells[ci_mode] if 0 <= ci_mode < len(cells) else ''
+            major = norm_major(cell(ci_major) if ci_major >= 0 else '')
+            if not code and major:
+                m2 = re.match(r'^(\d{4,6}[A-Z]?)[|\s]?(.*)$', major)
+                if m2 and re.match(r'^\d{4,6}[A-Z]?$', m2.group(1)):
+                    code, major = m2.group(1), m2.group(2)
+            name = cell(ci_name) if ci_name >= 0 else ''
+            mode = cell(ci_mode) if ci_mode >= 0 else ''
             direction = '非全日制' if '非全' in mode else ('全日制' if '全' in mode else '')
             out.append({'college': college, 'code': code, 'major': major,
                         'direction': direction, 'cand': cand, 'name': name,

@@ -1,5 +1,72 @@
 {
- "stats": {},
+ "stats": {
+  "('工学院', '080200', '机械工程', '')": {
+   "fushi": 13,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工学院', '0829Z1', '林业装备与信息化', '')": {
+   "fushi": 2,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工学院', '0829Z3', '林业电气化与自动化', '')": {
+   "fushi": 15,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工学院', '085400', '电子信息（全日制专业学位）', '')": {
+   "fushi": 16,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工学院', '085500', '机械（全日制专业学位）', '')": {
+   "fushi": 18,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('人文社会科学学院', '045400', '应用心理', '')": {
+   "fushi": 126,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('人文社会科学学院', '030100', '法学', '')": {
+   "fushi": 7,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('人文社会科学学院', '040200', '心理学', '')": {
+   "fushi": 6,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('理学院', '', '电子信息', '')": {
+   "fushi": 6,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('理学院', '', '生物物理', '')": {
+   "fushi": 1,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('理学院', '', '数学', '')": {
+   "fushi": 8,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ },
  "problems": [
   "XLS_FAIL https://marxism.bjfu.edu.cn/docs/2026-03/3c22e8e7c5274ac984dd700267105a8e.docx openpyxl does not support the old .xls file format, please use xlrd to read this file, or convert it to the more recent .xlsx file format.",
   "CRAWL_MISS 林学院 栏目未抓到名单类数据(多为公示期后撤下)",
@@ -14,9 +81,9 @@
   "CRAWL_MISS 草业与草原学院 栏目未抓到名单类数据(多为公示期后撤下)"
  ],
  "totals": {
-  "fushi": 0,
+  "fushi": 218,
   "admit": 0
  },
- "mig": 100,
+ "mig": 102,
  "rows": 0
 }

@@ -1,0 +1,51 @@
+高等教育研究院: 15行
+[大连理工大学] groups=1 colleges=1 mig_rows=0 path=None
+  复试合计=15 录取合计=10
+PROBLEM: NOT_PDF https://scse.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1976402714&wbfileid=8E533C2FE565AC1CE73DCDFC5E8ABE0B 3829B
+PROBLEM: NOT_PDF https://scse.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1976402714&wbfileid=484FB2A9C248CD2B2727F833D936E606 3829B
+PROBLEM: PARSE0 控制科学与工程学院 https://scse.dlut.edu.cn/info/1471/14322.htm atts=2
+PROBLEM: NOT_PDF https://ice.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1963165819&wbfileid=0EEE3D31B9AFFE2A3B5D1B45F3263B82 3829B
+PROBLEM: PARSE0 信息与通信工程学院 https://ice.dlut.edu.cn/info/1208/7007.htm atts=1
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=2ED6551C6CB7D693E84F1B662B555540 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=9FC4DB2B64FC999888942D10D5B60523 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=4B04B88828B65DFF73658F68450DCD92 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=9204B280CCBF16006FA0804C1BE5542B 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=22B96AF0BB04635A9DC0F77F162C3B65 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=7F0B2305CC9713DB7A2A9A27F1986E57 3829B
+PROBLEM: NOT_PDF https://chemeng.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1542160041&wbfileid=0C8189FF11B62AB662434D1D1054A3B7 3829B
+PROBLEM: PARSE0 化工学院 https://chemeng.dlut.edu.cn/info/1118/31344.htm atts=7
+PROBLEM: NOT_PDF https://ee.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970713366&wbfileid=AFB11317A63C7F50744937699312C5B8 3829B
+PROBLEM: PARSE0 电气工程学院 https://ee.dlut.edu.cn/info/1834/22074.htm atts=1
+PROBLEM: NOT_PDF https://physics.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2082466086&wbfileid=1E42D2C0589D275000CC845FA1D5E2E1 3829B
+PROBLEM: NOT_PDF https://physics.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2082466086&wbfileid=D643CE88466EC8008845C9A1D039C1F4 3829B
+PROBLEM: PARSE0 物理学院 https://physics.dlut.edu.cn/info/1351/8101.htm atts=2
+PROBLEM: NOT_PDF https://naoe.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2023872240&wbfileid=BE3AC26290933937C1CE786C5868BEE6 3829B
+PROBLEM: PARSE0 船舶工程学院 https://naoe.dlut.edu.cn/info/1711/18752.htm atts=1
+PROBLEM: NOT_PDF https://cs.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1970493474&wbfileid=63EFE49E2B1350B78A64AB3168A8E04A 3829B
+PROBLEM: PARSE0 计算机科学与技术学院 https://cs.dlut.edu.cn/info/1256/6060.htm atts=1
+PROBLEM: NOT_PDF https://mse.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1910810723&wbfileid=B2E0F5F9A5C26E1B5786B49F0B0D566E 3829B
+PROBLEM: PARSE0 材料科学与工程学院 https://mse.dlut.edu.cn/info/1150/11262.htm atts=1
+PROBLEM: NOT_PDF https://me.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1631114951&wbfileid=508C455FCC35C8ACB97A708E3B1609EE 3829B
+PROBLEM: NOT_PDF https://me.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1631114951&wbfileid=91B7DC3332F5DFDC7A568E50281798BA 3829B
+PROBLEM: PARSE0 机械工程学院 https://me.dlut.edu.cn/info/1064/19047.htm atts=2
+PROBLEM: NOT_PDF https://ss.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2046713335&wbfileid=EB00D37A69BBC543B64BFE2DD57B1B77 3829B
+PROBLEM: PARSE0 软件学院 https://ss.dlut.edu.cn/info/1321/31592.htm atts=1
+PROBLEM: NOT_PDF https://lihang.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1977019901&wbfileid=308991B8EB0E381FD6703DEC3D562CAA 3829B
+PROBLEM: PARSE0 力学与航空航天学院 https://lihang.dlut.edu.cn/info/1050/28582.htm atts=1
+PROBLEM: NOT_PDF https://chem.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1479071704&wbfileid=DB04F080D29917607BD716035583445E 3829B
+PROBLEM: PARSE0 化学学院 https://chem.dlut.edu.cn/info/1080/11640.htm atts=1
+PROBLEM: NOT_PDF https://biotech.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1637917895&wbfileid=06496AACFDBF3D21B3A28C2C41652A9A 3829B
+PROBLEM: PARSE0 生物工程学院 https://biotech.dlut.edu.cn/info/1343/12263.htm atts=1
+PROBLEM: NOT_PDF https://math.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2076117683&wbfileid=1F3983CD8CB9BDF195AF61BDF79B8FAB 3829B
+PROBLEM: PARSE0 数学科学学院 https://math.dlut.edu.cn/info/1026/103752.htm atts=1
+PROBLEM: NOT_PDF https://marx.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1120692141&wbfileid=DB818C3453FF86E7868615C2AFD1D1D3 3829B
+PROBLEM: NOT_PDF https://marx.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1120692141&wbfileid=947D43E51D365683FD6F5A4F7AADAAC8 3829B
+PROBLEM: PARSE0 马克思主义学院 https://marx.dlut.edu.cn/info/1008/23852.htm atts=2
+PROBLEM: NOT_PDF https://fhss.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1993787888&wbfileid=61F05D8AA627B41FF660C4E866F7A67D 3829B
+PROBLEM: PARSE0 人文学院 https://fhss.dlut.edu.cn/info/1491/36752.htm atts=1
+PROBLEM: NOT_PDF https://sche.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1093454135&wbfileid=ACFB6220B86E5183949C09B7712D6DB7 3829B
+PROBLEM: PARSE0 建设工程学院 https://sche.dlut.edu.cn/info/1225/45801.htm atts=1
+PROBLEM: NOT_PDF https://aaschool.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1943028400&wbfileid=72DDD4DBC9312564BEBFFBD639012DBA 3829B
+PROBLEM: PARSE0 建筑与艺术学院 https://aaschool.dlut.edu.cn/info/1029/9119.htm atts=1
+PROBLEM: NOT_PDF https://fld.dlut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1028136965&wbfileid=865694933255B423A849C848C76CD4CC 3829B
+PROBLEM: PARSE0 外国语学院 https://fld.dlut.edu.cn/info/1114/12029.htm atts=1

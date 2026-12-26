@@ -1,0 +1,5 @@
+
+[2026-12-26 补采] 路线d官方报录比: 《2026级硕士专业报考录取情况》官方页 https://zsgz.njau.edu.cn/info/1013/1744.htm
+附件 download.jsp(wbfileid=18131526) 已撤权("您没有获取此文件的权限",验证码通过后仍拒绝)。
+表内容经 100xuexi 转载完整核对(113行,含园艺非全风景园林录取0跳过),已存档 bk_lq_2026_100xuexi转载.html / bk_lq_2026_stats.json。
+产出: migrations/0085, 112行, data_kind='官方'。拟录取名单页 zsgz.njau.edu.cn/info/1007/1719.htm 附件同为 download.jsp 验证码+撤权,未采复录比。

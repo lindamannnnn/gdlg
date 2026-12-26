@@ -12,7 +12,7 @@ from pipeline import fetch, parse_pdf_tables, html_tables, emit_migration, out_j
 
 SCHOOL = '河南师范大学'
 CODE = '10476'
-MIG_NO = 97
+MIG_NO = 101
 RAW = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
                    '原始件', SCHOOL)
 os.makedirs(RAW, exist_ok=True)
@@ -57,7 +57,7 @@ COLLEGE_MAP = {
     'sklad': '抗病毒性传染病创新药物全国重点实验室',
 }
 
-CAND_RE = re.compile(r'\b(\d{14,15})\b')
+CAND_RE = re.compile(r'\b(10476\d{7,10})\b')  # 河师大考生编号为12位(10476+7位)
 CODE_RE = re.compile(r'^\d{6}$|^\d{5}[A-Z]$')
 SKIP_NOTE = ('缺考', '弃考', '未参加', '放弃')
 ATT_RE = re.compile(r'href="([^"]*(?:_upload/[^"]*\.(?:pdf|xlsx?|docx?)|virtual_attach[^"]*))"',
