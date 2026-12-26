@@ -1,0 +1,74 @@
+{
+ "stats": {
+  "('公共管理学院', '083300', '城乡规划学', '')": {
+   "fushi": 16,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 16
+  },
+  "('公共管理学院', '125200', '公共管理', '')": {
+   "fushi": 117,
+   "luqu": 103,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 103
+  },
+  "('数学与统计学院', '070100', '数学', '')": {
+   "fushi": 12,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 12
+  },
+  "('数学与统计学院', '071400', '统计学', '')": {
+   "fushi": 32,
+   "luqu": 32,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 32
+  },
+  "('数学与统计学院', '025200', '应用统计', '')": {
+   "fushi": 37,
+   "luqu": 37,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 37
+  },
+  "('工商管理学院(MBA/MTA)', '125100', '工商管理', '')": {
+   "fushi": 447,
+   "luqu": 283,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 283
+  },
+  "('工商管理学院(MBA/MTA)', '125400', '旅游管理', '')": {
+   "fushi": 25,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 25
+  },
+  "('体育学院', '045200', '体育', '')": {
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 6
+  }
+ },
+ "problems": [
+  "CRAWL_MISS 会计学院 未找到一志愿复试成绩公示",
+  "FETCH_FAIL https://scsie2014.ctbu.edu.cn/info/1026/7840.htm HTTP Error 404: Not Found",
+  "CRAWL_MISS 人工智能学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 食品科学与工程学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 法学与社会学学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 工商管理学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 文学与新闻学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 经济学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 机械工程学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 环境与资源学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 外国语学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 艺术学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 金融学院 未找到一志愿复试成绩公示",
+  "CRAWL_MISS 管理科学与工程学院 未找到一志愿复试成绩公示"
+ ],
+ "totals": {
+  "fushi": 692,
+  "admit": 514
+ },
+ "mig": 99,
+ "rows": 8
+}

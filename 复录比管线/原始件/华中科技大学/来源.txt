@@ -1,0 +1,39 @@
+[run] 12 学院级复试成绩公示 -> 120 rows, mig 0051
+https://ei.hust.edu.cn/info/1150/8565.htm
+https://sjic.hust.edu.cn/info/1152/14076.htm
+https://civil.hust.edu.cn/info/1329/18105.htm
+https://maths.hust.edu.cn/info/1279/12273.htm
+https://mba.hust.edu.cn/info/1027/2807.htm
+https://emba.hust.edu.cn/info/1021/4357.htm
+https://soci.hust.edu.cn/info/1088/5104.htm
+https://sse.hust.edu.cn/info/1022/4536.htm
+https://cse.hust.edu.cn/info/1079/4442.htm
+https://jky.hust.edu.cn/info/1082/4434.htm
+https://irh.hust.edu.cn/info/1119/2237.htm
+https://law.hust.edu.cn/info/1052/5986.htm
+https://xxgk.hust.edu.cn/info/1134/4075.htm | 全校硕士拟录取名单xlsx(交叉验证)
+[run] 12 学院级复试成绩公示 -> 27 rows, mig 0051
+https://ei.hust.edu.cn/info/1150/8565.htm
+https://sjic.hust.edu.cn/info/1152/14076.htm
+https://civil.hust.edu.cn/info/1329/18105.htm
+https://maths.hust.edu.cn/info/1279/12273.htm
+https://mba.hust.edu.cn/info/1027/2807.htm
+https://emba.hust.edu.cn/info/1021/4357.htm
+https://soci.hust.edu.cn/info/1088/5104.htm
+https://sse.hust.edu.cn/info/1022/4536.htm
+https://cse.hust.edu.cn/info/1079/4442.htm
+https://jky.hust.edu.cn/info/1082/4434.htm
+https://irh.hust.edu.cn/info/1119/2237.htm
+https://xxgk.hust.edu.cn/info/1134/4075.htm | 全校硕士拟录取名单xlsx(交叉验证)
+[run] 12 学院级复试成绩公示 -> 30 rows, mig 0051
+https://ei.hust.edu.cn/info/1150/8565.htm
+https://sjic.hust.edu.cn/info/1152/14076.htm
+https://civil.hust.edu.cn/info/1329/18105.htm
+https://maths.hust.edu.cn/info/1279/12273.htm
+https://mba.hust.edu.cn/info/1027/2807.htm
+https://soci.hust.edu.cn/info/1088/5104.htm
+https://sse.hust.edu.cn/info/1022/4536.htm
+https://cse.hust.edu.cn/info/1079/4442.htm
+https://jky.hust.edu.cn/info/1082/4434.htm
+https://irh.hust.edu.cn/info/1119/2237.htm
+https://xxgk.hust.edu.cn/info/1134/4075.htm | 全校硕士拟录取名单xlsx(交叉验证)

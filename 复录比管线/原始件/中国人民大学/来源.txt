@@ -1,0 +1,5 @@
+[run] 路线c变体 复试官方PDF46个+录取机构统计31组 -> 31 rows, mig 0054
+https://pgs.ruc.edu.cn/2026/ssfscj/ | 分学院硕士复试成绩PDF(46个,清单见ruc_all_urls.json)
+https://pgs.ruc.edu.cn/2026/2026slqmd/2026slqmd.htm | 拟录取名单公示(公示期后撤稿404)
+https://pgs.ruc.edu.cn/info/1043/3567.htm | 统考拟录取公示(已撤稿404)
+录取端机构来源: 师兄师姐帮/三人行考研/幂学/众凯/希赛educity/众合/胡师姐新传/MBA大师/数经考研(详见聚合.json)

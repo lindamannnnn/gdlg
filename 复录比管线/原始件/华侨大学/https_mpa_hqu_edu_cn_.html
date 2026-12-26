@@ -1,0 +1,437 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <title>公共管理MPA</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="公共管理MPA">
+<META Name="keywords" Content="公共管理MPA" />
+
+    <link href="style/style.css" rel="stylesheet" type="text/css" />
+
+    <!--[if lt IE 9]>
+    <script src="js/html5.js" type="text/javascript"></script>
+    <![endif]-->
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="_sitegray/_sitegray_d.css" />
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1690816154)</script>
+</head>
+<body>
+<div class="header">
+    <div class="w1200 header_center">
+        <div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="index.htm" title="公共管理硕士（MPA）教育中心（2020）"><img src="images/logo.png" width="779" height="101" border="0" alt="公共管理硕士（MPA）教育中心（2020）" title="公共管理硕士（MPA）教育中心（2020）"></a></div>
+        <div class="top_right">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+
+
+            <a href="https://www.hqu.edu.cn/" target="_blank" class="top_link">学校主页</a>
+            <div class="i-search fr">
+                <div class="fl"><input type="text" value="" class="search-txt" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit"></div>
+                <div class="fr" style="top: 0px; right: 0px; position: absolute;"><input name="" type="submit" class="search-btn" value="" v-on:click="onSubmit()"/></div>
+            </div>
+
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1690816154";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+    </div>
+</div>
+<div class="inavbox"><div class="w1200">
+        <!--导航开始-->
+        <ul id="inav" class="inav">
+            <li class="nLi on"><h3><a href="index.htm" title="首页">首页</a></h3>
+            </li>
+            <li class="nLi"><h3><a href="zxgk/zxjj.htm" title="中心概况">中心概况</a></h3>
+                <ul class="sub">
+                    <li><a href="zxgk/zxjj.htm" title="中心简介">中心简介</a></li>
+                    <li><a href="zxgk/zzjg.htm" title="组织结构">组织结构</a></li>
+                    <li><a href="zxgk/lxfs.htm" title="联系方式">联系方式</a></li>
+                </ul>
+            </li>
+            <li class="nLi"><h3><a href="szll/szpx.htm" title="师资力量">师资力量</a></h3>
+                <ul class="sub">
+                    <li><a href="szll/szpx.htm" title="师资培训">师资培训</a></li>
+                    <li><a href="szll/szdw2.htm" title="师资队伍">师资队伍</a></li>
+                </ul>
+            </li>
+            <li class="nLi"><h3><a href="zslq/zsjz.htm" title="招生录取">招生录取</a></h3>
+                <ul class="sub">
+                    <li><a href="zslq/zsjz.htm" title="招生简章">招生简章</a></li>
+                    <li><a href="zslq/pyfa.htm" title="培养方案">培养方案</a></li>
+                    <li><a href="zslq/zkxx.htm" title="招考信息">招考信息</a></li>
+                </ul>
+            </li>
+            <li class="nLi"><h3><a href="jxpy/gzzd.htm" title="教学培养">教学培养</a></h3>
+                <ul class="sub">
+                    <li><a href="jxpy/gzzd.htm" title="规章制度">规章制度</a></li>
+                    <li><a href="jxpy/jxtz.htm" title="教学通知">教学通知</a></li>
+                    <li><a href="jxpy/xwlw.htm" title="学位论文">学位论文</a></li>
+                </ul>
+            </li>
+            <li class="nLi"><h3><a href="yxlw.htm" title="优秀论文">优秀论文</a></h3>
+            </li>
+            <li class="nLi"><h3><a href="alzy.htm" title="案例资源">案例资源</a></h3>
+            </li>
+            <li class="nLi"><h3><a href="xsjl.htm" title="学术交流">学术交流</a></h3>
+            </li>
+            <li class="nLi"><h3><a href="xshd/MPAlyh.htm" title="学生活动">学生活动</a></h3>
+                <ul class="sub">
+                    <li><a href="xshd/MPAlyh.htm" title="MPA联谊会">MPA联谊会</a></li>
+                    <li><a href="xshd/MPAlhh.htm" title="MPA联合会">MPA联合会</a></li>
+                    <li><a href="xshd/bjhd.htm" title="班级活动">班级活动</a></li>
+                </ul>
+            </li>
+            <li class="nLi"><h3><a href="xzzq/zkxg.htm" title="下载专区">下载专区</a></h3>
+                <ul class="sub">
+                    <li><a href="xzzq/zkxg.htm" title="招考相关">招考相关</a></li>
+                    <li><a href="xzzq/jxxg.htm" title="教学相关">教学相关</a></li>
+                    <li><a href="xzzq/lwxg.htm" title="论文相关">论文相关</a></li>
+                </ul>
+            </li>
+
+
+
+
+
+
+        </ul>
+        <!--导航结束-->
+    </div></div>
+<!--banner-->
+<div class="banner_box">
+
+  
+    <script language="javascript" src="/system/resource/js/dynclicks.js"></script><div id="ibanner" class="ibanner">
+       <div class="hd">
+            <ul>
+                    <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </div>
+        <div class="bd">
+            <ul>
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 68195)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_6.png" border="0" width="200" height="150">
+                        </a>  
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 64235)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_7.png" border="0" width="200" height="150">
+                        </a>  
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 68215)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_10.png" border="0" width="200" height="150">
+                        </a>  
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59403)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_5.png" border="0" width="200" height="150">
+                        </a>  
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 68216)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_11.png" border="0" width="200" height="150">
+                        </a>  
+                        <a href="#" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59402)" target="_blank">
+                            <span><h1 class="relative"></h1></span><img src="images/MPA_4.png" border="0" width="200" height="150">
+                        </a>  
+            </ul>
+        </div>
+        <!-- 下面是前/后按钮代码，如果不需要删除即可 -->
+        <a class="prev" href="javascript:void(0)"></a>
+        <a class="next" href="javascript:void(0)"></a>
+</div>
+</div>  
+<!--banner-->
+<!--imain-->
+<div class="imain clearfix">
+    <div class="inews_box">
+        <div class="imain_left">
+            <div class="newsslide">
+                <div class="hd">
+                    <ul>
+                        <li>中心动态</li>
+                        <li>通知公告</li>
+                    </ul>
+                </div>
+                <div class="bd">
+                    <ul class="newslist" style="height: 250px;"><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script>   <li><a href="info/1043/5071.htm" target="_blank" title="历届公共管理硕士（MPA）研究生毕业合影" style="font-weight:bold;color:#eb0c0c;">历届公共管理硕士（MPA）研究生毕业合影</a><span>2025/06/17</span></li>
+   <li><a href="info/1043/6531.htm" target="_blank" title="巅峰对决，思辨飞扬——政治与公共管理学院第三届研究生新生辩论赛决赛圆满落幕">巅峰对决，思辨飞扬——政治与公共管理学院第三届研究生新生辩论赛决赛...</a><span>2026/11/05</span></li>
+   <li><a href="info/1043/6471.htm" target="_blank" title="华侨大学公共管理硕士教育中心官方微信公众号正式上线">华侨大学公共管理硕士教育中心官方微信公众号正式上线</a><span>2026/10/29</span></li>
+   <li><a href="info/1043/6461.htm" target="_blank" title="启航新程，笃行致远 ——华侨大学公共管理硕士教育中心微信公众号正式上线">启航新程，笃行致远 ——华侨大学公共管理硕士教育中心微信公众号正式上线</a><span>2026/10/29</span></li>
+   <li><a href="https://mp.weixin.qq.com/s/cY9Cg-XdmoYM5fhX5d2hHg" target="_blank" title="华侨大学公共管理硕士（MPA）教育中心举行2026级MPA研究生开学典礼暨新生入学教育">华侨大学公共管理硕士（MPA）教育中心举行2026级MPA研究生开学典礼暨新...</a><span>2026/09/29</span></li>
+<div class="i_more"><a href="zxdt.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u4_5071','dynclicks_u4_6531','dynclicks_u4_6471','dynclicks_u4_6461','dynclicks_u4_6321'],[5071,6531,6471,6461,6321],"wbnews", 1690816154)</script>
+</ul>
+                    <ul class="newslist" style="height: 250px;">   <li><a href="info/1044/6501.htm" target="_blank" title="第三届政治与公共管理学院硕士研究生新生辩论赛决赛暨颁奖预告">第三届政治与公共管理学院硕士研究生新生辩论赛决赛暨颁奖预告</a><span>2026/10/29</span></li>
+   <li><a href="info/1044/6391.htm" target="_blank" title="华侨大学第七届研究生公共管理案例大赛初赛通知">华侨大学第七届研究生公共管理案例大赛初赛通知</a><span>2026/10/12</span></li>
+   <li><a href="info/1044/6191.htm" target="_blank" title="华侨大学2026级公共管理硕士(MPA)研究生开学典礼">华侨大学2026级公共管理硕士(MPA)研究生开学典礼</a><span>2026/09/08</span></li>
+   <li><a href="info/1044/6171.htm" target="_blank" title="退学处理公告">退学处理公告</a><span>2026/07/28</span></li>
+   <li><a href="info/1044/6161.htm" target="_blank" title="2027 年超过最长学习年限研究生 学业预警公告">2027 年超过最长学习年限研究生 学业预警公告</a><span>2026/07/24</span></li>
+<div class="i_more"><a href="tzgg.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u5_6501','dynclicks_u5_6391','dynclicks_u5_6191','dynclicks_u5_6171','dynclicks_u5_6161'],[6501,6391,6191,6171,6161],"wbnews", 1690816154)</script>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div class="imain_right"><div id="picnews" class="picnews">
+                <div class="hd">
+                    <ul>
+                        <li class="on"></li>
+                        <li class=""></li>
+                        <li class=""></li>
+                        <li class=""></li>
+                        <li class=""></li>
+                    </ul>
+                </div>
+                <div class="bd">
+                    <ul>
+<li><a href="info/1043/5071.htm" target="_blank" title="历届公共管理硕士（MPA）研究生毕业合影"><span><h1 class="relative" style="font-weight:bold;color:#eb0c0c;">历届公共管理硕士（MPA）研究生毕业合影</h1></span><img src="virtual_attach_file.vsb?afc=5oz-CanRlaMR-iMQzNZLz6fLlCDMRrqRU4lanlUDn7WfolU0gihFp2hmCIa0MYyPM1h7L1hRUlLiUlWRUzLDMRM7LmAkLN7iLRVRM4n2U4rFMzlPMlWVnRnFLNCsMR9PgtXaQ4Oeo4xxv2VJQ5v0qIbtpYyxLYyxLYbw62p8c"></a></li>
+
+<li><a href="info/1043/6531.htm" target="_blank" title="巅峰对决，思辨飞扬——政治与公共管理学院第三届研究生新生辩论赛决赛圆满落幕"><span><h1 class="relative">巅峰对决，思辨飞扬——政治与公共管理...</h1></span><img src="virtual_attach_file.vsb?afc=5LzNCZLlCZUzV2oQRGDLzn2LzrRLz6q2n7QknzWRMRAfU8-0gihFp2hmCIa0L1yYokysLYhVM7WRU4lDLmlsMRQkU8VRU8QVM7nVLmGaU4AFM8M2Lm9PLlQFLz-YMRA7gjfJQ4Oeo4xxv2VJQ5v0qIbtpYyxLYyxLYbw62p8c"></a></li>
+
+<li><a href="https://mp.weixin.qq.com/s/cY9Cg-XdmoYM5fhX5d2hHg" target="_blank" title="华侨大学公共管理硕士（MPA）教育中心举行2026级MPA研究生开学典礼暨新生入学教育"><span><h1 class="relative">华侨大学公共管理硕士（MPA）教育中心举...</h1></span><img src="virtual_attach_file.vsb?afc=5LR9CPo77aMzWVMQ8LPM4-4ol7bLllqaMRfkoz-8nRM7Uz-0gihFp2hmCIa0M1y8nkysMkh7n7l8oz9aLzVVMzC4Umv8L7-PUlL8n7laLzrFnmvDMNlsU4VFLmrRLRvJqjfjo4OeoDiaCIbT6YhXptQ0gY84gY84gtA8pUpcc"></a></li>
+
+<li><a href="info/1043/6211.htm" target="_blank" title="华侨大学公共管理硕士（MPA）教育中心举行2026级MPA研究生开学典礼暨新生入学教育"><span><h1 class="relative">华侨大学公共管理硕士（MPA）教育中心举...</h1></span><img src="virtual_attach_file.vsb?afc=5M7QCkozGYnmG8UQNUbLzf7M4rfLmNqiM4vZM87iM4C4L7-0gihFp2hmCIa0oSy8USyPLYyPLz9DnRvbn7UbMzQRMzNaLN7YUzM2LRCiMzrFUll4oRvPnRfFM4vDMRlJqjfjo4OeoDiaCIbT6YhXptQ0gY84gY84gtA8pUpcc"></a></li>
+
+<li><a href="info/1043/6181.htm" target="_blank" title="华侨大学2026级公共管理硕士(MPA)研究生开学典礼"><span><h1 class="relative">华侨大学2026级公共管理硕士(MPA)研究生...</h1></span><img src="virtual_attach_file.vsb?afc=5LRTCfnlQkoz74UQNrVL4UDoz-PLz7q4MlL4LzVVLmTRnR70gihFp2hmCIa0n1yiMYyaLSyDMNLbUmUYMRV2n7UZMRVRnzLYoR6kL774LzAFMmA7nNl8nlWFL4UZnNWkgtXaQ4Oeo4xxv2VJQ5v0qIbtpYyxLYyxLYbw62p8c"></a></li>
+
+                    </ul>
+                </div>
+                <!-- 下面是前/后按钮代码，如果不需要删除即可 -->
+                <a class="prev" href="javascript:void(0)"></a>
+                <a class="next" href="javascript:void(0)"></a>
+            </div>
+<script>_showDynClickBatch(['dynclicks_u6_5071','dynclicks_u6_6531','dynclicks_u6_6321','dynclicks_u6_6211','dynclicks_u6_6181'],[5071,6531,6321,6211,6181],"wbnews", 1690816154)</script>
+</div>
+    </div>
+    <div class="inews_box">
+        <div class="imain_left">
+            <div class="newsslide">
+                <div class="hd">
+                    <ul>
+                        <li>招生录取</li>
+                        <li>教学管理</li>
+                        <li>学术交流</li>
+                        <li>学生活动</li>
+                    </ul>
+                </div>
+                <div class="bd">
+                    <ul class="newslist" style="height: 290px;">   <li><a href="https://mp.weixin.qq.com/s/SMNjUdLL1FC2dVjmSHbOsA" target="_blank" title="【转发教指委公众号】2027年MPA初试复习备考常见问答汇编">【转发教指委公众号】2027年MPA初试复习备考常见问答汇编</a><span>2026/11/05</span></li>
+   <li><a href="info/1012/6511.htm" target="_blank" title="華僑大學 2027 年公共管理碩士（MPA）學位課程招生簡章（香港班 非全日制）" style="font-weight:bold;color:#f50f0f;">華僑大學 2027 年公共管理碩士（MPA）學位課程招生簡章（香港班 非全日...</a><span>2026/10/30</span></li>
+   <li><a href="https://mp.weixin.qq.com/s/TnomSlR8YNHg8-DBl9bzrw" target="_blank" title="【转发研究生院通知】华侨大学2027年招收港澳台侨研究生招生简章">【转发研究生院通知】华侨大学2027年招收港澳台侨研究生招生简章</a><span>2026/10/15</span></li>
+   <li><a href="info/1012/6381.htm" target="_blank" title="华侨大学2027年（非全日制）公共管理硕士 （MPA双证）研究生招生简章" style="font-weight:bold;">华侨大学2027年（非全日制）公共管理硕士 （MPA双证）研究生招生简章</a><span>2026/10/11</span></li>
+   <li><a href="https://grs.hqu.edu.cn/info/1157/22831.htm" target="_blank" title="【转发研究生院通知】华侨大学2027年硕士研究生招生简章">【转发研究生院通知】华侨大学2027年硕士研究生招生简章</a><span>2026/10/10</span></li>
+   <li><a href="https://grs.hqu.edu.cn/info/1157/22931.htm" target="_blank" title="【转发研究生院通知】华侨大学2027年硕士统考生（含非全日制）招生公告">【转发研究生院通知】华侨大学2027年硕士统考生（含非全日制）招生公告</a><span>2026/10/10</span></li>
+<div class="i_more"><a href="zslq/zkxx.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u7_6551','dynclicks_u7_6511','dynclicks_u7_6451','dynclicks_u7_6381','dynclicks_u7_6371','dynclicks_u7_6361'],[6551,6511,6451,6381,6371,6361],"wbnews", 1690816154)</script>
+</ul>
+                    <ul class="newslist" style="height: 290px;">   <li><a href="info/1015/6661.htm" target="_blank" title="华侨大学公共管理硕士（MPA）研究生专业学位论文预答辩（含延期中检）分组安排- 2024 级 1 班、2 班 学生版" style="font-weight:bold;">华侨大学公共管理硕士（MPA）研究生专业学位论文预答辩（含延期中检）分...</a><span>2026/12/21</span></li>
+   <li><a href="info/1015/6651.htm" target="_blank" title="2025级1班MPA研究生课程表（2026年12月）">2025级1班MPA研究生课程表（2026年12月）</a><span>2026/12/09</span></li>
+   <li><a href="info/1015/6641.htm" target="_blank" title="2025级2班MPA研究生课程表（2026年12月）">2025级2班MPA研究生课程表（2026年12月）</a><span>2026/12/09</span></li>
+   <li><a href="info/1015/6631.htm" target="_blank" title="2026级1班MPA研究生课程表（2026年12月课表）">2026级1班MPA研究生课程表（2026年12月课表）</a><span>2026/12/09</span></li>
+   <li><a href="info/1015/6621.htm" target="_blank" title="2026级2班MPA研究生课程表 （2026年12月）">2026级2班MPA研究生课程表 （2026年12月）</a><span>2026/12/09</span></li>
+   <li><a href="info/1015/6611.htm" target="_blank" title="华侨大学公共管理硕士（MPA）研究生学位论文 开题报告评审会通知——2025 级 1、2 班">华侨大学公共管理硕士（MPA）研究生学位论文 开题报告评审会通知——202...</a><span>2026/12/01</span></li>
+<div class="i_more"><a href="jxpy/jxtz.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u8_6661','dynclicks_u8_6651','dynclicks_u8_6641','dynclicks_u8_6631','dynclicks_u8_6621','dynclicks_u8_6611'],[6661,6651,6641,6631,6621,6611],"wbnews", 1690816154)</script>
+</ul>
+                    <ul class="newslist" style="height: 290px;">   <li><a href="info/1038/6021.htm" target="_blank" title="公共管理名家讲坛228讲">公共管理名家讲坛228讲</a><span>2026/05/11</span></li>
+   <li><a href="info/1038/6011.htm" target="_blank" title="公共管理名家讲坛227讲">公共管理名家讲坛227讲</a><span>2026/05/11</span></li>
+   <li><a href="info/1038/5751.htm" target="_blank" title="我院周碧华教授参加“人工智能驱动的公共管理实践与MPA课程建设研讨会”">我院周碧华教授参加“人工智能驱动的公共管理实践与MPA课程建设研讨会”</a><span>2026/03/20</span></li>
+   <li><a href="https://mp.weixin.qq.com/s/sU3stDsmV9k733u34Wa4_A" target="_blank" title="【转发厦门大学MPA中心通知，所需费用自理】2026香港大学-厦门大学公共管理研修项目报名通知">【转发厦门大学MPA中心通知，所需费用自理】2026香港大学-厦门大学公共...</a><span>2026/03/19</span></li>
+   <li><a href="info/1038/5441.htm" target="_blank" title="公共管理名家讲坛第225讲">公共管理名家讲坛第225讲</a><span>2025/12/08</span></li>
+   <li><a href="info/1038/5431.htm" target="_blank" title="公共管理名家讲坛第226讲">公共管理名家讲坛第226讲</a><span>2025/12/08</span></li>
+<div class="i_more"><a href="xsjl.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u9_6021','dynclicks_u9_6011','dynclicks_u9_5751','dynclicks_u9_5741','dynclicks_u9_5441','dynclicks_u9_5431'],[6021,6011,5751,5741,5441,5431],"wbnews", 1690816154)</script>
+</ul>
+                    <ul class="newslist" style="height: 290px;">   <li><a href="https://mp.weixin.qq.com/s/8KThAHrZNQuoAJn5xQ4x1Q" target="_blank" title="【转泉州人社】“就”在泉州｜洪少彬：扎根基层践理想 实干服务暖民心" style="font-weight:bold;">【转泉州人社】“就”在泉州｜洪少彬：扎根基层践理想 实干服务暖民心</a><span>2026/09/22</span></li>
+   <li><a href="info/1042/6291.htm" target="_blank" title="逐光求学，笃行成长｜华侨大学MPA 研究生 2025 级研一之旅圆满收官" style="font-weight:bold;">逐光求学，笃行成长｜华侨大学MPA 研究生 2025 级研一之旅圆满收官</a><span>2026/09/21</span></li>
+   <li><a href="info/1042/5051.htm" target="_blank" title="“研”途相聚，共赴成长！华侨大学MPA研究生2024级1班研一之旅圆满收官">“研”途相聚，共赴成长！华侨大学MPA研究生2024级1班研一之旅圆满收官</a><span>2025/06/11</span></li>
+   <li><a href="http://www-hqu-edu-cn-s.w.hqu.edu.cn:8118/info/1067/90356.htm" target="_blank" title="华侨大学MPA校友会成立" style="color:#1a1818;">华侨大学MPA校友会成立</a><span>2020/12/28</span></li>
+   <li><a href="info/1042/1606.htm" target="_blank" title="探寻海丝文化之旅    续写华大MPA情谊-------记华侨大学MPA学生社会实践活动">探寻海丝文化之旅    续写华大MPA情谊-------记华侨大学MPA学生社会实践...</a><span>2019/01/20</span></li>
+   <li><a href="info/1042/1605.htm" target="_blank" title="我院2016级3班MPA研究生赴洛江石龙谷开展户外拓展活动" style="color:#171313;">我院2016级3班MPA研究生赴洛江石龙谷开展户外拓展活动</a><span>2018/10/23</span></li>
+<div class="i_more"><a href="xshd/bjhd.htm">更多+</a></div><script>_showDynClickBatch(['dynclicks_u10_6311','dynclicks_u10_6291','dynclicks_u10_5051','dynclicks_u10_2429','dynclicks_u10_1606','dynclicks_u10_1605'],[6311,6291,5051,2429,1606,1605],"wbnews", 1690816154)</script>
+</ul>
+                </div>
+            </div>
+        </div>
+        <div class="imain_right2">    <h2 class="k_fastdh_t">快捷导航</h2>
+            <div class="k_fastdh">
+                <ul>
+                        <li class="bk_1"><a href="lxwm.htm" title="联系我们" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59176)" target="_blank"><img src="images/k_01.png">
+                    <span>联系我们</span></a></li>
+                    <li class="bk_2"><a href="zslq/zsjz.htm" title="招生简章" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59177)" target="_blank"><img src="images/k_02.png">
+                    <span>招生简章</span></a></li>
+                    <li class="bk_3"><a href="kbcx.htm" title="课表查询" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59178)" target="_blank"><img src="images/k_03.png">
+                    <span>课表查询</span></a></li>
+                    <li class="bk_4"><a href="lwxg.htm" title="论文相关" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59179)" target="_blank"><img src="images/k_04.png">
+                    <span>论文相关</span></a></li>
+                    <li class="bk_5"><a href="https://gmis.hqu.edu.cn/hqjygl" title="研究生管理系统" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59180)" target="_blank"><img src="images/k_05.png">
+                    <span>研究生管理系统</span></a></li>
+                    <li class="bk_6"><a href="xnfwbbx.htm" title="校内服务百宝箱" onclick="_addDynClicks(&#34;wbimage&#34;, 1690816154, 59181)" target="_blank"><img src="images/k_06.png">
+                    <span>校内服务百宝箱</span></a></li>
+                </ul>
+            </div></div>
+    </div>
+</div>
+
+
+<!--footer-->
+<div class="footer">
+    <div class="w1200">
+        <div class="copright"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>地址：福建省泉州市城华北路269号 &nbsp;邮编：362021 &nbsp;电话：0595-22693726 &nbsp; 0595-22693725 &nbsp;电子邮箱：mpa@hqu.edu.cn</p><p>版权所有&nbsp;<span style="color: rgb(51, 51, 51); font-family: &quot;Microsoft Yahei&quot;, 微软雅黑, arial, 宋体, sans-serif; text-align: justify; background-color: rgb(255, 255, 255);">©</span>2014-2020 华侨大学&nbsp; <a href="https://beian.miit.gov.cn/#/Integrated/index" target="_self" style="color: rgb(0, 0, 0); text-decoration: underline;"><span style="color: rgb(0, 0, 0);">闽ICP备11002060号-4</span></a>&nbsp;&nbsp;<img src="/virtual_attach_file.vsb?afc=5L4VCVLRARUzNsUQ4lZUmUsnlUYnmlqiMzUbnmLZM7CYolU0gihFp2hmCIa0nkyaL1yZoSh7U4ffMRQ2U4rkLzrkL4LDL8Q2UzvZU8CDU46FU4-DM8-4oRQFM7-4okbaptveo4Oep5fAptrsgDTJQty0gzL0gzLJqdpnx" />闽公网安备&nbsp; 35050302000422号</p><p><br /></p><p><br /></p></div>
+        <div class="footer_right">
+            <ul>
+
+                <li><script language="javascript" src="/system/resource/js/openlink.js"></script><select name="dgLink1" onchange="_openSelectLink(this, 'value', 'addclicks')" style="float: left;">
+                        <option style="text-align: center;">--校内链接--</option>
+     <option value="http://www.mpa.org.cn/" title="MPA教育指导委员会" onclick="_addDynClicks(&#34;wburl&#34;, 1690816154, 69258)">MPA教育指导委员会</option>
+     <option value="http://www.hqu.edu.cn" title="华侨大学" onclick="_addDynClicks(&#34;wburl&#34;, 1690816154, 69259)">华侨大学</option>
+     <option value="http://grs.hqu.edu.cn/" title="华侨大学研究生处" onclick="_addDynClicks(&#34;wburl&#34;, 1690816154, 69260)">华侨大学研究生处</option>
+                    </select></li>
+                <li><select name="dgLink1" onchange="_openSelectLink(this, 'value', 'addclicks')" style="float: left;">
+                        <option style="text-align: center;">--校外链接--</option>
+                    </select></li>
+
+            </ul>
+
+        </div>
+    </div>
+
+
+</div>
+
+    <script type="text/javascript" src="js/jquery.js"></script>
+
+    <script type="text/javascript" src="js/jquerybdtxk.js"></script>
+    
+<script id="jsID" type="text/javascript">
+    jQuery("#inav").slide({
+        type: "menu",// 效果类型，针对菜单/导航而引入的参数（默认slide）
+        titCell: ".nLi", //鼠标触发对象
+        targetCell: ".sub", //titCell里面包含的要显示/消失的对象
+        effect: "slideDown", //targetCell下拉效果
+        delayTime: 300, //效果时间
+        triggerTime: 0, //鼠标延迟触发时间（默认150）
+        returnDefault: true //鼠标移走后返回默认状态，例如默认频道是“预告片”，鼠标移走后会返回“预告片”（默认false）
+    });
+   jQuery(".ibanner").slide({mainCell: ".bd ul", autoPlay: true, delayTime: 1000, interTime:5000,effect: "fold"});
+    jQuery(".newsslide").slide();
+</script>
+
+            <script type="text/javascript">
+             
+                jQuery(".picnews").slide({mainCell: ".bd ul", autoPlay: true, effect: "fold"});
+                
+            </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

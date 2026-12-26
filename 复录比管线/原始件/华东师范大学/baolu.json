@@ -1,0 +1,392 @@
+[
+ {
+  "college": "中国语言文学系",
+  "code": "050100",
+  "major": "中国语言文学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 234,
+  "luqu": 17
+ },
+ {
+  "college": "历史学系",
+  "code": "060200",
+  "major": "中国史",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 66,
+  "luqu": 5
+ },
+ {
+  "college": "历史学系",
+  "code": "060300",
+  "major": "世界史",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 85,
+  "luqu": 7
+ },
+ {
+  "college": "哲学系",
+  "code": "010100",
+  "major": "哲学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 86,
+  "luqu": 16
+ },
+ {
+  "college": "法学院",
+  "code": "030100",
+  "major": "法学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 91,
+  "luqu": 9
+ },
+ {
+  "college": "社会发展学院",
+  "code": "030300",
+  "major": "社会学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 12,
+  "luqu": 2
+ },
+ {
+  "college": "外语学院",
+  "code": "050200",
+  "major": "外国语言文学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 62,
+  "luqu": 9
+ },
+ {
+  "college": "心理与认知科学学院",
+  "code": "077100",
+  "major": "心理学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 103,
+  "luqu": 10
+ },
+ {
+  "college": "体育与健康学院",
+  "code": "0301",
+  "major": "体育人文社会学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 19,
+  "luqu": 4
+ },
+ {
+  "college": "体育与健康学院",
+  "code": "0302",
+  "major": "运动人体科学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 22,
+  "luqu": 7
+ },
+ {
+  "college": "体育与健康学院",
+  "code": "0303",
+  "major": "体育教育训练学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 11,
+  "luqu": 3
+ },
+ {
+  "college": "传播学院",
+  "code": "050300",
+  "major": "新闻传播学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 68,
+  "luqu": 9
+ },
+ {
+  "college": "美术学院",
+  "code": "130100",
+  "major": "艺术学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 41,
+  "luqu": 2
+ },
+ {
+  "college": "音乐学院",
+  "code": "130100",
+  "major": "艺术学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 17,
+  "luqu": 2
+ },
+ {
+  "college": "设计学院",
+  "code": "0300",
+  "major": "设计学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 2,
+  "luqu": 0
+ },
+ {
+  "college": "数学科学学院",
+  "code": "070100",
+  "major": "数学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 242,
+  "luqu": 31
+ },
+ {
+  "college": "物理与电子科学学院",
+  "code": "070200",
+  "major": "物理学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 191,
+  "luqu": 63
+ },
+ {
+  "college": "化学与分子工程学院",
+  "code": "070300",
+  "major": "化学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 284,
+  "luqu": 72
+ },
+ {
+  "college": "地理科学学院",
+  "code": "070500",
+  "major": "地理学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 200,
+  "luqu": 32
+ },
+ {
+  "college": "生态与环境科学学院",
+  "code": "071300",
+  "major": "生态学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 153,
+  "luqu": 30
+ },
+ {
+  "college": "生态与环境科学学院",
+  "code": "083000",
+  "major": "环境科学与工程",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 16,
+  "luqu": 8
+ },
+ {
+  "college": "生命科学学院",
+  "code": "071000",
+  "major": "生物学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 383,
+  "luqu": 89
+ },
+ {
+  "college": "生命科学学院",
+  "code": "100100",
+  "major": "基础医学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 7,
+  "luqu": 3
+ },
+ {
+  "college": "",
+  "code": "070500",
+  "major": "地理学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 17,
+  "luqu": 7
+ },
+ {
+  "college": "",
+  "code": "070700",
+  "major": "海洋科学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 53,
+  "luqu": 10
+ },
+ {
+  "college": "",
+  "code": "070207",
+  "major": "光学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 103,
+  "luqu": 29
+ },
+ {
+  "college": "教育学部",
+  "code": "040100",
+  "major": "教育学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 370,
+  "luqu": 57
+ },
+ {
+  "college": "公共管理学院",
+  "code": "120",
+  "major": "公共管理学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 33,
+  "luqu": 3
+ },
+ {
+  "college": "",
+  "code": "080900",
+  "major": "电子科学与技术",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 72,
+  "luqu": 22
+ },
+ {
+  "college": "",
+  "code": "1202",
+  "major": "市场营销学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 6,
+  "luqu": 2
+ },
+ {
+  "college": "经济与管理学院",
+  "code": "020204",
+  "major": "金融学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 34,
+  "luqu": 4
+ },
+ {
+  "college": "经济与管理学院",
+  "code": "020205",
+  "major": "产业经济学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 24,
+  "luqu": 2
+ },
+ {
+  "college": "经济与管理学院",
+  "code": "120201",
+  "major": "会计学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 6,
+  "luqu": 2
+ },
+ {
+  "college": "经济与管理学院",
+  "code": "120202",
+  "major": "企业管理",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 11,
+  "luqu": 2
+ },
+ {
+  "college": "经济与管理学院",
+  "code": "120203",
+  "major": "旅潜管理",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 8,
+  "luqu": 2
+ },
+ {
+  "college": "药学院",
+  "code": "100700",
+  "major": "药学",
+  "dtype": "学术学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 34,
+  "luqu": 13
+ },
+ {
+  "college": "中国语言文学系",
+  "code": "045103",
+  "major": "学科教学语文）",
+  "dtype": "专业学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 65,
+  "luqu": 8
+ },
+ {
+  "college": "中国语言文学系",
+  "code": "055451",
+  "major": "创意写作",
+  "dtype": "专业学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 236,
+  "luqu": 25
+ },
+ {
+  "college": "历史学系",
+  "code": "045109",
+  "major": "学科教学历史）",
+  "dtype": "专业学位",
+  "form": "全日制",
+  "page": 0,
+  "shikao": 64,
+  "luqu": 9
+ }
+]

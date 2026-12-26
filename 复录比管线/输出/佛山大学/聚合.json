@@ -1,0 +1,108 @@
+{
+ "stats": {
+  "机电工程与自动化学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "计算机与人工智能学院": {
+   "pages": 50,
+   "fushi": 175,
+   "admit": 90
+  },
+  "电子信息工程学院": {
+   "pages": 6,
+   "fushi": 35,
+   "admit": 35
+  },
+  "材料与能源学院": {
+   "pages": 13,
+   "fushi": 5,
+   "admit": 5
+  },
+  "环境与化工学院": {
+   "pages": 21,
+   "fushi": 0,
+   "admit": 0
+  },
+  "土木与交通学院": {
+   "pages": 23,
+   "fushi": 3,
+   "admit": 3
+  },
+  "物理与光电工程学院": {
+   "pages": 13,
+   "fushi": 0,
+   "admit": 0
+  },
+  "农业与生物工程学院": {
+   "pages": 10,
+   "fushi": 56,
+   "admit": 48
+  },
+  "医学部": {
+   "pages": 11,
+   "fushi": 37,
+   "admit": 33
+  },
+  "数学学院": {
+   "pages": 14,
+   "fushi": 93,
+   "admit": 64
+  },
+  "食品科学与工程学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "管理学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "人文学院": {
+   "pages": 8,
+   "fushi": 68,
+   "admit": 49
+  },
+  "经济贸易学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "法学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "建筑与规划学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "动物科技学院": {
+   "pages": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "设计学院": {
+   "pages": 10,
+   "fushi": 4,
+   "admit": 4
+  },
+  "马克思主义学院": {
+   "pages": 26,
+   "fushi": 58,
+   "admit": 36
+  }
+ },
+ "problems": [
+  "fetch失败 材料与能源学院 https://www.fosu.edu.cn/me/jiaoyu/zhaosheng/2573.html: HTTP Error 404: Not Found"
+ ],
+ "totals": {
+  "fushi": 472,
+  "admit": 341
+ },
+ "mig": 91,
+ "rows": 19
+}

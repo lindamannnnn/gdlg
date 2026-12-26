@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset=utf-8>
+		<title></title>
+		<link rel="stylesheet" href="../../../css/common.css" />
+		<link rel="stylesheet" href="../../../css/header.css" />
+		<link rel="stylesheet" href="../../../css/footer.css" />
+		<link rel="stylesheet" href="../../../css/nav.css" />
+		<link rel="stylesheet" href="../../../css/page.css" />
+		<link rel="stylesheet" href="../../../images/layui/css/layui.css" />
+		<style>
+			#template{
+				padding: 34px 40px 45px; 
+				
+			}
+			
+			.template-head{
+				padding-bottom: 21px;
+				border-bottom: 1px solid #DFE4EA;
+			}
+			
+			.template-head h1{
+				display: inline-block;
+				vertical-align: middle;
+				height: 32px;
+				font-size: 24px;
+				font-family: MicrosoftYaHei-Bold, MicrosoftYaHei;
+				font-weight: bold;
+				color: #245EC7;
+				line-height: 32px;
+			}
+			
+			.template-head h1::before{
+				content: "";
+				display: inline-block;
+				vertical-align: middle;
+				width: 10px;
+				height: 20px;
+				margin-right: 10px;
+				background: url(../../../images/icon-bar.png);
+			}
+			
+			.template-body{
+				padding-top: 16px;
+			}
+			
+			.template-body .item-content{
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				height: 52px;
+			}
+			
+			.template-body .item-border{
+				margin-left: 84px;
+				border-bottom: 1px dashed #DFE4EA;
+			}
+			
+			.template-body h2{
+				height: 21px;
+				font-size: 16px;
+				font-family: MicrosoftYaHei;
+				color: #63676C;
+				line-height: 21px;
+				overflow: hidden;
+				white-space: nowrap;
+				text-overflow: ellipsis;
+				margin-right: 16px;
+			}
+			
+			.template-body span{
+				flex-shrink: 0;
+				height: 19px;
+				font-size: 14px;
+				font-family: MicrosoftYaHei;
+				color: #989FA8;
+				line-height: 19px;
+			}
+			
+			.template-body .pager{
+				display: flex;
+				align-items: center;
+				justify-content: space-between;
+				height: 30px;
+				margin-top: 19px;
+			}
+			
+			.template-body .pager-left{
+				height: 19px;
+				font-size: 14px;
+				font-family: MicrosoftYaHei;
+				color: #989FA8;
+				line-height: 19px;
+			}
+			
+			.template-body .pager-left span{
+				color: #245EC7;
+			}
+			
+			.layui-laypage > * {
+				margin-left: 20px !important;
+			}
+			
+
+			
+			.layui-laypage a, .layui-laypage span{
+				width: 30px;
+				height: 30px !important;
+				padding: 0 !important;
+				line-height: 28px;
+				box-sizing: border-box;
+				text-align: center;
+				border-radius: 0;
+				font-size: 14px;
+				font-family: MicrosoftYaHei !important;
+				color: #999999 !important;
+				border-radius: 1px;
+				border: 1px solid #989FA8;
+				background-color: transparent !important; 
+				margin-bottom: 0 !important;
+			}
+			
+			
+			.layui-laypage-prev, .layui-laypage-next, .layui-laypage-curr, .layui-laypage-spr{
+			
+			
+			}
+			
+			.layui-laypage .layui-laypage-curr{
+				background: rgba(36, 94, 199, 0.08) !important;
+				border: 1px solid rgba(36, 94, 199, 0.8) !important;
+				box-sizing: border-box;
+			}
+			
+			.layui-laypage .layui-laypage-curr .layui-laypage-em{
+				background: none;
+				font-weight: bold;
+			}
+			
+			.layui-laypage .layui-laypage-curr em{
+				color: #245EC7 !important;
+			}
+			
+			.layui-laypage-curr, .layui-laypage-spr{
+				border: none !important;
+			}
+			
+			.layui-laypage-prev, .layui-laypage-next{
+			}
+			
+			.layui-laypage span.icon-left, .layui-laypage span.icon-right{
+				display: inline-block;
+				width: 14px !important;
+				height: 14px !important;
+				margin: 0 !important;
+				padding: 0 !important;
+				border: none;
+				overflow: hidden !important;
+				
+			}
+			
+			.icon-left{
+				background: url(../../../images/icon_l1.png);
+			}
+			
+			.icon-right{
+				background: url(../../../images/icon_r1.png);
+			}
+			
+			.layui-laypage-prev.layui-disabled .icon-left{
+				background: url(../../../images/icon_l.png);
+			}
+			
+			.layui-laypage-next.layui-disabled .icon-right{
+				background: url(../../../images/icon_r.png);
+			}
+			
+		</style>
+	</head>
+	<body>
+
+                  <div class="header-top">
+                  <div class="header-wrapper"> 
+                  <div class='container'>
+			<div class='header-top-logo'></div> 
+			<div class='header-top-search'>
+				<form id="search_form" method="get" action="javascript: submit()">
+					<input name="siteID" type="hidden" value="322" />
+					<input name="query" type='text' placeholder='请输入搜索关键词...' />
+					<div class='header-top-search-icon' onclick="form.submit()"></div> 
+				</form>
+			</div>
+			<div class='header-top-nav'>
+
+				<a   href="../../../index.html"><div>首页</div></a> 
+				           <a 
+                                                 href='../../../xygk/xyjj/index.html'>
+                                                 <div>学院概况</div>
+                                           </a> 
+				           <a 
+                                                 href='../../../szdw/szgk/index.html'>
+                                                 <div>师资队伍</div>
+                                           </a> 
+				           <a 
+                                                 href='../../../bkspy/pydt/index.html'>
+                                                 <div>本科生培养</div>
+                                           </a> 
+				           <a  class='on' 
+                                                 href='../index.html'>
+                                                 <div>研究生工作</div>
+                                           </a> 
+				           <a 
+                                                 href='../../../xkjs/xkxwdsz/index.html'>
+                                                 <div>学科介绍</div>
+                                           </a> 
+				           <a 
+                                                 href='../../../kyxz/xshd/index.html'>
+                                                 <div>科研学术</div>
+                                           </a> 
+				           <a 
+                                                 href='../../../djsz/dwgk/index.html'>
+                                                 <div>党建思政</div>
+                                           </a> 
+				<a href='http://xxdt.bjfu.edu.cn/'><div>学生工作</div></a> 
+			</div>
+		</div>
+                </div>
+                </div>
+
+		<script>
+			var form = document.getElementById('search_form');
+			
+			function submit(){
+				window.location.href = "http://cms.bjfu.edu.cn/cms/web/search/index.jsp?siteID="
+				+ form.siteID.value
+				+ "&query="
+				+ encodeURIComponent(form.query.value);
+				
+			}
+		</script>
+               
+                <div class="nav">
+                <div class="nav-wrapper">
+                <div class="container">
+			<div class="nav-bg"></div>
+			<div class="nav-title">研究生工作</div>
+			<div class="nav-navs">
+				<ul>
+					        <li ><div><span></span><a href="../index.html">研究生招生</a></div></li>
+					        <li ><div><span></span><a href="../../yjspy/index.html">研究生培养</a></div></li>
+					        <li ><div><span></span><a href="../../xwfwh/index.html">学位分委会</a></div></li>
+					        <li ><div><span></span><a href="../../zysz2/index.html">导师队伍</a></div></li>
+					        <li ><div><span></span><a href="../../glxt/index.html">管理系统</a></div></li>
+				</ul>
+			</div>
+		</div>
+                </div>
+                </div>		<div class="page">
+                       <div class="container">
+
+                        <div class="page-position">
+				           <span class="page-position-first"> </span>
+				       <a href="../../../index.html">首页</a>
+				           <span class="page-position-notfirst"></span>
+				       <a href="../../index.html">研究生工作</a>
+				           <span class="page-position-notfirst"></span>
+				       <a href="../index.html">研究生招生</a>
+				           <span class="page-position-notfirst"></span>
+				       <a href="index.html">招生公告</a>
+			</div>			<div id="template" class="page-body">
+				<!--div class="template-head">
+					<h1>招生公告</h1>
+				</div-->
+				<div class="template-body">
+					<ul>
+						<li>
+							<div class="item-content">
+								<a href="0dacf116ef284aa69c4810e85a77aa05.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年第二批接收推免复试成绩</h2></a>
+								<span>2026-09-29 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="c25ad1077152404685b433a5a8ff1d66.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年第二批接收推荐免试研究生各学科复试名单及时间安排</h2></a>
+								<span>2026-09-26 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="5aedbc5a102b4571ab3dfb0f5d65e06d.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年第二批接收推免复试名单</h2></a>
+								<span>2026-09-24 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="3141976caf204fc291eb673391d8b25e.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年接收推荐免试研究生安排（第二轮）及注意事项</h2></a>
+								<span>2026-09-23 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="ba3e7966f2784e93b89f824c1101a1b2.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年接收推荐免试研究生各学科复试成绩</h2></a>
+								<span>2026-09-20 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="900514d43d3f415a9bfc4437a14a61d6.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年接收推荐免试研究生各学科复试名单及时间安排</h2></a>
+								<span>2026-09-15 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="b20e84cb4cf543e5aee633f0616f12b5.html"><h2>关于我院2027年接收推免生预报名时间延长的通知</h2></a>
+								<span>2026-09-14 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="7b49267f03b542349f3c19bb9db09c32.html"><h2>【硕博招生公告】信息学院（人工智能学院）2027年接收推荐免试研究生复试办法</h2></a>
+								<span>2026-09-11 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="10cab173e56e471b96b6310a614b1f51.html"><h2>关于延长我院2026年优秀大学生夏令营报名时间的通知</h2></a>
+								<span>2026-07-13 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="6182494519f545f8b93e8b83f065f245.html"><h2>关于我院暑期优秀大学生夏令营工作的声明</h2></a>
+								<span>2026-07-13 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="7c29fe6bfc084e06b50dc650e005ba40.html"><h2>北京林业大学信息学院（人工智能学院）2026年优秀大学生夏令营活动通知</h2></a>
+								<span>2026-07-10 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="a3dd817238f54ad6ab0901dc5429a4ca.html"><h2>【硕博招生公告】信息学院（人工智能学院）2026年博士研究生考核安排（第三批）</h2></a>
+								<span>2026-05-20 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="19e654a73ef34198aaea2dc927ec667c.html"><h2>【硕博招生公告】信息学院（人工智能学院）2026年博士研究生考核安排（第二批）</h2></a>
+								<span>2026-04-27 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="597bcaf6bb38473a8e1d002bc5feeb3e.html"><h2>【硕博招生公告】信息学院（人工智能学院）2026年博士研究生考核成绩（持续更新）</h2></a>
+								<span>2026-04-24 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="9de13a3105e24df2a0ac32de882c7165.html"><h2>【硕博招生公告】信息学院（人工智能学院）2026年博士研究生考核安排</h2></a>
+								<span>2026-04-20 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="52469d25102845c7ac15684a27360c54.html"><h2>【硕博招生公告】信息学院 （人工智能学院）2026年低空技术与工程调剂考生复试成绩公示</h2></a>
+								<span>2026-04-13 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="aeb95eded8f84fdb8871dfe67b435341.html"><h2>【硕博招生公告】信息学院(人工智能学院)2026年低空技术与工程调剂考生复试名单</h2></a>
+								<span>2026-04-10 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="7e8c4400be5e4b39ab8bb33d7926707b.html"><h2>【硕博招生公告】信息学院（人工智能学院）2026年度硕士研究生调剂考生复试及录取办法</h2></a>
+								<span>2026-04-08 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="d59ed045a1a34ba0b2255d04e1142adb.html"><h2>信息学院（人工智能学院）2026年硕士研究生招生调剂信息通知</h2></a>
+								<span>2026-04-07 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+						<li>
+							<div class="item-content">
+								<a href="87eed55141f7418eaf2b51295e3ba5b6.html"><h2>【硕博招生公告】信息学院 （人工智能学院）2026年硕士研究生一志愿考生复试成绩公示</h2></a>
+								<span>2026-04-06 </span>
+							</div>
+							<div class="item-border">
+								
+							</div>
+						</li>
+					</ul>
+					<div class="pager">
+						<div class="pager-left"><span> 115 </span>条内容  共<span> 6 </span>页</div>
+						<div class="pager-right" id="pager">
+							
+						</div>
+					</div>
+				</div>
+			</div>
+                    </div>
+		</div>
+
+<div class="footer-bottom">
+               <div class="footer-wrapper">
+               <div class='container'>
+			<div><span class='footer-bottom-phone'>电话：010-62336230</span><span class='footer-bottom-email'>邮箱：it@bjfu.edu.cn</span></div>
+			<div><span class='footer-bottom-zip'>邮编：100083</span><span class='footer-bottom-addr'>地址：北京市海淀区清华东路35号150信</span></div>
+			<div><span class='footer-bottom-copyright'>Copyright &#x00A9;2021 北京林业大学信息学院、人工智能学院 All right reserved</span></div>
+		</div>
+                </div>
+                </div>		<script src="../../../images/layui/layui.js"></script>
+		<script>
+			var urls = [
+				"index.html",
+				"index1.html",
+				"index2.html",
+				"index3.html",
+				"index4.html",
+				"index5.html",
+			];
+			
+			
+			
+			layui.use('laypage', function(){
+			  var laypage = layui.laypage;
+			  
+			  //执行一个laypage实例
+			  laypage.render({
+			    elem: 'pager' //注意，这里的 test1 是.id，不用加 # 号
+			    ,count: 115 //数据总数，从服务端得到
+                            ,limit: 20
+                            ,curr: 1
+				,prev: '<span class="icon-left"></span>'
+				,next: '<span class="icon-right"></span>'
+				,jump: function(obj, first){
+				    //obj包含了当前分页的所有参数，比如：
+				    //console.log(obj.curr); //得到当前页，以便向服务端请求对应页的数据。
+				    //console.log(obj.limit); //得到每页显示的条数
+				    //首次不执行
+				    if(!first){
+						var url = urls[obj.curr - 1];
+						if(url !== undefined){
+							window.location.href = url;	
+						}
+				    }
+				  }
+			  });
+			});
+			
+		</script>
+	</body>
+</html>
+<script type='text/javascript' src='../../../g_style/g_list.js'></script><script type='text/javascript' src='../../../g_style/14228_g_channel_index.js'></script><script src='/cms/web/writeLog.jsp?siteID=322&channelID=14228' async='async'></script><script>function createHttpRequest(){if(window.XMLHttpRequest){return new XMLHttpRequest()}else{if(window.ActiveXObject){return new ActiveXObject("Microsoft.XMLHTTP")}}}function myPost(url,data,fn){var req=createHttpRequest();req.open("POST",url,true);req.setRequestHeader("Content-Type","application/x-www-form-urlencoded");req.onreadystatechange=function(){if(req.readyState==4&&(req.status==200||req.status==304)){if(fn){fn.call(this,req.responseText)}}};req.send(toParam(data))}function myGet(url,fn){var req=createHttpRequest();req.open("GET",url,true);req.onreadystatechange=function(){if(req.readyState==4&&req.status==200||req.status==304){if(fn){fn.call(this,JSON.parse(req.responseText))}}};req.send()}function toParam(data){var str="";if(data){var dk;for(var key in data){try{dk=filter034(data[key]);str+=key+"="+dk+"&"}catch(e){}}str=str.slice(0,-1)}return str}function filter034(param){try{if(param){if(param.toString().indexOf('&#034;')>-1){return param.toString().replaceAll('&#034;','')}}}catch(e){console.log(e)}return param}var Ajax={get:function(url,data,fn){url=url+"?"+toParam(data);myGet(url,fn)},post:function(url,data,fn){myPost(url,data,fn)}};var collect=function(data){try{var organId="181f779792064db6bb4329b8af7ff590";var organName="北京林业大学";var siteId=encodeURI("322");var siteName=encodeURI("信息学院");var channelId=encodeURI("14228");var channelName=encodeURI("招生公告");var articleId=encodeURI("$curArticle.id");var articleName=encodeURI("$curArticle.name");var url=location.href;if(!organId||!organName){return}data.organId=organId;data.organName=organName;if(!siteId||!siteName){return}data.siteId=siteId;data.siteName=siteName;if(channelId&&channelName){data.channelId=channelId;data.channelName=channelName}if(articleId&&articleName){data.articleId=articleId;data.articleName=articleName}if(url){data.url=url}return data}catch(e){}};var req1=function(url,data){Ajax.post(url,data,function(re){})};var req2=function(url,data){Ajax.get(url,data,function(re){try{document.getElementById("visit_count").innerHTML=re.body.visitCount}catch(e){}})};var collect1=function(data){var url="https://cloud.gpowersoft.com/collector/visit/write";req1(url,data)};var collect2=function(data){var url="https://cloud.gpowersoft.com/collector/visit/total/article/get";var countData={};countData.organId=data.organId;countData.siteId=data.siteId;countData.articleId=data.articleId;req2(url,countData)};var visitTime;var ready123=function(){try{var data={};data.duration=10000;data=collect(data);collect1(data);collect2(data);visitTime=new Date().getTime()}catch(e){console.log(e.message)}};ready123();var flag=false;window.onbeforeunload=function(){try{flag=true;var data={};var now=new Date().getTime();if(visitTime&&now>visitTime){data.duration=now-visitTime;data=collect(data);collect1(data)}}catch(e){console.log(e.message)}};</script>
+<meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="author" content="" /><meta name="description" content="" /><meta name="keywords" content="" /><meta name="ColumnName" content="招生公告" /><meta name="ColumnDescription" content="" /><meta name="ColumnKeywords" content="" /><meta name="ColumnType" content="招生公告" /><link rel='shortcut icon' href=''><script type='text/javascript' src='/publish/gPublic/all.js'></script></head><style>.selectTdClass{background-color:#edf5fa !important}.gpTable{ border-collapse:collapse;border:1px solid #000 }.gpTable td,.gpTable th{border:1px solid #000;  padding: 2px 3px;}.gpTable caption{border:1px dashed #DDD;border-bottom:0;padding:3px;text-align:center;}.gpTable th{border-top:1px solid #BBB;background-color:#F7F7F7;}.gpTable tr.firstRow th{border-top-width:2px;}.ue-table-interlace-color-single{ background-color: #fcfcfc; } .ue-table-interlace-color-double{ background-color: #f7faff; }td p{margin:0;padding:0;} th p{margin:0;padding:0;}blockquote {padding: 0 0 0 15px;margin: 0 0 18px;border-left: 5px solid #EEE;}</style>
+</body></html>

@@ -1,0 +1,587 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<title>招生管理-华侨大学土木工程学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="招生管理">
+<META Name="keywords" Content="华侨大学，土木工程学院" />
+
+<link rel="stylesheet" type="text/css" href="../style/css.css" />
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="../lby.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1239,'/lby.jsp',-1,1298443576)</script>
+</head>
+<body>
+<div class="top">
+    <div class="w1170">
+        <div class="logo fl">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../index.htm" title="土木工程学院（2016）"><img src="../images/logo.png" width="472" height="84" border="0" alt="土木工程学院（2016）" title="土木工程学院（2016）"></a>
+
+
+</div>
+        <div class="searchcon fr">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu1 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu1 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+        
+         <input name="submit_button" class="inputtext"  placeholder="请输入您要搜索的内容…"  autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+<input name="submit" type="submit" value="" class="searchbtn" v-on:click="onSubmit()"/>
+
+
+          
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1298443576";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+        <DIV class="zyw fl"><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script>    <a href="../index.htm" target="_blank" title="" onclick="_addDynClicks(&#34;wburl&#34;, 1298443576, 37186)" style="color:#fff">简体中文</a>
+    
+</DIV>    
+</div>
+</div>
+<div class="menubg">
+    <div class="w1170">
+        <div class="navbg">
+    <ul id="nav">
+<LI><A href="../index.htm" class="on">首页</A> 
+
+
+</LI>
+
+
+<LI><A href="../xygk.htm" class="on">学院概况</A> 
+
+<UL>
+
+<LI><A href="../xygk/xyjj.htm">学院简介</A></LI>
+
+
+
+<LI><A href="../xygk/xrld.htm">现任领导</A></LI>
+
+
+
+<LI><A href="../xygk/zzjg.htm">组织机构</A></LI>
+
+
+
+<LI><A href="../xygk/gzzd.htm">规章制度</A></LI>
+
+
+
+<LI><A href="../xygk/lsyg.htm">历史沿革</A></LI>
+
+
+
+<LI><A href="../xygk/lrld.htm">历任领导</A></LI>
+
+
+
+<LI><A href="../xygk/yhbs.htm">院徽标识</A></LI>
+
+
+
+<LI><A href="../xygk/xcp.htm">宣传片</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../szdw.htm" class="on">师资队伍</A> 
+
+<UL>
+
+<LI><A href="../szdw/tmyc.htm">土木英才</A></LI>
+
+
+
+<LI><A href="../szdw/jsfc.htm">教师风采</A></LI>
+
+
+
+<LI><A href="../tmgcx.jsp?urltype=tree.TreeTempUrl&wbtreeid=1334">土木工程系</A></LI>
+
+
+
+<LI><A href="../gcglx.jsp?urltype=tree.TreeTempUrl&wbtreeid=1338">工程管理系</A></LI>
+
+
+
+<LI><A href="../szgcx.jsp?urltype=tree.TreeTempUrl&wbtreeid=1342">市政工程系</A></LI>
+
+
+
+<LI><A href="../ytydxgcx.jsp?urltype=tree.TreeTempUrl&wbtreeid=1346">岩土与地下工程系</A></LI>
+
+
+
+<LI><A href="../syzx.jsp?urltype=tree.TreeTempUrl&wbtreeid=1350">实验中心</A></LI>
+
+
+
+<LI><A href="../dzgl.jsp?urltype=tree.TreeTempUrl&wbtreeid=1354">党政管理</A></LI>
+
+
+
+<LI><A href="../szdw/jsfc/rxhdl.htm">荣休和调离</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../bksjy.htm" class="on">本科生教育</A> 
+
+<UL>
+
+<LI><A href="../bksjy/zyjs.htm">专业介绍</A></LI>
+
+
+
+<LI><A href="../bksjy/pyfa.htm">培养方案</A></LI>
+
+
+
+<LI><A href="../bksjy/zcgz.htm">政策规章</A></LI>
+
+
+
+<LI><A href="../bksjy/jxtz.htm">教学通知</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../yjsjy.htm" class="on">研究生教育</A> 
+
+<UL>
+
+<LI><A href="../yjsjy/xwdgk.htm">学位点概况</A></LI>
+
+
+
+<LI><A href="../yjsjy/dsfc/bssds.htm">博士生导师</A></LI>
+
+
+
+<LI><A href="../yjsjy/dsfc/xsssds.htm">学术硕士导师</A></LI>
+
+
+
+<LI><A href="../yjsjy/dsfc/zyssds.htm">专业硕士导师</A></LI>
+
+
+
+<LI><A href="../yjsjy/zcgz.htm">政策规章</A></LI>
+
+
+
+<LI><A href="../yjsjy/swgl.htm">事务管理</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../xkykxyj.htm" class="on">学科与科学研究</A> 
+
+<UL>
+
+<LI><A href="../xkykxyj/xkgk.htm">学科概况</A></LI>
+
+
+
+<LI><A href="../xkykxyj/xkpt.htm">学科平台</A></LI>
+
+
+
+<LI><A href="../xkykxyj/kxyj.htm">科学研究</A></LI>
+
+
+
+<LI><A href="../xkykxyj/kxyj/kyxm.htm">科研项目</A></LI>
+
+
+
+<LI><A href="../xkykxyj/kxyj/shfw.htm">社会服务</A></LI>
+
+
+
+<LI><A href="../xkykxyj/kxyj/kjcg.htm">科技成果</A></LI>
+
+
+
+<LI><A href="../xkykxyj/kxyj/kydt.htm">科研动态</A></LI>
+
+
+
+<LI><A href="../xkykxyj/bshldz.htm">博士后流动站</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../djgz.htm" class="on">党建工作</A> 
+
+<UL>
+
+<LI><A href="../djgz/djgs.htm">党建公示</A></LI>
+
+
+
+<LI><A href="../djgz/djjz.htm">党建讲座</A></LI>
+
+
+
+<LI><A href="../djgz/djdt.htm">党建动态</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../txgz.htm" class="on">团学工作</A> 
+
+<UL>
+
+<LI><A href="../txgz/xgdt.htm">学工动态</A></LI>
+
+
+
+<LI><A href="../txgz/tjgz.htm">团建工作</A></LI>
+
+
+
+<LI><A href="../txgz/xfjs.htm">学风建设</A></LI>
+
+
+
+<LI><A href="../txgz/kctd.htm">科创天地</A></LI>
+
+
+
+<LI><A href="../txgz/xszz.htm">学生资助</A></LI>
+
+
+
+<LI><A href="../txgz/dekt.htm">第二课堂</A></LI>
+
+
+
+<LI><A href="../txgz/fdydw.htm">辅导员队伍</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../xysyszx/zxgk.htm" class="on">学院实验中心</A> 
+
+<UL>
+
+<LI><A href="../xysyszx/zxgk.htm">中心概况</A></LI>
+
+
+
+<LI><A href="../kyysys/sysdt.htm">中心动态</A></LI>
+
+
+
+<LI><A href="../xysyszx/syjx.htm">实验教学</A></LI>
+
+
+
+<LI><A href="../xysyszx/sygl.htm">实验管理</A></LI>
+
+
+
+<LI><A href="../xysyszx/xzzq.htm">下载专区</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+
+<LI><A href="../tmxy.htm" class="on">土木校友</A> 
+
+<UL>
+
+<LI><A href="../tmxy/yq60.htm">60周年院庆</A></LI>
+
+
+
+<LI><A href="../tmxy/xyhd.htm">校友活动</A></LI>
+
+
+
+<LI><A href="../tmxy/xyfh.htm">校友分会</A></LI>
+
+
+
+<LI><A href="../tmxy/xyfc.htm">校友风采</A></LI>
+
+
+</UL>
+
+
+</LI>
+
+</ul>
+ <br class="clear" />
+    </div>
+    <script type="text/javascript">
+$(document).ready(function() { 
+ $('#nav li').hover(function() {
+  $('ul', this).slideDown(200);
+  $(this).children('a:first').addClass("hov");
+ }, function() {
+  $('ul', this).slideUp(100);
+  $(this).children('a:first').removeClass("hov");  
+ });
+});
+</script>
+    </div>
+</div>
+<div class="w1170 mart13">
+    <div class="listl fl">
+        <h2>
+研究生事务</h2>
+        <div class="listmenu">
+            <ul>
+<LI><A href="zsgl.htm" class="on" title="招生管理">招生管理</A></LI>
+
+
+<LI><A href="jygl.htm" title="教育管理">教育管理</A></LI>
+
+
+<LI><A href="pygl.htm" title="培养管理">培养管理</A></LI>
+
+</ul>
+        </div>
+    </div>
+    <div class="listr fr">
+        <div class="list_tit">
+            <h2 class="fl">
+招生管理</h2>
+            <span class=" fr more">        
+                <a href="../index.htm">首页</a>
+
+                >>
+                <a href="../yjssw.htm">研究生事务</a>
+
+                >>
+                <a href="zsgl.htm">招生管理</a>
+</span>
+        </div>
+        <div class="listrw">
+            <script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><DIV class="newslist newslist2">
+<UL>
+
+<LI id="line_u8_0"><A title="华侨大学土木工程学院2027年第一批次硕博连读研究生复试通知" href="../info/1239/27951.htm">华侨大学土木工程学院2027年第一批次硕博连读研究生复试通知</A>2026-12-11</LI>
+
+  
+<LI id="line_u8_1"><A title="华侨大学土木工程学院2027年第一批次硕博连读招生工作实施细则" href="../info/1239/27551.htm">华侨大学土木工程学院2027年第一批次硕博连读招生工作实施细则</A>2026-11-25</LI>
+
+  
+<LI id="line_u8_2"><A title="华侨大学工程管理硕士（MEM）教育中心2027年招生简章" href="../info/1239/26701.htm">华侨大学工程管理硕士（MEM）教育中心2027年招生简章</A>2026-10-13</LI>
+
+  
+<LI id="line_u8_3"><A title="华侨大学土木工程学院关于2027年推免生接收工作的通知（含直博生和推免硕士生）" href="../info/1239/26311.htm">华侨大学土木工程学院关于2027年推免生接收工作的通知（含直博</A>2026-09-20</LI>
+
+  
+<LI id="line_u8_4"><A title="华侨大学土木工程学院关于再次开放2026年博士招生系统的通知" href="../info/1239/25021.htm">华侨大学土木工程学院关于再次开放2026年博士招生系统的通知</A>2026-05-19</LI>
+
+  
+<LI id="line_u8_5"><A title="华侨大学土木工程学院2026级全日制研究生新生档案和党团组织关系相关事项通知" href="../info/1239/24991.htm">华侨大学土木工程学院2026级全日制研究生新生档案和党团组织关</A>2026-05-17</LI>
+
+  
+<LI id="line_u8_6"><A title="土木工程学院2026年第二批次硕博连读和申请审核制博士生招生工作实施细则" href="../info/1239/24661.htm">土木工程学院2026年第二批次硕博连读和申请审核制博士生招生工</A>2026-04-14</LI>
+
+  
+<LI id="line_u8_7"><A title="2026年华侨大学土木工程学院硕士招生调剂公告（4月11日批）" href="../info/1239/24571.htm">2026年华侨大学土木工程学院硕士招生调剂公告（4月11日批）</A>2026-04-11</LI>
+
+  
+<LI id="line_u8_8"><A title="2026年华侨大学土木工程学院硕士招生调剂公告" href="../info/1239/24531.htm">2026年华侨大学土木工程学院硕士招生调剂公告</A>2026-04-09</LI>
+
+  
+<LI id="line_u8_9"><A title=" 华侨大学土木工程学院2026年硕士研究生调剂复试录取工作实施细则" href="../info/1239/24421.htm"> 华侨大学土木工程学院2026年硕士研究生调剂复试录取工作实施</A>2026-04-02</LI>
+
+  
+<LI id="line_u8_10"><A title="华侨大学工程管理专业2026年硕士研究生调剂复试录取工作实施细则" href="../info/1239/24341.htm">华侨大学工程管理专业2026年硕士研究生调剂复试录取工作实施细</A>2026-04-01</LI>
+
+  
+<LI id="line_u8_11"><A title="华侨大学土木工程学院2026年硕士研究生第一志愿复试录取工作实施细则" href="../info/1239/24261.htm">华侨大学土木工程学院2026年硕士研究生第一志愿复试录取工作实</A>2026-03-24</LI>
+
+  
+<LI id="line_u8_12"><A title="华侨大学工程管理专业2026年硕士研究生第一志愿复试录取工作实施细则" href="../info/1239/24241.htm">华侨大学工程管理专业2026年硕士研究生第一志愿复试录取工作实</A>2026-03-24</LI>
+
+  
+<LI id="line_u8_13"><A title="退学处理公告（非全日制研究生）" href="../info/1239/23781.htm">退学处理公告（非全日制研究生）</A>2026-03-02</LI>
+
+  
+<LI id="line_u8_14"><A title="华侨大学土木工程学院2026年第一批次硕博连读研究生复试通知" href="../info/1239/23481.htm">华侨大学土木工程学院2026年第一批次硕博连读研究生复试通知</A>2025-12-24</LI>
+
+  
+<LI id="line_u8_15"><A title="华侨大学土木工程学院2026年第一批次硕博连读招生工作实施细则" href="../info/1239/23361.htm">华侨大学土木工程学院2026年第一批次硕博连读招生工作实施细则</A>2025-12-10</LI>
+
+  
+<LI id="line_u8_16"><A title="土木工程学院关于2026年推免生接收工作的通知（含直博生和推免硕士生）" href="../info/1239/22031.htm">土木工程学院关于2026年推免生接收工作的通知（含直博生和推免</A>2025-09-19</LI>
+
+  
+<LI id="line_u8_17"><A title="退学处理公告" href="../info/1239/21301.htm">退学处理公告</A>2025-06-13</LI>
+
+  
+<LI id="line_u8_18"><A title="华侨大学土木工程学院2025级全日制研究生新生档案和党团组织关系相关事项通知" href="../info/1239/20921.htm">华侨大学土木工程学院2025级全日制研究生新生档案和党团组织关</A>2025-05-13</LI>
+
+  
+<LI id="line_u8_19"><A title="华侨大学2025年工程管理硕士（MEM）调剂系统(第二次)开放公告" href="../info/1239/20571.htm">华侨大学2025年工程管理硕士（MEM）调剂系统(第二次)开放</A>2025-04-21</LI>
+
+  
+<BR class="clear"></UL></DIV>
+<DIV class="page"><link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style1" style="margin-top:10px;text-align:center;"><span class="p_t">共218条</span> <span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="zsgl/10.htm">2</a></span><span class="p_no"><a href="zsgl/9.htm">3</a></span><span class="p_no"><a href="zsgl/8.htm">4</a></span><span class="p_no"><a href="zsgl/7.htm">5</a></span><span class="p_dot">...</span><span class="p_no"><a href="zsgl/1.htm">11</a></span><span class="p_next p_fun"><a href="zsgl/10.htm">下页</a></span><span class="p_last p_fun"><a href="zsgl/1.htm">尾页</a></span></span></div></DIV>
+    
+<script>_showDynClickBatch(['dynclicks_u8_27951','dynclicks_u8_27551','dynclicks_u8_26701','dynclicks_u8_26311','dynclicks_u8_25021','dynclicks_u8_24991','dynclicks_u8_24661','dynclicks_u8_24571','dynclicks_u8_24531','dynclicks_u8_24421','dynclicks_u8_24341','dynclicks_u8_24261','dynclicks_u8_24241','dynclicks_u8_23781','dynclicks_u8_23481','dynclicks_u8_23361','dynclicks_u8_22031','dynclicks_u8_21301','dynclicks_u8_20921','dynclicks_u8_20571'],[27951,27551,26701,26311,25021,24991,24661,24571,24531,24421,24341,24261,24241,23781,23481,23361,22031,21301,20921,20571],"wbnews", 1298443576)</script>
+        </div>
+    </div>
+    <br class="clear" />
+</div>
+<div class=" mart20"></div>
+<div class="footer">
+    <div class="copyright">
+        <!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>版权所有&nbsp;&nbsp;&nbsp; 华侨大学土木工程学院&nbsp; &nbsp;<a href="https://beian.miit.gov.cn/#/Integrated/index" target="_self" title="闽ICP备11002060号-4"><span style="color: rgb(255, 255, 255);">闽ICP备11002060号-4&nbsp;</span></a></p><p>&nbsp;<a target="_blank" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=35050302000422" style="display:inline-block;text-decoration:none;height:20px;line-height:20px;"><img src="/virtual_attach_file.vsb?afc=5UlUCaUzUsUNQRnQRUso7MVLRVVozQqfL4T7UzfRM8CiUlL0gihFp2hmCIa0nkyaL1yZoSh7U4ffMRQ2U4rkLzrkL4LDL8Q2UzvZU8CDU46FU4-DM8-4oRQFM7-4okbaptveo4Oe62iZ_rh8Q5M8gDTJQty0gzL0gzLJqdpnx" title="" alt="" height="" width="" /></a>闽公网安备 35050302000422号</p><p>地址：福建省厦门市集美区集美大道668号C5区</p><p>邮编：361021&nbsp;&nbsp; 电话(传真)：0592－6162698&nbsp; Email：civil@hqu.edu.cn</p>
+    </div>
+</div>
+</body>
+</html>

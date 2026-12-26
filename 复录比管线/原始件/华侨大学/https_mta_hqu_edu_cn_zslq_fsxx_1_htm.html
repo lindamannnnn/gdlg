@@ -1,0 +1,395 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,minimum-scale=1,maximum-scale=1,initial-scale=1,user-scalable=no" />
+    <title>复试信息-华侨大学旅游管理专业硕士（MTA）教育中心</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="复试信息">
+<META Name="keywords" Content="华侨大学旅游管理专业硕士（MTA）教育中心,复试信息" />
+
+    <!-- Bootstrap -->
+    <link href="../../css/animate.min.css" rel="stylesheet">
+    <link href="../../css/bootstrap.css" rel="stylesheet">
+    <link href="../../css/slick.css" rel="stylesheet">
+    <link href="../../css/style.css" rel="stylesheet">
+    <!--[if lte IE 9]> 
+    <script src="../../js/jquery_ie8.js"></script>
+    <![endif]-->
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="../../list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|mobile|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1020,'/list.jsp',-1,1754911585)</script>
+</head>
+<body>
+  <div class="modal-box">
+    <div class="modal-back"></div>
+   <div class="search-box">  
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu0 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu0 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+        
+        <input type="text" class="form-control" placeholder="搜索" name="submit_button" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+ <input type="image" src="../../images/sspic.png" align="absmiddle" style="cursor: hand" class="btn btn-search" v-on:click="onSubmit()">
+ 
+ 
+          
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1754911585";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+  </div>
+    <div class="header">
+        <div class="container clearfix">
+          <div class="pull-left logo">
+<a href="../../index.htm"><img src="../../images/logo.png"></a></div>
+            <ul class="nav-list pull-right clearfix">
+ <li>
+                    <a href="../../index.htm">首页</a>
+                </li>    
+
+
+ <li>
+                    <a href="../../zxgk.htm">中心概况</a>
+                </li>    
+
+
+ <li>
+                    <a href="../zsjz.htm">招生录取</a>
+<span class="nav-click"><span class="caret"></span></span>
+                    <ul class="nav-down">
+<li><a href="../zsjz.htm">招生简章</a></li>
+<li><a href="../fsxx.htm">复试信息</a></li>
+<li><a href="../lqxx.htm">录取信息</a></li>
+                    </ul>
+                </li>    
+
+
+ <li>
+                    <a href="../../jxpy/jxjwtz.htm">教学培养</a>
+<span class="nav-click"><span class="caret"></span></span>
+                    <ul class="nav-down">
+<li><a href="../../jxpy/xwlw.htm">学位论文</a></li>
+                    </ul>
+                </li>    
+
+
+ <li>
+                    <a href="../../xsjl/zjjz.htm">学术交流</a>
+<span class="nav-click"><span class="caret"></span></span>
+                    <ul class="nav-down">
+<li><a href="../../xsjl/zjjz.htm">专家讲座</a></li>
+                    </ul>
+                </li>    
+
+
+ <li>
+                    <a href="../../ydkt.htm">移动课堂</a>
+                </li>    
+
+
+ <li>
+                    <a href="../../cyxz/zsfs.htm">常用下载</a>
+<span class="nav-click"><span class="caret"></span></span>
+                    <ul class="nav-down">
+<li><a href="../../cyxz/zsfs.htm">招生复试</a></li>
+<li><a href="../../cyxz/jxjw.htm">教学教务</a></li>
+                    </ul>
+                </li>    
+
+
+ <li>
+                    <a href="../../yqlj.htm">友情链接</a>
+                </li>    
+
+</ul>
+            <a role="button" class="search-a"></a>
+        </div>
+        <div class="menu-button">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+    </div>
+      <div class="list-banner"><img src="../../images/nybanner.png" /></div>
+    <div class="container clearfix list-content">
+        <div class="pull-left list-left wow fadeInUp">
+            <div class="list-left-top text-center">
+招生录取<span class="nav-click"><span class="caret"></span></span></div>
+            <ul class="list-left-nav"><li>
+                    <a href="../zsjz.htm" class="down-a   "><span>招生简章</span></a>
+                </li>
+<li>
+                    <a href="../fsxx.htm" class="down-a   active "><span>复试信息</span></a>
+                </li>
+<li>
+                    <a href="../lqxx.htm" class="down-a   "><span>录取信息</span></a>
+                </li>
+</ul>
+        </div>
+        <div class="pull-right list-right">
+            <div class="list-right-tt clearfix wow fadeInUp">
+                <div class="pull-left list-right-l">
+复试信息</div>
+                <div class="pull-right nav-b">当前位置：
+                        <a href="../../index.htm">首页</a>
+             -> 
+                <a href="../zsjz.htm">招生录取</a>
+             -> 
+                <a href="../fsxx.htm">复试信息</a>
+</div>
+            </div>
+           <script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script> <ul class="gg-list">    
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1468.htm" style="font-weight:bold;">华侨大学旅游管理硕士（MTA）教育中心2021年接收调剂通知</a><span>2021-03-23</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1469.htm" style="font-weight:bold;">华侨大学2021年旅游管理硕士（MTA）研究生复试分数线及调剂要求</a><span>2021-03-16</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="https://yjszs.hqu.edu.cn/info/1013/2429.htm">【转校研究生院】关于符合2021年硕士招生考试加分政策考生加分申请的通知</a><span>2021-03-15</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1477.htm">MTA教育中心2020年硕士研究生复试工作实施细则</a><span>2020-05-16</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="https://yjszs.hqu.edu.cn/info/1013/2260.htm">【转自研究生院】华侨大学2020年硕士网络远程复试考场规则</a><span>2020-05-11</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="https://yjszs.hqu.edu.cn/info/1014/2263.htm">【转自研究生院】}华侨大学2020年硕士招生复试问题解答</a><span>2020-05-11</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="https://yjszs.hqu.edu.cn/info/1013/2258.htm">【转自研究生院】华侨大学2020年硕士研究生复试录取办法</a><span>2020-05-11</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1483.htm">华侨大学MTA教育中心2019年非全日制硕士研究生复试通知（第三批）</a><span>2019-04-04</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1488.htm" style="font-weight:bold;">华侨大学2019年MTA硕士研究生调剂公告（第二批）</a><span>2019-03-22</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1492.htm">华侨大学MTA教育中心2019年非全日制硕士研究生复试通知（第一批）</a><span>2019-03-20</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1493.htm">华侨大学MTA教育中心2019年非全日制硕士研究生复试工作实施细则</a><span>2019-03-20</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1494.htm">2019年复试相关表格</a><span>2019-03-17</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1499.htm" style="color:#000000;">华侨大学2018年旅游管理硕士（MTA）专业复试通知(第三批)</a><span>2018-03-28</span></li>
+
+
+<li class="txt-elise wow fadeInUp"><a href="../../info/1020/1503.htm">MTA教育中心2018年硕士研究生复试工作实施细则</a><span>2018-03-09</span></li>
+
+</ul>
+    <link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style1" style="margin-top:15px;text-align:center;"><span class="p_t">共34条</span> <span class="p_pages"><span class="p_first p_fun"><a href="../fsxx.htm">首页</a></span><span class="p_prev p_fun"><a href="../fsxx.htm">上页</a></span><span class="p_no"><a href="../fsxx.htm">1</a></span><span class="p_no_d">2</span><span class="p_next_d p_fun_d">下页</span><span class="p_last_d p_fun_d">尾页</span></span></div><script>_showDynClickBatch(['dynclicks_u8_1468','dynclicks_u8_1469','dynclicks_u8_1470','dynclicks_u8_1477','dynclicks_u8_1478','dynclicks_u8_1479','dynclicks_u8_1480','dynclicks_u8_1483','dynclicks_u8_1488','dynclicks_u8_1492','dynclicks_u8_1493','dynclicks_u8_1494','dynclicks_u8_1499','dynclicks_u8_1503'],[1468,1469,1470,1477,1478,1479,1480,1483,1488,1492,1493,1494,1499,1503],"wbnews", 1754911585)</script>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="container clearfix">
+            <div class="pull-left footer-left wow fadeInUp"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>邮编：362021</p><p>电话：0595-22690086</p><p>地 址：福建省泉州市城华北路269号华侨大学华园大道旅游学院310</p><p>Copyright 2021 版权所有：华侨大学MTA教育中心</p></div>
+            <div class="pull-right footer-right-c wow fadeInUp">
+                <div class="pull-left logo-b">    
+    
+<a href="../../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1754911585, 62732)"><img src="../../images/logo-b.png"></a>
+
+</div>
+                <ul class="pull-left footer-ul clearfix">    
+    
+
+<li><a role="button"><img src="../../images/footer01.png"><span><img src="../../images/qq.png"></span></a></li>
+
+
+
+<li><a role="button"><img src="../../images/footer02.png"><span><img src="../../images/21/07/02/116tx4zw9x/wb.png"></span></a></li>
+
+
+
+<li><a role="button"><img src="../../images/footer03.png"><span><img src="../../images/wx.jpg"></span></a></li>
+
+</ul>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="../../js/jquery.min.js"></script>
+<script src="../../js/bootstrap.min.js"></script>
+<script src="../../js/common.js"></script>
+<script src="../../js/slick.js"></script>
+<script src="../../js/wow.min.js"></script>
+<script type="text/javascript" src="../../js/public.js"></script>
+<script>
+if (!(/msie [6|7|8|9]/i.test(navigator.userAgent))){
+  new WOW().init();
+};
+       var windowWidth = $(window).width();
+        $(window).resize(function () {
+            var windowWidth = $(window).width();
+
+        if(windowWidth > 768){
+    $('.zt-slick').slick({
+        infinite: true,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:false,
+
+    });
+        }
+        if(windowWidth < 768){
+    $('.zt-slick').slick({
+        infinite: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:false,
+
+    });
+        }
+
+        })
+
+          if(windowWidth > 768){
+    $('.zt-slick').slick({
+        infinite: true,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:false,
+
+    });
+        }
+        if(windowWidth < 768){
+    $('.zt-slick').slick({
+        infinite: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:false,
+
+    });
+        }
+
+</script>
+</html>

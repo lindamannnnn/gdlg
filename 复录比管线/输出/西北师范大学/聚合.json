@@ -1,0 +1,29 @@
+{
+ "problems": [
+  "录取>复试 ('外国语学院', '050201', '英语语言文学', '全日制') {'fushi': 7, 'luqu': 12, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('人工智能与计算机学院', '045120', '职业技术教育', '全日制') {'fushi': 1, 'luqu': 2, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('地理与环境科学学院', '070502', '人文地理学', '全日制') {'fushi': 24, 'luqu': 25, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('地理与环境科学学院', '0705Z1', '环境地理学', '全日制') {'fushi': 1, 'luqu': 2, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('地理与环境科学学院', '085700', '资源与环境', '全日制') {'fushi': 4, 'luqu': 8, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('旅游学院', '125400', '旅游管理', '全日制') {'fushi': 31, 'luqu': 32, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('经济学院', '020206', '国际贸易学', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('外国语学院', '050205', '日语语言文学', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('舞蹈学院', '130100', '艺术学', '全日制') {'fushi': 0, 'luqu': 2, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('化学化工学院', '085600', '材料与化工', '全日制') {'fushi': 0, 'luqu': 3, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('教师教育学院', '045103', '学科教学（语文）', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('教师教育学院', '045106', '学科教学（化学）', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('教师教育学院', '045107', '学科教学（生物）', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('教师教育学院', '045109', '学科教学（历史）', '全日制') {'fushi': 0, 'luqu': 2, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}",
+  "录取>复试 ('教师教育学院', '045110', '学科教学（地理）', '全日制') {'fushi': 0, 'luqu': 1, 'luqu_tiaoji': 0, 'luqu_unknown_id': 0}"
+ ],
+ "totals": {
+  "fushi": 2631,
+  "admit": 2289
+ },
+ "raw": {
+  "fushi": 2699,
+  "luqu": 2383
+ },
+ "mig": 96,
+ "rows": 107
+}

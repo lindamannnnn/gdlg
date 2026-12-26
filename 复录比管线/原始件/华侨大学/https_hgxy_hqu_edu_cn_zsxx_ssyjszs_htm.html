@@ -1,0 +1,474 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>硕士研究生招生-化工学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="硕士研究生招生">
+<META Name="keywords" Content="化工学院,硕士研究生招生" />
+
+<link type="text/css" rel="stylesheet" href="../css/common.css" />
+<link type="text/css" rel="stylesheet" href="../css/all.css" />
+
+<NOSCRIPT><IFRAME width="0" height="0" src="../*.html" style="display:none"></IFRAME></NOSCRIPT>
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="../list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1181,'/list.jsp',-1,1844883050)</script>
+</head>
+<body class="overall" onselect="document.selection.empty()" onselectstart="return false" oncopy="document.selection.empty()" onbeforecopy="return false" ondragstart="return false" oncontextmenu="return false">
+<div class="header-wrap"> 
+    <div class="header">
+        <div class="logo fl t20">
+<a href="../index.htm"><img src="../images/logo1.png" width="608" height="133" /></a></div>
+         <div class="ar fr t20">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu1 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu1 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1" class="ss fr">
+        <div v-if="!isError">
+            <input type="text" class="ssk" placeholder=" " autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="search_btn" name="submit_button" type="image" src="images/gjxy_02.png" width="18" height="17"  v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1844883050";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+    </div>
+    <div class="nav">
+        <div class="gj_menu fm">
+            <ul>
+<li><a href="../index.htm" title="学院首页">学院首页</a>
+
+
+    
+    
+
+</li>
+
+
+<li><a href="../xygk/xyjj.htm" title="学院概况">学院概况</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../xygk/xyjj.htm" title="学院简介">学院简介</a></li>    
+<li><a href="../info/1069/1616.htm" title="学院领导">学院领导</a></li>    
+<li><a href="../xygk/jgsz/jxdw.htm" title="机构设置">机构设置</a></li>    
+<li><a href="../xygk/zysz/hxgcyjszy_bsyjs_.htm" title="专业设置">专业设置</a></li>    
+<li><a href="../xygk/lxwm.htm" title="联系我们">联系我们</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../kygz/kyjg.htm" title="科研工作">科研工作</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../kygz/kyjg.htm" title="科研机构">科研机构</a></li>    
+<li><a href="../kygz/kyxm/gjj.htm" title="科研项目">科研项目</a></li>    
+<li><a href="../kygz/kycg/xslw.htm" title="科研成果">科研成果</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../szll/ys.htm" title="师资力量">师资力量</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../szll/ys.htm" title="院士">院士</a></li>    
+<li><a href="../szll/hgyzygcx2.htm" title="化工与制药工程系">化工与制药工程系</a></li>    
+<li><a href="../szll/swgcyjsx1.htm" title="生物工程与技术系">生物工程与技术系</a></li>    
+<li><a href="../szll/hjkxygcx1.htm" title="环境科学与工程系">环境科学与工程系</a></li>    
+<li><a href="../szll/syy.htm" title="实验员">实验员</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../bkjx/pyfa.htm" title="本科教学">本科教学</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../bkjx/jxdg/swjszy.htm" title="教学大纲">教学大纲</a></li>    
+<li><a href="../bkjx/pyfa.htm" title="培养方案">培养方案</a></li>    
+<li><a href="../bkjx/glwj.htm" title="管理文件">管理文件</a></li>    
+<li><a href="../bkjx/jxjh.htm" title="教学计划">教学计划</a></li>    
+<li><a href="../bkjx/zlxz/jsbgxz.htm" title="资料下载">资料下载</a></li>    
+<li><a href="../bkjx/bkjyjxshpg.htm" title="本科教育教学审核评估">本科教育教学审核评估</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../txgz.htm" title="团学工作">团学工作</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../txgz/txsh.htm" title="团学生活">团学生活</a></li>    
+<li><a href="../txgz/lyjj.htm" title="绿韵集锦">绿韵集锦</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../djgz.htm" title="党建工作">党建工作</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../djgz/hgxydjhsbk.htm" title="化工学院党建红色博客">化工学院党建红色博客</a></li>    
+<li><a href="../djgz/sdtr_gzs.htm" title="“双带头人”工作室">“双带头人”工作室</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="https://hgxy.hqu.edu.cn/index/yjsgz.htm" title="研究生工作">研究生工作</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../yjsgz/tzgg.htm" title="通知公告">通知公告</a></li>    
+<li><a href="../yjsgz/xwdxx.htm" title="学位点信息">学位点信息</a></li>    
+<li><a href="https://hgxy.hqu.edu.cn/zsxx/ssyjszs.htm" title="招生信息">招生信息</a></li>    
+<li><a href="../yjsgz/yjshd.htm" title="研究生活动">研究生活动</a></li>    
+<li><a href="../yjsgz/gzzd.htm" title="规章制度">规章制度</a></li>    
+<li><a href="../yjsgz/cyxz.htm" title="常用下载">常用下载</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../jygz/zpxx.htm" title="就业工作">就业工作</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../jygz/zpxx.htm" title="招聘信息">招聘信息</a></li>    
+<li><a href="../jygz/wjtz.htm" title="文件通知">文件通知</a></li>    
+<li><a href="../jygz/xgxz.htm" title="相关下载">相关下载</a></li>    
+<li><a href="../jygz/lxwm.htm" title="联系我们">联系我们</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../sys/gzzd.htm" title="实验室">实验室</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../sys/gzzd.htm" title="规章制度">规章制度</a></li>    
+<li><a href="../sys/sysaq.htm" title="实验室安全">实验室安全</a></li>    
+<li><a href="http://www.obrsim.com/declaration/front/index/index.do?page=1" title="化工实践课程教学平台">化工实践课程教学平台</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../xylm/byfc.htm" title="校友栏目">校友栏目</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../xylm/byfc.htm" title="毕业风采">毕业风采</a></li>    
+<li><a href="https://alumni.hqu.edu.cn/" title="华大校友录">华大校友录</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../jgzj/tg.htm" title="教工之家">教工之家</a>
+
+ <div class="second">
+    <ul>
+<li><a href="../jgzj/tg.htm" title="通告">通告</a></li>    
+<li><a href="../jgzj/ghhdjj.htm" title="工会活动集锦">工会活动集锦</a></li>    
+<li><a href="https://wzq.hqu.edu.cn/system/caslogin.jsp" title="教工登录">教工登录</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+<li><a href="../zsxx.htm" title="招生信息">招生信息</a>
+
+ <div class="second">
+    <ul>
+<li><a href="bkzs.htm" title="本科招生">本科招生</a></li>    
+<li><a href="ssyjszs.htm" title="硕士研究生招生">硕士研究生招生</a></li>    
+<li><a href="bsyjszs.htm" title="博士研究生招生">博士研究生招生</a></li>    
+    </ul>
+</div>
+
+    
+    
+
+</li>
+
+
+</ul>
+        </div>
+    </div>
+
+</div>
+<!--subbanner开始----------------------------------------------------->
+<div class="banner_n">
+    <img src="../images/zst.png" width="1920" height="250" />
+</div>
+<!--subbanner结束----------------------------------------------------->
+<div class="main-wrap">
+    <div class="subroom">
+<!--left开始--------------->
+   <div class="lsubcont fl">
+        <div class="lsub_tt">
+           <h1>
+招生信息</h1>
+        </div>
+        <div class="nymenu">
+            <div class="content-left">
+            <ul>
+    <li><a href="bkzs.htm" title="本科招生">本科招生</a>
+</li>
+    <li><a class="curr-sidenav" href="ssyjszs.htm" title="硕士研究生招生">硕士研究生招生</a>
+</li>
+    <li><a href="bsyjszs.htm" title="博士研究生招生">博士研究生招生</a>
+</li>
+</ul>
+            </div>
+        </div>
+   </div>
+<!--left结束----------------------------->
+<!--right开始---------------------------->
+   <div class="rsubcont fr">
+       <div class="sub_tt">
+            <div class="tit fl"><span>
+硕士研究生招生</span></div>
+            <div class="tt_more fr" style="padding-right:20px;"><img src="../images/icon4.png" class="FL">位置：
+                <a href="../index.htm" style="margin-right:0px;">学院首页</a>
+                >
+                <a href="../zsxx.htm" style="margin-right:0px;">招生信息</a>
+                >
+                <a href="ssyjszs.htm" style="margin-right:0px;">硕士研究生招生</a>
+</div>
+       </div>
+       <div class="sub_cont">
+            <div class="sub_list">
+                <script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script>    <UL>
+            <li id="line_u8_0">
+            <a href="../info/1181/17704.htm" target="_blank" title="华侨大学化工学院关于2027年推免生接收工作的通知（含直博生和推免硕士生）">华侨大学化工学院关于2027年推免生接收工作的通知（含直博生和推免硕士生）</a><p style="    float: right;">2026-09-18</p></li>
+        
+        <li id="line_u8_1">
+            <a href="../info/1181/17344.htm" target="_blank" title="“化育良工，研启华途”——化工学院2027年研究生招生宣讲会预告">“化育良工，研启华途”——化工学院2027年研究生招生宣讲会预告</a><p style="    float: right;">2026-07-20</p></li>
+        
+        <li id="line_u8_2">
+            <a href="../info/1181/16404.htm" target="_blank" title="华侨大学化工学院2026年硕士研究生第二批次招生调剂通知">华侨大学化工学院2026年硕士研究生第二批次招生调剂通知</a><p style="    float: right;">2026-04-09</p></li>
+        
+        <li id="line_u8_3">
+            <a href="../info/1181/16194.htm" target="_blank" title="华侨大学化工学院2026年硕士研究生调剂复试录取工作实施细则">华侨大学化工学院2026年硕士研究生调剂复试录取工作实施细则</a><p style="    float: right;">2026-04-02</p></li>
+        
+        <li id="line_u8_4">
+            <a href="../info/1181/15984.htm" target="_blank" title="华侨大学化工学院2026年硕士研究生招生第一志愿考生复试录取工作实施细则">华侨大学化工学院2026年硕士研究生招生第一志愿考生复试录取工作实施细则</a><p style="    float: right;">2026-03-20</p></li>
+        
+        <li id="line_u8_5">
+            <a href="../info/1181/14964.htm" target="_blank" title="华侨大学化工学院部分招生课题组风采">华侨大学化工学院部分招生课题组风采</a><p style="    float: right;">2025-10-27</p></li>
+        
+        <li id="line_u8_6">
+            <a href="../info/1181/14764.htm" target="_blank" title="华侨大学化工学院关于2026年推免生接收工作的通知（含直博生和推免硕士生）">华侨大学化工学院关于2026年推免生接收工作的通知（含直博生和推免硕士生）</a><p style="    float: right;">2025-09-19</p></li>
+        
+        <li id="line_u8_7">
+            <a href="../info/1181/13924.htm" target="_blank" title="华侨大学化工学院2025年硕士研究生调剂复试录取工作实施细则">华侨大学化工学院2025年硕士研究生调剂复试录取工作实施细则</a><p style="    float: right;">2025-04-01</p></li>
+        
+        <li id="line_u8_8">
+            <a href="../info/1181/13834.htm" target="_blank" title="华侨大学化工学院2025年硕士研究生招生第一志愿考生复试录取工作实施细则">华侨大学化工学院2025年硕士研究生招生第一志愿考生复试录取工作实施细则</a><p style="    float: right;">2025-03-21</p></li>
+        
+        <li id="line_u8_9" style="border-bottom:none">
+            <a href="../info/1181/12374.htm" target="_blank" title="华侨大学化工学院关于2025年推免生接收工作的通知（含直博生和推免硕士生）">华侨大学化工学院关于2025年推免生接收工作的通知（含直博生和推免硕士生）</a><p style="    float: right;">2024-09-27</p></li>
+        
+    </UL>
+<link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style1" style="margin-top:10px;text-align:center;"><span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="ssyjszs/1.htm">2</a></span><span class="p_next p_fun"><a href="ssyjszs/1.htm">下页</a></span><span class="p_last p_fun"><a href="ssyjszs/1.htm">尾页</a></span></span> <span class="p_t">共19条</span> <span class="p_t">到第</span><span class="p_goto"><script language="javascript" src="/system/resource/js/gotopage.js"></script><input type="text" class="p_goto_input" maxlength="10" id="u8_goto" onkeydown="if(event.keyCode==13){_simple_list_gotopage_fun(2,&quot;u8_goto&quot;,2)}" spellcheck="false"></span><span class="p_t">页</span> <span class="p_goto"><a href="javascript:;" onclick="_simple_list_gotopage_fun(2,&quot;u8_goto&quot;,2)">跳转</a></span></div><script>_showDynClickBatch(['dynclicks_u8_17704','dynclicks_u8_17344','dynclicks_u8_16404','dynclicks_u8_16194','dynclicks_u8_15984','dynclicks_u8_14964','dynclicks_u8_14764','dynclicks_u8_13924','dynclicks_u8_13834','dynclicks_u8_12374'],[17704,17344,16404,16194,15984,14964,14764,13924,13834,12374],"wbnews", 1844883050)</script>
+            </div>
+       </div>
+   </div>
+<!--right结束------------------>
+    </div>
+</div>
+<!--foot-->
+<div class="foot">
+    <div class="foot_room">
+    <!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p style="text-align: center">地 址：福建省厦门市集美大道668号 邮编：361021 电 话：0592-6162300<br />版权所有 1996-2009 华侨大学&nbsp; &nbsp;<a href="https://beian.miit.gov.cn/" target="_blank" title="ICP备案"><span style="    color: #fff; text-decoration: none;">闽ICP备11002060号-4</span></a>&nbsp; &nbsp;&nbsp;<span style="color: rgb(255, 255, 255);"><a href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=35050302000422" target="_blank" style="color: #fff; text-decoration: none;">闽公网安备 35050302000422号</a></span></p>
+  
+    </div>
+</div>
+</body>
+    <script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/public.js"></script>
+<script>
+$(function(){
+    var gj_menu = 1; // 默认值为0，二级菜单向下滑动显示；值为1，则二级菜单向上滑动显示
+    if(gj_menu ==0){
+        $('.gj_menu li').hover(function(){
+            $('.second',this).css('top','30px').show();
+        },function(){
+            $('.second',this).hide();
+        });
+    }else if(gj_menu ==1){
+        $('.gj_menu li').hover(function(){
+            $('.second',this).css('top','50px').show();
+        },function(){
+            $('.second',this).hide();
+        });
+    }
+});
+</script>
+</html>

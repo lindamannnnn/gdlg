@@ -1,0 +1,67 @@
+复旦大学 2026 复录比推算 来源清单（路线 c：学院复试名单 + 校级拟录取公示）
+
+录取端（校级统一公示，不含推免，考生编号仅后5位）：
+- 复旦大学2026年硕士研究生招生考试拟录取名单公示（2026-05-18）
+  https://gsao.fudan.edu.cn/e6/ec/c15906a780012/page.htm
+  附件：nilu_a.pdf（说明）、nilu_b.pdf（名单正文 831KB）→ nilu_rows.json 4819人/45院系
+
+复试端（各学院「进入复试考生名单」，文件已存本目录）：
+- 法学院 263人 = 非法学181(fs_law_fxf.pdf) + 法律(法学)59(fs_law_fx.pdf) + 法学硕士23(fs_law_xs.pdf)
+  https://law.fudan.edu.cn/_upload/article/files/e7/76/af3839e94180bd23cdcdec7fabbc/b5ad95eb-d2da-44af-8ba6-d181512a3a68.pdf
+  https://law.fudan.edu.cn/_upload/article/files/ff/1c/e89264284acaa50564c0c0ea971f/02abf817-5eb7-4c2f-876f-d1f3bcafb575.pdf
+  https://law.fudan.edu.cn/_upload/article/files/63/f8/0c134dc54abda6c16cefbdddf8d3/e285f076-a5c9-4c1f-99bd-5665057e04e2.pdf
+- 经济学院 342人 fs_econ.pdf
+  https://econ.fudan.edu.cn/__local/D/DF/6C/803930FC9BE4E9145235FF8C8E6_D24AAE98_21320.pdf
+- 计算与智能创新学院 507人 = 全日制421(fs_ai_ft.pdf) + 非全日制86(fs_ai_pt.pdf)
+  https://ai.fudan.edu.cn/_upload/article/files/5f/c1/a7c5c5c743cfb6ad48d07dd0f537/e5198f27-2780-42df-9ef5-6867753646c5.pdf
+  https://cs.fudan.edu.cn/_upload/article/files/ae/09/bf8fd98543cbb9936c993bb0841d/b30f500c-6db4-4f87-b5bc-cd5c3b27f3b8.pdf
+- 公共卫生学院 291人 fs_sph.html  https://sph.fudan.edu.cn/a/2846
+- 社会发展与公共政策学院 154人 fs_ssdpp.pdf
+  https://ssdpp.fudan.edu.cn/_upload/article/files/41/cd/d5e96a2e4a278381eeff49ab87ab/d20c0543-b57f-4bcb-9ae2-b16dd7873351.pdf
+- 大数据学院 100人 fs_sds.pdf
+  https://sds.fudan.edu.cn/_upload/article/files/fb/b6/d15f60d94fb3aaf6bf5ca3e33645/2a53ec1c-97fe-4495-a31d-c237a0464440.pdf
+- 集成电路与微纳电子创新学院 187人 = 器件工艺39(fs_ic_qj.pdf) + 设计CAD148(fs_ic_cad.pdf)
+  https://icmne.fudan.edu.cn/_upload/article/files/ea/22/138a3ae34dd2a455495d03797a9c/88642418-74ae-4e3f-9f9a-30de6a45506a.pdf
+  https://icmne.fudan.edu.cn/_upload/article/files/65/83/83d2570d49e4aff4d3f0768b2f23/6d6bc8ba-6d39-4c6e-90de-cc926758d1b6.pdf
+- 生命科学学院 117人 fs_life.pdf
+  https://life.fudan.edu.cn/_upload/article/files/d0/c0/23d299e74fddb2b6a78b0d99cbea/7b8a8d34-2914-4155-b23e-b7c2212e700d.pdf
+- 智能材料与未来能源创新学院 117人 fs_icome.pdf
+  https://icome.fudan.edu.cn/_upload/article/files/03/90/495efd994043aefb04e0b7e8d5f5/74c50dc5-32b8-4cf3-8748-6be0e6ae96b4.pdf
+- 药学院 100人 fs_spfdu.pdf
+  https://spfdu.fudan.edu.cn/_upload/article/files/23/8b/19d9c5644ab7a3577d39cda27b76/d84300ba-66a7-4968-b1ea-b3e156b07723.pdf
+- 临床医学院 480人 fs_shmc.pdf
+  https://gs-shmc.fudan.edu.cn/_upload/article/files/34/4f/5d0deb3548038c4fe73856f0c04d/c82f507f-c1a2-42c5-a2f7-bd4a7c8c44cc.pdf
+- 环境科学与工程系 76人 fs_env.html  https://environment.fudan.edu.cn/ca/8d/c26255a772749/page.htm
+- 数学科学学院 23人 fs_math.html  https://math.fudan.edu.cn/ca/cc/c33035a772812/page.htm
+- 上海数学中心 8人 fs_scms.html  https://scms.fudan.edu.cn/info/1047/12031.htm
+- 上海数学与交叉学科研究院 36人 fs_simis.html  https://www.simis.cn/?p=9529
+- 哲学学院 102人 fs_phil.pdf
+  https://philosophy.fudan.edu.cn/_upload/article/files/2a/2a/7e0696594b3b934c9f2f82cf3b97/fd5ff42f-0e0f-4cc3-ba03-d4d540c4f4c1.pdf
+- 新闻学院 80人 fs_xwxy.pdf
+  https://xwxy.fudan.edu.cn/_upload/article/files/03/98/9909828c4c7685a7f3a72a025681/faa83007-b288-4cd7-9b8c-09a6d2e28336.pdf
+- 外国语言文学学院 69人 fs_dfll.pdf
+  https://dfll.fudan.edu.cn/_upload/article/files/3c/1c/23d398ea4a2b99f4955c220dade6/b7bc1d90-a0d4-4e5f-a399-2801c65a737a.pdf
+- 护理学院 58人 fs_nursing.pdf（页面 https://nursing.fudan.edu.cn/cc/42/c38876a773186/page.htm）
+- 中国语言文学系 67人 fs_chinese.pdf（页面 https://chinese.fudan.edu.cn/cc/43/c12493a773187/page.htm）
+- 文物与博物馆学系 25人 fs_chm.pdf（页面 https://www.chm.fudan.edu.cn/ca/5d/c11431a772701/page.htm）
+- 高分子科学系 48人 fs_polymer.pdf
+  https://polymer.fudan.edu.cn/_upload/article/files/94/ea/5a9e20e848acbf72cde0ff780a75/717c523e-341f-4e5d-8eb7-6c2a751239aa.pdf
+- 大气与海洋科学系 23人 fs_atmsci.html  https://atmsci.fudan.edu.cn/cc/8b/c14824a773259/page.htm
+- 马克思主义学院 26人 fs_som.html  https://som.fudan.edu.cn/ca/9c/c15050a772764/page.htm
+- 智能机器人与先进制造创新学院 107人 fs_ciram.pdf
+  https://ciram.fudan.edu.cn/_upload/article/files/e9/10/a6e52a8f46d283400e600b7e9c6e/deb58d68-497c-4b61-98c4-c49178db1b4f.pdf
+- 旅游学系(MTA) 77人 fs_mta.html  https://mta.fudan.edu.cn/cc/5a/c3854a773210/page.htm
+- 生物医学工程与技术创新学院 51人 fs_bme.pdf（名单原件名「电子信息专业硕士统考复试51公示.pdf」）
+  https://bme-college.fudan.edu.cn/cc/c7/c49155a773319/page.htm
+
+不可得（记入 problems，不产出）：
+- 国际关系与公共事务学院(录取548)：学硕名单63人已得(fs_sirpa.pdf)，但 MPA 非全/西藏班名单未公示（mpa.fudan.edu.cn 仅细则+承诺书），院级复试<录取，不产出
+- 管理学院(录取632)：MBA 名单页正文为空，MPAcc 名单未公开可得
+- 卓越工程师学院(录取234)：名单文章(ciram 站 2026-03-24 发布)公示期后撤稿，链接已移除
+- 未来信息创新学院(录取176)：统考复试名单未检索到官方完整源（仅推免名单与第三方片段）
+- 国际金融学院(录取202)：仅得 MBA 类112人(fisf_mba.pdf)+AMF 非全约30人，全日制(EMF)名单未得，复试<录取不产出
+- 基础医学院(录取36)：名单文章存在(zpxx 列表 2026-03-20)但列表 JS 渲染未取到文章 URL
+- 脑科学研究院/化学系/历史学系/高教所/国交学院/文献信息中心/影像所/生医研究院/生物医药技术研究院/历史地理/脑转化：小体量院系名单未逐一补采
+[run] 路线c 27院系配对 -> 27 rows, mig 0053
+https://gsao.fudan.edu.cn/e6/ec/c15906a780012/page.htm | 全校拟录取公示
+复录比管线/原始件/复旦大学/来源.txt | 各学院复试名单链接清单

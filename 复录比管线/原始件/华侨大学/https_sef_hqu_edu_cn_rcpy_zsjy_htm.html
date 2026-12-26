@@ -1,0 +1,925 @@
+﻿<!DOCTYPE html>
+<html><head>
+
+
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0,minimal-ui:ios">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>招生就业-华侨大学经济与金融学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="招生就业">
+<META Name="keywords" Content="华侨大学经济与金融学院,招生就业" />
+
+    <link href="../style/slick.css" rel="stylesheet">
+    <link href="../style/slick-theme.css" rel="stylesheet">
+    <link href="../style/animate.min.css" rel="stylesheet">
+    <link href="../style/public.css" rel="stylesheet">
+    <link href="../style/ny.css" rel="stylesheet">
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="../list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|mobile|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1036,'/list.jsp',-1,2071183407)</script>
+</head>
+
+<body>
+
+    <!--pc头部-->
+    <div class="pc">
+        <div class="top">
+            <div class="clearfix px1400">
+                <div class="logo fl">
+<a href="../index.htm"><img src="../images/jlogoblue.png" style="max-width:410px" /></a></div>
+                <div class="top-r  clearfix">
+                    <div class="top-r-t clearfix">
+                        <div class="top-r-en">
+                        <script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script> 
+
+                         <div class="search-con">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu2 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu2 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu2"></div>
+<script type="text/html" id="htmlu2">
+<button><img src="../images/icon_search.png" /><span>搜索</span></button>
+                         <button><img src="../images/icon_search.png" /><span>搜索</span></button>
+    <div id="appu2">
+        <div v-if="!isError"  class="search">
+            <input type="text" placeholder="搜索..." class="text" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="button"  type="submit" name="submit" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu2").html($("#htmlu2").text());
+</script>
+<script>
+    var appOwner = "2071183407";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu2",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+                        </div>
+     
+                    </div>
+                    <!--pc导航-->
+                    <div class="nav"><ul class="clearfix">
+  <li class="active">
+                                 <a href="../index.htm">网站首页 </a>
+                            </li>
+ <li>
+                                <a href="../xygk/xygk.htm">学院概况 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../xygk/xygk.htm">学院概况</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xygk/lrld.htm">历任领导</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xygk/xrld.htm">现任领导</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xygk/zzjg.htm">组织机构</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xygk/llwm.htm">联络我们</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../szdw2.htm">师资队伍 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../szdw2/tpzj.htm">特聘专家</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../szdw2/zrjs.htm">专任教师</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../szdw2/yjsds.htm">研究生导师</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../szdw2/sjds.htm">实践导师</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../szdw2/dzglry.htm">党政管理人员</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li class="active">
+                                <a href="../rcpy.htm">人才培养 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="bks.htm">本科生</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="yjs.htm">研究生</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="zsjy.htm">招生就业</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../kxyj.htm">科学研究 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../kxyj/yjy.htm">研究院</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../kxyj/kyzk.htm">科研智库</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../kxyj/kyzx.htm">科研中心</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../kxyj/kydt.htm">科研动态</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../kxyj/kyzc.htm">科研政策</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../dqjs/djdt.htm">党群建设 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../dqjs/dwgk.htm">党委概况</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../dqjs/tzgg.htm">通知公告</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../dqjs/djdt.htm">党建动态</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../dqjs/ghhd.htm">工会活动</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../dqjs/xxyd.htm">学习园地</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../txdt/txhd.htm">团学动态 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../txdt/txhd.htm">团学活动</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../txdt/tzgg.htm">通知公告</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../txdt/xsfc.htm">学生风采</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../dwjl.htm">对外交流 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../dwjl/hzbx.htm">合作办学</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../dwjl/jldt.htm">交流动态</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../xytd.htm">校友天地 </a>
+                                <div>
+                                    <ul>
+                                <li>
+                                            <a href="../xytd/xygz.htm">校友工作</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xytd/xydt.htm">校友动态</a>
+                                        </li>
+                                
+                                <li>
+                                            <a href="../xytd/xyfc.htm">校友风采</a>
+                                        </li>
+                                
+                                 </ul>
+                                </div>
+                            </li>
+
+ <li>
+                                <a href="../zlxz.htm">资料下载 </a>
+                            </li>
+
+ </ul></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- 移动端导航 -->
+    <div class="m-top">
+        <div class="wap wap-menu">
+            <img src="../images/menu.png" class="menu" alt="">
+            <img src="../images/close.png" class="close-menu" alt="">
+        </div>
+    </div>
+    <div class="wap m-head">
+        <div class="m-logo">        
+       
+               
+                        <a href="../index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 2071183407, 1015827)">
+                        
+                            <img src="../images/jlogoblue.png">
+                        </a>  
+                 
+        
+</div>
+        <div class="m-nav">
+            <div class="m-tlink"> 
+</div>
+            <div class="m-search">
+
+
+<style>
+    #appu6 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu6 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu6"></div>
+<script type="text/html" id="htmlu6">
+    <div id="appu6">
+        <div v-if="!isError">
+        
+         <input type="text" placeholder="搜索..." autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+    <input type="image" src="../images/search2.png" v-on:click="onSubmit()">
+        
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu6").html($("#htmlu6").text());
+</script>
+<script>
+    var appOwner = "2071183407";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu6",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultmobile/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+            <ul class="m-nav-ul clearfix">
+ <li>
+                    <a href="../index.htm">网站首页</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../index/xyxw.htm">学院新闻</a>
+                        </li>
+                    <li>
+                            <a href="../index/tzgg.htm">通知公告</a>
+                        </li>
+                    <li>
+                            <a href="../index/xsjz.htm">学术讲座</a>
+                        </li>
+                    <li>
+                            <a href="../index/qycxgcyxb.htm">企业创新高层研修班</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../xygk/xygk.htm">学院概况</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../xygk/xygk.htm">学院概况</a>
+                        </li>
+                    <li>
+                            <a href="../xygk/lrld.htm">历任领导</a>
+                        </li>
+                    <li>
+                            <a href="../xygk/xrld.htm">现任领导</a>
+                        </li>
+                    <li>
+                            <a href="../xygk/zzjg.htm">组织机构</a>
+                        </li>
+                    <li>
+                            <a href="../xygk/llwm.htm">联络我们</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../szdw2.htm">师资队伍</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../szdw2/tpzj.htm">特聘专家</a>
+                        </li>
+                    <li>
+                            <a href="../szdw2/zrjs.htm">专任教师</a>
+                        </li>
+                    <li>
+                            <a href="../szdw2/yjsds.htm">研究生导师</a>
+                        </li>
+                    <li>
+                            <a href="../szdw2/sjds.htm">实践导师</a>
+                        </li>
+                    <li>
+                            <a href="../szdw2/dzglry.htm">党政管理人员</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../rcpy.htm">人才培养</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="bks.htm">本科生</a>
+                        </li>
+                    <li>
+                            <a href="yjs.htm">研究生</a>
+                        </li>
+                    <li>
+                            <a href="zsjy.htm">招生就业</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../kxyj.htm">科学研究</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../kxyj/yjy.htm">研究院</a>
+                        </li>
+                    <li>
+                            <a href="../kxyj/kyzk.htm">科研智库</a>
+                        </li>
+                    <li>
+                            <a href="../kxyj/kyzx.htm">科研中心</a>
+                        </li>
+                    <li>
+                            <a href="../kxyj/kydt.htm">科研动态</a>
+                        </li>
+                    <li>
+                            <a href="../kxyj/kyzc.htm">科研政策</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../dqjs/djdt.htm">党群建设</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../dqjs/dwgk.htm">党委概况</a>
+                        </li>
+                    <li>
+                            <a href="../dqjs/tzgg.htm">通知公告</a>
+                        </li>
+                    <li>
+                            <a href="../dqjs/djdt.htm">党建动态</a>
+                        </li>
+                    <li>
+                            <a href="../dqjs/ghhd.htm">工会活动</a>
+                        </li>
+                    <li>
+                            <a href="../dqjs/xxyd.htm">学习园地</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../txdt/txhd.htm">团学动态</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../txdt/txhd.htm">团学活动</a>
+                        </li>
+                    <li>
+                            <a href="../txdt/tzgg.htm">通知公告</a>
+                        </li>
+                    <li>
+                            <a href="../txdt/xsfc.htm">学生风采</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../dwjl.htm">对外交流</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../dwjl/hzbx.htm">合作办学</a>
+                        </li>
+                    <li>
+                            <a href="../dwjl/jldt.htm">交流动态</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../xytd.htm">校友天地</a><span></span>
+                      <ul>
+                    <li>
+                            <a href="../xytd/xygz.htm">校友工作</a>
+                        </li>
+                    <li>
+                            <a href="../xytd/xydt.htm">校友动态</a>
+                        </li>
+                    <li>
+                            <a href="../xytd/xyfc.htm">校友风采</a>
+                        </li>
+                     </ul>
+                    
+                </li>
+
+ 
+
+ <li>
+                    <a href="../zlxz.htm">资料下载</a>
+                    
+                </li>
+
+ 
+</ul>
+        </div>
+    </div>
+
+    <div class="banner">
+        <img src="../images/nyba.jpg" />
+    </div>
+
+
+    <div class="nymain">
+        <div class="px1200">
+            <div class="channl-menu leftNav">
+                <h2>
+人才培养<span></span></h2>
+                <ul>
+
+
+<li>
+                        <a href="bks.htm" title="本科生">本科生</a>  <span></span> 
+ <ul>
+ <li>
+                                <a href="bks/gzzd.htm">规章制度</a>
+                            </li>
+
+ </ul>
+      
+
+<li>
+                        <a href="yjs.htm" title="研究生">研究生</a> 
+      
+
+<li class="active on">
+                        <a href="zsjy.htm" title="招生就业">招生就业</a> 
+      
+</ul>
+            </div>
+            <div class="ny-right">
+                <div class="position">
+                    <div>
+                        <h3>
+招生就业</h3>
+                        <img alt="" src="../images/weizhi.png"><span>当前位置：</span>
+                <a href="../index.htm">网站首页</a>
+                <span>-&gt;</span>
+                <a href="../rcpy.htm">人才培养</a>
+                <span>-&gt;</span>
+                <a href="zsjy.htm">招生就业</a>
+
+                      
+                    </div>
+                </div>
+                <div class="text-list"><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><ul>
+        
+     <li><em>2026-09-12</em>
+                            <a href="../info/1036/50914.htm">经济与金融学院举行2026级新生家校联系暨专业介绍交流会</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-04-14</em>
+                            <a href="../info/1036/48474.htm">我校举办2026泉州校区人才招聘会暨总裁班校友会职场嘉年华·第三季活动</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-12-23</em>
+                            <a href="../info/1036/53044.htm">华侨大学经济与金融学院2027年第一批硕博连读博士招生拟录取名单</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-12-16</em>
+                            <a href="../info/1036/52954.htm">华侨大学经济与金融学院2027年第一批硕博连读博士生招生复试方案</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-11-24</em>
+                            <a href="../info/1036/52354.htm">华侨大学经济与金融学院2027年第一批硕博连读博士生招生工作实施细则</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-09-14</em>
+                            <a href="../info/1036/50884.htm">华侨大学经济与金融学院2027年面向全国接收推免生的通知（含直博生）</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-04-29</em>
+                            <a href="../info/1036/48004.htm">华侨大学经济与金融学院2026年第二批硕博连读和申请审核制博士生招生复试方案</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-04-11</em>
+                            <a href="../info/1036/47794.htm">华侨大学经济与金融学院2026年第二批硕博连读和申请审核制博士生招生工作实施细则</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-04-02</em>
+                            <a href="../info/1036/47564.htm">华侨大学经济与金融学院2026年硕士研究生调剂考生复试工作实施细则</a>
+                        </li>
+    
+     
+    
+     <li><em>2026-03-26</em>
+                            <a href="../info/1036/47374.htm">华侨大学经济与金融学院2026年硕士研究生第一志愿考生复试工作实施细则</a>
+                        </li>
+    
+     
+     </ul>
+     
+     <link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_full pb_sys_style1" style="margin-top:30px;text-align:center;"><span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="zsjy/50.htm">2</a></span><span class="p_no"><a href="zsjy/49.htm">3</a></span><span class="p_no"><a href="zsjy/48.htm">4</a></span><span class="p_no"><a href="zsjy/47.htm">5</a></span><span class="p_dot">...</span><span class="p_no"><a href="zsjy/1.htm">51</a></span><span class="p_next p_fun"><a href="zsjy/50.htm">下页</a></span><span class="p_last p_fun"><a href="zsjy/1.htm">尾页</a></span></span></div><script>_showDynClickBatch(['dynclicks_u13_50914','dynclicks_u13_48474','dynclicks_u13_53044','dynclicks_u13_52954','dynclicks_u13_52354','dynclicks_u13_50884','dynclicks_u13_48004','dynclicks_u13_47794','dynclicks_u13_47564','dynclicks_u13_47374'],[50914,48474,53044,52954,52354,50884,48004,47794,47564,47374],"wbnews", 2071183407)</script></div>
+            </div>
+
+            <div class="clear"></div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="px1400 clearfix">
+            <div class="footer-T-L">
+                <!--<div><a href="">党建工作</a><span>/</span><a href="">人才培养</a><span>/</span><a href="">科学研究</a><span>/</span><a href="">合作交流</a></div>-->
+                <script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p style="line-height: 2em;">地址：福建泉州华侨大学陈守仁经济管理大楼&nbsp; 邮编：362021&nbsp; 官方邮箱：jjyb@hqu.edu.cn<br>电话：0595-22692581（党政办公室）&nbsp; 0595-22693536（学生工作办公室&nbsp;)</p>
+                
+            </div>
+            <div class="footer-T-R">
+                <div class="foot-r">    <ul>
+             
+               <li>
+                            <a href="javascript:;" onclick="_addDynClicks(&#34;wbimage&#34;, 2071183407, 1015826)">
+                                <img src="../images/footer-icon1.png" alt="">
+                            </a>
+                            <p>微信公众号</p>
+                            <div><img src="../images/wxgzh.png" alt=""></div>
+                        </li>
+              
+              
+               
+        
+</div>
+            </div>
+        </div>
+        <div class="footer-B">
+            <div class="px1400 clearfix">
+                <div class="footer-B-L clearfix">
+                    <div class="footer-B-L-Box clearfix">
+                        <div><div class="footerItem">校内链接</div>
+                            <ul>
+   <li><a href="https://www.hqu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105031)">华大首页</a></li>
+   <li><a href="https://mail.hqu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105083)">华大邮箱</a></li>
+   <li><a href="https://lib.hqu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105033)">华大图书馆</a></li>
+   <li><a href="https://jwc.hqu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105034)">华大教务处</a></li>
+   <li><a href="https://grs.hqu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105084)">华大研究生院</a></li>
+ </ul></div>
+                        <div class="M-R"><div class="footerItem">校外链接</div>
+                            <ul>
+    <li><a href="https://www.cnnic.net.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105036)">中国互联网中心</a></li>
+    <li><a href="https://insights.ceicdata.com.cn/login" onclick="_addDynClicks(&#34;wburl&#34;, 2071183407, 105038)">CEIC全球经济数据库</a></li>
+ </ul></div>
+                    </div>
+
+                </div>
+                <div class="footer-B-R">
+                    <!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p><span style="text-wrap: wrap;">华侨大学经济与金融学院 版权所有&nbsp;&nbsp;<a href="https://beian.miit.gov.cn/#/Integrated/index" target="_self" style="text-wrap: wrap; text-decoration-line: none;">闽ICP备11002060号-4</a><span style="text-wrap: wrap;">&nbsp; &nbsp;&nbsp;</span><img width="20" height="20" src="/virtual_attach_file.vsb?afc=5LRLCanRCYMRNbnQ7lYMN7PLlQ2ozNqbo7CPM4MkL87PUN-0gihFp2hmCIa0nkyaL1yZoSh7U4ffMRQ2U4rkLzrkL4LDL8Q2UzvZU8CDU46FU4-DM8-4oRQFM7-4okbaptveo4OeqtTJQDXXptbT6YhXptQ0gY84gY84gtA8pUpcc" style="text-wrap: wrap; padding: 0px; margin: 0px; border: 0px;" /><span style="text-wrap: wrap;">&nbsp;</span><a href="https://beian.mps.gov.cn/#/query/webSearch" target="_self" style="text-wrap: wrap; font-family: 微软雅黑; padding: 0px; margin: 0px; text-decoration-line: none;">闽公网安备 35050302000422号</a></span></p><p>地址：福建省泉州市丰泽区城华北路269号华侨大学经济与金融学院&nbsp; 电话：0595-22692581</p>
+                    
+                     <p><script language="javascript" src="../_dwr/engine.js"></script><script language="javascript" src="../_dwr/util.js"></script><script language="javascript" src="../_dwr/interface/PageCounterDWR.js"></script>浏览：<span id="a1147223" name="a1147223"></span>   
+
+<script>
+function getvisittimea1147223()
+{       
+    PageCounterDWR.getVisittime('2071183407','1036','TOTAL_COUNTER','0','10',callbackdataa1147223)
+}
+function callbackdataa1147223(data)
+{
+    document.getElementById("a1147223").innerHTML = data; 
+}
+getvisittimea1147223();
+</script></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="../js/jquery.js"></script>
+    <script src="../js/slick.js"></script>
+    <script src="../js/public.js"></script>
+
+
+</body></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

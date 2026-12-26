@@ -1,0 +1,22 @@
+{
+ "stats": {},
+ "problems": [
+  "XLS_FAIL https://marxism.bjfu.edu.cn/docs/2026-03/3c22e8e7c5274ac984dd700267105a8e.docx openpyxl does not support the old .xls file format, please use xlrd to read this file, or convert it to the more recent .xlsx file format.",
+  "CRAWL_MISS 林学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 园林学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 水土保持学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 生物科学与技术学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 材料科学与技术学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 经济管理学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 信息学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 艺术设计学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 马克思主义学院 栏目未抓到名单类数据(多为公示期后撤下)",
+  "CRAWL_MISS 草业与草原学院 栏目未抓到名单类数据(多为公示期后撤下)"
+ ],
+ "totals": {
+  "fushi": 0,
+  "admit": 0
+ },
+ "mig": 100,
+ "rows": 0
+}

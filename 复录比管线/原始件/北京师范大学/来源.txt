@@ -1,0 +1,33 @@
+北京师范大学（10027）2026 复录比侦察结论 —— SKIP
+================================================
+
+【结论】双端数据不可得，无法产出 migration。
+
+【已核实事实】
+1. 校级公示页 https://yz.bnu.edu.cn/detail/af923bd4-34ae-45ac-90ca-6486731d9d29
+   三批拟录取名单「公示期已过」，附件已从服务器删除（直接探测
+   /content/docs/ss_nlqmd/2026年北京师范大学拟录取硕士研究生名单公示（第X批）.pdf 均 404；
+   学院分册变体 URL 亦 404）。
+2. 统考拟录取查询系统 https://yzh.bnu.edu.cn/www/ss/lq/nlqcx_new 已关闭（不在查询时间段内）。
+3. 复试端（各学院「2026年北京师范大学硕士研究生复试名单」PDF）仍在线，格式统一
+   （序号/考生编号/姓名/各科/总分/备注），例：
+   - 004教育学部 https://fe.bnu.edu.cn/upload_dir/editor/2026/03/13/0fe6220ac2abeabc1fa89ecaa723482d.pdf
+   - 037新闻传播学院 https://sjc.bnu.edu.cn/docs/2026-03/df6f2a84279b46d29261897e1a9f96da.pdf
+   - 038心理学部 https://psych.bnu.edu.cn/docs/2026-03/66cfb135cabd4f41bf7dce96d4c7437f.pdf
+   - 039地理科学学部 https://geo.bnu.edu.cn/docs/2026-03/6d3d8cfc8b6b4d7faf849dc51c687f51.pdf
+   - 029艺术与传媒学院 http://www.art.bnu.edu.cn/docs/2026-03/9bdc2dc65c164014bccd6b23d6421cfa.pdf
+   - 034统计学院 https://stat.bnu.edu.cn/docs/2026-03/b7853eb19c634107bf41758071c10f62.pdf
+   - 003马克思主义学院 https://marx.bnu.edu.cn/docs/2026-03/738e9fdf92b84a17a8709ec4c4601bdf.pdf
+   - 043未来设计学院 https://design.bnu.edu.cn/docs/2026-03/b48b1e97b8334ae583fc0a0c74b30eea.pdf
+   - MAP(045400非全) http://bnupsych.bnu.edu.cn/Portals/0/otherfile/20260313/附件3 2026年北师大心理学部MAP复试名单.pdf
+4. 学院端均无硕士复试结果/拟录取公示（北师大制度：拟录取名单由校研招网统一公示，学院只公示复试名单）。
+   已抽查 phil/fe/bs/psych/sjc/stat 六个学院通知列表确认。
+5. 第三方：
+   - 高考直通车有第二批全名单（20张PNG长图，app.gaokaozhitongche.com/newsguide/h/oG7kvK1G），
+     第二批基本为调剂批次（考生编号外校），无配对价值；第一、三批该站无转载。
+   - yanshuoshi.com 有第一批分学院附件但付费（¥9.9/个），不可用。
+   - 中国考研网仅给官方原链接（已失效）。
+6. Wayback Machine 本机网络不可达（connection timed out）。
+
+【若日后补采】需找到第一/三批拟录取名单完整版（含 学习方式/培养地点/录取专业/姓名/考生编号/
+初试总分/复试成绩/总成绩/备注），与学院复试名单按考生编号配对即可（路线 c）。

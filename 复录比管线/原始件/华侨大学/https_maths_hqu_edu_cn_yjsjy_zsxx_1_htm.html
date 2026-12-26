@@ -1,0 +1,359 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>招生信息-数学科学学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="招生信息">
+<META Name="keywords" Content="数学科学学院" />
+
+    <link href="../../css/style.css" rel="stylesheet" type="text/css" />
+   
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307778475d52505742000200034654 -->
+<link rel="stylesheet" type="text/css" href="../../list2.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1023,'/list2.jsp',-1,1300038103)</script>
+</head>
+<body>
+<div id="nav_box" style=" position:absolute; top:705px;*top:695px; z-index:99999; width:1920px;left:50%; margin-left:-960px; height:10px; text-align:center"></div><!--banner图滑动按钮-->
+<div class="header">
+    <div class="width">
+        <div class="header_l"><a href="../../index.htm" class="logo"></a> <script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script>
+<a href="#" class="h_zszp"></a></div>
+        <div class="h_right">
+            <div class="English"><a href="http://alumni.hqu.edu.cn/" target="_blank">校友网</a></div>
+            <div class="ss">
+                
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu2 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 184px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu2 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 40px;
+        max-width: 40px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 13px;
+        left: -3px;
+        width: 20%;
+        margin-top: -15px;
+        background: url(../../images/ss_an.jpg);}
+</style>
+<div id="divu2"></div>
+<script type="text/html" id="htmlu2">
+    <div id="appu2">
+        <div v-if="!isError">
+            <input type="text" class="qwss" placeholder="" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj" name="submit_button" type="button" value="" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu2").html($("#htmlu2").text());
+</script>
+<script>
+    var appOwner = "1300038103";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu2",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "https://appset.hqu.edu.cn/" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+            </div>
+        </div>
+
+    </div>
+</div>
+<div class="nav">
+    <div id="menu">
+         <ul class="menu">
+    	<li class="b_no"><a href="../../index.htm"><span>首页</span></a></li>
+        <li><a href="../../xygk/xyjj.htm"><span>学院概况</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../xygk/xyjj.htm">学院简介</a> </li>
+                    <li><a href="../../xygk/jgsz.htm">机构设置</a> </li>
+                    <li><a href="../../xygk/xzgl.htm">行政管理</a> </li>
+                    <li><a href="../../xygk/zyjs.htm">专业介绍</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../szdw.htm"><span>师资队伍</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../szdw/jsjs.htm">教师介绍</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../xsdt/kydt.htm"><span>学术动态</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../xsdt/kydt.htm">科研动态</a> </li>
+                    <li><a href="../../xsdt/lwzz.htm">论文专著</a> </li>
+                    <li><a href="../../xsdt/xsbg.htm">学术报告</a> </li>
+                    <li><a href="../../xsdt/kyxm.htm">科研项目</a> </li>
+                    <li><a href="../../xsdt/gjjl.htm">国际交流</a> </li>
+                    <li><a href="../../xsdt/xsjl.htm">学术交流</a> </li>
+                    <li><a href="../../xsdt/xshy.htm">学术会议</a> </li>
+                    <li><a href="../../xsdt/ffxhy.htm">复分析会议</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../yjspy.htm" class="menu_ahover"><span>研究生教育</span></a>
+            <div>
+                <ul>
+                    <li><a href="../zsxx.htm">招生信息</a> </li>
+                    <li><a href="../yjspy.htm">研究生培养</a> </li>
+                    <li><a href="../yjsjy.htm">研究生就业</a> </li>
+                    <li><a href="../bssds.htm">博士生导师</a> </li>
+                    <li><a href="../sssds.htm">硕士生导师</a> </li>
+                    <li><a href="../bsdjs.htm">博士点介绍</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../bkjy/bkspy.htm"><span>本科教育</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../bkjy/zsxx.htm">招生信息</a> </li>
+                    <li><a href="../../bkjy/bkspy.htm">本科生培养</a> </li>
+                    <li><a href="../../bkjy/bksjy.htm">本科生就业</a> </li>
+                    <li><a href="../../bkjy/ggsx.htm">公共数学</a> </li>
+                    <li><a href="../../bkjy/sxjm.htm">数学建模</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../djgz/ggdt.htm"><span>党建工作</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../djgz/ggdt.htm">公告动态</a> </li>
+                    <li><a href="../../djgz/zcwj.htm">政策文件</a> </li>
+                    <li><a href="../../djgz/zyxz.htm">资源下载</a> </li>
+                    <li><a href="../../djgz/zbfc.htm">支部风采</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../xsgz/xgdt.htm"><span>学生工作</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../xsgz/xgdt.htm">学工动态</a> </li>
+                    <li><a href="../../xsgz/gzzd.htm">规章制度</a> </li>
+                    <li><a href="../../xsgz/tzgs.htm">通知公示</a> </li>
+                    <li><a href="../../xsgz/bjfc.htm">班级风采</a> </li>
+                    <li><a href="../../xsgz/kctd.htm">科创天地</a> </li>
+                    <li><a href="../../xsgz/txgz.htm">团学工作</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../ghhd/xxdt.htm"><span>工会活动</span></a>
+            <div>
+                <ul>
+                    <li><a href="../../ghhd/xxdt.htm">学校动态</a> </li>
+                    <li><a href="../../ghhd/jghd.htm">教工活动</a> </li>
+                </ul>
+            </div>
+        </li>
+        <li><a href="../../xz.htm"><span>下载</span></a>
+
+        </li>
+        <li><a href="http://cslab-maths.hqu.edu.cn"><span>重点实验室</span></a>
+
+        </li>
+</ul>
+    </div>
+</div>
+<div id="bannerSlide">
+    <div id="index_b_hero">
+        <div class="hero-wrap">
+            <ul class="heros clearfix">
+                    
+
+     
+  <li class="hero"><a href="" target="_blank"><img src="../../images/17/01/05/1uj1lkcb0a/banner1.jpg"></a> </li>     <li class="hero"><a href="" target="_blank"><img src="../../images/17/01/05/1uj1lkcb0a/banner2.jpg"></a> </li>     <li class="hero"><a href="" target="_blank"><img src="../../images/17/01/05/1uj1lkcb0a/banner1.jpg"></a> </li>      
+
+            </ul></div>
+        <div class="helper">
+            <div class="mask-left"></div>
+            <div class="mask-right"></div><a class="prev icon-arrow-a-left"></a>
+            <a class="next icon-arrow-a-right"></a>
+        </div>
+    </div>
+</div>
+
+<div class="width ny_main">
+    <div class="ny_zb">
+        <div class="ny_zbbt"><span>
+研究生教育</span></div>
+        <div class="ny_zblb1">
+            <ul class="clearfix">
+              
+
+  <li><a class="cur" href="../zsxx.htm">招生信息</a></li>
+  <li><a class="cur" href="../yjspy.htm">研究生培养</a></li>
+  <li><a class="cur" href="../yjsjy.htm">研究生就业</a></li>
+  <li><a class="cur" href="../bssds.htm">博士生导师</a></li>
+  <li><a class="cur" href="../sssds.htm">硕士生导师</a></li>
+  <li><a href="../bsdjs.htm">博士点介绍</a></li>
+
+            </ul>
+        </div>
+    </div>
+    <div class="nyright">
+        <div class="nyright_t">    您当前位置: 
+                        <a href="../../index.htm">首页</a>
+                >>
+                <a href="../yjspy.htm">研究生教育</a>
+                >>
+                <a href="../zsxx.htm">招生信息</a>
+</div>
+        <div class="ymfl">
+         <script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script>
+
+    <div class="xinwen" id="line_u8_0">
+                <h1><a href="../../info/1023/1763.htm">华侨大学数学科学学院2017年研究生调剂信息(二)</a></h1>
+                <h3>复试科目及参考书​1、复试科目：① 笔试内容：常微分方程；② 面试内容：英语面试和专业面试（数学分析、高等代数以及复变函数基础知识）。2、复试课程参考书目：① 《常微分方程》（第二版），东北师范大学微分...</h3>
+            </div> 
+              <div align="center"><INPUT TYPE="hidden" NAME="actiontype" VALUE=""><input type="hidden" name="_scode_" value="1797910328937"><input type="hidden" name="urltype" value="tree.TreeTempUrl"><input type="hidden" name="wbtreeid" value="1023"><input type="hidden" name="endnum" value="51"><input type="hidden" name="queryParam" value="urltype=tree.TreeTempUrl&amp;wbtreeid=1023"><input type="hidden" name="outFlag" value="false">
+<style type="text/css">
+.headStyle1frcb7rq8s, .headStyle1frcb7rq8s td, .headStyle1frcb7rq8s div {font-size: 12px;font-family:宋体; color: #000000; margin-left: auto; margin-right: auto; line-height:14px;}
+.defaultButtonStyle {font-size: 12px;font-family:宋体; height:20px;color: #000000;BORDER: #AFD5F5 1px solid; margin: 0px;padding: 0px; FILTER:progid:DXImageTransform.Microsoft.Gradient(GradientType=0,StartColorStr=#ffffff, EndColorStr=#BDDBF7);  CURSOR: pointer; line-height:14px;background:-webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#BDDBF7));background: -moz-linear-gradient( top,#ffffff,#BDDBF7);background:-ms-linear-gradient(top,#ffffff 0%,#bddbf7 100%);}
+.defaultinputStyle {font-size: 12px;font-family:宋体; height:20px; border:1px solid #AFD5F5; line-height:14px;}
+.colHeader {font-size: 12px;font-family:宋体; line-height:14px;}
+.headStyle1frcb7rq8s a, .pageList .this-page {font-size: 12px;font-family:宋体; display:inline-block; height:14px; padding: 2px 4px; border: solid 1px #AFD5F5; background: #fff; text-decoration: none; MARGIN-RIGHT: 1px;line-height:14px;}
+.headStyle1frcb7rq8s a:visited {font-size: 12px;font-family:宋体; color: #000000; text-decoration: none; line-height:14px;}
+.headStyle1frcb7rq8s .PrevDisabled {font-size: 12px;font-family:宋体; display:inline-block;height:14px;  margin-right: 3px; padding: 2px 4px; background: #fff;color:#ccc;border: solid 1px #AFD5F5; line-height:14px;}
+.headStyle1frcb7rq8s .SelectList {font-size: 12px;font-family:宋体;line-height:14px;}
+.headStyle1frcb7rq8s .Prev { font-size: 12px;font-family:宋体; margin-right: 3px; padding: 2px 4px;line-height:14px;}
+.headStyle1frcb7rq8s .break {font-size: 12px;font-family:宋体; border: none; text-decoration: none; line-height:14px;}
+.headStyle1frcb7rq8s .NextDisabled { font-size: 12px;font-family:宋体;display:inline-block; height:14px; margin-left: 2px; padding: 2px 4px;background: #fff;color:#ccc;border: solid 1px #AFD5F5; line-height:14px;}
+.headStyle1frcb7rq8s .Next { font-size: 12px;font-family:宋体; margin-left: 2px; padding: 2px 4px;line-height:14px;}
+.headStyle1frcb7rq8s .this-page {font-size: 12px;font-family:宋体;display:inline-block;height:14px;padding: 2px 4px; border: solid 1px #AFD5F5; background: #E1F0FD; font-weight: bold; color:black; MARGIN-RIGHT: 1px;line-height:14px;}
+.headStyle1frcb7rq8s a:hover {font-size: 12px;font-family:宋体;color: black; background: #EFF7FE; border-color: #AFD5F5; text-decoration: none;line-height:14px;}
+.headStyle1frcb7rq8s a:link {font-size: 12px;font-family:宋体;color: #000000; text-decoration: none;line-height:14px;}
+.headStyle1frcb7rq8s a:active { font-size: 12px;font-family:宋体;color: black; text-decoration: none; background: #EFF7FE; line-height:14px;}
+</style><script language="javascript" src="/system/resource/js/gotopage.js"></script><script type="text/javascript">function a150465_gopage_fun(){_simple_list_gotopage_fun(6,'a150465GOPAGE',2)}</script><table cellspacing="0" cellpadding="0" border="0"><TR><td colspan="0"><table cellspacing="0" class="headStyle1frcb7rq8s" width="100%" cellpadding="1"><tr valign="middle"><TD nowrap align="left" width="1%" id="fanye150465">共51条&nbsp;&nbsp;6/6&nbsp;</td><td nowrap align="left"><div><a href="../zsxx.htm" class="Prev">首页</a><a href="2.htm" class="Prev">上页</a><span class="NextDisabled">下页</span><span class="NextDisabled">尾页</span>&nbsp;&nbsp;<input align="absmiddle" type="button" class="defaultButtonStyle" id="gotopagebut" name="a150465Find" value="转到" onclick="javascript:a150465_gopage_fun()"><INPUT size="2" align="absmiddle" class="defaultInputStyle" NAME="a150465GOPAGE" id="a150465GOPAGE" VALUE="" style="margin-left:1px;margin-right:1px">页</div></td></tr></table></table></div><script>_showDynClickBatch(['dynclicks_u8_1763'],[1763],"wbnews", 1300038103)</script>
+            <div class="clear"></div>
+           
+        </div>
+    </div>
+    <div class="clear"></div>
+</div>
+
+<div class="f">
+    <div class="width">
+        <div class="db_logo"><a href="../../index.htm"><img src="../../images/db_logo.jpg"> </a> </div>
+       <div class="f_l"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>
+    <span style="font-size: 14px;">地址：福建省泉州市城华北路269号 邮编：362021 电话：0595-22693514</span>
+</p>
+<p>
+    <span style="font-size: 14px;">版权所有 ©2014-2020 华侨大学</span>
+</p>
+<p>
+    <a href style="text-decoration:none; font-size: 14px; color: #89dfff;"><span style="color: #89dfff">闽ICP备11002060号-4</span></a><img src width="" height="" />&nbsp; &nbsp;<span style="font-size: 14px;">闽公网安备 35050302000422号</span>
+</p>   访问量:<script language="javascript" src="../../_dwr/engine.js"></script><script language="javascript" src="../../_dwr/util.js"></script><script language="javascript" src="../../_dwr/interface/PageCounterDWR.js"></script><span id="a150454" name="a150454"></span>   
+
+<script>
+function getvisittimea150454()
+{       
+    PageCounterDWR.getVisittime('1300038103','1023','IP_TOTAL','18595','6',callbackdataa150454)
+}
+function callbackdataa150454(data)
+{
+    document.getElementById("a150454").innerHTML = data; 
+}
+getvisittimea150454();
+</script></div>
+        <div class="f_r"></div>
+    </div>
+</div>   
+</SCRIPT>
+</body>
+</html>
+<script type="text/javascript" src="../../js/jquery.min.js"></script><script src="../../js/jquery1.min.js"></script><script src="../../js/jquery.foucs.js" type="text/javascript"></script>
+<script type="text/javascript">
+    $.foucs({ direction: 'left' });
+</script>

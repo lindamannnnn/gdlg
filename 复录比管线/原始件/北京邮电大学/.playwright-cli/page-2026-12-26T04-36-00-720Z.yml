@@ -1,0 +1,102 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading [level=1] [ref=e4]:
+      - link "数学科学学院" [ref=e5] [cursor=pointer]:
+        - /url: index.htm
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - link "English" [ref=e9] [cursor=pointer]:
+          - /url: "#"
+        - generic [ref=e12]:
+          - textbox [ref=e13]
+          - button [ref=e14] [cursor=pointer]
+      - list [ref=e16]:
+        - listitem [ref=e17]:
+          - heading [level=3] [ref=e18]:
+            - link "首页" [ref=e19] [cursor=pointer]:
+              - /url: index.htm
+        - listitem [ref=e20]:
+          - heading [level=3] [ref=e21]:
+            - link "学院概况" [ref=e22] [cursor=pointer]:
+              - /url: xygk/xyjj.htm
+        - listitem [ref=e23]:
+          - heading [level=3] [ref=e24]:
+            - link "师资队伍" [ref=e25] [cursor=pointer]:
+              - /url: szdw/szgk.htm
+        - listitem [ref=e26]:
+          - heading [level=3] [ref=e27]:
+            - link "人才培养" [ref=e28] [cursor=pointer]:
+              - /url: rcpy/bksjy.htm
+        - listitem [ref=e29]:
+          - heading [level=3] [ref=e30]:
+            - link "科学研究" [ref=e31] [cursor=pointer]:
+              - /url: kxyj/kyfx.htm
+        - listitem [ref=e32]:
+          - heading [level=3] [ref=e33]:
+            - link "人才招聘" [ref=e34] [cursor=pointer]:
+              - /url: rczp/jszp.htm
+        - listitem [ref=e35]:
+          - heading [level=3] [ref=e36]:
+            - link "党团工学" [ref=e37] [cursor=pointer]:
+              - /url: dtgx/djyd.htm
+        - listitem [ref=e38]:
+          - heading [level=3] [ref=e39]:
+            - link "合作发展" [ref=e40] [cursor=pointer]:
+              - /url: hzfz/xsjl.htm
+  - generic [ref=e65]:
+    - button "Go to slide 1" [ref=e66] [cursor=pointer]
+    - button "Go to slide 2" [ref=e67] [cursor=pointer]
+    - button "Go to slide 3" [ref=e68] [cursor=pointer]
+    - button "Go to slide 4" [ref=e69] [cursor=pointer]
+    - button "Go to slide 5" [ref=e70] [cursor=pointer]
+  - generic [ref=e77]:
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - link [ref=e81] [cursor=pointer]:
+          - /url: index.htm
+        - list [ref=e84]:
+          - listitem [ref=e85]:
+            - heading "校内链接" [level=2] [ref=e86]
+          - listitem [ref=e87]:
+            - heading "友情链接" [level=2] [ref=e88]
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - heading "联系我们" [level=2] [ref=e91]
+          - list [ref=e92]:
+            - listitem [ref=e93]:
+              - paragraph [ref=e96]: 地址北京市昌平区沙河镇南丰路1号北京邮电大学沙河校区理学楼
+            - listitem [ref=e97]:
+              - paragraph [ref=e100]: 邮编102206
+        - generic [ref=e101]:
+          - heading "快速链接" [level=2] [ref=e102]
+          - list [ref=e103]:
+            - listitem [ref=e104]:
+              - link "学院概况" [ref=e105] [cursor=pointer]:
+                - /url: xygk/xyjj.htm
+            - listitem [ref=e106]:
+              - link "师资队伍" [ref=e107] [cursor=pointer]:
+                - /url: szdw/szgk.htm
+            - listitem [ref=e108]:
+              - link "人才培养" [ref=e109] [cursor=pointer]:
+                - /url: rcpy/bksjy.htm
+            - listitem [ref=e110]:
+              - link "科学研究" [ref=e111] [cursor=pointer]:
+                - /url: kxyj/kyfx.htm
+            - listitem [ref=e112]:
+              - link "党团工学" [ref=e113] [cursor=pointer]:
+                - /url: dtgx/djyd.htm
+            - listitem [ref=e114]:
+              - link "人才招聘" [ref=e115] [cursor=pointer]:
+                - /url: rczp/jszp.htm
+            - listitem [ref=e116]:
+              - link "合作发展" [ref=e117] [cursor=pointer]:
+                - /url: hzfz/xsjl.htm
+        - list [ref=e119]:
+          - listitem [ref=e120]
+    - paragraph [ref=e123]:
+      - text: 版权所有 © 北京邮电大学|
+      - link "京ICP备14033833号-1" [ref=e124] [cursor=pointer]:
+        - /url: https://beian.miit.gov.cn/
+      - text: "|京公网安备110402430070"
+  - link [ref=e126] [cursor=pointer]:
+    - /url: xysj.htm

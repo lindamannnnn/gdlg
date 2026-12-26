@@ -1,0 +1,1020 @@
+﻿
+<!DOCTYPE HTML>
+<html>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=11,IE=10,IE=9; IE=8; IE=7; IE=EDGE" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title> 南京农业大学采招信息网 - 首页</title>
+    <head>
+		<link href="/r/cms/www/default/img/favicon.ico" rel="shortcut icon" />
+<link rel="stylesheet" type="text/css" href="/r/cms/www/default/css/global.css?v=20261110">
+        <link rel="stylesheet" type="text/css" href="/r/cms/www/default/front.css?v=20261110">
+        <script type="text/javascript" src="/r/cms/www/default/js/jquery.js?v=20261110"></script>
+<script type="text/javascript" src="/r/cms/www/default/js/jquery.SuperSlide.js?v=20261110"></script>
+<script type="text/javascript" src="/r/cms/www/default/js/jquery-migrate-3.3.0.js?v=20261110"></script>
+<script type="text/javascript" src="/r/cms/www/default/js/index-style.js?v=20261110"></script>
+<script type="text/javascript" src="/r/cms/www/default/js/jqueryUI/jquery-ui.js?v=20261110"></script>
+<script type="text/javascript" src="/r/cms/www/default/js/front.js?v=20261110"></script>
+        <script type="text/javascript">
+            $(function() {
+			    sjtj();
+                Cms.siteFlow("");
+                iniNotice();
+				knowImgSize("#banner");
+				//iniSfzd();
+                $("#closepiaofu").click(function () {
+                    $("#notice").hide();
+                });
+				var nowDay = new Date();
+                $("#yearEle").val(nowDay.getFullYear());
+                $("#monthEle").val(nowDay.getMonth()+1);
+                $("select[id*='Ele']").change(function (e){
+                    var varYear=$("#yearEle").val();
+                    var varMonth=$("#monthEle").val();
+					
+                    var varYmNow = parseInt(varYear)*100+parseInt(varMonth);
+                    var varAction = "/zb/xmxx/jsonKbyl.htm?t="+ (new Date()).getTime();
+                    $.ajax({
+                        cache: true,
+                        type: "post",
+                        url: varAction,
+                        data: {'year':varYear,'month':varMonth},
+                        async: true,
+                        timeout:5000,
+                        error: function(request) {
+                        },
+                        success: function(data) {
+							data = $.parseJSON(data);
+                            var code = data.code;
+                            if(code=="-1"){
+                                alert("发生错误："+data.msg);
+                                return;
+                            }
+                            var listDate = data.listDate;
+                            for(var i=0;i<listDate.length;i++){
+                                var varDate = listDate[i];
+                                var varDow = varDate.dow;
+                                var varDom = varDate.d;
+                                var varYm = varDate.ym;
+                                var varAm = parseInt(varDate.am);
+                                var varPm = parseInt(varDate.pm);
+                                $("#cal_"+i).html(varDate.d).removeClass();
+                                //如果不是当月，灰显
+                                if(varYm!=varYmNow ){
+                                    $("#cal_"+i).addClass("disabled");
+                                }
+                                //如果不是工作日，灰显
+                                if(varDow==1||varDow==7){
+                                    $("#cal_"+i).addClass("weekend");
+                                }
+                                if(varAm>0||varPm>0){
+                                    $("#cal_"+i).addClass("on");
+									
+									$("#cal_"+i).click(function(){
+									    var varYear = $("#yearEle").val();
+										var varMonth = $("#monthEle").val();
+										if(varMonth < 10){
+											varMonth = "0" + varMonth
+										}
+										var varDay = $(this).text();
+										if(varDay < 10){
+											varDay = "0" + varDay
+										}
+										var varYmNow = parseInt(varYear)+"/"+varMonth+"/"+varDay;
+										location.href="/alone-kpbyl/index.chtml?rq="+varYmNow;
+									});
+                                }
+                            }
+                        }
+                    });
+                });
+                $("#yearEle").change();
+                $("#aPreMon").click(function(){
+                    var varYear = $("#yearEle").val();
+                    var varMonth = $("#monthEle").val();
+                    varMonth = parseInt(varMonth)-1;
+                    if(varMonth==0){
+                        varYear = parseInt(varYear)-1;
+                        varMonth=12;
+                    }
+                    setYearMonth(varYear,varMonth);
+                });
+                $("#aNextMon").click(function(){
+                    var varYear = $("#yearEle").val();
+                    var varMonth = $("#monthEle").val();
+                    varMonth = parseInt(varMonth)+1;
+                    if(varMonth==13){
+                        varYear = parseInt(varYear)+1;
+                        varMonth=1;
+                    }
+                    setYearMonth(varYear,varMonth);
+                });
+                $("td[id^='cal']").css("cursor","pointer");
+				
+                
+            });
+			var id;
+			function lbnr(){
+			var index = 0;//轮播次数
+			id =setInterval(function(){  
+          var lbnr = document.getElementById("lbnr");
+		  var lis	=lbnr.getElementsByTagName("div");   
+			index++;
+			if(index>=lis.length){
+				index=0;
+			}
+			if(index==1){
+
+			xw();
+			}
+			if(index==0){
+
+			xn();
+			}
+        },5000); 
+			}
+			function stop(){
+				clearInterval(id);  
+			}  
+			function xn(){
+				$("#xn").addClass("on");
+				$("#xw").removeClass("on");
+				$("#view1").show();   
+				$("#view2").hide();
+			}
+			function xw(){
+				$("#xw").addClass("on");
+				$("#xn").removeClass("on");
+				$("#view2").show();   
+				$("#view1").hide();
+			}
+			function sjtj(){
+				var varAction = "/jk/sjtj/jsonSjtj.htm";
+				$.ajax({
+					cache: true,
+					type: "post",
+					url: varAction,
+					data : $('#dataForm').serialize(),
+					async: true,
+					timeout:5000,
+					error: function(request) {
+					},
+					success: function(data) {
+						data = $.parseJSON(data);
+						var code = data.code;
+						if(code=="-1"){
+							alert("发生错误："+data.msg);
+							return;
+						}
+						var listDate = data.listDate;
+						for(var i=0;i<listDate.length;i++){
+                             var varDate = listDate[i];
+							 var slsl = varDate.slsl;
+							 $("#slsl").text(slsl);
+							 
+							 var fbcgggsl = varDate.fbcgggsl;
+							 $("#fbcgggsl").text(fbcgggsl);
+							 
+							 var kbsl = varDate.kbsl;
+							 $("#kbsl").text(kbsl);
+							 
+							 var cjsl = varDate.cjsl;
+							 $("#cjsl").text(cjsl);
+							 
+							 var fbjgggsl = varDate.fbjgggsl;
+							 $("#fbjgggsl").text(fbjgggsl);
+							 
+							 var cjje = varDate.cjje;
+							 $("#cjje").text(cjje);
+							 
+						}
+					}
+				});
+			}
+			function setYearMonth(varYear,varMonth){
+                var varOption = $("#yearEle").find("option[value='"+varYear+"']");
+                 
+                if(varOption.length ==0){
+                   return;
+                } 
+                $("#yearEle").val(varYear);
+                $("#monthEle").val(varMonth).change();
+            }
+            function category(dm,dt) {
+                 $("a[dm='"+dm+"']").removeClass("on");
+                 $("a[dm='"+dm+"'][dt='"+dt+"']").addClass("on");
+                 $("dtb[dm='"+dm+"']").hide();
+                 $("dtb[dm='"+dm+"'][dt='"+dt+"']").show();
+            }
+            function iniNotice(){
+                $("dd[rdate]").each(function(){
+                   var ggdate= $(this).attr("rdate");
+                   if(ggdate.length<10){
+                       ggdate = "20"+ggdate;
+                   }
+                   var arrayDate = ggdate.split("-");
+                   var ggDate =new Date(arrayDate[0],arrayDate[1]-1,arrayDate[2]);
+                   var today= new Date();
+                   var num = (today.getTime()-ggDate.getTime())/86400000;
+                   if(num<=7){
+						$(this).append("<img src='/r/cms/www/default/img/new.gif'>");
+						$(this).find("span[rsfzd]").addClass("rsfzd");
+                   }
+                });  
+            }
+			function knowImgSize(id) {
+				var idWidth = $(id).width(),  // 容器的宽度和高度
+					idHeight = $(id).height();
+				$(id + ' img').each(function(index,img){
+					var img_w = $(this).width(),
+						img_h = $(this).height();
+
+					// 如果图片自身宽度大于容器的宽度的话 那么高度等比例缩放
+					if(img_w > idWidth) {
+						
+						var height = img_h * idWidth / img_w;
+						$(this).css({"width":idWidth, "height":height});
+					}
+				});
+			 }
+			 
+       </script>
+    </head>
+    <body>
+<script type="text/javascript">
+    $(document).ready(function(){
+    });
+</script>
+<div class="zd">
+<div class="header">
+<div class="wrap">
+    <div class="logo"></div>
+	<div class="website">
+        </div>
+	<div class="isearch"><script type="text/javascript">
+	function searchContent(ssbz){
+		$("#ssbz").val(ssbz);
+		var varAction = "/cms/search/search.htm";
+        $("#searchForm").attr("action",varAction).attr("target","_blank").submit();
+	}
+</script>
+<form class="search" method="post" target="_blank" id="searchForm">
+<input type="hidden" name="ssbz" id="ssbz" />
+    <div class="input">
+        <input name="q" value="请输入关键词" type="text" onfocus="if(this.value=='请输入关键词')this.value=''" maxlength="50" autocomplete="off" />
+    </div>
+    <div class="submit">
+        <input type="button" value="搜标题" onclick="searchContent(1)" />
+    </div>
+</form></div>
+	</div>
+</div>
+<div class="nav">
+    <div class="wrap">
+        <ul id="nav" class="nav clearfix">
+			<li class="nLi on" id="0" style="width:130.5px;">
+				<h3>
+					<a href="/index.chtml">首页</a>
+				</h3>
+			</li>
+			
+			<li class="nLi" id="3" style="width:130.5px;">
+				<h3>
+						<a href="/dynamic/index.chtml">信息动态</a>
+				</h3>
+				<ul class="sub">
+						<li><a href="/dynamic/index.chtml">新闻动态</a></li>
+						<li><a href="/notice/index.chtml">通知公告</a></li>
+				</ul>
+			</li>
+			
+			<li class="nLi" id="0" style="width:130.5px;">
+				<h3>
+						<a href="/政府采购意向公开/index.chtml">信息公告</a>
+				</h3>
+				<ul class="sub">
+						<a href="/政府采购意向公开/index.chtml">政府采购意向公开</a>
+						<a href="/zfjzcgxx/index.chtml">政府集中采购信息</a>
+						<a href="/pgoods/index.chtml">货物采购公告信息</a>
+						<a href="/pservices/index.chtml">服务采购公告信息</a>
+						<a href="/pprojects/index.chtml">工程采购公告信息</a>
+						<a href="/fscggg/index.chtml">分散采购公告信息</a>
+				</ul>
+			</li>
+			
+			<li class="nLi" id="12" style="width:130.5px;">
+				<h3>
+						<a href="/policy/index.chtml">政策法规</a>
+				</h3>
+				<ul class="sub">
+						<li><a href="/policy/index.chtml">国家政策法规</a></li>
+						<li><a href="/region/index.chtml">地方政策法规</a></li>
+						<li><a href="/university/index.chtml">校内政策制度</a></li>
+				</ul>
+			</li>
+			
+			<li class="nLi" id="16" style="width:130.5px;">
+				<h3>
+						<a href="/project/index.chtml">办事指南</a>
+				</h3>
+				<ul class="sub">
+						<li><a href="/project/index.chtml">工作流程</a></li>
+						<li><a href="/purchase/index.chtml">合同模板</a></li>
+						<li><a href="/bidder/index.chtml">集采目录</a></li>
+						<li><a href="/yxrwk/index.chtml">框架服务单位</a></li>
+						<li><a href="/dtype1/index.chtml">常用表格</a></li>
+						<li><a href="/tsnc/index.chtml">图说秾采</a></li>
+				</ul>
+			</li>
+			
+			<li class="nLi" id="137" style="width:130.5px;">
+				<h3>
+						<a href="/djyd/index.chtml">党建园地</a>
+				</h3>
+			</li>
+			
+			<li class="nLi" id="43" style="width:130.5px;">
+				<h3>
+						<a href="/exposure1/index.chtml">曝光台</a>
+				</h3>
+				<ul class="sub">
+				</ul>
+			</li>
+			
+			
+			<li class="nLi" id="45" style="width:130.5px;">
+				<h3>
+						<a href="/aboutBid.chtml">关于我们</a>
+				</h3>
+				<ul class="sub">
+						<li><a href="/aboutBid/index.chtml">中心简介</a></li>
+						<li><a href="/aboutLeader/index.chtml">现任领导</a></li>
+						<li><a href="/aboutDepartment/index.chtml">科室设置</a></li>
+						<li><a href="/contact/index.chtml">联系我们</a></li>
+				</ul>
+			</li>
+			<li class="nLi" id="0" style="width:130.5px;">
+				<h3>
+					<a href="http://www.njau.edu.cn/">学校主页</a>
+				</h3>
+			</li>
+		</ul>
+    </div>
+</div>
+</div>
+<script id="jsID" type="text/javascript">
+	jQuery("#nav").slide({ 
+		type:"menu",// 效果类型，针对菜单/导航而引入的参数（默认slide）
+		titCell:".nLi", //鼠标触发对象
+		targetCell:".sub", //titCell里面包含的要显示/消失的对象
+		effect:"slideDown", //targetCell下拉效果
+		delayTime:300 , //效果时间
+		triggerTime:0, //鼠标延迟触发时间（默认150）
+		returnDefault:false //鼠标移走后返回默认状态，例如默认频道是“预告片”，鼠标移走后会返回“预告片”（默认false）
+	});
+</script>	<div style="width:100%;margin-top:0px;">
+		<div class="rotation ">
+			<div id="slideBox" class="slideBox" style="height:300px;width:100%;">
+				<div class="hd"></div>
+				<div class="bd">
+					<ul>
+								<li><img src="/uploadImage/contentfj\14236\a9b9ab2bad97455d9ed24398821ef6b3.jpg" title="主题教育" style="height:300px;width:100%;" /></li> 
+								<li><img src="/uploadImage/contentfj\10579\f939cb689cc64c2c9dc3d0e091514ff3.jpg" title="南京农业大学采购信息网" style="height:300px;width:100%;" /></li> 
+								<li><img src="/uploadImage/contentfj\10578\f87511fe9e9449f7bad9424dfc26b787.jpg" title="南京农业大学采购与招标工作制度宣讲" style="height:300px;width:100%;" /></li> 
+								<li><img src="/uploadImage/contentfj\10643\72074483f7de49f295540fdb6464ea68.jpg" title="放管服" style="height:300px;width:100%;" /></li> 
+					</ul>
+				</div>
+				<a class="prev" href="javascript:void(0)"></a> 
+				<a class="next" href="javascript:void(0)"></a>
+			</div>
+		</div>
+		<script id="jsID" type="text/javascript">
+			var ary = location.href.split("&");
+			jQuery(".slideBox").slide({
+				mainCell : ".bd ul",
+				easing : "swing",
+				autoPlay : true,
+				delayTime : 2000,
+				mouseOverStop : true,
+				interTime : 5000
+			});
+		</script>
+	</div>
+	<!-- 轮播图结束 -->
+	</div>
+    <div class="wrap">
+        <!--左侧开始-->
+        <div class="ileft">
+            <!--新闻中心开始-->
+            <div class="news">
+                <!--图片新闻开始-->
+                <div class="focus white">
+                        <div id="slideBox" class="slideBox">
+                            <div class="bd">
+                                <ul class="slides">
+											<li>
+												<img src="/uploadImage/contentfj\14460\b7e814c66e014d6eabf036ff1cb3f6ac.jpg" title="采招中心学习传达学校会议精神并部署新学期工作" />
+												<div class="banner-title">
+													<span><a style="color: #fff;" href="/dynamic/14460.chtml">采招中心学习传达学校会议精神...</a></span>
+												</div>
+											</li> 
+											<li>
+												<img src="/uploadImage/contentfj\14254\d7e2f4efbef9479288c709024b8a97a4.png" title="采招中心党支部赴茅山新四军纪念馆开展主题教育现场教学实境党课活动" />
+												<div class="banner-title">
+													<span><a style="color: #fff;" href="/dynamic/14254.chtml">采招中心党支部赴茅山新四军纪...</a></span>
+												</div>
+											</li> 
+											<li>
+												<img src="/uploadImage/contentfj\14221\82c5f2b09c3043eda41069baa0362ea1.png" title="采招中心、计财国资处联合开展改善办学条件专项执行主题教育调研会" />
+												<div class="banner-title">
+													<span><a style="color: #fff;" href="/dynamic/14221.chtml">采招中心、计财国资处联合开展...</a></span>
+												</div>
+											</li> 
+                                </ul>
+                            </div>
+                            <ul class="hd">
+                                <li style="text-align:center;font-size:16px;color:#fff;">1</li>
+                                <li style="text-align:center;font-size:16px;color:#fff;">2</li>
+                                <li style="text-align:center;font-size:16px;color:#fff;">3</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <script id="jsID" type="text/javascript">
+                        $(".slideBox").slide({
+                            mainCell : ".bd ul",
+                            easing : "swing",
+                            autoPlay : true,
+                            delayTime : 2000,
+                            mouseOverStop : true,
+                            interTime : 5000
+                        });
+                    </script>
+                <!--图片新闻结束-->
+                <dl class="ilist1 tzzx white">
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+                                <a href="javascript:void(0);" class="title">信息动态</a>
+                            </div>
+                            <a class="more" href="/dynamic/index.chtml" target="_blank">更多>></a>
+                        </dt>
+						
+                        <dtb dm="cgyx" dt="0">
+                            <dd rdate="2026-06-16"><span class="date">2026-06-16</span><a target="_blank" title="2026年高校竞价网江苏片区工作研讨会在南京召开" href="/dynamic/17663.chtml"><span>2026年高校竞价网江苏片区工作研讨会在南京召开</span></a></dd>
+                            <dd rdate="2026-06-16"><span class="date">2026-06-16</span><a target="_blank" title="我校召开招标代理机构廉政谈话暨工作交流会" href="/dynamic/17661.chtml"><span>我校召开招标代理机构廉政谈话暨工作交流会</span></a></dd>
+                            <dd rdate="2026-06-16"><span class="date">2026-06-16</span><a target="_blank" title="关于报送七、八月份招标采购项目的工作提示" href="/notice/17655.chtml"><span>关于报送七、八月份招标采购项目的工作提示</span></a></dd>
+                            <dd rdate="2026-01-04"><span class="date">2026-01-04</span><a target="_blank" title="关于报送寒假期间招标采购项目的通知" href="/notice/17279.chtml"><span>关于报送寒假期间招标采购项目的通知</span></a></dd>
+                            <dd rdate="2023-08-29"><span class="date">2023-08-29</span><a target="_blank" title="采招中心学习传达学校会议精神并部署新学期工作" href="/dynamic/14460.chtml"><span>采招中心学习传达学校会议精神并部署新学期工作</span></a></dd>
+                        </dtb>
+                    </dl>
+            </div>
+            <!--新闻中心结束-->
+			<div class="bzggtj white">
+				<div class="title">本周工作</div>
+				
+				<div class="item">
+					<div class="mc">集中采购</div>
+					<div class="dw"><span id="slsl"></span>项</div>
+				</div>
+				<div class="item">
+					<div class="mc">采购公告</div>
+					<div class="dw"><span id="fbcgggsl"></span>项</div>
+				</div>
+				<div class="item">
+					<div class="mc">开标项目</div>
+					<div class="dw"><span id="kbsl"></span>项</div>
+				</div>
+				<div class="item">
+					<div class="mc">分散采购</div>
+					<div class="dw"><span id="cjsl"></span>项</div>
+				</div>
+				<div class="item">
+					<div class="mc">结果公示</div>
+					<div class="dw"><span id="fbjgggsl"></span>项</div>
+				</div>
+				<div class="item">
+					<div class="mc">询价项目</div>
+					<div class="dw"><span id="cjje"></span>项</div>
+				</div>
+			</div>
+            <!--采购意向公开、工程类采购公告开始-->
+            <div class="zbgg white">
+			  <!--采购意向公开开始-->
+				<div class="publicity">
+                    <dl class="ilist1">
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+                                <a href="javascript:void(0);" class="category" dm="cgyx"  onclick="category('cgyx','0');">政府采购意向公开</a>
+								<a href="javascript:void(0);" class="category" dm="cgyx" onclick="category('cgyx','1');">政府集中采购信息</a>
+                            </div>
+                            <a class="more" href="/政府采购意向公开/index.chtml" target="_blank">更多>></a>
+                        </dt>
+                        <dtb dm="cgyx" dt="0">
+                            <dd rdate="2026-12-17"><span class="date">2026-12-17</span><a target="_blank" title="南京农业大学2026年政府采购意向公开（第62批）" href="/政府采购意向公开/18409.chtml"><span>南京农业大学2026年政府采购意向公开（第62批）</span></a></dd>
+                            <dd rdate="2026-11-20"><span class="date">2026-11-20</span><a target="_blank" title="南京农业大学2026年政府采购意向公开（第61批）" href="/政府采购意向公开/18249.chtml"><span>南京农业大学2026年政府采购意向公开（第61批）</span></a></dd>
+                            <dd rdate="2026-11-05"><span class="date">2026-11-05</span><a target="_blank" title="南京农业大学2026年政府采购意向公开（第60批）" href="/政府采购意向公开/18177.chtml"><span>南京农业大学2026年政府采购意向公开（第60批）</span></a></dd>
+                            <dd rdate="2026-10-29"><span class="date">2026-10-29</span><a target="_blank" title="南京农业大学2026年政府采购意向公开（第59批）" href="/政府采购意向公开/18137.chtml"><span>南京农业大学2026年政府采购意向公开（第59批）</span></a></dd>
+                            <dd rdate="2026-10-12"><span class="date">2026-10-12</span><a target="_blank" title="南京农业大学2026年政府采购意向公开（第58批）" href="/政府采购意向公开/18076.chtml"><span>南京农业大学2026年政府采购意向公开（第58批）</span></a></dd>
+                        </dtb>
+						 <dtb dm="cgyx" dt="1">
+                            <dd rdate="2023-02-21"><span class="date">2023-02-21</span><a target="_blank" title="南京农业大学人工智能学院计算中心服务器采购项目成交结果公告" href="/zfjzcgxx/13985.chtml"><span>南京农业大学人工智能学院计算中心服务器采购...</span></a></dd>
+                            <dd rdate="2023-02-21"><span class="date">2023-02-21</span><a target="_blank" title="南京农业大学人工智能学院计算中心网络交换机采购项目成交结果公告" href="/zfjzcgxx/13984.chtml"><span>南京农业大学人工智能学院计算中心网络交换机...</span></a></dd>
+                            <dd rdate="2022-11-04"><span class="date">2022-11-04</span><a target="_blank" title="南京农业大学信息中心网络及安全管理服务器设备采购项目成交结果公告" href="/zfjzcgxx/13597.chtml"><span>南京农业大学信息中心网络及安全管理服务器设...</span></a></dd>
+                            <dd rdate="2022-09-16"><span class="date">2022-09-16</span><a target="_blank" title="南京农业大学信息中心校园网接入交换机设备采购项目成交结果公告" href="/zfjzcgxx/13420.chtml"><span>南京农业大学信息中心校园网接入交换机设备采...</span></a></dd>
+                            <dd rdate="2022-09-16"><span class="date">2022-09-16</span><a target="_blank" title="南京农业大学信息中心部分实验室网络升级更换采购项目成交结果公告" href="/zfjzcgxx/13419.chtml"><span>南京农业大学信息中心部分实验室网络升级更换...</span></a></dd>
+                        </dtb>
+                    </dl>
+                </div>
+				<!--采购意向公开结束-->
+				<div class="splitLine h330"></div>
+				<!--工程类采购公告开始-->
+				<div class="publicity">
+                    <dl class="ilist1">
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+								<a href="javascript:void(0);" class="title" onclick="category('gccggg','0');">货物</a>
+                                <a href="javascript:void(0);" class="category" dm="gccggg" dt="1" onclick="category('gccggg','1');">采购公告</a>
+                                <a href="javascript:void(0);" class="category" dm="gccggg" dt="2" onclick="category('gccggg','2');">更正公告</a>
+                                <a href="javascript:void(0);" class="category" dm="gccggg" dt="3" onclick="category('gccggg','3');">结果公示</a>
+                            </div>
+                            <a class="more" href="/pgoods/index.chtml" target="_blank">更多>></a>
+                        </dt>
+                        <dtb dm="gccggg" dt="0">
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="南京农业大学工会2027年会员节日、生日慰问提货凭证采购项目中标公告" href="/rgoods/18447.chtml"><span>南京农业大学工会2027年会员节日、生日慰问提...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室设备更新项目--工程学部（食品科技学院）农产品加工贮藏与质量控制实验教学中心部分仪器采购中标公告" href="/rgoods/18443.chtml"><span>南京农业大学优势学科拔尖人才培养实验室设备...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室设备更新项目金善宝书院部分设备采购--动科院微生物快速质谱检测系统等仪器设备采购中标公告(第3包)" href="/rgoods/18442.chtml"><span>南京农业大学优势学科拔尖人才培养实验室设备...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室建设设备更新项目-动物医学院电动倒置荧光显微镜等设备采购项目更正公告" href="/hwgzgg/18433.chtml"><span>南京农业大学优势学科拔尖人才培养实验室建设...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学动物医学院兽医医疗器械采购校内招标公告" href="/pgoods/18430.chtml"><span>南京农业大学动物医学院兽医医疗器械采购校内...</span></a></dd>
+                        </dtb>
+                        <dtb dm="gccggg" dt="1" class="hidden">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学动物医学院兽医医疗器械采购校内招标公告" href="/pgoods/18430.chtml"><span>南京农业大学动物医学院兽医医疗器械采购校内...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学流量分析及网络日志监测设备采购校内招标公告" href="/pgoods/18424.chtml"><span>南京农业大学流量分析及网络日志监测设备采购...</span></a></dd>
+                            <dd rdate="2026-12-18"><span class="date">2026-12-18</span><a target="_blank" title="南京农业大学食品科学与技术学院肉品质高光谱检测系统采购（第三次）招标公告" href="/pgoods/18413.chtml"><span>南京农业大学食品科学与技术学院肉品质高光谱...</span></a></dd>
+                            <dd rdate="2026-12-15"><span class="date">2026-12-15</span><a target="_blank" title="南京农业大学后勤保障处伙食辅料一次性餐用具包采购公开招标公告" href="/pgoods/18391.chtml"><span>南京农业大学后勤保障处伙食辅料一次性餐用具...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="南京农业大学工会2027年会员节日、生日慰问提货凭证采购项目校内招标公告" href="/pgoods/18384.chtml"><span>南京农业大学工会2027年会员节日、生日慰问提...</span></a></dd>
+                        </dtb>
+                        <dtb dm="gccggg" dt="2" class="hidden">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室建设设备更新项目-动物医学院电动倒置荧光显微镜等设备采购项目更正公告" href="/hwgzgg/18433.chtml"><span>南京农业大学优势学科拔尖人才培养实验室建设...</span></a></dd>
+                            <dd rdate="2026-12-21"><span class="date">2026-12-21</span><a target="_blank" title="南京农业大学滨江校区二期工程学生宿舍组团（二）标段一空调采购及安装变更公告" href="/hwgzgg/18421.chtml"><span>南京农业大学滨江校区二期工程学生宿舍组团（...</span></a></dd>
+                            <dd rdate="2026-12-21"><span class="date">2026-12-21</span><a target="_blank" title="南京农业大学滨江校区二期工程学生宿舍组团（一）标段一空调采购及安装项目更正公告" href="/hwgzgg/18420.chtml"><span>南京农业大学滨江校区二期工程学生宿舍组团（...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="南京农业大学智慧农业学院（人工智能学院）会议室LED屏及视频会议系统集成项目更正公告" href="/hwgzgg/18381.chtml"><span>南京农业大学智慧农业学院（人工智能学院）会...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="南京农业大学滨江校区二期工程学生宿舍组团（一）标段一空调采购及安装项目更正公告" href="/hwgzgg/18380.chtml"><span>南京农业大学滨江校区二期工程学生宿舍组团（...</span></a></dd>
+                        </dtb>
+						<dtb dm="gccggg" dt="3" class="hidden">
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="南京农业大学工会2027年会员节日、生日慰问提货凭证采购项目中标公告" href="/rgoods/18447.chtml"><span>南京农业大学工会2027年会员节日、生日慰问提...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室设备更新项目--工程学部（食品科技学院）农产品加工贮藏与质量控制实验教学中心部分仪器采购中标公告" href="/rgoods/18443.chtml"><span>南京农业大学优势学科拔尖人才培养实验室设备...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室设备更新项目金善宝书院部分设备采购--动科院微生物快速质谱检测系统等仪器设备采购中标公告(第3包)" href="/rgoods/18442.chtml"><span>南京农业大学优势学科拔尖人才培养实验室设备...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学优势学科拔尖人才培养实验室建设设备更新项目-动物医学院电动倒置荧光显微镜等设备采购项目中标公告" href="/rgoods/18428.chtml"><span>南京农业大学优势学科拔尖人才培养实验室建设...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学图书馆（文化遗产部）2027年中文纸本图书采购中标公告" href="/rgoods/18426.chtml"><span>南京农业大学图书馆（文化遗产部）2027年中文...</span></a></dd>
+                        </dtb>
+                    </dl>
+                </div>
+                <!--工程类采购公告结束-->
+            </div>
+			<!--采购意向公开、工程类采购公告结束-->
+			
+			<!--货物类采购公告、服务类采购公告开始-->
+            <div class="zbgg white">
+			  <!--货物类采购公告开始-->
+				<div class="publicity">
+                    <dl class="ilist1">
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+                                <a href="javascript:void(0);" class="title" onclick="category('hwcggg','0');">服务</a>
+                                <a href="javascript:void(0);" class="category" dm="hwcggg" dt="1" onclick="category('hwcggg','1');">采购公告</a>
+                                <a href="javascript:void(0);" class="category" dm="hwcggg" dt="2" onclick="category('hwcggg','2');">更正公告</a>
+								<a href="javascript:void(0);" class="category" dm="hwcggg" dt="3" onclick="category('hwcggg','3');">结果公示</a>
+								
+                            </div>
+                            <a class="more" href="/pservices/index.chtml" target="_blank">更多>></a>
+                        </dt>
+                        <dtb dm="hwcggg" dt="0">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学图书馆（文化遗产部）Wiley数据库续订的采购校内单一来源采购公示" href="/pservices/18431.chtml"><span>南京农业大学图书馆（文化遗产部）Wiley数据...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学后勤保障处滨江校区二期学生公寓浴室BOT项目校内磋商公告" href="/pservices/18429.chtml"><span>南京农业大学后勤保障处滨江校区二期学生公寓...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学后勤保障处浦口校区物业托管服务采购项目公开招标公告" href="/pservices/18427.chtml"><span>南京农业大学后勤保障处浦口校区物业托管服务...</span></a></dd>
+                            <dd rdate="2026-12-21"><span class="date">2026-12-21</span><a target="_blank" title="南京农业大学校医院2027年-2029年药品集中配送和药事服务项目公开招标公告" href="/pservices/18422.chtml"><span>南京农业大学校医院2027年-2029年药品集中配...</span></a></dd>
+                            <dd rdate="2026-12-18"><span class="date">2026-12-18</span><a target="_blank" title="南京农业大学网络信息安全服务成交公告" href="/rservices/18416.chtml"><span>南京农业大学网络信息安全服务成交公告</span></a></dd>
+                        </dtb>
+                        <dtb dm="hwcggg" dt="1" class="hidden">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学图书馆（文化遗产部）Wiley数据库续订的采购校内单一来源采购公示" href="/pservices/18431.chtml"><span>南京农业大学图书馆（文化遗产部）Wiley数据...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学后勤保障处滨江校区二期学生公寓浴室BOT项目校内磋商公告" href="/pservices/18429.chtml"><span>南京农业大学后勤保障处滨江校区二期学生公寓...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学后勤保障处浦口校区物业托管服务采购项目公开招标公告" href="/pservices/18427.chtml"><span>南京农业大学后勤保障处浦口校区物业托管服务...</span></a></dd>
+                            <dd rdate="2026-12-21"><span class="date">2026-12-21</span><a target="_blank" title="南京农业大学校医院2027年-2029年药品集中配送和药事服务项目公开招标公告" href="/pservices/18422.chtml"><span>南京农业大学校医院2027年-2029年药品集中配...</span></a></dd>
+                            <dd rdate="2026-12-18"><span class="date">2026-12-18</span><a target="_blank" title="关于图书馆（文化遗产部）爱思唯尔Sciencedirect数据库的采购单一来源公告" href="/pservices/18410.chtml"><span>关于图书馆（文化遗产部）爱思唯尔Sciencedir...</span></a></dd>
+                        </dtb>
+                        <dtb dm="hwcggg" dt="2" class="hidden">
+                            <dd rdate="2026-12-10"><span class="date">2026-12-10</span><a target="_blank" title="南京农业大学人力资源处职称评审代表性成果同行专家鉴定变更公告" href="/fwgzgg/18363.chtml"><span>南京农业大学人力资源处职称评审代表性成果同...</span></a></dd>
+                            <dd rdate="2026-12-09"><span class="date">2026-12-09</span><a target="_blank" title="南京农业大学审计处2027年-2029年财务审计框架协议服务单位招标项目更正公告" href="/fwgzgg/18357.chtml"><span>南京农业大学审计处2027年-2029年财务审计框...</span></a></dd>
+                            <dd rdate="2026-12-09"><span class="date">2026-12-09</span><a target="_blank" title="南京农业大学研究生院第二批研究生人工智能课程（“AI+课程”）建设项目更正公告" href="/fwgzgg/18356.chtml"><span>南京农业大学研究生院第二批研究生人工智能课...</span></a></dd>
+                            <dd rdate="2026-11-18"><span class="date">2026-11-18</span><a target="_blank" title="南京农业大学后勤保障处低值易耗品供应框架协议服务单位遴选更正公告2" href="/fwgzgg/18233.chtml"><span>南京农业大学后勤保障处低值易耗品供应框架协...</span></a></dd>
+                            <dd rdate="2026-11-16"><span class="date">2026-11-16</span><a target="_blank" title="南京农业大学后勤保障处低值易耗品供应框架协议服务单位遴选更正公告" href="/fwgzgg/18227.chtml"><span>南京农业大学后勤保障处低值易耗品供应框架协...</span></a></dd>
+                        </dtb>
+						<dtb dm="hwcggg" dt="3" class="hidden">
+                            <dd rdate="2026-12-18"><span class="date">2026-12-18</span><a target="_blank" title="南京农业大学网络信息安全服务成交公告" href="/rservices/18416.chtml"><span>南京农业大学网络信息安全服务成交公告</span></a></dd>
+                            <dd rdate="2026-12-18"><span class="date">2026-12-18</span><a target="_blank" title="南京农业大学审计处2027年-2029年财务审计框架协议服务单位招标项目中标公告" href="/rservices/18411.chtml"><span>南京农业大学审计处2027年-2029年财务审计框...</span></a></dd>
+                            <dd rdate="2026-12-17"><span class="date">2026-12-17</span><a target="_blank" title="南京农业大学审计处2027年-2029年审计框架协议服务单位招标遴选（工程审计）中标公告" href="/rservices/18408.chtml"><span>南京农业大学审计处2027年-2029年审计框架协...</span></a></dd>
+                            <dd rdate="2026-12-16"><span class="date">2026-12-16</span><a target="_blank" title="南京农业大学人力资源处职称评审代表性成果同行专家鉴定成交公告" href="/rservices/18402.chtml"><span>南京农业大学人力资源处职称评审代表性成果同...</span></a></dd>
+                            <dd rdate="2026-12-15"><span class="date">2026-12-15</span><a target="_blank" title="南京农业大学后勤保障处低值易耗品供应框架协议服务单位遴选（二）中标公告" href="/rservices/18390.chtml"><span>南京农业大学后勤保障处低值易耗品供应框架协...</span></a></dd>
+                        </dtb>
+                    </dl>
+                </div>
+				<!--货物类采购公告结束-->
+				<div class="splitLine h330"></div>
+				<!--服务类采购公告开始-->
+				<div class="publicity">
+                    <dl class="ilist1">
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+								<a href="javascript:void(0);" class="title" onclick="category('fwcggg','0');">工程</a>
+                                <a href="javascript:void(0);" style="padding:0 2px" class="category" dm="fwcggg" dt="1" onclick="category('fwcggg','1');">采购公告</a>
+                                <a href="javascript:void(0);" style="padding:0 2px" class="category" dm="fwcggg" dt="2" onclick="category('fwcggg','2');">更正公告</a>
+								<a href="javascript:void(0);" style="padding:0 2px" class="category" dm="fwcggg" dt="3" onclick="category('fwcggg','3');">中标候选人公示</a>
+								<a href="javascript:void(0);" style="padding:0 2px" class="category" dm="fwcggg" dt="4" onclick="category('fwcggg','4');">结果公示</a>
+							</div>
+                            <a class="more" href="/pprojects/index.chtml" target="_blank">更多>></a>
+                        </dt>
+                        <dtb dm="fwcggg" dt="0">
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学校舍维修加固及基础设施改造项目2026实验楼加固及改造项目标段二施工中标候选人公示" href="/zbhxr/18444.chtml"><span>南京农业大学校舍维修加固及基础设施改造项目...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修中标结果公告" href="/zbhxr/18436.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学动物医学研发中心建设项目结算审计服务项目中标公告" href="/rprojects/18434.chtml"><span>南京农业大学动物医学研发中心建设项目结算审...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="校舍维修加固及基础设施改造--2026实验楼加固及改造项目监理中标结果公告" href="/zbhxr/18432.chtml"><span>校舍维修加固及基础设施改造--2026实验楼加固...</span></a></dd>
+                            <dd rdate="2026-12-17"><span class="date">2026-12-17</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修项目监理变更公告" href="/gcgzgg/18406.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                        </dtb>
+                        <dtb dm="fwcggg" dt="1" class="hidden">
+                            <dd rdate="2026-12-16"><span class="date">2026-12-16</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-卫岗校区北苑1舍、2舍维修改造施工招标公告" href="/pprojects/18404.chtml"><span>南京农业大学学生宿舍修缮改造项目-卫岗校区...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="南京农业大学滨江校区二期工程学生宿舍组团(二)项目标段一配电设备采购及安装招标公告(第2次招标)" href="/pprojects/18383.chtml"><span>南京农业大学滨江校区二期工程学生宿舍组团(...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="滨江校区二期工程学生宿舍组团（一）标段一配电设备采购及安装招标公告(第2次招标)" href="/pprojects/18382.chtml"><span>滨江校区二期工程学生宿舍组团（一）标段一配...</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修项目监理招标公告" href="/pprojects/18376.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                            <dd rdate="2026-12-10"><span class="date">2026-12-10</span><a target="_blank" title="南京农业大学动物医学研发中心建设项目结算审计服务项目校内招标公告" href="/pprojects/18360.chtml"><span>南京农业大学动物医学研发中心建设项目结算审...</span></a></dd>
+                        </dtb>
+                        <dtb dm="fwcggg" dt="2" class="hidden">
+                            <dd rdate="2026-12-17"><span class="date">2026-12-17</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修项目监理变更公告" href="/gcgzgg/18406.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                            <dd rdate="2026-12-16"><span class="date">2026-12-16</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修变更公告" href="/gcgzgg/18401.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                            <dd rdate="2026-11-13"><span class="date">2026-11-13</span><a target="_blank" title="南京农业大学滨江校区二期工程学生宿舍组团(二)项目标段一配电设备采购及安装澄清修改公告" href="/gcgzgg/18220.chtml"><span>南京农业大学滨江校区二期工程学生宿舍组团(...</span></a></dd>
+                            <dd rdate="2026-11-13"><span class="date">2026-11-13</span><a target="_blank" title="滨江校区二期工程学生宿舍组团（一）标段一配电设备采购及安装变更公告" href="/gcgzgg/18219.chtml"><span>滨江校区二期工程学生宿舍组团（一）标段一配...</span></a></dd>
+                            <dd rdate="2026-11-13"><span class="date">2026-11-13</span><a target="_blank" title="南京农业大学学术交流中心外立面维修项目更正公告" href="/gcgzgg/18217.chtml"><span>南京农业大学学术交流中心外立面维修项目更正...</span></a></dd>
+                        </dtb>
+						<dtb dm="fwcggg" dt="3" class="hidden">
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="南京农业大学校舍维修加固及基础设施改造项目2026实验楼加固及改造项目标段二施工中标候选人公示" href="/zbhxr/18444.chtml"><span>南京农业大学校舍维修加固及基础设施改造项目...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修中标结果公告" href="/zbhxr/18436.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="校舍维修加固及基础设施改造--2026实验楼加固及改造项目监理中标结果公告" href="/zbhxr/18432.chtml"><span>校舍维修加固及基础设施改造--2026实验楼加固...</span></a></dd>
+                            <dd rdate="2026-11-04"><span class="date">2026-11-04</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-卫岗校区北苑1舍、2舍维修改造设计中标候选人公示" href="/zbhxr/18172.chtml"><span>南京农业大学学生宿舍修缮改造项目-卫岗校区...</span></a></dd>
+                            <dd rdate="2026-11-02"><span class="date">2026-11-02</span><a target="_blank" title="南京农业大学学生宿舍修缮改造项目-浦口校区15-1舍维修改造设计中标候选人公示" href="/zbhxr/18161.chtml"><span>南京农业大学学生宿舍修缮改造项目-浦口校区1...</span></a></dd>
+                        </dtb>
+						<dtb dm="fwcggg" dt="4" class="hidden">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="南京农业大学动物医学研发中心建设项目结算审计服务项目中标公告" href="/rprojects/18434.chtml"><span>南京农业大学动物医学研发中心建设项目结算审...</span></a></dd>
+                            <dd rdate="2026-12-02"><span class="date">2026-12-02</span><a target="_blank" title="南京农业大学滨江校区17号楼一楼报告厅进行功能划分改造工程中标公示" href="/rprojects/18314.chtml"><span>南京农业大学滨江校区17号楼一楼报告厅进行功...</span></a></dd>
+                            <dd rdate="2026-12-02"><span class="date">2026-12-02</span><a target="_blank" title="南京农业大学滨江校区绿化取水点建设工程中标公示" href="/rprojects/18313.chtml"><span>南京农业大学滨江校区绿化取水点建设工程中标...</span></a></dd>
+                            <dd rdate="2026-12-02"><span class="date">2026-12-02</span><a target="_blank" title="南京农业大学卫岗校区南苑5舍屋面维修工程中标公示" href="/rprojects/18312.chtml"><span>南京农业大学卫岗校区南苑5舍屋面维修工程中...</span></a></dd>
+                            <dd rdate="2026-11-27"><span class="date">2026-11-27</span><a target="_blank" title="南京农业大学滁州科教创新园田间基础工程末端配套设施建设项目成交公告" href="/rprojects/18291.chtml"><span>南京农业大学滁州科教创新园田间基础工程末端...</span></a></dd>
+                        </dtb>
+                    </dl>
+                </div>
+                <!--服务类采购公告结束-->
+            </div>
+			<!--货物类采购公告、服务类采购公告结束-->
+
+			<!--分散采购信息开始-->
+			<div class="zbgg white">
+			  <!--分散采购公告开始-->
+				<div class="publicity" style="height: 270px;">
+					<dl class="ilist1" >
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+                                <a href="javascript:void(0);" class="title" onclick="category('fscggg','0');">分散采购</a>
+								<a href="javascript:void(0);" class="category" dm="fscggg" dt="1" onclick="category('fscggg','1');">分散采购公告</a>
+								<a href="javascript:void(0);" class="category" dm="fscggg" dt="2" onclick="category('fscggg','2');">分散结果公示</a>
+                            </div>
+                            <a class="more" href="/fscggg/index.chtml" target="_blank">更多>></a>
+                        </dt>
+						<dtb dm="fscggg" dt="0">
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="王益华国家重大科技项目中标(成交公告)" href="/fscggs/18446.chtml"><span>王益华国家重大科技项目中标(成交公告)</span></a></dd>
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="党委宣传部+南京农业大学融媒体资源平台（二期）技术服务中标(成交公告)" href="/fscggs/18445.chtml"><span>党委宣传部+南京农业大学融媒体资源平台（二...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="宣传部 2027报刊订阅采购（新华日报）中标(成交公告)" href="/fscggs/18441.chtml"><span>宣传部 2027报刊订阅采购（新华日报）中标(成...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="教学科研楼宇改造实验台柜、通风设备保护性拆除恢复服务中标(成交公告)" href="/fscggs/18439.chtml"><span>教学科研楼宇改造实验台柜、通风设备保护性拆...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="工学院农机231/2专业生产实习住宿服务采购中标(成交公告)" href="/fscggs/18438.chtml"><span>工学院农机231/2专业生产实习住宿服务采购中...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="资环院101计划核心课程的建设5门中标(成交公告)" href="/fscggs/18437.chtml"><span>资环院101计划核心课程的建设5门中标(成交公告)</span></a></dd>
+                        </dtb>
+						<dtb dm="fscggg" dt="1">
+                            <dd rdate="2026-12-22"><span class="date">2026-12-22</span><a target="_blank" title="后勤保障处膳食服务中心民族特色肉类定向采购" href="/fscggg/18425.chtml"><span>后勤保障处膳食服务中心民族特色肉类定向采购</span></a></dd>
+                            <dd rdate="2026-12-14"><span class="date">2026-12-14</span><a target="_blank" title="后勤保障处膳食服务中心民族特色肉类定向采购" href="/fscggg/18375.chtml"><span>后勤保障处膳食服务中心民族特色肉类定向采购</span></a></dd>
+                            <dd rdate="2026-12-11"><span class="date">2026-12-11</span><a target="_blank" title="南京农业大学食品科学技术学院蛋白修饰组学定向采购公示" href="/fscggg/18368.chtml"><span>南京农业大学食品科学技术学院蛋白修饰组学定...</span></a></dd>
+                            <dd rdate="2026-12-07"><span class="date">2026-12-07</span><a target="_blank" title="维修能源中心关于采购卫岗校区水泵机组维修保养服务采购(第二次)" href="/fscggg/18331.chtml"><span>维修能源中心关于采购卫岗校区水泵机组维修保...</span></a></dd>
+                            <dd rdate="2026-12-07"><span class="date">2026-12-07</span><a target="_blank" title="南京农业大学信息化建设中心基于 AI 的视频资料编目及图像识别系统建设采购公告（校内磋商）" href="/fscggg/18330.chtml"><span>南京农业大学信息化建设中心基于 AI 的视频资...</span></a></dd>
+                            <dd rdate="2026-12-07"><span class="date">2026-12-07</span><a target="_blank" title="南京农业大学校团委学生社会实践管理系统采购公告（校内磋商）" href="/fscggg/18329.chtml"><span>南京农业大学校团委学生社会实践管理系统采购...</span></a></dd>
+                        </dtb>
+                        <dtb dm="fscggg" dt="2">
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="王益华国家重大科技项目中标(成交公告)" href="/fscggs/18446.chtml"><span>王益华国家重大科技项目中标(成交公告)</span></a></dd>
+                            <dd rdate="2026-12-25"><span class="date">2026-12-25</span><a target="_blank" title="党委宣传部+南京农业大学融媒体资源平台（二期）技术服务中标(成交公告)" href="/fscggs/18445.chtml"><span>党委宣传部+南京农业大学融媒体资源平台（二...</span></a></dd>
+                            <dd rdate="2026-12-24"><span class="date">2026-12-24</span><a target="_blank" title="宣传部 2027报刊订阅采购（新华日报）中标(成交公告)" href="/fscggs/18441.chtml"><span>宣传部 2027报刊订阅采购（新华日报）中标(成...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="教学科研楼宇改造实验台柜、通风设备保护性拆除恢复服务中标(成交公告)" href="/fscggs/18439.chtml"><span>教学科研楼宇改造实验台柜、通风设备保护性拆...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="工学院农机231/2专业生产实习住宿服务采购中标(成交公告)" href="/fscggs/18438.chtml"><span>工学院农机231/2专业生产实习住宿服务采购中...</span></a></dd>
+                            <dd rdate="2026-12-23"><span class="date">2026-12-23</span><a target="_blank" title="资环院101计划核心课程的建设5门中标(成交公告)" href="/fscggs/18437.chtml"><span>资环院101计划核心课程的建设5门中标(成交公告)</span></a></dd>
+                        </dtb>
+                    </dl>
+				</div>
+				<!--分散采购公告结束-->
+				<div class="splitLine h250"></div>
+				<!--分散结果公示开始-->
+				<div class="publicity" style="height: 270px;">
+					<dl class="ilist1" >
+                        <dt style="border-bottom: 1px solid #D3D3D3;">
+                            <div class="subtitle">
+                                <a href="javascript:void(0);" class="title" onclick="category('bszn','0');">政策法规</a>
+								<a href="javascript:void(0);" style="padding:0 2px" class="category" dm="bszn" dt="1" onclick="category('bszn','1');">国家政策法规</a>
+								<a href="javascript:void(0);" style="padding:0 2px" class="category" dm="bszn" dt="2" onclick="category('bszn','2');">校内政策制度</a>
+								<a href="javascript:void(0);" style="padding:0 2px" class="category" dm="bszn" dt="3" onclick="category('bszn','3');">采招政策宣讲</a>
+                            </div>
+                            <a class="more" href="/policy/index.chtml" target="_blank">更多>></a>
+                        </dt>
+                        <dtb dm="bszn" dt="0">
+                            <dd rdate="2024-06-24"><span class="date">2024-06-24</span><a target="_blank" title="南京农业大学采购人代表管理办法（校财发〔2024〕103号）" href="/university/15206.chtml"><span>南京农业大学采购人代表管理办法（校财发〔20...</span></a></dd>
+                            <dd rdate="2023-04-18"><span class="date">2023-04-18</span><a target="_blank" title="国务院办公厅关于印发中央预算单位政府集中采购目录及标准（2020 年版）的通知（国办发〔2019〕55号）" href="/policy/14105.chtml"><span>国务院办公厅关于印发中央预算单位政府集中采...</span></a></dd>
+                            <dd rdate="2023-04-06"><span class="date">2023-04-06</span><a target="_blank" title="关于聘请丁大虎等174名同志为采购与招标评审专家的通知（采招[2023]14号）" href="/university/14083.chtml"><span>关于聘请丁大虎等174名同志为采购与招标评审...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心印章管理规定（采招【2023】12号）" href="/university/14042.chtml"><span>南京农业大学采购与招投标中心印章管理规定（...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心主任办公会议事规则（采招【2023】11号）" href="/university/14041.chtml"><span>南京农业大学采购与招投标中心主任办公会议事...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心首问负责制管理规定（采招【2023】10号）" href="/university/14040.chtml"><span>南京农业大学采购与招投标中心首问负责制管理...</span></a></dd>
+                        </dtb>
+						<dtb dm="bszn" dt="1">
+                            <dd rdate="2023-04-18"><span class="date">2023-04-18</span><a target="_blank" title="国务院办公厅关于印发中央预算单位政府集中采购目录及标准（2020 年版）的通知（国办发〔2019〕55号）" href="/policy/14105.chtml"><span>国务院办公厅关于印发中央预算单位政府集中采...</span></a></dd>
+                            <dd rdate="2022-05-19"><span class="date">2022-05-19</span><a target="_blank" title="中央预算单位变更政府采购方式审批管理办法" href="/policy/13058.chtml"><span>中央预算单位变更政府采购方式审批管理办法</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（国家计委令第18号）国家重大建设项目招标投标监督暂行办法" href="/policy/10811.chtml"><span>（国家计委令第18号）国家重大建设项目招标投...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（发改委令第10号）国家发改委发布《招标公告和公示信息发布管理办法》" href="/policy/10809.chtml"><span>（发改委令第10号）国家发改委发布《招标公告...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（7部委令第27号）工程建设项目货物招标投标办法" href="/policy/10806.chtml"><span>（7部委令第27号）工程建设项目货物招标投标办法</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（7部委令第30号）工程建设项目施工招标投标办法" href="/policy/10805.chtml"><span>（7部委令第30号）工程建设项目施工招标投标办法</span></a></dd>
+                        </dtb>
+						<dtb dm="bszn" dt="2">
+                            <dd rdate="2024-06-24"><span class="date">2024-06-24</span><a target="_blank" title="南京农业大学采购人代表管理办法（校财发〔2024〕103号）" href="/university/15206.chtml"><span>南京农业大学采购人代表管理办法（校财发〔20...</span></a></dd>
+                            <dd rdate="2023-04-06"><span class="date">2023-04-06</span><a target="_blank" title="关于聘请丁大虎等174名同志为采购与招标评审专家的通知（采招[2023]14号）" href="/university/14083.chtml"><span>关于聘请丁大虎等174名同志为采购与招标评审...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心印章管理规定（采招【2023】12号）" href="/university/14042.chtml"><span>南京农业大学采购与招投标中心印章管理规定（...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心主任办公会议事规则（采招【2023】11号）" href="/university/14041.chtml"><span>南京农业大学采购与招投标中心主任办公会议事...</span></a></dd>
+                            <dd rdate="2023-03-13"><span class="date">2023-03-13</span><a target="_blank" title="南京农业大学采购与招投标中心首问负责制管理规定（采招【2023】10号）" href="/university/14040.chtml"><span>南京农业大学采购与招投标中心首问负责制管理...</span></a></dd>
+                            <dd rdate="2023-03-03"><span class="date">2023-03-03</span><a target="_blank" title="南京农业大学采购与招标项目档案管理实施细则（采招【2023】8号）" href="/university/14018.chtml"><span>南京农业大学采购与招标项目档案管理实施细则...</span></a></dd>
+                        </dtb>
+						<dtb dm="bszn" dt="3">
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（宁建规字〔2014〕2号）关于印发《南京市建设工程安全生产与文明施工不良行为红、黄牌警示实施细则》的通知" href="/region/10850.chtml"><span>（宁建规字〔2014〕2号）关于印发《南京市建...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="20201102关于落实建筑业企业资质动态核查相关要求的通知" href="/region/10849.chtml"><span>20201102关于落实建筑业企业资质动态核查相关...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="20200330南京市城乡建设委员会关于落实《房屋建筑和市政基础设施项目工程总承包管理办法》的通知" href="/region/10848.chtml"><span>20200330南京市城乡建设委员会关于落实《房屋...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="20191030关于明确工程总承包招投标等有关问题的通知" href="/region/10847.chtml"><span>20191030关于明确工程总承包招投标等有关问题...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（宁政规字[2019]004号）市政府关于印发南京市园林绿化工程建设管理办法的通知" href="/region/10846.chtml"><span>（宁政规字[2019]004号）市政府关于印发南京...</span></a></dd>
+                            <dd rdate="2022-03-11"><span class="date">2022-03-11</span><a target="_blank" title="（宁政发[2019]182号）市政府关于进一步规范政府投资项目管理的意见(1)" href="/region/10845.chtml"><span>（宁政发[2019]182号）市政府关于进一步规范...</span></a></dd>
+                        </dtb>
+                    </dl>
+				</div>
+				<!--分散结果公示结束-->
+			</div>
+			<!--分散采购信息结束-->
+			
+			
+        </div>
+        <!--左侧结束-->
+		
+		
+		
+		
+		
+        <!--右侧开始-->
+		<div class="iright">
+			<!--入口开始-->
+			<div class="rkdiv white" id="lbnr">
+				 <dl class="ilist">
+                    <dt>
+							<a id="xn" class="category on" onmouseover="xn();"  href="javascript:void(0);"><b>校内</b></a>
+							<a id="xw" class="category" onmouseover="xw();"  href="javascript:void(0);"><b>校外</b></a>
+				   </dt>
+				<div class="link" id="view1">
+						<a class="link1" target="_blank" href="http://myportal.njau.edu.cn/new/index.html"></a>
+						<a class="link8" target="_blank" href="http://202.195.246.45/#/login"></a>
+						<a class="link9" target="_blank" href="https://mkt.zycg.gov.cn/mall-view/ "></a>
+						<a class="link10"  target="_blank" href="http://czzx.njau.edu.cn/zjzc.htm"></a>
+						
+						<a class="link5" target="_blank" href="https://authserver.njau.edu.cn/authserver/login?service=http://sysgl.njau.edu.cn/"></a>
+						<a class="link6" style="width:84px;" target="_blank" href="http://czzx.njau.edu.cn/ht/htdj/htdj.htm"></a>
+						
+						
+						<a class="link3" style="width:84px;" target="_blank" href="http://www.ccgp-jiangsu.gov.cn/zjcq/login/"></a>
+						<a class="link4" style="width:84px;" target="_blank" href="http://cgjh.ccgp.gov.cn/ca/#"></a>
+						<a class="link7" style="width:84px;" target="_blank" href="http://pub.ccgp.gov.cn/loginx/"></a>
+					
+				</div>
+				<div class="link" id="view2" style="display:none">
+						<a class="link2" target="_blank" href="index.htm"></a>
+				</div>
+				<!--<div class="clear"></div>-->
+				</dl>
+			</div>
+            <!--采购日程开始-->
+			<div class="calendar">
+				<div class="title white">
+					<b>采购日程</b>  
+					<a class="next" id="aNextMon"></a>
+					<select id="monthEle">
+						<option value="12" selected>12月</option>
+						<option value="11">11月</option>
+						<option value="10">10月</option>
+						<option value="9">9月</option>
+						<option value="8">8月</option>
+						<option value="7">7月</option>
+						<option value="6">6月</option>
+						<option value="5">5月</option>
+						<option value="4">4月</option>
+						<option value="3">3月</option>
+						<option value="2">2月</option>
+						<option value="1">1月</option>
+					</select>
+					<select id="yearEle">
+                                            <option value="2026">2026</option>
+					    <option value="2025">2025</option>
+					    <option value="2024">2024</option>
+						<option value="2023">2023</option>
+					    <option value="2022">2022</option>
+					    <option value="2021">2021</option>
+					    <option value="2020">2020</option>
+						<option value="2019">2019</option>
+						<option value="2018">2018</option>
+						<option value="2017" selected>2017</option>
+						<option value="2016">2016</option> 
+					</select>
+					<a class="pre" id="aPreMon"></a>
+				</div>
+				<table cellpadding="0" cellspacing="0" id="tabKbyl">
+					<tr>
+						<th class="weekend">日</th>
+						<th>一</th>
+						<th>二</th>
+						<th>三</th>
+						<th>四</th>
+						<th>五</th>
+						<th class="weekend">六</th>
+					</tr>
+					<tr>
+						<td id="cal_0" class="weekend disabled">28</td>
+						<td id="cal_1" class="disabled">29</td>
+						<td id="cal_2" class="disabled">30</td>
+						<td id="cal_3">1</td>
+						<td id="cal_4">2</td>
+						<td id="cal_5">3</td>
+						<td id="cal_6" class="weekend">4</td>
+					</tr>
+					<tr>
+						<td id="cal_7" class="weekend">5</td>
+						<td id="cal_8">6</td>
+						<td id="cal_9" class="on">7</td>
+						<td id="cal_10" class="on">8</td>
+						<td id="cal_11" class="on">9</td>
+						<td id="cal_12">10</td>
+						<td id="cal_13" class="weekend">11</td>
+					</tr>
+					<tr>
+						<td id="cal_14" class="weekend">12</td>
+						<td id="cal_15" class="on">13</td>
+						<td id="cal_16">14</td>
+						<td id="cal_17" class="today">15</td>
+						<td id="cal_18">16</td>
+						<td id="cal_19">17</td>
+						<td id="cal_20" class="weekend">18</td>
+					</tr>
+					<tr>
+						<td id="cal_21" class="weekend">19</td>
+						<td id="cal_22" class="on">20</td>
+						<td id="cal_23" class="on">21</td>
+						<td id="cal_24">22</td>
+						<td id="cal_25" class="on">23</td>
+						<td id="cal_26">24</td>
+						<td id="cal_27" class="weekend">25</td>
+					</tr>
+					<tr>
+						<td id="cal_28" class="weekend">26</td>
+						<td id="cal_29" class="on">27</td>
+						<td id="cal_30">28</td>
+						<td id="cal_31">29</td>
+						<td id="cal_32">30</td>
+						<td id="cal_33">31</td>
+						<td id="cal_34" class="weekend disabled">1</td>
+					</tr>
+					<tr>
+						<td id="cal_35" class="weekend disabled">2</td>
+						<td id="cal_36" class="disabled">3</td>
+						<td id="cal_37" class="disabled">4</td>
+						<td id="cal_38" class="disabled">5</td>
+						<td id="cal_39" class="disabled">6</td>
+						<td id="cal_40" class="disabled">7</td>
+						<td id="cal_41" class="weekend disabled">8</td>
+					</tr>
+				</table>
+			</div>
+            <!--采购日程结束-->
+			
+			<!--微信公众号开始-->
+            <div class="white" style="margin-top:10px;height:213px;">
+				<dl class="ilist">
+					<dd style="padding:10px 0 0 64px;">
+					<img src="/r/cms/www/default/img/公众号.png" style="width:110px;height:110px;margin: 25px 20px 25px -40px;" />
+					<img src="/r/cms/www/default/img/小程序.png" style="width:110px;height:110px;margin: -25px -13px 25px 0px;" />
+					</dd>
+					<dd style="text-align:center;color:#F69C16; font-size:13px;padding-left:0;line-height:20px;margin: -35px -20px 25px -155px;">
+						南京农业大学<br/>采招中心微信公众号
+					</dd>
+					<dd style="text-align:center;color:#F69C16; font-size:13px;padding-left:0;line-height:20px;margin: -65px -20px 25px 120px;">
+						南京农业大学<br/>文创NAU微信小程序
+					</dd>
+				</dl>
+            </div>
+            <!--微信公众号结束-->
+			<div class="zrxx white">
+				<div class="pho">
+					<dl class="ilist" >
+						<dd>采购科：025-84399008（货物服务类）</dd>
+						<dd>招标科：025-84395896（工程类）</dd>
+						<dd>稽核科：025-84395877</dd>
+					</dl>  
+				</div>
+			</div>
+			<!--友情连接开始-->
+            <div class="friend white">
+              <dl class="ilist">
+                    <dt style="line-height: 46px;height:46px;">
+                        <span>友情连接</span>
+                    </dt>
+	                <dd class="select">
+	                    <select onchange="indexfriend(this)">
+	                        <option selected>政府网站</option>
+								<option value="http://www.mof.gov.cn/index.htm">中华人民共和国财政部</option>
+								<option value="https://www.ndrc.gov.cn/">中华人民共和国国家发展和改革委员会</option>
+								<option value="http://www.moe.gov.cn/">中华人民共和国教育部</option>
+								<option value="http://www.ccgp.gov.cn/">中国政府采购网</option>
+								<option value="https://www.creditchina.gov.cn/">信用中国</option>
+								<option value="http://www.cebpubservice.com/">中国招标投标公共服务平台</option>
+								<option value="http://www.cgpnews.cn/">中国政府采购新闻网</option>
+								<option value="http://www.ccgp-jiangsu.gov.cn/">江苏省政府采购网</option>
+								<option value="http://njggzy.nanjing.gov.cn/njweb/">南京市公共资源交易平台</option>
+	                    </select>
+	                </dd>
+	                <dd class="select">
+	                    <select onchange="indexfriend(this)">
+	                        <option selected>校外网站</option>
+								<option value="https://zb.nju.edu.cn/">南京大学招标办公室</option>
+								<option value="https://dnzb.seu.edu.cn/sfw_cms/e?page=cms.index">东南大学采购中心</option>
+								<option value="http://bidding.sysu.edu.cn/">中山大学政府采购与招投标管理中心</option>
+								<option value="https://ecaigou.swu.edu.cn:30910/bid/index?redirect=%2F">西南大学采购与招投标管理中心</option>
+								<option value="http://zbpt.njust.edu.cn/">南京理工大学招投标办公室</option>
+								<option value="http://zbb.hhu.edu.cn/">河海大学招投标办公室</option>
+								<option value="http://cgzx.cpu.edu.cn/">中国药科大学招投标办公室</option>
+	                    </select>
+	                </dd>
+	                <dd class="select">
+	                    <select onchange="indexfriend(this)">
+	                        <option selected>校内网站</option>
+								<option value="http://jcc.njau.edu.cn/">计财与国有资产处</option>
+								<option value="http://jjc.njau.edu.cn/">基本建设处</option>
+								<option value="http://sj.njau.edu.cn/">实验室与基地处</option>
+								<option value="http://kxyjy.njau.edu.cn/">科学研究院</option>
+								<option value="http://aao.njau.edu.cn/">教务处</option>
+								<option value="http://net.njau.edu.cn/">信息化建设中心</option>
+								<option value="http://lib.njau.edu.cn/index.htm">图书馆</option>
+								<option value="http://nc.njau.edu.cn/">新校区建设指挥部</option>
+								<option value="http://hqbzb.njau.edu.cn/">后勤保障部</option>
+	                    </select>
+	                </dd>
+                </dl>
+            </div>
+            <!--友情连接结束-->
+			
+       </div>
+       <!--右侧结束-->
+    </div>
+ <!--footer开始-->
+<div class="footer" style="width:100%;">
+	<div class="wrap" > 
+		<div class="copyright">
+			<div>
+				<span>地址：江苏省南京市玄武区卫岗1号南京农业大学</span>
+			    <span>邮编：210095</span>
+				<span>邮箱：zbb@njau.edu.cn</span>
+			</div>
+			<div>
+				<span>&nbsp;&nbsp;访问次数：
+				<a target="_blank" href=""><span id="pv" style="font-weight:bold;color: #fce254;padding: 0 5px;"></span></a> 
+					&nbsp;&nbsp;
+				</span>
+			   <script>
+				   var _hmt = _hmt || [];
+					 (function() {
+						 var hm = document.createElement("script");
+						 hm.src = "https://hm.baidu.com/hm.js?b0fa97d5095cfbc5a2f60d888efdb1f0";
+						  var s = document.getElementsByTagName("script")[0]; 
+								  s.parentNode.insertBefore(hm, s);
+								})();
+				</script>
+			    <span>技术支持：<a target="_blank" style href="http://www.shunsuinf.com">上海瞬速信息技术有限公司</a></span>
+			</div>
+			<div>
+				<span>Copyright @ 2021 Nanjing Agricultural University.All Rights Reserved</span>
+				<span>版权所有@南京农业大学采购与招投标中心</span>
+			</div>
+		</div>
+	</div>
+</div>
+<!--footer结束-->
+	<iframe id="_inner" name="_inner" class="hidden"></iframe>
+    </body>
+</html>

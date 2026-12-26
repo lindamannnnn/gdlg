@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+<title>物理与光电工程学院</title>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/jquery.js"></script>
+<link href="/wp-content/themes/wlxy/css/css.css" rel="stylesheet" type="text/css" />
+<!--    <link href="--><!--/css/css.css" rel="stylesheet" type="text/css" />-->
+
+    <SCRIPT src="/wp-content/themes/wlxy/js/jquery-1.7.2.min.js"></SCRIPT>
+<SCRIPT src="/wp-content/themes/wlxy/js/jquery.SuperSlide.js"></SCRIPT>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/koala.min.1.5.js"></script>
+<script language="javascript">
+	function tabChange(obj,id)
+{
+ var arrayli = obj.parentNode.getElementsByTagName("li"); //获取li数组
+ var arrayul = document.getElementById(id).getElementsByTagName("ul"); //获取ul数组
+ for(i=0;i<arrayul.length;i++)
+ {
+  if(obj==arrayli[i])
+  {
+   arrayli[i].className = "cli";
+   arrayul[i].className = "";
+  }
+  else
+  {
+   arrayli[i].className = "";
+   arrayul[i].className = "hidden";
+  }
+ }
+}
+</script>
+</head>
+
+
+<body>
+<!--logo-->
+<div class="top">
+  <div class="cont">
+    <div class="lf"><img src="/wp-content/themes/wlxy/images/logo.png" height="100" /></div>
+<!--    <div class="lf"><img src="--><!--/images/logo.png" style="height: 100px;" /></div>-->
+    <div class="rt sousuo">
+    <form method="get" id="searchform" action="https://www.fosu.edu.cn/spoe/">
+<input class="searchInput" type="text" value="输入关键字" name="s" id="s"/>
+<input type="image"src="/wp-content/themes/wlxy/images/sou.png"   onClick="if(document.forms['search'].searchinput.value=='- Search -')document.forms['search'].searchinput.value='';" alt="Search" />
+</form>
+<script type="text/javascript">
+$(document).ready(function(){
+// 当鼠标聚焦在搜索框
+$('#s').focus(
+function() {
+if($(this).val() == '输入关键字') {
+$(this).val('').css({color:"#454545"});
+}
+}
+// 当鼠标在搜索框失去焦点
+).blur(
+function(){
+if($(this).val() == '') {
+$(this).val('输入关键字').css({color:"#333333"});
+}
+}
+);
+});
+</script>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<!--导航-->
+
+<div class="dh">
+  <div class="m" style="height:45px">
+    <div class="nav">
+        <div id="nav" class="menu"><ul id="menu-%e5%b8%88%e8%b5%84%e9%98%9f%e4%bc%8d" class="menu"><li id="menu-item-14" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-14"><a href="http://www.fosu.edu.cn/spoe">首页</a></li>
+<li id="menu-item-5621" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5621"><a href="#">学院概况</a>
+<ul class="sub-menu">
+	<li id="menu-item-4213" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4213"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4205.html">学院概况</a></li>
+	<li id="menu-item-6031" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6031"><a href="https://www.fosu.edu.cn/spoe/gaikuang/1328.html">学院简介（英文版）</a></li>
+	<li id="menu-item-4245" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4245"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4223.html">学院领导</a></li>
+	<li id="menu-item-4243" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-4243"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4237.html">院属部门</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4005" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4005"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gdxxgcx">光电信息工程系</a></li>
+		<li id="menu-item-4007" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4007"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gyyzm">光源与照明系</a></li>
+		<li id="menu-item-4009" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4009"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/wlxx">物理学系</a></li>
+		<li id="menu-item-5329" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5329"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/zhongxin">物理与光电实验教学中心</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6179" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6179"><a href="https://www.fosu.edu.cn/spoe/gaikuang/cyxy/6135.html">产业学院</a></li>
+</ul>
+</li>
+<li id="menu-item-5623" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5623"><a href="#">师资队伍</a>
+<ul class="sub-menu">
+	<li id="menu-item-4289" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4289"><a href="https://www.fosu.edu.cn/spoe/duiwu/4283.html">师资概况</a></li>
+	<li id="menu-item-21" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-21"><a href="https://www.fosu.edu.cn/spoe/category/duiwu/zhaoping">人才招聘</a></li>
+</ul>
+</li>
+<li id="menu-item-5625" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5625"><a href="#">教育教学</a>
+<ul class="sub-menu">
+	<li id="menu-item-6043" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6043"><a href="#">教学成果</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5767" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5767"><a href="https://www.fosu.edu.cn/spoe/jyjx/jykt/7257.html">教研课题</a></li>
+		<li id="menu-item-7815" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7815"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxcgj/4307.html">教学成果</a></li>
+		<li id="menu-item-9605" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9605"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxhj-jxcg/9593.html">教学获奖</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6045" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-6045"><a href="https://www.fosu.edu.cn/spoe/jyjx/kcjs/5769.html">课程建设</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5773" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5773"><a target="_blank" href="http://course.fosu.edu.cn/dxwlsy">大学物理实验</a></li>
+		<li id="menu-item-5777" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5777"><a target="_blank" href="http://course.fosu.edu.cn/gyyzm">光源与照明专业实验</a></li>
+		<li id="menu-item-5779" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5779"><a target="_blank" href="http://course.fosu.edu.cn/zmdq">光源电器原理与技术</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-6197" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6197"><a href="#">本科生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6913" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6913"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/4629.html">光电信息科学与工程专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8943" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8943"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/8931.html">专业介绍</a></li>
+		<li id="menu-item-6939" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6939"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/rcpyfa_gdzy">人才培养方案</a></li>
+		<li id="menu-item-6941" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6941"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/kcjs_gdzy">课程介绍</a></li>
+		<li id="menu-item-6943" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6943"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/zyrz_gdzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6915" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6915"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/4655.html">光源与照明专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8945" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8945"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/8935.html">专业介绍</a></li>
+		<li id="menu-item-6931" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6931"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/rcpyfa_gyzy">人才培养方案</a></li>
+		<li id="menu-item-6933" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6933"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/kcjs_gyzy">课程介绍</a></li>
+		<li id="menu-item-6935" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6935"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/zyrz_gyzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6917" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6917"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/4663.html">物理学专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8947" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8947"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/8939.html">专业介绍</a></li>
+		<li id="menu-item-6921" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6921"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/rcpyfa_wlxzy">人才培养方案</a></li>
+		<li id="menu-item-6923" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6923"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/kcjs_wlxzy">课程介绍</a></li>
+		<li id="menu-item-6925" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6925"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/zyrz_wlxzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-10325" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10325"><a href="https://www.fosu.edu.cn/spoe/category/benke/zzyxz">转专业细则及计划数</a></li>
+</ul>
+</li>
+<li id="menu-item-6199" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6199"><a href="#">研究生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6217" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6217"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4301.html">学位点介绍</a></li>
+	<li id="menu-item-7603" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-7603"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjszs">研究生招生</a></li>
+	<li id="menu-item-9891" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9891"><a href="#">硕士导师</a>
+	<ul class="sub-menu">
+		<li id="menu-item-9887" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9887"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gxgc">光学工程（学硕）</a></li>
+		<li id="menu-item-9889" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9889"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gdxx-ssds">光电信息工程（专硕）</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6215" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6215"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4293.html">研究生培养计划</a></li>
+	<li id="menu-item-8575" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8575"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjscg">研究生成果</a></li>
+</ul>
+</li>
+<li id="menu-item-5629" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5629"><a href="#">科学研究</a>
+<ul class="sub-menu">
+	<li id="menu-item-4109" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4109"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjcg">研究成果</a></li>
+	<li id="menu-item-4107" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4107"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/huodong">学术活动</a></li>
+	<li id="menu-item-4103" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4103"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjfx">研究方向</a></li>
+	<li id="menu-item-6015" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6015"><a href="https://www.fosu.edu.cn/spoe/kxyj/sypt/5747.html">实验平台</a></li>
+</ul>
+</li>
+<li id="menu-item-7327" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7327"><a href="#">粤港澳实验室</a>
+<ul class="sub-menu">
+	<li id="menu-item-10185" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10185"><a href="https://www.fosu.edu.cn/spoe/ygasys/7365.html">实验室简介</a></li>
+	<li id="menu-item-10187" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10187"><a href="https://www.fosu.edu.cn/spoe/ygasys/zzjg/8007.html">组织结构</a></li>
+	<li id="menu-item-10189" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10189"><a href="https://www.fosu.edu.cn/spoe/ygasys/yjfx-%e7%b2%a4%e6%b8%af%e6%be%b3%e5%ae%9e%e9%aa%8c%e5%ae%a4/7991.html">研究方向</a></li>
+	<li id="menu-item-7337" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-7337"><a href="https://www.fosu.edu.cn/spoe/category/ygasys/ggl">公告栏</a></li>
+</ul>
+</li>
+<li id="menu-item-5631" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5631"><a href="#">党建工作</a>
+<ul class="sub-menu">
+	<li id="menu-item-4329" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4329"><a href="https://www.fosu.edu.cn/spoe/dangjian/4325.html">基层组织</a></li>
+	<li id="menu-item-52" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-52"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/dangtai">党建动态</a></li>
+	<li id="menu-item-47" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-47"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/lianzheng">廉政建设</a></li>
+</ul>
+</li>
+<li id="menu-item-5633" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5633"><a href="#">学生园地</a>
+<ul class="sub-menu">
+	<li id="menu-item-5791" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5791"><a href="https://www.fosu.edu.cn/spoe/xsyd/xgjj/5781.html">学工简介</a></li>
+	<li id="menu-item-55" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-55"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jiangzhu">奖助贷困</a></li>
+	<li id="menu-item-4147" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4147"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/dtx">党团学风采</a></li>
+	<li id="menu-item-4145" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4145"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jycy">就业创业</a></li>
+	<li id="menu-item-4195" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4195"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/xlyz">心灵驿站</a></li>
+	<li id="menu-item-5635" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5635"><a href="#">校友会</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4151" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4151"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyxx">校友信息</a></li>
+		<li id="menu-item-4155" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4155"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyhd">校友活动</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-5659" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-has-children menu-item-5659"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc">招生宣传</a>
+<ul class="sub-menu">
+	<li id="menu-item-4055" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4055"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/bks">本科生</a></li>
+	<li id="menu-item-4057" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-4057"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/sss">硕士生</a></li>
+</ul>
+</li>
+</ul></div>      <div class="clear"> </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<div class="ss">您现在的位置：<a href="https://www.fosu.edu.cn/spoe"  class="gray">首页</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/benke">本科生教育</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/benke/zhaoxin">招生信息</a>  >>  正文</div>
+<!--校园新闻-->
+<div class="kuandu">
+  <div class="lf about">
+    <div class="information_slider">
+	
+		<div class="slider_title" id="slider_title">
+		<p>本科生教育</p>
+	</div>
+	
+	
+		<script type="text/javascript">
+			jQuery(document).ready(function($) {
+		 $nyLeftContent = $(".information_slider");
+          $nyLeftContent.append($("ul.menu >li.current-menu-item>ul").clone(true));
+          $nyLeftContent.append($("ul.menu >li.current-menu-ancestor>ul").clone(true));
+        //   $nyLeftContent.append($("ul.menu> li.current-post-ancestor>ul").clone(true));
+        //   var temp = $("div.nav li.current-post-parent").parent('ul');
+        //   $nyLeftContent.append($(temp).clone(true));
+
+          $nyLeftContent.show();
+
+          $nyLeftContent.find('ul li').mouseenter(function() {
+            $(this).addClass('active');
+          });
+          $nyLeftContent.find('ul li').mouseleave(function() {
+            $(this).removeClass('active');
+          });
+          $('#information_slider>ul:gt(0)').hide();
+        });		</script>	
+</div>
+
+  </div>
+  
+  <div class="rt aboutl">
+    <h1>
+      
+    </h1>
+    <div class="nei">
+                <h4>物理与光电工程学院2025年研究生招生光电信息工程专业第三批复试名单（调剂二）</h4>
+      <h5>发布时间：2025-04-15</h5>
+      <br />
+      <p>
+	
+</p>
+<p>
+	
+</p>
+<p>
+	
+</p>
+<h1>
+	<span style="font-size:12px;font-family:SimSun">各位考生：</span><br />
+</h1>
+<h1 align="justify" style="text-align:justify">
+	<span style="font-size:12px;font-family:SimSun"><strong>我校执行《</strong></span><span style="font-size:12px;font-family:SimSun"><strong>2025年全国硕士研究生招生考试考生进入复试的初试成绩基本要求》规定的A类考生分数线。第三批考生复试名单详见附件，请相关考生严格按照官网发布的硕士研究生复试录取工作实施细则的通知要求，提前准备好材料，并按照其通知要求参加复试。</strong></span><br />
+</h1>
+<p>
+	<span style="font-size:12px;font-family:SimSun"><strong><br />
+</strong></span>
+</p>
+<p>
+	<span style="font-size:12px;font-family:SimSun"><strong><br />
+</strong></span>
+</p>
+<p class="MsoNormal">
+	<b><span style="font-family:方正仿宋_GB2312;font-size:14pt">一、复试时间及安排</span></b><b><span style="font-family:方正仿宋_GB2312;font-size:14pt"></span></b>
+</p>
+<p class="MsoNormal" style="margin-left:42.2500pt;text-indent:-21.2500pt">
+	<span style="font-family:仿宋_GB2312;font-weight:bold;font-size:12.0000pt">1.&nbsp;</span><b><span style="font-family:仿宋_GB2312;font-size:12pt">考生报到及</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt">资格审查</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt">：</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt"></span></b>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">时间：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">4月17日（周四）15:00-20:30至4月18日（周五）9:00-11:00</span><span style="font-family:仿宋_GB2312;font-size:12pt">；</span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">地点：</span></b><span style="font-family:仿宋_GB2312;font-size:12.0000pt"><span>佛山大学仙溪校区北区</span><span>B2学院楼-221室。</span></span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">说明：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">资格审查材料请查看</span><span style="font-family:仿宋_GB2312;font-size:12pt">复试录取工作实施细则。</span><b><span style="font-family:仿宋_GB2312;font-size:12pt"></span></b>
+</p>
+<p class="MsoNormal" style="margin-left:21.0000pt">
+	<span style="font-family:仿宋_GB2312;font-weight:bold;font-size:12.0000pt">2.&nbsp;</span><b><span style="font-family:仿宋_GB2312;font-size:12pt">专业课基础测试（笔试）：</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt"></span></b>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">时间：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">4月18日（周五）13:30-15:30；</span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">地点：</span></b><span style="font-family:仿宋_GB2312;font-size:12.0000pt"><span>佛山大学仙溪校区北区</span><span>C3教学楼-103室；</span></span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.15pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">说明：</span></b><span style="font-family:仿宋_GB2312;font-size:12.0000pt">闭卷，不可带计算器参加考试。凭有效居民身份证原件、初试准考证等签到。</span><b><span style="font-family:仿宋_GB2312;font-size:12pt"></span></b>
+</p>
+<p class="MsoNormal" style="margin-left:21.0000pt;text-indent:0.0000pt">
+	<span style="font-family:仿宋_GB2312;font-weight:bold;font-size:12.0000pt">3.&nbsp;</span><b><span style="font-family:仿宋_GB2312;font-size:12pt">综合面试</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt">：</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt">&nbsp;</span></b><b><span style="font-family:仿宋_GB2312;font-size:12pt"></span></b>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">时间：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">4月19日（周六）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">8:30开始，请考生于8:15进入候考室。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">地点：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">佛山大学仙溪校区</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">北区</span><span style="font-family:仿宋_GB2312;font-size:12pt">C4教学楼（见下表）</span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:36.1500pt">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">说明：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">凭有效居民身份证原件、初试准考证等签到。</span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<table class="MsoTableGrid" border="1" cellspacing="0" style="border-collapse:collapse;width:415.9000pt;border:none">
+<tbody>
+<tr>
+<td width="377" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<b><span style="font-family:仿宋;font-size:12pt"><span>学科专业代码</span><span>/名称</span></span></b><b><span style="font-family:仿宋;font-size:12pt"></span></b>
+				</p>
+</td>
+<td width="382" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<b><span style="font-family:仿宋;font-size:12pt">候考室</span></b><span style="font-family:仿宋;font-size:12.0000pt">(报到处)</span><b><span style="font-family:仿宋;font-size:12pt"></span></b>
+				</p>
+</td>
+<td width="349" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<b><span style="font-family:仿宋;font-size:12pt">面试室</span></b><b><span style="font-family:仿宋;font-size:12pt"></span></b>
+				</p>
+</td>
+</tr>
+<tr>
+<td width="377" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<b><span style="font-family:仿宋;font-size:12pt">085408光电信息工程</span></b><span style="font-family:仿宋;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="382" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<span style="font-family:仿宋;font-size:12.0000pt">C4教学楼-105室</span><span style="font-family:仿宋;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="349" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+					<span style="font-family:仿宋;font-size:12.0000pt">C4教学楼-108室</span><span style="font-family:仿宋;font-size:12.0000pt"></span>
+				</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="MsoNormal" align="justify" style="text-indent:36.1500pt;text-align:justify">
+	<b><span style="font-family:仿宋_GB2312;font-size:12pt">提醒：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt"><span>复试考生人数较多时，综合面试环节可能会延长至</span><span>4月20日（周日）。</span></span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	<span style="font-family:仿宋_GB2312;font-size:12pt">4月20日备用考场：</span><b><span style="font-family:仿宋_GB2312;font-size:12pt">候考室：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">C4教学楼-105室、</span><b><span style="font-family:仿宋_GB2312;font-size:12pt">面试室：</span></b><span style="font-family:仿宋_GB2312;font-size:12pt">C4教学楼-107室。</span><span style="font-family:仿宋_GB2312;font-size:12pt"></span>
+</p>
+<p class="MsoNormal">
+	<b><span style="font-family:方正仿宋_GB2312;font-size:14pt">二、复试工作办法</span></b><b><span style="font-family:方正仿宋_GB2312;font-size:14pt"></span></b>
+</p>
+<p class="MsoNormal" align="justify" style="text-indent:24.0000pt;text-align:justify">
+	<span style="font-family:仿宋_GB2312;font-size:12.0000pt">复试详细流程及要求请点击链接，查阅</span><b><u><span style="font-family:仿宋_GB2312;font-size:12pt"><span><a href="https://www.fosu.edu.cn/spoe/benke/zhaoxin/13749.html" target="_blank" rel="noopener"><span style="color:#4C33E5">《物理与光电工程学院</span></a></span><span><a href="https://www.fosu.edu.cn/spoe/benke/zhaoxin/13749.html" target="_blank" rel="noopener"><span style="color:#4C33E5">2025年硕士研究生复试录取工作实施细则》</span></a>。</span></span></u></b>
+</p>
+<p class="MsoNormal">
+	<span style="font-family:方正仿宋_GB2312;font-weight:bold;font-size:14.0000pt">三、</span><b><span style="font-family:方正仿宋_GB2312;font-size:14pt">仙溪校区地图指引</span></b>
+</p>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr>
+<td width="199.467" height="0">
+			</td>
+</tr>
+<tr>
+<td>
+				<img fetchpriority="high" decoding="async" src="https://www.fosu.edu.cn/spoe/wp-content/uploads/sites/68/2025/03/%E4%BD%9B%E5%B1%B1%E5%A4%A7%E5%AD%A6%E5%9C%B0%E5%9B%BE%E6%8C%87%E5%BC%95-476x1024.jpg" alt="" width="476" height="1024" class="alignnone size-large wp-image-13763" />
+			</td>
+<td>
+				
+			</td>
+</tr>
+</tbody>
+</table>
+<p><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span> </p>
+<p>
+	
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	<span style="font-family:仿宋_GB2312;font-size:12.0000pt"><span>联系人：谭老师</span> </span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	<span style="font-family:仿宋_GB2312;font-size:12.0000pt"><span>联系电话：</span><span>0757-82716895、18570355206</span></span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	<span style="font-family:仿宋_GB2312;font-size:12.0000pt">QQ群号：光电信息工程专业第三批（调剂二）596120458</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+</p>
+<p class="MsoNormal">
+	<span style="font-family:方正仿宋_GB2312;font-size:14pt">&nbsp;</span>
+</p>
+<h1 style="text-indent:28pt">
+	<span style="font-family:方正仿宋_GB2312;font-weight:normal;font-size:14.0000pt">附件：光电信息工程专业第三批复试名单（调剂二）</span><span style="font-family:方正仿宋_GB2312;font-weight:normal;font-size:14.0000pt"></span><br />
+</h1>
+<p class="MsoNormal">
+	<span style="font-family:方正仿宋_GB2312;font-size:14pt">&nbsp;</span>
+</p>
+<p class="MsoNormal">
+	<span style="font-family:方正仿宋_GB2312;font-size:14pt">&nbsp;</span>
+</p>
+<p class="MsoNormal" align="right" style="text-indent:28.0000pt;text-align:right">
+	<span style="font-family:方正仿宋_GB2312;font-size:14.0000pt">物理与光电工程学院</span><span style="font-family:方正仿宋_GB2312;font-size:14.0000pt"></span>
+</p>
+<p class="MsoNormal" align="right" style="text-indent:28.0000pt;text-align:right">
+	<span style="font-family:方正仿宋_GB2312;font-size:14.0000pt">2025年4月15日</span><span style="font-family:方正仿宋_GB2312;font-size:14.0000pt"><br />
+</span>
+</p>
+<p></p>
+<p>
+	
+</p>
+<p><a href="https://www.fosu.edu.cn/spoe/wp-content/uploads/sites/68/2025/04/2025年研究生招生光电信息工程专业第三批复试名单（调剂二）-.pdf">2025年研究生招生光电信息工程专业第三批复试名单（调剂二）</a></p>
+      <div class="pian">
+        <font>上一篇：</font><a href="https://www.fosu.edu.cn/spoe/benke/zhaoxin/14129.html" rel="prev">物理与光电工程学院2025年研究生招生光电信息工程专业调剂公告（二）</a><br />
+        <font>下一篇：</font><a href="https://www.fosu.edu.cn/spoe/xuegong/jiuye/14189.html" rel="next">凝心聚力 再接再厉 —物理与光电工程学院召开2025年就业工作第二次专项推进会</a>      </div>
+              </div>
+  </div>
+  <div class="clear"> </div>
+</div>
+
+<script language="JavaScript" type="text/javascript">
+    // 文章幻灯片的缩略图
+	window.onload = function() {
+        var ml_length = $('.nr_text .flexslider .slides li').size();
+        for (var i = 0; i < ml_length; ++i) {
+            $('.nr_text .flexslider .flex-control-nav li')
+            .eq(i).append($(".nr_text .flexslider>ul.slides li").eq(i).find('img').clone(true));
+        }
+	};
+</script>
+
+<div class="footer-box">
+  <div class="footer">
+    
+    <div class="contact">
+      <div class="title"><img src="/wp-content/themes/wlxy/images/kf.png"/>联系方式</div>
+      <h3>0757-82716895</h3>
+      <ul>
+        <li>邮编：528231</li>
+        <li>传真：0757-82716895</li>
+        <li>E-MAIL:gjcyyjlb@126.com</li>
+        <li>地址：广东省佛山市南海狮山广云路33号佛山大学（仙溪校区）物理与光电工程学院</li>
+      </ul>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+<div class="copy-right-box">版权所有  物理与光电工程学院</div>
+</body>
+</html>

@@ -1,0 +1,6 @@
+[run] 路线d 官方报录数据(转载全文+PDF第1页交叉校验) -> 122 rows, mig 0055
+https://yjszs.ecnu.edu.cn/a9/05/c43468a764165/page.htm | 官方原文(PDF)
+https://m.sa.kaoyan365.cn/yanzhaoxinxi/sakycf/67197.html | 中公考研全文转载(124行表格)
+[run] 路线d 官方报录数据(转载全文+PDF第1页交叉校验) -> 122 rows, mig 0055
+https://yjszs.ecnu.edu.cn/a9/05/c43468a764165/page.htm | 官方原文(PDF)
+https://m.sa.kaoyan365.cn/yanzhaoxinxi/sakycf/67197.html | 中公考研全文转载(124行表格)

@@ -1,0 +1,502 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+<title>物理与光电工程学院</title>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/jquery.js"></script>
+<link href="/wp-content/themes/wlxy/css/css.css" rel="stylesheet" type="text/css" />
+<!--    <link href="--><!--/css/css.css" rel="stylesheet" type="text/css" />-->
+
+    <SCRIPT src="/wp-content/themes/wlxy/js/jquery-1.7.2.min.js"></SCRIPT>
+<SCRIPT src="/wp-content/themes/wlxy/js/jquery.SuperSlide.js"></SCRIPT>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/koala.min.1.5.js"></script>
+<script language="javascript">
+	function tabChange(obj,id)
+{
+ var arrayli = obj.parentNode.getElementsByTagName("li"); //获取li数组
+ var arrayul = document.getElementById(id).getElementsByTagName("ul"); //获取ul数组
+ for(i=0;i<arrayul.length;i++)
+ {
+  if(obj==arrayli[i])
+  {
+   arrayli[i].className = "cli";
+   arrayul[i].className = "";
+  }
+  else
+  {
+   arrayli[i].className = "";
+   arrayul[i].className = "hidden";
+  }
+ }
+}
+</script>
+</head>
+
+
+<body>
+<!--logo-->
+<div class="top">
+  <div class="cont">
+    <div class="lf"><img src="/wp-content/themes/wlxy/images/logo.png" height="100" /></div>
+<!--    <div class="lf"><img src="--><!--/images/logo.png" style="height: 100px;" /></div>-->
+    <div class="rt sousuo">
+    <form method="get" id="searchform" action="https://www.fosu.edu.cn/spoe/">
+<input class="searchInput" type="text" value="输入关键字" name="s" id="s"/>
+<input type="image"src="/wp-content/themes/wlxy/images/sou.png"   onClick="if(document.forms['search'].searchinput.value=='- Search -')document.forms['search'].searchinput.value='';" alt="Search" />
+</form>
+<script type="text/javascript">
+$(document).ready(function(){
+// 当鼠标聚焦在搜索框
+$('#s').focus(
+function() {
+if($(this).val() == '输入关键字') {
+$(this).val('').css({color:"#454545"});
+}
+}
+// 当鼠标在搜索框失去焦点
+).blur(
+function(){
+if($(this).val() == '') {
+$(this).val('输入关键字').css({color:"#333333"});
+}
+}
+);
+});
+</script>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<!--导航-->
+
+<div class="dh">
+  <div class="m" style="height:45px">
+    <div class="nav">
+        <div id="nav" class="menu"><ul id="menu-%e5%b8%88%e8%b5%84%e9%98%9f%e4%bc%8d" class="menu"><li id="menu-item-14" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-14"><a href="http://www.fosu.edu.cn/spoe">首页</a></li>
+<li id="menu-item-5621" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5621"><a href="#">学院概况</a>
+<ul class="sub-menu">
+	<li id="menu-item-4213" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4213"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4205.html">学院概况</a></li>
+	<li id="menu-item-6031" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6031"><a href="https://www.fosu.edu.cn/spoe/gaikuang/1328.html">学院简介（英文版）</a></li>
+	<li id="menu-item-4245" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4245"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4223.html">学院领导</a></li>
+	<li id="menu-item-4243" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-4243"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4237.html">院属部门</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4005" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4005"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gdxxgcx">光电信息工程系</a></li>
+		<li id="menu-item-4007" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4007"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gyyzm">光源与照明系</a></li>
+		<li id="menu-item-4009" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4009"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/wlxx">物理学系</a></li>
+		<li id="menu-item-5329" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5329"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/zhongxin">物理与光电实验教学中心</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6179" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6179"><a href="https://www.fosu.edu.cn/spoe/gaikuang/cyxy/6135.html">产业学院</a></li>
+</ul>
+</li>
+<li id="menu-item-5623" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5623"><a href="#">师资队伍</a>
+<ul class="sub-menu">
+	<li id="menu-item-4289" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4289"><a href="https://www.fosu.edu.cn/spoe/duiwu/4283.html">师资概况</a></li>
+	<li id="menu-item-21" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-21"><a href="https://www.fosu.edu.cn/spoe/category/duiwu/zhaoping">人才招聘</a></li>
+</ul>
+</li>
+<li id="menu-item-5625" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5625"><a href="#">教育教学</a>
+<ul class="sub-menu">
+	<li id="menu-item-6043" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6043"><a href="#">教学成果</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5767" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5767"><a href="https://www.fosu.edu.cn/spoe/jyjx/jykt/7257.html">教研课题</a></li>
+		<li id="menu-item-7815" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7815"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxcgj/4307.html">教学成果</a></li>
+		<li id="menu-item-9605" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9605"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxhj-jxcg/9593.html">教学获奖</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6045" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-6045"><a href="https://www.fosu.edu.cn/spoe/jyjx/kcjs/5769.html">课程建设</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5773" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5773"><a target="_blank" href="http://course.fosu.edu.cn/dxwlsy">大学物理实验</a></li>
+		<li id="menu-item-5777" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5777"><a target="_blank" href="http://course.fosu.edu.cn/gyyzm">光源与照明专业实验</a></li>
+		<li id="menu-item-5779" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5779"><a target="_blank" href="http://course.fosu.edu.cn/zmdq">光源电器原理与技术</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-6197" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor menu-item-has-children menu-item-6197"><a href="#">本科生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6913" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-ancestor current-menu-parent menu-item-has-children menu-item-6913"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/4629.html">光电信息科学与工程专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8943" class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item menu-item-8943"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/8931.html" aria-current="page">专业介绍</a></li>
+		<li id="menu-item-6939" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6939"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/rcpyfa_gdzy">人才培养方案</a></li>
+		<li id="menu-item-6941" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6941"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/kcjs_gdzy">课程介绍</a></li>
+		<li id="menu-item-6943" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6943"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/zyrz_gdzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6915" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6915"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/4655.html">光源与照明专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8945" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8945"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/8935.html">专业介绍</a></li>
+		<li id="menu-item-6931" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6931"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/rcpyfa_gyzy">人才培养方案</a></li>
+		<li id="menu-item-6933" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6933"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/kcjs_gyzy">课程介绍</a></li>
+		<li id="menu-item-6935" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6935"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/zyrz_gyzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6917" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6917"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/4663.html">物理学专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8947" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8947"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/8939.html">专业介绍</a></li>
+		<li id="menu-item-6921" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6921"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/rcpyfa_wlxzy">人才培养方案</a></li>
+		<li id="menu-item-6923" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6923"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/kcjs_wlxzy">课程介绍</a></li>
+		<li id="menu-item-6925" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6925"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/zyrz_wlxzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-10325" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10325"><a href="https://www.fosu.edu.cn/spoe/category/benke/zzyxz">转专业细则及计划数</a></li>
+</ul>
+</li>
+<li id="menu-item-6199" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6199"><a href="#">研究生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6217" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6217"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4301.html">学位点介绍</a></li>
+	<li id="menu-item-7603" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-7603"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjszs">研究生招生</a></li>
+	<li id="menu-item-9891" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9891"><a href="#">硕士导师</a>
+	<ul class="sub-menu">
+		<li id="menu-item-9887" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9887"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gxgc">光学工程（学硕）</a></li>
+		<li id="menu-item-9889" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9889"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gdxx-ssds">光电信息工程（专硕）</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6215" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6215"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4293.html">研究生培养计划</a></li>
+	<li id="menu-item-8575" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8575"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjscg">研究生成果</a></li>
+</ul>
+</li>
+<li id="menu-item-5629" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5629"><a href="#">科学研究</a>
+<ul class="sub-menu">
+	<li id="menu-item-4109" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4109"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjcg">研究成果</a></li>
+	<li id="menu-item-4107" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4107"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/huodong">学术活动</a></li>
+	<li id="menu-item-4103" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4103"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjfx">研究方向</a></li>
+	<li id="menu-item-6015" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6015"><a href="https://www.fosu.edu.cn/spoe/kxyj/sypt/5747.html">实验平台</a></li>
+</ul>
+</li>
+<li id="menu-item-7327" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7327"><a href="#">粤港澳实验室</a>
+<ul class="sub-menu">
+	<li id="menu-item-10185" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10185"><a href="https://www.fosu.edu.cn/spoe/ygasys/7365.html">实验室简介</a></li>
+	<li id="menu-item-10187" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10187"><a href="https://www.fosu.edu.cn/spoe/ygasys/zzjg/8007.html">组织结构</a></li>
+	<li id="menu-item-10189" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10189"><a href="https://www.fosu.edu.cn/spoe/ygasys/yjfx-%e7%b2%a4%e6%b8%af%e6%be%b3%e5%ae%9e%e9%aa%8c%e5%ae%a4/7991.html">研究方向</a></li>
+	<li id="menu-item-7337" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-7337"><a href="https://www.fosu.edu.cn/spoe/category/ygasys/ggl">公告栏</a></li>
+</ul>
+</li>
+<li id="menu-item-5631" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5631"><a href="#">党建工作</a>
+<ul class="sub-menu">
+	<li id="menu-item-4329" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4329"><a href="https://www.fosu.edu.cn/spoe/dangjian/4325.html">基层组织</a></li>
+	<li id="menu-item-52" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-52"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/dangtai">党建动态</a></li>
+	<li id="menu-item-47" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-47"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/lianzheng">廉政建设</a></li>
+</ul>
+</li>
+<li id="menu-item-5633" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5633"><a href="#">学生园地</a>
+<ul class="sub-menu">
+	<li id="menu-item-5791" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5791"><a href="https://www.fosu.edu.cn/spoe/xsyd/xgjj/5781.html">学工简介</a></li>
+	<li id="menu-item-55" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-55"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jiangzhu">奖助贷困</a></li>
+	<li id="menu-item-4147" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4147"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/dtx">党团学风采</a></li>
+	<li id="menu-item-4145" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4145"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jycy">就业创业</a></li>
+	<li id="menu-item-4195" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4195"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/xlyz">心灵驿站</a></li>
+	<li id="menu-item-5635" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5635"><a href="#">校友会</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4151" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4151"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyxx">校友信息</a></li>
+		<li id="menu-item-4155" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4155"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyhd">校友活动</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-5659" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-has-children menu-item-5659"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc">招生宣传</a>
+<ul class="sub-menu">
+	<li id="menu-item-4055" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4055"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/bks">本科生</a></li>
+	<li id="menu-item-4057" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4057"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/sss">硕士生</a></li>
+</ul>
+</li>
+</ul></div>      <div class="clear"> </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<div class="ss">您现在的位置：<a href="https://www.fosu.edu.cn/spoe"  class="gray">首页</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/benke">本科生教育</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy">光电信息科学与工程专业</a>  >>  正文</div>
+<!--校园新闻-->
+<div class="kuandu">
+  <div class="lf about">
+    <div class="information_slider">
+	
+		<div class="slider_title" id="slider_title">
+		<p>本科生教育</p>
+	</div>
+	
+	
+		<script type="text/javascript">
+			jQuery(document).ready(function($) {
+		 $nyLeftContent = $(".information_slider");
+          $nyLeftContent.append($("ul.menu >li.current-menu-item>ul").clone(true));
+          $nyLeftContent.append($("ul.menu >li.current-menu-ancestor>ul").clone(true));
+        //   $nyLeftContent.append($("ul.menu> li.current-post-ancestor>ul").clone(true));
+        //   var temp = $("div.nav li.current-post-parent").parent('ul');
+        //   $nyLeftContent.append($(temp).clone(true));
+
+          $nyLeftContent.show();
+
+          $nyLeftContent.find('ul li').mouseenter(function() {
+            $(this).addClass('active');
+          });
+          $nyLeftContent.find('ul li').mouseleave(function() {
+            $(this).removeClass('active');
+          });
+          $('#information_slider>ul:gt(0)').hide();
+        });		</script>	
+</div>
+
+  </div>
+  
+  <div class="rt aboutl">
+    <h1>
+      
+    </h1>
+    <div class="nei">
+                <h4>光电信息科学与工程专业介绍</h4>
+      <h5>发布时间：2021-12-28</h5>
+      <br />
+      <p class="MsoNormal" align="center" style="text-align:center">
+	<b>光电信息科学与工程专业白皮书</b><b></b>
+</p>
+<p class="MsoNormal">
+	<b>一、专业定位</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:21.0000pt">
+	本专业2001 年获批招生；2015 年评为省特色专业；2016 年升格一本招生；2018 年评为省重点专业，并通过 IEET 工程教育专业认证，专业改革获教育部新工科立项；2019 年评为省级一流专业建设点；2020年评为国家级一流专业建设点。专业自成立以来一直注重专业建设和人才培养，形成了自己的功能和特色。专业立足佛山，注重立德树人，努力融入粤港澳大湾区光电产业，为区域经济创新发展培养理论扎实、工程实践能力强、具有创新能力的光电信息领域新工科人才。
+</p>
+<p class="MsoNormal">
+	<b>二、培养目标</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	以立德树人为根本任务，坚持以工程为导向，理工融合，培养德、智、体、美、劳全面发展，具有扎实的光电理论基础、良好的工程实践能力，善创新、敢创业的高素质应用型人才，在光学、电子、信息技术与计算机技术等领域，从事光电显示、光生物成像、光纤通信、光电检测与信息处理等行业的工程设计、产品研发、生产及企业管理等工作。
+</p>
+<p class="MsoNormal">
+	<b>三、学位与学制</b><b></b>
+</p>
+<p class="MsoNormal">
+	学&nbsp;&nbsp;&nbsp;&nbsp;<span>制：四年</span>
+</p>
+<p class="MsoNormal">
+	授予学位：工学学士
+</p>
+<p class="MsoNormal">
+	<b>四、毕业要求</b><b></b>
+</p>
+<p class="MsoNormal">
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（一）工程知识：能够将数学、自然科学、工程基础和专业知识用于解决光电信息领域等方面的复杂工程问题。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		1.1能将数学、自然科学、工程基础和专业知识应用到复杂光电信息技术问题的恰当界定与描述；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		1.2能对光电信息采集、处理、传输等过程建立数学模型，并应用初始条件和边界条件求解；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		1.3 能将数学模型方法和工程/专业知识用于光电转换及信息传递过程的分析，建立其关联关系；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		1.4能将工程基础、专业知识和数学模型方法用于光电信息系统的性能分析和优化设计。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（二）</b><b>&nbsp;</b><b>问题分析：能够应用数学、自然科学和工程科学的基本原理，识别、表达并通过文献研究分析光电信等领域的复杂工程问题，以获得有效结论。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		2.1具备运用专业知识对复杂光电信息技术问题进行分类、判断及有效分解的能力；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		2.2能够针对分解后的复杂技术问题提出工程解决方案，并具备工程方案的表达和建模能力；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		2.3具备对工程方案模型进行分析和求解的能力；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		2.4借助文献研究，对工程解决方案进行比较、分析和选择，获得有效结论。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（三）设计</b><b>/</b><b>开发解决方案：能够针对光电信息技术问题的解决方案，设计满足特定需求的光电信息子系统、单元（部件）或工艺流程，并能够在设计环节中体现创新意识，考虑社会、健康、安全、法律、文化以及环境等因素。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		3.1能够根据应用需求确定设计目标和技术方案，对光电信息系统及其子系统的技术指标进行论证；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		3.2能够在安全、环境、法律等现实约束条件下，对设计方案的可行性进行论证；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		3.3能够通过建模对光电信息的产生、传递、交换和存储等过程中涉及的问题进行求解；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		3.4能够对光电信息系统进行总体设计和拆分子系统设计，分析其光电信息的转换与传输特性，并体现创新意识。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（四）研究：能够基于科学原理并采用科学方法对光电信息等领域的复杂工程问题进行研究，包括设计实验、分析与解释数据、并通过信息综合得到合理有效的结论。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		4.1能够基于光电技术、信息技术的理论与工程方法，对光电信息系统涉及的物理现象及原理进行研究并实验验证；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		4.2能够基于科学原理和调研分析，为光学系统、光电系统、信息处理系统选择合理的研究路线，设计可行的实验方案；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		4.3能选择或搭建实验装置，采用科学的实验方法开展实验，能够解决实验过程中出现的问题；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		4.4能够科学地采集、处理实验数据，对实验结果进行分析与综合，获取合理有效结论。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（五）使用现代工具：能够针对光电信息技术等领域的复杂工程问题，开发、选择与使用恰当的技术、资源、现代工程工具和信息技术工具，包括对光电信息等的预测与模拟，并能够理解其局限性。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		5.1<span>能够有效利用网络检索专业文献与资料，获取光电信息技术领域的技术进展及热点；</span>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		5.2<span>能熟练使用机械设计、光学设计、信息系统设计等工程开发工具，对光电信息技术复杂工程问题进行预测与仿真，并理解其局限性；</span>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		5.3<span>能选择与使用合适的光电仪器、信息处理平台，对光电信息系统进行测试和性能评价，开发完成并解决光电信息技术复杂工程问题的可行技术方案。</span>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（六）工程与社会：能够基于光电信息工程背景知识进行合理分析，评价专业工程实践和复杂工程问题解决方案对社会、健康、安全、法律以及文化的影响，并理解应承担的责任。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		6.1了解光电信息技术领域的发展历史，熟悉光电信息技术领域相关的知识产权、技术标准、法律法规和产业政策；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		6.2能够合理评价光电信息技术领域工程问题对社会、法律、安全、健康及文化的影响，并理解应承担的责任。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（七）环境和可持续发展：能够理解和评价光电信息等领域工程实践对于环境、社会可持续发展的影响。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		7.1理解环境保护和可持续发展的理念和内涵，在光电信息系统设计过程中体现环境保护和可持续发展理念；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		7.2能正确认识光电信息系统在研发、制造、使用、报废等产品生命周期内对环境保护和可持续发展的影响。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（八）职业规范：具有人文社会科学素养、社会责任感，能够在光电信息领域工程实践中理解并遵守工程职业道德和规范，履行责任。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		8.1理解人与社会的关系，具有正确的价值观、人文素养和科学精神；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		8.2理解诚实、公正、守信的工程职业道德和规范，并能在工程实践中自觉遵守；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		8.3理解工程伦理的核心理念，了解光电工程师的职业性质和责任，能够在光电信息技术领域中自觉遵守工程职业道德和规范，履行责任。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（九）个人和团队：能够在多学科背景下的团队中承担个体、团队成员以及负责人的角色。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		9.1能够在团队中主动与其他学科成员进行有效沟通，共享资源，独立或合作开展工作；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		9.2能够在团队中承担负责人角色，能有效综合其他成员的意见，合理决策，协调、组织和指挥团队有效开展工作。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（十）沟通</b>：<b>能够就光电信息等领域的复杂工程问题与业界同行及社会公众进行有效沟通和交流，包括撰写报告和设计文稿、陈述发言、清晰表达或回应指令。并具备一定的国际视野，能够在跨文化背景下进行沟通和交流。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		10.1能就专业问题，以口头、文稿、图表、工程图纸等方式，准确表达个人观点，理解与业界同行和社会公众交流的差异性，回应质疑；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		10.2了解光电信息技术领域的国际研究热点和发展趋势，理解和尊重世界不同文化的多样性和差异性；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		10.3具有一门外语听说读写能力，能针对光电信息技术领域专业问题，跨文化进行口头和书面沟通及交流。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（十一）项目管理：理解并掌握工程管理原理与经济决策方法，并能在多学科环境中应用。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		11.1了解光电信息技术领域工程项目中涉及的管理与经济决策方法；
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		11.2能够界定光电信息技术领域工程及产品全周期、全流程的成本构成，理解其中涉及的工程管理与经济决策问题。
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		<b>（十二）终身学习</b>：<b>具有自主学习和终身学习的意识，有不断学习和适应发展的能力。</b>
+	</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+		12.1能认识到不断学习和探索的必要性，具有自主学习和终身学习的意识，能适应光电信息技术的发展与挑战；
+	</p>
+<p class="MsoNormal">
+		12.2具有自主学习能力，能够通过继续学习，提升专业技术水平和创新能力。
+	</p>
+</p>
+<p class="MsoNormal">
+	
+</p>
+<p class="MsoNormal">
+	<b>五、核心理论课程</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	电路原理、模拟电子技术、数字电子技术、单片机原理及应用、应用光学、物理光学、信息光学、光纤通信、激光原理与技术、光电传感与检测技术、光电显示技术、光学透镜设计、工程计算软件、虚拟仪器技术等。
+</p>
+<p class="MsoNormal">
+	<b>六、主要的专业实验</b><b>/实训</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	光电信息与技术实验、光电子技术课程设计、创新制作、科研训练、毕业实习、毕业设计(论文)等。
+</p>
+<p class="MsoNormal">
+	<b>七、师资队伍</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	本专业师资力量雄厚，具有一支数量充足，职称和年龄结构合理的教师队伍。现有专任教师22人，其中教授8人，副教授6人，讲师7人，实验师1人；具有高级职称教师占教师总数64%，具有中级职称教师占教师总数36%；具有博士研究生学历的教师21人，占教师总数95%；教师队伍中35岁及以下教师12人，36-40岁教师5人，40-45岁教师4人，46岁以上教师1人；教师队伍中有海外留学及访学经历的教师9人，占教师总数的41%；有行业工程背景的教师8人，占教师总数36%。本专业共有四年制本科学生370人（17级至20级），师生比大约为1:17。
+</p>
+<p class="MsoNormal">
+	<b>八、教学条件</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	本专业拥有教学实验室和教师科研实验室面积3950 m<sup>2</sup>，其中本专业专用教学实验室854 m<sup>2</sup>，仪器设备数量425台（套），与其它专业共用教学实验面积2758 m<sup>2</sup>，设备数量20台（套）；对学生开放，学生可在课外开展学术基金、实验室开放基金、学生科技竞赛、毕业设计、课程设计、科研训练、创新制作等实验。实验室位于2017年竣工投入使用的仙溪新校园，宽敞、明亮，有冷暖空调，水、电、网络齐全，WIFI全覆盖，教学条件优厚。
+</p>
+<p class="MsoNormal" style="text-indent:24.0000pt">
+	学院与广东省半导体照明产业联合创新中心等佛山光电龙头企业共建了半导体光学工程产业学院。本专业分别与佛山照明公司、佛山雪莱特光电科技有限公司、国星光电科技股份有限公司、广东省半导体照明产业联合创新中心、佛山电器照明股份有限公司、佛山市蓝箭电子股份有限公司、赛宝信息产业技术研究院有限公司、佛山正能光电有限公司、佛山市质量计量监督检测中心等企业建立了8个产学研基地<span>。</span>2020年与佛山市国星光电股份有限公司共建获批粤港澳智能微纳光电技术联合实验室。
+</p>
+<p class="MsoNormal">
+	<b>九、专业的特色优势</b><b></b>
+</p>
+<p class="MsoNormal">
+	①根植佛山，独特光电产业支撑。佛山市位于粤港澳大湾区节点、全国重要光电产业基地，光电年产值超千亿元，光电新工科人才需求强劲。
+</p>
+<p class="MsoNormal">
+	②融入地方产业，创新“双学院制”产教协同育人新模式。2016年1月率先建立广东省首批示范性产业学院——半导体光学工程学院，校企“五共”育人（方案共订、平台共建、师资共培、人才工育、效益共享），2018 年获国家级教学成果二等奖。<span style="background-color:#F5F5F5">2021</span>年入选教育部首批国家级现代产业学院；2<span style="background-color:#F5F5F5">022年获广东省教学成果二等奖。</span>
+</p>
+<p class="MsoNormal">
+	③主动适应产业变革，新工科人才培养进入全国第一方阵。主持的“面向新工科光电类专业人才培养模式改革与实践”2018 年获教育部首批新工科研究与实践项目立项，2020 年已通过教育部结题验收。</p>
+      <div class="pian">
+        <font>上一篇：</font><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/4629.html" rel="prev">光电信息科学与工程专业</a><br />
+        没有了，已经是最新文章      </div>
+              </div>
+  </div>
+  <div class="clear"> </div>
+</div>
+
+<script language="JavaScript" type="text/javascript">
+    // 文章幻灯片的缩略图
+	window.onload = function() {
+        var ml_length = $('.nr_text .flexslider .slides li').size();
+        for (var i = 0; i < ml_length; ++i) {
+            $('.nr_text .flexslider .flex-control-nav li')
+            .eq(i).append($(".nr_text .flexslider>ul.slides li").eq(i).find('img').clone(true));
+        }
+	};
+</script>
+
+<div class="footer-box">
+  <div class="footer">
+    
+    <div class="contact">
+      <div class="title"><img src="/wp-content/themes/wlxy/images/kf.png"/>联系方式</div>
+      <h3>0757-82716895</h3>
+      <ul>
+        <li>邮编：528231</li>
+        <li>传真：0757-82716895</li>
+        <li>E-MAIL:gjcyyjlb@126.com</li>
+        <li>地址：广东省佛山市南海狮山广云路33号佛山大学（仙溪校区）物理与光电工程学院</li>
+      </ul>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+<div class="copy-right-box">版权所有  物理与光电工程学院</div>
+</body>
+</html>

@@ -1,0 +1,120 @@
+[     195ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     195ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     251ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/swiper.css': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     251ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/swiper.css': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     259ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/animate.min.css': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     259ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/animate.min.css': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     259ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/style0921.css': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     259ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/css/style0921.css': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     396ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ :1
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/jquery.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/jquery.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/swiper.min.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/swiper.min.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/scroll.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/scroll.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/wow.min.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/wow.min.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/bylogo.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/bylogo.png': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/_sitegray/_sitegray.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     458ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/_sitegray/_sitegray.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/counter.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/counter.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/index.vsb.css': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/index.vsb.css': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/bysxlogo.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     459ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/bysxlogo.png': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     460ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/swiper.animate.min.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     460ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/js/swiper.animate.min.js': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     461ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/_sitegray/_sitegray_d.css': Unrecognized type: cache. @ https://math.bupt.edu.cn/:19
+[     461ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/_sitegray/_sitegray_d.css': No recognized types specified. @ https://math.bupt.edu.cn/:19
+[     532ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/dynclicks.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     532ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/dynclicks.js': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     535ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/openlink.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:64
+[     536ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/openlink.js': No recognized types specified. @ https://math.bupt.edu.cn/:64
+[     546ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_044.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     546ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_044.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     549ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_04.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     549ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_04.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     549ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/base64.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     549ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/base64.js': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     553ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/banner.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     554ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/banner.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     571ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/formfunc.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     571ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/formfunc.js': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     684ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/ajax.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     684ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/ajax.js': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     685ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/news/mp4video.js': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     685ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/js/news/mp4video.js': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     685ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/banner2.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[     685ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/banner2.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_45.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_45.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/tu.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/tu.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/0/06/D1/80CED684BCD493BBEF4A2CAB67E_815B78A4_56F2C.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/0/06/D1/80CED684BCD493BBEF4A2CAB67E_815B78A4_56F2C.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/8/BD/94/3033A1884CC3AA0E970E42D1862_58DE2675_183B4.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/8/BD/94/3033A1884CC3AA0E970E42D1862_58DE2675_183B4.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/by2.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/by2.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_47.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_47.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/9/FB/0F/1072A68DCE2726ABAE1D863F1D9_47B714DA_10786.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/9/FB/0F/1072A68DCE2726ABAE1D863F1D9_47B714DA_10786.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_43.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_43.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/6/23/DF/EB863BCA6483D5A4DB41A4004C1_3D28D66E_BB1C6.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/6/23/DF/EB863BCA6483D5A4DB41A4004C1_3D28D66E_BB1C6.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/F/BC/B4/5AF78ADD06809E5170EFBE68DE9_6A3FD79B_14C83.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/F/BC/B4/5AF78ADD06809E5170EFBE68DE9_6A3FD79B_14C83.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/byewm.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     997ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/byewm.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/AA/78/34B2C3D9F682C03977D7709C247_009C683D_C6851.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/AA/78/34B2C3D9F682C03977D7709C247_009C683D_C6851.png': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/5/08/74/A74C5A7EEA6626AB1F5AC645280_21FC0C64_16947.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/5/08/74/A74C5A7EEA6626AB1F5AC645280_21FC0C64_16947.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/sxkxxy.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/sxkxxy.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/code/datainput.jsp?owner=2132694171&e=1&w=1280&h=720&treeid=1001&refer=&pagename=L2luZGV4LmpzcA%3D%3D&newsid=-1': Unrecognized type: cache. @ https://math.bupt.edu.cn/:834
+[     998ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/system/resource/code/datainput.jsp?owner=2132694171&e=1&w=1280&h=720&treeid=1001&refer=&pagename=L2luZGV4LmpzcA%3D%3D&newsid=-1': No recognized types specified. @ https://math.bupt.edu.cn/:834
+[    1686ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_62.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1686ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_62.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1689ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/png23.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1689ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/png23.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1689ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_02.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1689ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_02.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_031png.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_031png.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_53.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_53.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_67.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_67.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_22.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1702ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_22.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    1711ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_01.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    1711ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_01.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2156ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_18.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2156ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_18.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2530ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/F/05/10/F5EBECE5337550B3FE307BF5F2D_150163F3_1385E.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2530ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/F/05/10/F5EBECE5337550B3FE307BF5F2D_150163F3_1385E.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2546ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/0/E1/EE/0535393F2C7BABC860737CAF1E7_B17F025B_BDF0B.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2546ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/0/E1/EE/0535393F2C7BABC860737CAF1E7_B17F025B_BDF0B.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2609ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/9/5A/61/2B43B04C2B50206E0B7E40B87D0_1FCB0236_1BD38.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2609ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/9/5A/61/2B43B04C2B50206E0B7E40B87D0_1FCB0236_1BD38.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2704ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/E3/72/3FA7E3335C553061E1C1D82F3CB_4A4DC037_3EFA6.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2704ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/E3/72/3FA7E3335C553061E1C1D82F3CB_4A4DC037_3EFA6.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2725ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/8/7F/66/8660A1CBF14B53948BC673BEC31_6403A505_1D359.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2725ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/8/7F/66/8660A1CBF14B53948BC673BEC31_6403A505_1D359.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2738ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_28.jpg': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2738ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_28.jpg': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2755ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/40/F3/AC489E462F14B77C7B4F2874F77_C908FFA1_54143.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2755ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/__local/4/40/F3/AC489E462F14B77C7B4F2874F77_C908FFA1_54143.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2796ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/png27.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2796ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/png27.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    2796ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_03.png': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    2796ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/images/a_03.png': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    4336ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/favicon.ico': Unrecognized type: cache. @ https://math.bupt.edu.cn/:1
+[    4336ms] [WARNING] Clear-Site-Data header on 'https://math.bupt.edu.cn/favicon.ico': No recognized types specified. @ https://math.bupt.edu.cn/:1
+[    4336ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://math.bupt.edu.cn/favicon.ico:1

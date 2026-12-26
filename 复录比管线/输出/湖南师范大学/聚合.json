@@ -1,0 +1,81 @@
+{
+ "stats": {
+  "公共管理学院": {
+   "fushi": 241,
+   "admit": 183
+  },
+  "哲学学院": {
+   "fushi": 0,
+   "admit": 0
+  },
+  "商学院": {
+   "fushi": 219,
+   "admit": 167
+  },
+  "文学院": {
+   "fushi": 0,
+   "admit": 0
+  },
+  "历史文化学院": {
+   "fushi": 140,
+   "admit": 109
+  },
+  "新闻与传播学院": {
+   "fushi": 0,
+   "admit": 0
+  },
+  "外国语学院": {
+   "fushi": 0,
+   "admit": 0
+  },
+  "生命科学学院": {
+   "fushi": 0,
+   "admit": 0
+  },
+  "美术学院": {
+   "fushi": 96,
+   "admit": 83
+  },
+  "工程与设计学院": {
+   "fushi": 144,
+   "admit": 115
+  }
+ },
+ "problems": [
+  "fetch失败 法学院 https://fxy.hunnu.edu.cn/info/1093/8212.htm: HTTP Error 403: Forbidden",
+  "附件失败 哲学学院 https://zxxy.hunnu.edu.cn/2026nianzhexuexueyuanshuoshiyanjiushengdiyizhiyuanfush: HTTP Error 403: Forbidden",
+  "无数据 哲学学院 https://zxxy.hunnu.edu.cn/info/1012/1289.htm",
+  "附件失败 文学院 https://sdwxy.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAtt: HTTP Error 403: Forbidden",
+  "无数据 文学院 https://sdwxy.hunnu.edu.cn/info/1051/6640.htm",
+  "附件失败 新闻与传播学院 https://xwxy.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAtta: HTTP Error 403: Forbidden",
+  "无数据 新闻与传播学院 https://xwxy.hunnu.edu.cn/info/1132/8241.htm",
+  "fetch失败 旅游学院 https://lyxy.hunnu.edu.cn/info/1059/10260.htm: HTTP Error 403: Forbidden",
+  "附件失败 外国语学院 https://fsc.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttac: HTTP Error 403: Forbidden",
+  "附件失败 外国语学院 https://fsc.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttac: HTTP Error 403: Forbidden",
+  "无数据 外国语学院 https://fsc.hunnu.edu.cn/info/1026/15886.htm",
+  "fetch失败 教育科学学院 https://jky.hunnu.edu.cn/info/1061/4294.htm: HTTP Error 403: Forbidden",
+  "fetch失败 数学与统计学院 https://mc.hunnu.edu.cn/info/1576/8630.htm: HTTP Error 403: Forbidden",
+  "fetch失败 物理与电子科学学院 http://wdy.hunnu.edu.cn/info/1264/9385.htm: HTTP Error 403: Forbidden",
+  "fetch失败 化学化工学院 https://hgxy.hunnu.edu.cn/info/1131/11275.htm: HTTP Error 403: Forbidden",
+  "附件失败 生命科学学院 https://lifescience.hunnu.edu.cn/system/_content/download.jsp?urltype=news.Downl: HTTP Error 403: Forbidden",
+  "无数据 生命科学学院 https://lifescience.hunnu.edu.cn/info/1014/7724.htm",
+  "fetch失败 体育学院 https://tyxy.hunnu.edu.cn/info/1279/9656.htm: HTTP Error 403: Forbidden",
+  "fetch失败 音乐学院 https://yyxy.hunnu.edu.cn/info/1104/7307.htm: HTTP Error 403: Forbidden",
+  "附件失败 美术学院 https://msxy.hunnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAtta: HTTP Error 403: Forbidden",
+  "fetch失败 医学部 https://med.hunnu.edu.cn/info/1069/16611.htm: HTTP Error 403: Forbidden",
+  "fetch失败 第二附属医院 https://yjsy.hunnu.edu.cn/info/1028/16139.htm: HTTP Error 403: Forbidden",
+  "fetch失败 国际汉语文化学院 https://icclc.hunnu.edu.cn/info/1479/4750.htm: HTTP Error 403: Forbidden",
+  "fetch失败 马克思主义学院 https://mks.hunnu.edu.cn/info/1052/6524.htm: HTTP Error 403: Forbidden",
+  "fetch失败 信息科学与工程学院 https://cise.hunnu.edu.cn/info/1126/6748.htm: HTTP Error 403: Forbidden",
+  "fetch失败 化学化工学院 http://hgxy.hunnu.edu.cn/info/1131/12009.htm: HTTP Error 403: Forbidden",
+  "fetch失败 信息科学与工程学院 https://cise.hunnu.edu.cn/info/1126/7412.htm: HTTP Error 403: Forbidden",
+  "fetch失败 旅游学院 https://lyxy.hunnu.edu.cn/info/1059/10699.htm: HTTP Error 403: Forbidden",
+  "fetch失败 美术学院 https://msxy.hunnu.edu.cn/info/10434/92156.htm: HTTP Error 403: Forbidden"
+ ],
+ "totals": {
+  "fushi": 840,
+  "admit": 657
+ },
+ "mig": 90,
+ "rows": 32
+}

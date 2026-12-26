@@ -1,0 +1,1315 @@
+
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
+<title>物理与光电工程学院</title>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/jquery.js"></script>
+<link href="/wp-content/themes/wlxy/css/css.css" rel="stylesheet" type="text/css" />
+<!--    <link href="--><!--/css/css.css" rel="stylesheet" type="text/css" />-->
+
+    <SCRIPT src="/wp-content/themes/wlxy/js/jquery-1.7.2.min.js"></SCRIPT>
+<SCRIPT src="/wp-content/themes/wlxy/js/jquery.SuperSlide.js"></SCRIPT>
+<script type="text/javascript" src="/wp-content/themes/wlxy/js/koala.min.1.5.js"></script>
+<script language="javascript">
+	function tabChange(obj,id)
+{
+ var arrayli = obj.parentNode.getElementsByTagName("li"); //获取li数组
+ var arrayul = document.getElementById(id).getElementsByTagName("ul"); //获取ul数组
+ for(i=0;i<arrayul.length;i++)
+ {
+  if(obj==arrayli[i])
+  {
+   arrayli[i].className = "cli";
+   arrayul[i].className = "";
+  }
+  else
+  {
+   arrayli[i].className = "";
+   arrayul[i].className = "hidden";
+  }
+ }
+}
+</script>
+</head>
+
+
+<body>
+<!--logo-->
+<div class="top">
+  <div class="cont">
+    <div class="lf"><img src="/wp-content/themes/wlxy/images/logo.png" height="100" /></div>
+<!--    <div class="lf"><img src="--><!--/images/logo.png" style="height: 100px;" /></div>-->
+    <div class="rt sousuo">
+    <form method="get" id="searchform" action="https://www.fosu.edu.cn/spoe/">
+<input class="searchInput" type="text" value="输入关键字" name="s" id="s"/>
+<input type="image"src="/wp-content/themes/wlxy/images/sou.png"   onClick="if(document.forms['search'].searchinput.value=='- Search -')document.forms['search'].searchinput.value='';" alt="Search" />
+</form>
+<script type="text/javascript">
+$(document).ready(function(){
+// 当鼠标聚焦在搜索框
+$('#s').focus(
+function() {
+if($(this).val() == '输入关键字') {
+$(this).val('').css({color:"#454545"});
+}
+}
+// 当鼠标在搜索框失去焦点
+).blur(
+function(){
+if($(this).val() == '') {
+$(this).val('输入关键字').css({color:"#333333"});
+}
+}
+);
+});
+</script>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<!--导航-->
+
+<div class="dh">
+  <div class="m" style="height:45px">
+    <div class="nav">
+        <div id="nav" class="menu"><ul id="menu-%e5%b8%88%e8%b5%84%e9%98%9f%e4%bc%8d" class="menu"><li id="menu-item-14" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-home menu-item-14"><a href="http://www.fosu.edu.cn/spoe">首页</a></li>
+<li id="menu-item-5621" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5621"><a href="#">学院概况</a>
+<ul class="sub-menu">
+	<li id="menu-item-4213" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4213"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4205.html">学院概况</a></li>
+	<li id="menu-item-6031" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6031"><a href="https://www.fosu.edu.cn/spoe/gaikuang/1328.html">学院简介（英文版）</a></li>
+	<li id="menu-item-4245" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4245"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4223.html">学院领导</a></li>
+	<li id="menu-item-4243" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-4243"><a href="https://www.fosu.edu.cn/spoe/gaikuang/4237.html">院属部门</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4005" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4005"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gdxxgcx">光电信息工程系</a></li>
+		<li id="menu-item-4007" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4007"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/gyyzm">光源与照明系</a></li>
+		<li id="menu-item-4009" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4009"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/wlxx">物理学系</a></li>
+		<li id="menu-item-5329" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-5329"><a href="https://www.fosu.edu.cn/spoe/category/gaikuang/bumen/zhongxin">物理与光电实验教学中心</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6179" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6179"><a href="https://www.fosu.edu.cn/spoe/gaikuang/cyxy/6135.html">产业学院</a></li>
+</ul>
+</li>
+<li id="menu-item-5623" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5623"><a href="#">师资队伍</a>
+<ul class="sub-menu">
+	<li id="menu-item-4289" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4289"><a href="https://www.fosu.edu.cn/spoe/duiwu/4283.html">师资概况</a></li>
+	<li id="menu-item-21" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-21"><a href="https://www.fosu.edu.cn/spoe/category/duiwu/zhaoping">人才招聘</a></li>
+</ul>
+</li>
+<li id="menu-item-5625" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5625"><a href="#">教育教学</a>
+<ul class="sub-menu">
+	<li id="menu-item-6043" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6043"><a href="#">教学成果</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5767" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-5767"><a href="https://www.fosu.edu.cn/spoe/jyjx/jykt/7257.html">教研课题</a></li>
+		<li id="menu-item-7815" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-7815"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxcgj/4307.html">教学成果</a></li>
+		<li id="menu-item-9605" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-9605"><a href="https://www.fosu.edu.cn/spoe/jyjx/jxcg/jxhj-jxcg/9593.html">教学获奖</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6045" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-has-children menu-item-6045"><a href="https://www.fosu.edu.cn/spoe/jyjx/kcjs/5769.html">课程建设</a>
+	<ul class="sub-menu">
+		<li id="menu-item-5773" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5773"><a target="_blank" href="http://course.fosu.edu.cn/dxwlsy">大学物理实验</a></li>
+		<li id="menu-item-5777" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5777"><a target="_blank" href="http://course.fosu.edu.cn/gyyzm">光源与照明专业实验</a></li>
+		<li id="menu-item-5779" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5779"><a target="_blank" href="http://course.fosu.edu.cn/zmdq">光源电器原理与技术</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-6197" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6197"><a href="#">本科生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6913" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6913"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/4629.html">光电信息科学与工程专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8943" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8943"><a href="https://www.fosu.edu.cn/spoe/benke/gdzy/8931.html">专业介绍</a></li>
+		<li id="menu-item-6939" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6939"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/rcpyfa_gdzy">人才培养方案</a></li>
+		<li id="menu-item-6941" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6941"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/kcjs_gdzy">课程介绍</a></li>
+		<li id="menu-item-6943" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6943"><a href="https://www.fosu.edu.cn/spoe/category/benke/gdzy/zyrz_gdzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6915" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6915"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/4655.html">光源与照明专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8945" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8945"><a href="https://www.fosu.edu.cn/spoe/benke/gyzy/8935.html">专业介绍</a></li>
+		<li id="menu-item-6931" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6931"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/rcpyfa_gyzy">人才培养方案</a></li>
+		<li id="menu-item-6933" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6933"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/kcjs_gyzy">课程介绍</a></li>
+		<li id="menu-item-6935" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6935"><a href="https://www.fosu.edu.cn/spoe/category/benke/gyzy/zyrz_gyzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6917" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6917"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/4663.html">物理学专业</a>
+	<ul class="sub-menu">
+		<li id="menu-item-8947" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-8947"><a href="https://www.fosu.edu.cn/spoe/benke/wlxzy/8939.html">专业介绍</a></li>
+		<li id="menu-item-6921" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6921"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/rcpyfa_wlxzy">人才培养方案</a></li>
+		<li id="menu-item-6923" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6923"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/kcjs_wlxzy">课程介绍</a></li>
+		<li id="menu-item-6925" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-6925"><a href="https://www.fosu.edu.cn/spoe/category/benke/wlxzy/zyrz_wlxzy">专业认证</a></li>
+	</ul>
+</li>
+	<li id="menu-item-10325" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-10325"><a href="https://www.fosu.edu.cn/spoe/category/benke/zzyxz">转专业细则及计划数</a></li>
+</ul>
+</li>
+<li id="menu-item-6199" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-6199"><a href="#">研究生教育</a>
+<ul class="sub-menu">
+	<li id="menu-item-6217" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6217"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4301.html">学位点介绍</a></li>
+	<li id="menu-item-7603" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-7603"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjszs">研究生招生</a></li>
+	<li id="menu-item-9891" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-9891"><a href="#">硕士导师</a>
+	<ul class="sub-menu">
+		<li id="menu-item-9887" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9887"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gxgc">光学工程（学硕）</a></li>
+		<li id="menu-item-9889" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-9889"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/ssds/gdxx-ssds">光电信息工程（专硕）</a></li>
+	</ul>
+</li>
+	<li id="menu-item-6215" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6215"><a href="https://www.fosu.edu.cn/spoe/yanjiu/4293.html">研究生培养计划</a></li>
+	<li id="menu-item-8575" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-8575"><a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjscg">研究生成果</a></li>
+</ul>
+</li>
+<li id="menu-item-5629" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5629"><a href="#">科学研究</a>
+<ul class="sub-menu">
+	<li id="menu-item-4109" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4109"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjcg">研究成果</a></li>
+	<li id="menu-item-4107" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4107"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/huodong">学术活动</a></li>
+	<li id="menu-item-4103" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4103"><a href="https://www.fosu.edu.cn/spoe/category/kxyj/yjfx">研究方向</a></li>
+	<li id="menu-item-6015" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-6015"><a href="https://www.fosu.edu.cn/spoe/kxyj/sypt/5747.html">实验平台</a></li>
+</ul>
+</li>
+<li id="menu-item-7327" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-7327"><a href="#">粤港澳实验室</a>
+<ul class="sub-menu">
+	<li id="menu-item-10185" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10185"><a href="https://www.fosu.edu.cn/spoe/ygasys/7365.html">实验室简介</a></li>
+	<li id="menu-item-10187" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10187"><a href="https://www.fosu.edu.cn/spoe/ygasys/zzjg/8007.html">组织结构</a></li>
+	<li id="menu-item-10189" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-10189"><a href="https://www.fosu.edu.cn/spoe/ygasys/yjfx-%e7%b2%a4%e6%b8%af%e6%be%b3%e5%ae%9e%e9%aa%8c%e5%ae%a4/7991.html">研究方向</a></li>
+	<li id="menu-item-7337" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-7337"><a href="https://www.fosu.edu.cn/spoe/category/ygasys/ggl">公告栏</a></li>
+</ul>
+</li>
+<li id="menu-item-5631" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5631"><a href="#">党建工作</a>
+<ul class="sub-menu">
+	<li id="menu-item-4329" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-4329"><a href="https://www.fosu.edu.cn/spoe/dangjian/4325.html">基层组织</a></li>
+	<li id="menu-item-52" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-52"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/dangtai">党建动态</a></li>
+	<li id="menu-item-47" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-47"><a href="https://www.fosu.edu.cn/spoe/category/dangjian/lianzheng">廉政建设</a></li>
+</ul>
+</li>
+<li id="menu-item-5633" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5633"><a href="#">学生园地</a>
+<ul class="sub-menu">
+	<li id="menu-item-5791" class="menu-item menu-item-type-post_type menu-item-object-post menu-item-5791"><a href="https://www.fosu.edu.cn/spoe/xsyd/xgjj/5781.html">学工简介</a></li>
+	<li id="menu-item-55" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-55"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jiangzhu">奖助贷困</a></li>
+	<li id="menu-item-4147" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4147"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/dtx">党团学风采</a></li>
+	<li id="menu-item-4145" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4145"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/jycy">就业创业</a></li>
+	<li id="menu-item-4195" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4195"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/xlyz">心灵驿站</a></li>
+	<li id="menu-item-5635" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-5635"><a href="#">校友会</a>
+	<ul class="sub-menu">
+		<li id="menu-item-4151" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4151"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyxx">校友信息</a></li>
+		<li id="menu-item-4155" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4155"><a href="https://www.fosu.edu.cn/spoe/category/xyh/xyhd">校友活动</a></li>
+	</ul>
+</li>
+</ul>
+</li>
+<li id="menu-item-5659" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor menu-item-has-children menu-item-5659"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc">招生宣传</a>
+<ul class="sub-menu">
+	<li id="menu-item-4055" class="menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4055"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/bks">本科生</a></li>
+	<li id="menu-item-4057" class="menu-item menu-item-type-taxonomy menu-item-object-category current-post-ancestor current-menu-parent current-post-parent menu-item-4057"><a href="https://www.fosu.edu.cn/spoe/category/xsyd/zsxc/sss">硕士生</a></li>
+</ul>
+</li>
+</ul></div>      <div class="clear"> </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+
+<div class="ss">您现在的位置：<a href="https://www.fosu.edu.cn/spoe"  class="gray">首页</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/yanjiu">研究生教育</a>  >>  <a href="https://www.fosu.edu.cn/spoe/category/yanjiu/yjszs">研究生招生</a>  >>  正文</div>
+<!--校园新闻-->
+<div class="kuandu">
+  <div class="lf about">
+    <div class="information_slider">
+	
+		<div class="slider_title" id="slider_title">
+		<p>研究生教育</p>
+	</div>
+	
+	
+		<script type="text/javascript">
+			jQuery(document).ready(function($) {
+		 $nyLeftContent = $(".information_slider");
+          $nyLeftContent.append($("ul.menu >li.current-menu-item>ul").clone(true));
+          $nyLeftContent.append($("ul.menu >li.current-menu-ancestor>ul").clone(true));
+        //   $nyLeftContent.append($("ul.menu> li.current-post-ancestor>ul").clone(true));
+        //   var temp = $("div.nav li.current-post-parent").parent('ul');
+        //   $nyLeftContent.append($(temp).clone(true));
+
+          $nyLeftContent.show();
+
+          $nyLeftContent.find('ul li').mouseenter(function() {
+            $(this).addClass('active');
+          });
+          $nyLeftContent.find('ul li').mouseleave(function() {
+            $(this).removeClass('active');
+          });
+          $('#information_slider>ul:gt(0)').hide();
+        });		</script>	
+</div>
+
+  </div>
+  
+  <div class="rt aboutl">
+    <h1>
+      
+    </h1>
+    <div class="nei">
+                <h4>佛山科学技术学院物理与光电工程学院  2022年硕士研究生复试录取工作实施细则</h4>
+      <h5>发布时间：2022-03-30</h5>
+      <br />
+      <p class="MsoNormal" align="center" style="text-align:center">
+	<b>佛山科学技术学院物理与光电工程学院</b><b></b>
+</p>
+<p class="MsoNormal" align="center" style="text-align:center">
+	<b>2022年硕士研究生复试录取工作实施细则</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:32.15pt">
+	<b>&nbsp;</b>
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	一、<b>复试录取工作原则</b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1.坚持科学选拔的原则。积极探索并遵循高质量人才选拔规律，采取多样化的考查方式方法，确保生源质量。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2.坚持全面考查的原则。在对考生德智体基本情况全面考查的基础上，突出对专业素质、实践能力以及创新精神等方面的考核。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3.坚持客观评价的原则。专业能力、外语水平和综合素质的考查都要有量化的成绩。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	4.坚持公平公正的原则。做到政策透明、程序公正、结果公开、监督机制健全，维护考生的合法权益。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	5.坚持健康安全的原则。做好疫情防控工作、保证广大师生健康安全。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	二、<b>复试录取领导机构和工作执行机构</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>光学工程学位点成立光学工程学位点硕士研究生招生领导小组，全面负责复试录取工作。成立由导师为主体的光学工程复试工作小组对考生进行复试考核。</span> &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b>&nbsp;</b>
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	三、<b>各学科专业招生计划</b><b></b>
+</p>
+<table class="MsoNormalTable" border="1" cellspacing="0" style="width:447.25pt;border:none">
+<tbody>
+<tr>
+<td width="92" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">学位类型</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="146" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" style="text-indent:24pt">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">专业学科</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="119" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">计划招生人数</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="112" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">是否接受调剂</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="126" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">预计接受调剂人数</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+</tr>
+<tr>
+<td width="92" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">学术硕士</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="146" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">光学工程（学硕）</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="119" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">有</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">名额</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="112" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" style="text-indent:24pt">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">是</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="126" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">有</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">名额</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+</tr>
+<tr>
+<td width="92" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">专业硕士</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="146" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">电子信息（光电信息工程）</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="119" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">有</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">名额</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="112" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" style="text-indent:24pt">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">是</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt"></span>
+				</p>
+</td>
+<td width="126" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+					<span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">有</span><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12.0000pt">名额</span><b><span style="font-family:仿宋_GB2312;line-height:150%;font-size:12pt"></span></b>
+				</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p class="MsoNormal">
+	<b>&nbsp;</b>
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b>&nbsp;</b>
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b>四、各学科专业复试资格</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>通过中国研究生招生信息网调剂系统遴选调剂考生，调剂复试考生必须在复试前登陆中国研究生招生信息（</span>http://yz.chsi.com.cn/）调剂系统填写调剂申请，按规定程序进行操作。未在调剂系统办理登记手续并确认的调剂无效。根据专业学科缺额计划人数，在生源充裕的条件下，以不低于1:1.2的比例来确定调剂复试名单。调剂考试经择优确定后，名单另行公布。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	多批次滚动复试的，前一批次复试不合格者，不得参加同一专业下一批次复试。
+</p>
+<p class="MsoNormal" style="margin-left:32.1pt">
+	<b>五、复试日程安排及其说明</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1. 复试形式
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	我校以网络远程复试的形式对考生进行复试考核（原则上采用考官集中、考生进入各自独立的复试平台空间进行考试的模式）。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2. 复试时间
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<u><span>复试前一天</span></u>（具体时间安排以复试通知为准）：<span>考生线上报到和复试资格审查；复试资格审查合格的考生进行网上系统测试；</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<u><span>复试当天</span></u>（具体时间安排以复试通知为准）：<span>专业课基础测试、综合面试。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3.复试平台
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>复试采用的网络主平台为腾讯会议（双机位考试模式，具体要求见第</span>5点考试要求）测试。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>在考试主平台发生故障的情况下，启用备用平台：钉钉。由考务人员点对点逐一通知考生马上切换使用备用平台。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>复试前考生须提前在自己的电脑或手机上安装腾讯会议以及钉钉软件或</span>APP，用中国研究生招生信息网报名时填写的手机号注册腾讯会议账号以及钉钉账号，进行实名认证。每位考生将由考务人员考试当天将考试会议号独立分发。考生的专业课基础测试以及综合面试均在其分发的会议号网络空间进行。各考生请收到复试通知后实名添加工作人员微信号<span>（</span>Hwq900726），以便领取相关考场信息。若考生索取了非本人的会议号并进入非本人的考场网络空间，即视为考试作弊。
+</p>
+<p class="MsoNormal" style="text-indent:24.1000pt">
+	<b>4.网络远程复试考生相关准备要求：</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	（1）考生须选择安静、无干扰、光线适宜、网络信号良好、相对封闭的场所作为考生所在地考场进行复试。该场所在开考前15分钟，必须清场，只准考生单独在场所内，无其他人员。考生须全程配合考务人员转动双机位摄像头检查考试场所，确保无其他人员。<b>考生拒绝配合考务人员检查考试场所的，即视为考试作弊。</b>视频背景应整洁，无杂乱物品；光线明亮，不背光，能清晰看清考生面部和身体；周围无噪音，麦克风无杂音，能清晰准确听清考生作答。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	（2）考生须自行准备并调试好硬件设备（带摄像头和音箱功能的上网设备两部），建议笔记本电脑1部、智能手机（含相关支架）1<span>部；如若使用台式电脑则需配备摄像头、麦克风、音箱。复试全过程采用</span>“双机位”录音录像（全过程考生不准使用耳机），即：主机位（建议是笔记本电脑）从考生正前方拍摄，录制考生复试考核情况；配机位（建议是智能手机），从考生侧后方拍摄，录制考生复试考核实时环境。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	双机位示意图如下：
+</p>
+<p class="MsoNormal" style="text-indent:32.0000pt;background:#FFFFFF">
+	<img fetchpriority="high" decoding="async" width="427" height="374" src="https://www.fosu.edu.cn/spoe/wp-content/uploads/sites/68/2022/03/图片1-6.png" title="" align="" alt="" />&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:32.0000pt;background:#FFFFFF">
+	<img decoding="async" width="427" height="273" src="https://www.fosu.edu.cn/spoe/wp-content/uploads/sites/68/2022/03/图片2-2.png" title="" align="" alt="" />&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:32pt;background:#FFFFFF">
+	<b>&nbsp;</b>
+</p>
+<p class="MsoNormal" style="text-indent:32pt;background:#FFFFFF">
+	<b>5. 复试流程</b><b>&nbsp;</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b>&nbsp;</b><span>资格审查</span>→在线测试→候考→在线专业课基础测试→候考→在线综合面试。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>强调：考生全程在其指定会议号考试网络空间、考生所在地考试场所进行。未宣布考试结束前，考生不得离开会议号网络考试空间、所在地考试场所，并一直处于时刻在线状态（考生全程打开双机位视频及语音）。考官将依次进场进行专业课基础测试和综合面试。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>各环节的具体要求如下：</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>1）复试资格审查
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	复试资格审查要求：复试考生需于复试前一天<span>向复试学位点线上提交初试准考证、初试成绩单、身份证（正反面）、学历证（应届考生则为学生证）、大学学习成绩单、《诚信复试承诺书》（考生本人亲笔签名）等</span>PDF或JPG格式的扫描件包放于一个文件夹，文件命名为“姓名”统一发送到邮箱2317088547@qq.com<span>。材料发送成功以考生收到邮件回执为准。如未收到邮件回执，考生应主动电话、微信联系考务人员。办理报到并进行复试资格审查。能够同时提交毕业论文情况、科研成果情况、综合素质和思想品德鉴定情况、专家推荐信等补充材料的可以一并提交。考生学历</span>(籍)信息审核未通过的，应提供中国高等教育学历认证报告（或教育部学历证书电子注册备案表、教育部学籍在线验证报告等）。凡未进行复试资格审查或复试资格审查不通过的考生，不予复试。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>2）复试在线测试
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	资格审查合格的考生需于复试前一天（具体时间安排以复试通知为准）<span>在工作人员指引下进行远程面试系统在线测试，考生集中在同一会议号进行在线宣读本人亲笔签名的《诚信复试承诺书》（录音录像留存）；随后考生集中进行随机抽号确定复试顺序。《诚信复试承诺书》参考格式如下：</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>本人</span>XXX，已知悉全国硕士研究生招生考试属于国家教育考试，复试试题和相关考试内容等属于教育工作国家秘密范围，违反考试及保密有关管理规定者应接受法律和法规处罚，本人在此承诺遵守保密纪律，在整个复试期间不向其他考生互相转告复试试题和相关考试内容（所有录音录像均由校方操作，本人不私自录制音像文件）。本人同时承诺所提供的材料属实，不存在冒名顶替或请人现场指导等造假作弊行为，如有违反考试和保密纪律的行为，本人愿意承担一切责任和后果。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>考生亲笔签名：</span> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span>时间：</span> &nbsp;&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>3）在线专业课基础测试候考
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	考生须在<u><span>复试当天</span></u>（具体时间安排以复试通知为准）<span>自行进入考试会议号的网络空间、考生所在地考试场所进行等候指令，并调试好双机位的位置。复试在线测试后，工作人员将点对点向考生发送考试会议号。考生应考试前</span>15分钟进入考试会议号空间进行考试。考生至少考前提前15分钟做好各种准备，不按各学位点规定的时间等候或迟到者原则上依次插入队尾进行复试，最后一个考生复试结束15分钟后仍未能参加的，视为自动放弃复试资格。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>4）在线专业课基础测试
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>考生在各自的考试会议号网络空间等待专业课基础测试考官进入考场进行专业课基础测试。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>5）综合面试侯考
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>专业课基础测试结束后，考生不得离开考试会议号网络空间与考生所在地开场，须一直保持在线状态，等待综合面试考官进入考试会议号网络空间进行综合面试。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>6）综合面试
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>先进行英语口语及听力测试，再进行综合素质及能力测试。宣布面试结束后，考生才能退出考试会议号网络空间和考生所在地考场。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>特别注意：</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1）考生应按照我校要求提前调试好硬件设备和软件平台，并进行在线测试。考生在在线测试和正式复试期间都应至少提前15分钟进入在线等候状态。若因硬件设备或软件平台等客观因素需调整远程复试工作安排的，将另行通知；
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2）考生应按照抽签顺序进行复试考核，无特殊原因不得提前或推迟，除网络、设备等客观因素外，不得随意调整考生复试顺序。考生如有特殊情况应至少提前半小时与工作人员联系，无故缺考者视为放弃复试资格；
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3）考生在复试过程中全程保持当前程序在前台运行（锁定视频画面全屏显示），不得切换至其他应用程序，不得无故退出视频连线，并且复试全程考生应在视频可见范围，不得查看书本、笔记、小抄以及手机上的复习资料，遵守学位点关于会议号的使用要求。违反上述规定者可取消复试资格。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	6. 体检
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>考生体检工作在拟录取名单确定后进行，按国家有关规定执行。拟录取的考生应在复试结束后</span>14日内将在所在地二级甲等以上医院出具的体检报告PDF或JPG格式扫描件提交到邮箱2317088547@qq.com<span>，并在入学时参加我校统一组织的体检，不符合录取要求者取消录取资格。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b>六、调剂</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（一）调剂基本原则</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1．按照教育部和学校有关规定，第一志愿上线生源不足或经复试后合格生源不足的学科专业可启动调剂复试（视调剂生源情况可采取多批次滚动复试方式）。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2．满足调剂要求的考生须通过中国研究生招生信息网调剂服务系统提交调剂志愿并在我校规定的时间内回复确认参加复试方为有效（逾期回复的视为放弃复试资格）。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（二）调剂生源要求</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>参加调剂复试的考生须满足以下要求：</span> &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1.符合我校2022年硕士研究生招生章程中规定的调入专业的报考条件。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2.考生初试单科、总分数均达到2022年国家A类地区复试分数线。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3.调入专业与第一志愿报考专业相同或相近。<b><u><span>申请调剂光学工程专业的考生第一志愿报考专业应在同一学科门类范围内，即</span>08代码的各专业。申请调剂电子信息（光电信息工程）专业的考生第一志愿报考专业应在同一学科门类范围内，即电子信息一级学科代码0854下属的所有领域。</u></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	4.初试科目与调入专业初试科目相同或相近，其中统考科目原则上应当相同。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	5.第一志愿报考照顾专业(指体育学及体育硕士，中医学、中西医结合及中医硕士，工学照顾专业)的考生若调剂出本类照顾专业，其初试成绩必须达到调入地区该照顾专业所在学科门类(类别)的全国初试成绩基本要求。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	6.报考“少数民族高层次骨干人才计划”的考生不得调剂到该计划以外录取。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	7.我校2022年硕士研究生招生计划均为全日制普通计划，没有“退役大学生士兵”专项计划。报考“退役大学生士兵”专项计划的考生，申请调剂到普通计划录取，其初试成绩须达到调入地区相关专业所在学科门类（专业学位类别）的全国初试成绩基本要求。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	8.参加单独考试(含强军计划、援藏计划)的考生不得调剂。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b><span>七、破格复试</span> </b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	(一)破格复试原则
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>生源（含调剂生源）充足的情况下，学校原则上不进行破格复试和录取。确属具有突出培养潜质的特殊人才，经学校硕士研究生招生领导小组审核同意，由相关学位点组织复试考核，通过后将确定的拟录取名单在本学位点所在学院及研究生学院网站公示，并详细说明考生个人信息及破格理由。公示时间不少于</span>10个工作日。公示无异议后，报学校硕士研究生招生领导小组审定。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	(二) 破格复试条件
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1.初试公共科目成绩略低于《全国初试成绩基本要求》，专业科目成绩特别优异或在科研创新方面具有突出表现，且为第一志愿报考我校的考生，在其所报考的学科专业合格生源不充足的条件下，可申请破格复试。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2.破格初试分数要求：单科下调5分或总分下调10分，且不允许双破格，破格复试考生不得调剂。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b><span>八、复试考核内容、程序及相关考核标准</span> &nbsp;</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（一）专业课基础测试</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>采用远程面试作答（现场抽取试题，面试形式作答）。考试时间一般为</span>8-10分钟，满分为50分。同等学力考生加试，每门科目考生作答时间一般为8-10分钟，满分为100分。同等学力考生加试安排在专业课基础测试结束后接着进行（远程面试作答，参照专业课基础测试的要求进行）。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（二）综合面试</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>采用远程面试形式进行，包括英语口语及听力测试（</span>50分）、综合素质及能力测试（200分）两部分。每名考生综合面试的时间8-10分钟，满分为250分。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;<span>1.英语口语及听力测试 &nbsp;</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>1）方式与时间：考官根据考生的抽签号从复试题库中抽取抽签号题目，采用英语方式提问，考生须用英语答题。 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>2）评分标准及满分：每个考官根据考生英语回答问题过程表现出来的英语口语和听力状况，给予综合评分，满分50分。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2. 综合素质及能力测试 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>1）方式与时间：以谈话方式进行。 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>2）评分标准及满分：每个考官根据考生在谈话过程表现出来的综合素质、实践能力、人格特质等情况，给予综合评分，满分200分。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>面试成绩为英语口语及听力测试成绩与综合素质及能力测试成绩之和。</span> &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>复试总成绩为专业课基础测试成绩与综合面试成绩之和。</span> &nbsp;&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24.1pt">
+	<b><span>九、评分标准</span> </b>&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>专业课基础测试评分标准参见表</span>1，考生面试综合成绩由英语口语及听力测试成绩和综合素质与能力测试成绩相加而成，具体的评分标准参见表2和表3。每一单项成绩取复试小组成员给定相应单项分值的平均值。（面试专家当场独立评分，去掉1个最高分、去掉1个最低分）。
+</p>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	表1专业课基础测试评分标准&nbsp;
+</p>
+<div align="center">
+<table class="MsoNormalTable" border="1" cellspacing="0" style="width:426.1pt;border:none">
+<tbody>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">等级</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">评分标准</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">成绩评定</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">优秀</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题完整正确</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">45-50</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">良好</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题比较正确</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">40-45</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">中等</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题基本正确</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">35-40</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">能基本理解问题，并做出部分回答。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">30-35</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="73" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="385" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不能理解和回答问题，或答非所问。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">30</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	<b>&nbsp;</b>&nbsp;<b>&nbsp;</b>&nbsp;<b></b>
+</p>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	表2英语口语及听力测试评分标准
+</p>
+<div align="center">
+<table class="MsoNormalTable" border="1" cellspacing="0" style="width:426.1pt;border:none">
+<tbody>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">等级</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">评分标准</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">成绩评定</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">优秀</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题完整正确，能用英文流畅回答。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">45-50</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">良好</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题比较正确，能用英文基本流畅回答。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">40-45</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">中等</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">理解问题基本正确，能用英文基本流畅回答，语法有错误。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">35-40</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">能基本理解问题，并做出部分回答，语法有明显错误。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">30-35</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="87" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="371" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不能用英语回答问题，或答非所问。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="109" valign="top" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">30</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	<b></b>
+</p>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	<b></b>
+</p>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+	表3综合素质与能力测试评分标准
+</p>
+<div align="center">
+<table class="MsoNormalTable" border="1" cellspacing="0" style="width:495.45pt;border:none">
+<tbody>
+<tr>
+<td width="72" valign="top" rowspan="2" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:宋体;font-size:12.0000pt">&nbsp;&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">等级</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="588" valign="center" colspan="5" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">评价指标与评分标准</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="111" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">专业理论基础水平</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">60</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">创新精神与创新能力</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">50</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">专业与社会实践经历</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">40</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">表达能力与社交礼仪</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">30</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">心理素质</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">20</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="72" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">优秀</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="111" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">专业理论基础扎实、基本概念清晰。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">54-60</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具有丰富的创新实践经历，取得了较多的创新成果。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">45-50</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具有丰富的专业与社会实践经验，实践与动手能力强。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">36-40</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">表达能力与表现力强，着装与行为举止得当。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">27-30</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">热情开朗、冷静自信，应变能力和行为控制能力强。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">18-20</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="72" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">良好</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="111" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">专业理论基础较扎实，基本概念较清晰。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">48-54</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具有较丰富的创新实践经历，取得一定的创新成果。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">40-45</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具有较丰富的专业与社会实践经验，实践与动手能力较强。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">32-36</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">表达能力与表现力较强，着装与行为举止较为得当。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">24-27</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">乐观自信，应变能力和行为控制能力较强。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">16-18</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="72" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">中等</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="111" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">专业理论基础尚扎实，基本概念尚清晰。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">42-48</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">参与过创新性实践活动，取得了初步的创新性成果。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">35-40</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">参与过专业与社会实践经验，具备基本的实践与动手能力。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">28-32</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">表达能力与表现力尚可，着装与行为举止较为得当。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">21-24</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具备一定的自信心，能较好控制自己的言行。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">14-16</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="72" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal" align="center" style="text-indent:24.1000pt;text-align:center">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="111" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">有一定的专业理论基础与基本概念。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">36-42</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">未完整参与过创新性实践活动。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">30-35</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">参与过专业与社会实践活动。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">24-28</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">具备基本的表达能力与表现力，着装与行为举止基本得当。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">18-21</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid windowtext">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">自信心不足、但能控制自己的言行。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">12-14</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+<tr>
+<td width="72" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal" style="text-indent:12.0000pt">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不及格</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="111" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">缺乏基本的专业理论基础与基本概念。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">36</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="116" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">未曾参与过创新性实践活动。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">30</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="124" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">未曾参与专业与社会实践活动。（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">24</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="120" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">不能清楚表达自己的观点，缺乏基本的表现力与社交能力。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">18</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">&nbsp;&nbsp;</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+<td width="115" valign="center" style="border:1.0000pt solid #000000">
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">缺乏必要的自信心、无法控制自己的言行。</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+<p class="MsoNormal">
+						<span style="font-family:仿宋_GB2312;font-size:12.0000pt">（</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">12</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt">分以下）</span><span style="font-family:仿宋_GB2312;font-size:12.0000pt"></span>
+					</p>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="MsoNormal" style="background:#FFFFFF">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="margin-left:60.1pt;text-indent:-36pt">
+	十、&nbsp;<b>成绩计算及录取原则</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1.复试总成绩计算方法 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>复试总成绩＝专业课基础测试成绩</span>+综合面试成绩。 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2.录取总成绩计算方法
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>录取总成绩＝初试总成绩</span>×0.5＋复试总成绩×0.5
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3.成绩公布
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>原则上每批次复试结束后</span>48小时内公布考生复试成绩。 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	4.录取原则
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	1)严格按照各批次复试考生录取总成绩由高到低排序确定各批次拟录取考生名单（第一志愿考生与调剂考生分别排序，优先录取复试合格的第一志愿考生）。 录取总成绩相同按考生初试总成绩从高至低顺序录取。<span>录取总成绩、初试总成绩均相同时，则依次优先录取初试英语成绩较高者、业务课一成绩较高者、业务课二成绩较高者。</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2)有下列情况之一者，不予录取： &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>1）复试总成绩低于180分视为不合格，不予录取； &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>2）同等学力考生加试课程的成绩不计入复试总成绩，低于60分视为不合格，不合格者不予录取； &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>3）思想政治素质和道德品质审查不合格不予录取； &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>4）体检不合格或不参加体检者； &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>5）考生在收到我校通过中国研究生招生信息网调剂服务系统发出“待录取”通知，必须在12小时内通过中国研究生招生信息网调剂服务系统确认接受“待录取”通知，逾期视为放弃拟录取资格。（在招生计划内，允许复试合格的考生替补录取）。已在中国研究生招生信息网调剂服务系统确认其他高校拟录取的考生不得调回我校录取；
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>6）因提供虚假材料、提供的资料不全或有其他问题，由此导致最终录取资格审核不通过的，不予录取，考生责任自负；
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>7）应届考生入学报到时未获得本科毕业证书者，取消录取资格。 &nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>（</span>8）对在复试过程中有违规行为的考生，一经查实，严肃处理，取消录取资格，并记入《考生考试诚信档案》。入学后3个月内对所有考生进行全面复查，复查不合格的，取消学籍；情节严重的，移交有关部门调查处理。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	3) 研究生学院统一组织对考生现实表现情况材料和考生档案材料函调。拟录取名单确定后，学位点将向拟录取的考生发放由研究生学院出具并加盖公章的政审函及调档函PDF格式扫描件，考生应尽快将政审函和调档函彩色打印后交档案所在单位，并在复试结束后14日内（集中快递到指定联系人），将档案所在单位人事部门或政工部门出具并加盖公章的现实表现情况材料以PDF或JPG格式扫描件提交至学位点，考生档案材料应在2022年8月31日<span>前以机要方式或</span>EMS档案专递方式将寄至学位点。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	应特别注明：因录取名额限制，有可能会出现被录取的最后一名和被淘汰的第一名录取总成绩相同的情况。对于这种情况怎么处理，各学院一定要在实施细则中说明规则，是看初试总成绩（即录取总成绩相同的，初试成绩高者排在前面）或初试某一科单科成绩，还是加面试或其他。<b></b>
+</p>
+<p class="MsoNormal" style="margin-left:32.1pt">
+	<b>十一、其他须说明的事项</b><b></b>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;<span>1.申诉和监督方式 &nbsp;</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>复试录取结束后，拟录取名单在我校研究生院网站统一公示</span>10个工作日。学校确保相关沟通渠道畅通，公布相关咨询、申诉和举报的联系方式，接受社会和考生监督。考生如对复试录取结果有异议，应在相关公告公布后3个工作日内向我校提出书面申诉申请，一般在7个工作日内作出答复。
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	学院纪委联系方式：
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	联系人：韩老师
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>电话：</span>18927279386
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>邮政编码：</span>528225
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>地址：广东省佛山市南海区广云路</span>33号佛山科学技术学院仙溪校区B2–224
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	2. 光学工程学位点联系方式
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>联系人：黄老师</span>
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>联系电话：</span>13702909649&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>邮政编码：</span>528225
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	<span>地址：广东省佛山市南海区广云路</span>33号佛山科学技术学院仙溪校区B2–229
+</p>
+<p class="MsoNormal" style="text-indent:24pt">
+	&nbsp;
+</p>
+<p class="MsoNormal" style="text-indent:204pt">
+	佛山科学技术学院物理与光电工程学院
+</p>
+<p class="MsoNormal" style="text-indent:240pt">
+	2022 年3 月30 日</p>
+      <div class="pian">
+        <font>上一篇：</font><a href="https://www.fosu.edu.cn/spoe/dongtai/8759.html" rel="prev">学院举行2022年研究生入学考试报考指导会</a><br />
+        <font>下一篇：</font><a href="https://www.fosu.edu.cn/spoe/xsyd/zsxc/sss/9327.html" rel="next">物理与光电工程学院 2022年全日制硕士研究生调剂公告（一）</a>      </div>
+              </div>
+  </div>
+  <div class="clear"> </div>
+</div>
+
+<script language="JavaScript" type="text/javascript">
+    // 文章幻灯片的缩略图
+	window.onload = function() {
+        var ml_length = $('.nr_text .flexslider .slides li').size();
+        for (var i = 0; i < ml_length; ++i) {
+            $('.nr_text .flexslider .flex-control-nav li')
+            .eq(i).append($(".nr_text .flexslider>ul.slides li").eq(i).find('img').clone(true));
+        }
+	};
+</script>
+
+<div class="footer-box">
+  <div class="footer">
+    
+    <div class="contact">
+      <div class="title"><img src="/wp-content/themes/wlxy/images/kf.png"/>联系方式</div>
+      <h3>0757-82716895</h3>
+      <ul>
+        <li>邮编：528231</li>
+        <li>传真：0757-82716895</li>
+        <li>E-MAIL:gjcyyjlb@126.com</li>
+        <li>地址：广东省佛山市南海狮山广云路33号佛山大学（仙溪校区）物理与光电工程学院</li>
+      </ul>
+    </div>
+    <div class="clear"></div>
+  </div>
+</div>
+<div class="copy-right-box">版权所有  物理与光电工程学院</div>
+</body>
+</html>

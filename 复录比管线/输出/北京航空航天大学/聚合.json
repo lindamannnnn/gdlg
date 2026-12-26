@@ -1,0 +1,91 @@
+{
+ "stats": {
+  "生物与医学工程学院": {
+   "articles": 0,
+   "used": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "人工智能学院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 42,
+   "admit": 40
+  },
+  "新媒体艺术与设计学院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 9,
+   "admit": 5
+  },
+  "数学科学学院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 17,
+   "admit": 10
+  },
+  "人文社会科学学院": {
+   "articles": 1,
+   "used": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "交通科学与工程学院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 63,
+   "admit": 50
+  },
+  "中法工程师学院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 1,
+   "admit": 1
+  },
+  "无人系统研究院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 46,
+   "admit": 34
+  },
+  "航空发动机研究院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 13,
+   "admit": 4
+  },
+  "马克思主义学院": {
+   "articles": 0,
+   "used": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "空间与地球科学学院": {
+   "articles": 0,
+   "used": 0,
+   "fushi": 0,
+   "admit": 0
+  },
+  "大科学装置研究院": {
+   "articles": 1,
+   "used": 1,
+   "fushi": 64,
+   "admit": 47
+  },
+  "杭州国际创新研究院": {
+   "articles": 0,
+   "used": 0,
+   "fushi": 0,
+   "admit": 0
+  }
+ },
+ "problems": [
+  "直链失败 航空科学与工程学院 https://ase.buaa.edu.cn/info/1135/7281.htm: Can't find workbook in OLE2 compound document"
+ ],
+ "totals": {
+  "fushi": 306,
+  "admit": 231
+ },
+ "mig": 95,
+ "rows": 64
+}
