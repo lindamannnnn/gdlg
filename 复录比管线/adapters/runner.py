@@ -100,9 +100,13 @@ def main(cfg_path):
             pass
         tables = parse_any(local)
         rows_all, st = [], {'files_tables': len(tables)}
+        inherited = None  # 跨页续页继承列映射
         for t in tables:
             rows, s2 = parse_both_ends_table(t, college=src.get('college', ''),
-                                             default_direction=src.get('direction', ''))
+                                             default_direction=src.get('direction', ''),
+                                             inherited_cols=inherited)
+            if isinstance(s2, dict) and s2.get('_cols'):
+                inherited = s2['_cols']
             rows_all.extend(rows)
         stats[fn] = {'tables': len(tables), 'rows': len(rows_all), 'college': src.get('college', '')}
         all_rows.extend(rows_all)

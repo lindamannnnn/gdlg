@@ -299,16 +299,17 @@ CODE_RE = re.compile(r'[（(]?(\d{6}|\d{5}Z\d|\d{4}Z\d{2}|\d{5}[A-Z]\d?)[）)]?'
 ADMIT_YES = {'是', '拟录取', '录取', '同意录取', '通过'}
 ADMIT_NO = {'否', '不录取', '不予录取', '未录取', '淘汰', '不通过', '候补', '递补', '放弃'}
 
-def parse_both_ends_table(table, college='', default_direction=''):
+def parse_both_ends_table(table, college='', default_direction='', inherited_cols=None):
     """通用「复试结果单表」解析。
     识别列：专业(代码+名称)、学习方式、考生编号、姓名、复试成绩、是否拟录取/录取结果、备注。
     行级输出 std rows: {college, code, major, direction, cand, kind, note}
       - 复试成绩为数字（含0）→ kind='复试'
       - 录取列 ∈ ADMIT_YES → 追加 kind='拟录取'，备注含'调剂'→ note='tiaoji'
       - 复试成绩为'缺考'/'——' 且录取为否 → 不计复试（记 note='缺考' 跳过）
-    返回 (rows, stats)
+    inherited_cols: 上一页表格解析出的列映射（PDF 跨页续页无表头时继承使用）。
+    返回 (rows, stats)，stats['_cols'] 为本次使用的列映射，可传给下一页。
     """
-    if not table or len(table) < 2:
+    if not table or len(table) < 1:
         return [], {'reason': 'empty'}
     # 找表头行：含「考生编号」或「是否拟录取」或「录取结果」的行
     hi = None
@@ -318,37 +319,48 @@ def parse_both_ends_table(table, college='', default_direction=''):
             hi = i
             break
     if hi is None:
-        return [], {'reason': 'no_header'}
-    header = [_norm(c) for c in table[hi]]
-    col = {'cand': None, 'name': None, 'major': None, 'mode': None,
-           'fushi': None, 'admit': None, 'note': None, 'code': None}
-    for j, h in enumerate(header):
-        if col['cand'] is None and ('考生编号' in h or '准考证' in h):
-            col['cand'] = j
-        elif col['name'] is None and h in ('姓名', '考生姓名'):
-            col['name'] = j
-        elif col['mode'] is None and ('学习方式' in h or '学习形式' in h):
-            col['mode'] = j
-        elif col['fushi'] is None and (h == '复试成绩' or h == '复试总成绩' or h == '复试总分'):
-            col['fushi'] = j
-        elif col['admit'] is None and ('是否拟录取' in h or '录取结果' in h or '拟录取情况' in h
-                                       or '录取情况' in h or h == '是否录取' or '是否拟录' in h
-                                       or '拟录取意见' in h or '录取意见' in h
-                                       or h in ('拟录取', '录取', '是否拟录取（是/否）')):
-            col['admit'] = j
-        elif col['note'] is None and h in ('备注', '说明'):
-            col['note'] = j
-        elif col['major'] is None and ('专业' in h and ('名称' in h or h in ('复试专业', '报考专业', '专业', '拟录取专业', '录取专业', '拟录取专业代码及名称'))):
-            col['major'] = j
-        elif col['code'] is None and h in ('专业代码', '报考专业代码'):
-            col['code'] = j
-    if col['cand'] is None or col['admit'] is None:
-        return [], {'reason': 'missing_cols', 'header': header}
+        # 跨页续页：无表头但首行含考生编号，继承上一页列映射
+        if inherited_cols and len(table) > 0 and CAND_RE2.search(' '.join(table[0])):
+            col = inherited_cols
+            start = 0
+        else:
+            return [], {'reason': 'no_header'}
+    else:
+        start = None  # 下面正常流程确定
+    if hi is not None:
+        header = [_norm(c) for c in table[hi]]
+        col = {'cand': None, 'name': None, 'major': None, 'mode': None,
+               'fushi': None, 'admit': None, 'note': None, 'code': None}
+        for j, h in enumerate(header):
+            if col['cand'] is None and ('考生编号' in h or '准考证' in h):
+                col['cand'] = j
+            elif col['name'] is None and h in ('姓名', '考生姓名'):
+                col['name'] = j
+            elif col['mode'] is None and ('学习方式' in h or '学习形式' in h):
+                col['mode'] = j
+            elif col['fushi'] is None and (h == '复试成绩' or h == '复试总成绩' or h == '复试总分'):
+                col['fushi'] = j
+            elif col['admit'] is None and ('是否拟录取' in h or '录取结果' in h or '拟录取情况' in h
+                                           or '录取情况' in h or h == '是否录取' or '是否拟录' in h
+                                           or '拟录取意见' in h or '录取意见' in h
+                                           or h in ('拟录取', '录取', '是否拟录取（是/否）')):
+                col['admit'] = j
+            elif col['note'] is None and h in ('备注', '说明'):
+                col['note'] = j
+            elif col['major'] is None and ('专业' in h and ('名称' in h or h in ('复试专业', '报考专业', '专业', '拟录取专业', '录取专业', '拟录取专业代码及名称'))):
+                col['major'] = j
+            elif col['code'] is None and h in ('专业代码', '报考专业代码'):
+                col['code'] = j
+        if col['cand'] is None or col['admit'] is None:
+            return [], {'reason': 'missing_cols', 'header': header}
+        data_rows = table[hi + 1:]
+    else:
+        data_rows = table
     # 专业列可能拆成 专业+专业名称 两列；major 优先含名称的列
     rows = []
     cur_major, cur_mode = '', default_direction
     n_yes = n_no = n_skip = 0
-    for r in table[hi + 1:]:
+    for r in data_rows:
         if not any(r):
             continue
         cand_m = None
@@ -400,7 +412,7 @@ def parse_both_ends_table(table, college='', default_direction=''):
                          'note': 'tiaoji' if '调剂' in (note_v + admit_v) else ''})
         else:
             n_no += 1
-    return rows, {'yes': n_yes, 'no': n_no, 'absent': n_skip}
+    return rows, {'yes': n_yes, 'no': n_no, 'absent': n_skip, '_cols': col}
 
 def parse_any(path):
     """按扩展名解析文件 → list[table]"""

@@ -99,6 +99,7 @@ def parse_fushi_file(path, college):
     """复试名单文件 → {(code, major, mode): set(cand)}，剔特殊计划。"""
     out = {}
     tables = parse_any(path)
+    last_hdr = None  # 跨页续页继承表头
     for t in tables:
         hdr, start = None, 0
         for i, r in enumerate(t[:12]):
@@ -108,7 +109,11 @@ def parse_fushi_file(path, college):
                 hdr, start = cells, i
                 break
         if hdr is None:
-            continue
+            if last_hdr is None or not t:
+                continue
+            hdr, start = last_hdr, -1  # start+1=0 从首行读
+        else:
+            last_hdr = hdr
 
         def col(*keys):
             for k in keys:

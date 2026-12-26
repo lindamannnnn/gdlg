@@ -129,6 +129,7 @@ def tables_of(path):
 
 def parse_fushi_tables(tables, college, direction):
     rows = []
+    last_header = None  # 跨页续页继承表头
     for t in tables:
         hi = None
         for i, r in enumerate(t[:8]):
@@ -136,8 +137,14 @@ def parse_fushi_tables(tables, college, direction):
                 hi = i
                 break
         if hi is None:
-            continue
-        header = [re.sub(r'\s+', '', c or '') for c in t[hi]]
+            if last_header is None or not t or not CAND.search(' '.join(' '.join(x or '' for x in r) for r in t[:3])):
+                continue
+            header = last_header
+            data_start = 0
+        else:
+            header = [re.sub(r'\s+', '', c or '') for c in t[hi]]
+            last_header = header
+            data_start = hi + 1
 
         def col(*kws):
             for j, hh in enumerate(header):
@@ -151,7 +158,7 @@ def parse_fushi_tables(tables, college, direction):
         c_note = col('备注')
         if c_cand is None:
             continue
-        for r in t[hi + 1:]:
+        for r in t[data_start:]:
             r = list(r) + [''] * (len(header) - len(r))
             m = CAND.search(r[c_cand] or '') or CAND.search(' '.join(r))
             if not m:
@@ -256,6 +263,7 @@ def main():
         save_raw(SCHOOL, 'admit_all.pdf',
                  fetch('https://yz.ujs.edu.cn' + m.group(1)))
     n_ad = 0
+    last_header = None  # 跨页续页继承表头
     for _, t in parse_pdf_tables(ap):
         hi = None
         for i, r in enumerate(t[:3]):
@@ -263,8 +271,14 @@ def main():
                 hi = i
                 break
         if hi is None:
-            continue
-        header = [re.sub(r'\s+', '', c or '') for c in t[hi]]
+            if last_header is None or not t or not CAND.search(' '.join(' '.join(x or '' for x in r) for r in t[:3])):
+                continue
+            header = last_header
+            data_start = 0
+        else:
+            header = [re.sub(r'\s+', '', c or '') for c in t[hi]]
+            last_header = header
+            data_start = hi + 1
 
         def col(*kws):
             for j, hh in enumerate(header):
@@ -273,7 +287,7 @@ def main():
             return None
         c_col, c_cand = col('院系所'), col('考生编号')
         c_code, c_maj, c_mode = col('专业代码'), col('专业名称'), col('学习方式')
-        for r in t[hi + 1:]:
+        for r in t[data_start:]:
             r = list(r) + [''] * (len(header) - len(r))
             m = CAND.search(r[c_cand] or '') if c_cand is not None else None
             if not m:
