@@ -217,5 +217,200 @@ def next_mig_no():
         nums.append(int(os.path.basename(p)[:4]))
     return max(nums) + 1 if nums else 1
 
+# ---------- 通用「单表双端」解析器（B类学校学院级名单） ----------
+
+def html_tables(html):
+    """HTML → list[table]，table = list[list[str]]。处理 rowspan/colspan 简单展开。"""
+    from html.parser import HTMLParser
+
+    class TP(HTMLParser):
+        def __init__(self):
+            super().__init__()
+            self.tables = []
+            self._t = None
+            self._row = None
+            self._cell = None
+            self._rs = {}   # rowspan carry: col_idx -> (remaining, text)
+
+        def handle_starttag(self, tag, attrs):
+            a = dict(attrs)
+            if tag == 'table':
+                self._t = []
+            elif tag == 'tr' and self._t is not None:
+                self._row = []
+                self._col = 0
+            elif tag in ('td', 'th') and self._row is not None:
+                txt = ''
+                cs = int(a.get('colspan', 1) or 1)
+                rs = int(a.get('rowspan', 1) or 1)
+                self._cell = [txt, cs, rs]
+            elif tag == 'br' and self._cell is not None:
+                self._cell[0] += ' '
+
+        def handle_data(self, data):
+            if self._cell is not None:
+                self._cell[0] += data
+
+        def handle_endtag(self, tag):
+            if tag in ('td', 'th') and self._cell is not None and self._row is not None:
+                txt, cs, rs = self._cell
+                # fill from rowspan carries first
+                while self._col in self._rs:
+                    rem, t2 = self._rs[self._col]
+                    self._row.append(t2)
+                    if rem - 1 > 0:
+                        self._rs[self._col] = (rem - 1, t2)
+                    else:
+                        del self._rs[self._col]
+                    self._col += 1
+                for k in range(cs):
+                    self._row.append(txt.strip())
+                    if rs > 1:
+                        self._rs[self._col] = (rs - 1, txt.strip())
+                    self._col += 1
+                self._cell = None
+            elif tag == 'tr' and self._row is not None:
+                # flush remaining carries
+                while self._rs and self._col in self._rs:
+                    rem, t2 = self._rs[self._col]
+                    self._row.append(t2)
+                    if rem - 1 > 0:
+                        self._rs[self._col] = (rem - 1, t2)
+                    else:
+                        del self._rs[self._col]
+                    self._col += 1
+                self._t.append(self._row)
+                self._row = None
+                self._rs = {}
+            elif tag == 'table' and self._t is not None:
+                self.tables.append(self._t)
+                self._t = None
+
+    p = TP()
+    p.feed(html)
+    return p.tables
+
+def _norm(s):
+    return re.sub(r'\s+', '', s or '')
+
+CAND_RE2 = re.compile(r'(?:^|\D)(\d{15})(?:\D|$)')
+CODE_RE = re.compile(r'[（(]?(\d{6}|\d{5}Z\d|\d{4}Z\d{2}|\d{5}[A-Z]\d?)[）)]?')
+
+ADMIT_YES = {'是', '拟录取', '录取', '同意录取', '通过'}
+ADMIT_NO = {'否', '不录取', '不予录取', '未录取', '淘汰', '不通过', '候补', '递补', '放弃'}
+
+def parse_both_ends_table(table, college='', default_direction=''):
+    """通用「复试结果单表」解析。
+    识别列：专业(代码+名称)、学习方式、考生编号、姓名、复试成绩、是否拟录取/录取结果、备注。
+    行级输出 std rows: {college, code, major, direction, cand, kind, note}
+      - 复试成绩为数字（含0）→ kind='复试'
+      - 录取列 ∈ ADMIT_YES → 追加 kind='拟录取'，备注含'调剂'→ note='tiaoji'
+      - 复试成绩为'缺考'/'——' 且录取为否 → 不计复试（记 note='缺考' 跳过）
+    返回 (rows, stats)
+    """
+    if not table or len(table) < 2:
+        return [], {'reason': 'empty'}
+    # 找表头行：含「考生编号」或「是否拟录取」或「录取结果」的行
+    hi = None
+    for i, row in enumerate(table[:5]):
+        joined = _norm(''.join(row))
+        if ('考生编号' in joined or '准考证' in joined) and ('录取' in joined or '复试' in joined):
+            hi = i
+            break
+    if hi is None:
+        return [], {'reason': 'no_header'}
+    header = [_norm(c) for c in table[hi]]
+    col = {'cand': None, 'name': None, 'major': None, 'mode': None,
+           'fushi': None, 'admit': None, 'note': None, 'code': None}
+    for j, h in enumerate(header):
+        if col['cand'] is None and ('考生编号' in h or '准考证' in h):
+            col['cand'] = j
+        elif col['name'] is None and h in ('姓名', '考生姓名'):
+            col['name'] = j
+        elif col['mode'] is None and ('学习方式' in h or '学习形式' in h):
+            col['mode'] = j
+        elif col['fushi'] is None and (h == '复试成绩' or h == '复试总成绩' or h == '复试总分'):
+            col['fushi'] = j
+        elif col['admit'] is None and ('是否拟录取' in h or '录取结果' in h or '拟录取情况' in h
+                                       or '录取情况' in h or h == '是否录取' or '是否拟录' in h):
+            col['admit'] = j
+        elif col['note'] is None and h in ('备注', '说明'):
+            col['note'] = j
+        elif col['major'] is None and ('专业' in h and ('名称' in h or h in ('复试专业', '报考专业', '专业', '拟录取专业', '拟录取专业代码及名称'))):
+            col['major'] = j
+        elif col['code'] is None and h in ('专业代码', '报考专业代码'):
+            col['code'] = j
+    if col['cand'] is None or col['admit'] is None:
+        return [], {'reason': 'missing_cols', 'header': header}
+    # 专业列可能拆成 专业+专业名称 两列；major 优先含名称的列
+    rows = []
+    cur_major, cur_mode = '', default_direction
+    n_yes = n_no = n_skip = 0
+    for r in table[hi + 1:]:
+        if not any(r):
+            continue
+        cand_m = None
+        for j, c in enumerate(r):
+            m = CAND_RE2.search(c or '')
+            if m:
+                cand_m = m.group(1)
+                break
+        # 行内专业（新行带专业，后续行可能留空 → 继承）
+        mtxt = ''
+        if col['major'] is not None and col['major'] < len(r):
+            mtxt = (r[col['major']] or '').strip()
+            if mtxt:
+                cur_major = mtxt
+        if col['mode'] is not None and col['mode'] < len(r):
+            m2 = (r[col['mode']] or '').strip()
+            if m2:
+                cur_mode = m2
+        if cand_m is None:
+            # 可能是「小计」或续行
+            continue
+        # 专业代码+名称
+        code, major = '', cur_major
+        if col['code'] is not None and col['code'] < len(r):
+            code = (r[col['code']] or '').strip()
+        if not code:
+            cm = CODE_RE.search(cur_major or '')
+            if cm:
+                code = cm.group(1)
+                major = (cur_major.replace(cm.group(0), '') or '').strip() or cur_major
+        major = re.sub(r'[（(]\s*' + re.escape(code) + r'\s*[）)]', '', major).strip() if code else major
+        major = re.sub(r'\s+', '', major)
+        direction = cur_mode if '非全' in (cur_mode or '') else '全日制' if '全' in (cur_mode or '') else default_direction
+        admit_v = _norm(r[col['admit']] if col['admit'] < len(r) else '')
+        note_v = _norm(r[col['note']] if col['note'] is not None and col['note'] < len(r) else '')
+        fs_v = _norm(r[col['fushi']] if col['fushi'] is not None and col['fushi'] < len(r) else '')
+        attended = col['fushi'] is None or bool(re.fullmatch(r'\d+(\.\d+)?', fs_v))
+        is_yes = any(k in admit_v for k in ADMIT_YES) and '不' not in admit_v and '候补' not in admit_v and '否' not in admit_v
+        if attended or is_yes:
+            # 录取者必然参加了复试（个别名单复试成绩缺失/标缺考但录取的异常行一并计入）
+            rows.append({'college': college, 'code': code, 'major': major,
+                         'direction': direction, 'cand': cand_m, 'kind': '复试', 'note': ''})
+        else:
+            n_skip += 1
+        if is_yes:
+            n_yes += 1
+            rows.append({'college': college, 'code': code, 'major': major,
+                         'direction': direction, 'cand': cand_m, 'kind': '拟录取',
+                         'note': 'tiaoji' if '调剂' in (note_v + admit_v) else ''})
+        else:
+            n_no += 1
+    return rows, {'yes': n_yes, 'no': n_no, 'absent': n_skip}
+
+def parse_any(path):
+    """按扩展名解析文件 → list[table]"""
+    low = path.lower()
+    if low.endswith('.pdf'):
+        return [t for _, t in parse_pdf_tables(path)]
+    if low.endswith(('.xlsx', '.xlsm')):
+        rows = parse_xlsx_rows(path)
+        return [rows] if rows else []
+    if low.endswith(('.html', '.htm')):
+        return html_tables(open(path, encoding='utf-8', errors='ignore').read())
+    return []
+
 if __name__ == '__main__':
     print('pipeline helpers OK; next migration no:', next_mig_no())

@@ -1,0 +1,65 @@
+{
+ "stats": {
+  "ic_信息与传播.pdf": {
+   "tables": 1,
+   "rows": 28,
+   "college": "信息与传播学院"
+  },
+  "ai_人工智能.html": {
+   "tables": 2,
+   "rows": 160,
+   "college": "人工智能学院"
+  },
+  "cc_计算机.html": {
+   "tables": 1,
+   "rows": 51,
+   "college": "计算机学院"
+  },
+  "cc_密码网安.html": {
+   "tables": 1,
+   "rows": 30,
+   "college": "密码与网络空间安全学院"
+  },
+  "cyber_密码网安调剂.html": {
+   "tables": 1,
+   "rows": 88,
+   "college": "密码与网络空间安全学院"
+  },
+  "shxy_社会_学硕.pdf": {
+   "tables": 1,
+   "rows": 12,
+   "college": "社会学院"
+  },
+  "shxy_社会_社会政策调剂.pdf": {
+   "tables": 2,
+   "rows": 19,
+   "college": "社会学院"
+  },
+  "tas_旅游.pdf": {
+   "tables": 7,
+   "rows": 38,
+   "college": "旅游与服务学院"
+  },
+  "zfxy_周政院.pdf": {
+   "tables": 11,
+   "rows": 625,
+   "college": "周恩来政府管理学院"
+  },
+  "ceo_电光_二.pdf": {
+   "tables": 4,
+   "rows": 24,
+   "college": "电子信息与光学工程学院"
+  },
+  "chem_化学_物化.pdf": {
+   "tables": 1,
+   "rows": 42,
+   "college": "化学学院"
+  }
+ },
+ "problems": [],
+ "report": [
+  "南开大学: 复试 626 / 拟录取 491（其中可识别调剂 15）→ 全校复录比 1.32"
+ ],
+ "mig": 26,
+ "rows": 16
+}
