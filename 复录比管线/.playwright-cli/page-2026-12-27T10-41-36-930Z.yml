@@ -1,0 +1,73 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - generic [ref=f1e3]:
+      - generic [ref=f1e5]: 2026年12月27日 星期日
+      - text: "|"
+      - link "研究生院" [ref=f1e6] [cursor=pointer]:
+        - /url: https://yjs.nuist.edu.cn/
+    - generic [ref=f1e7]:
+      - link [ref=f1e9] [cursor=pointer]:
+        - /url: ../../index.htm
+      - generic [ref=f1e11]:
+        - generic:
+          - textbox "请输入关键字" [ref=f1e12]
+          - button "Submit" [ref=f1e13] [cursor=pointer]
+  - list [ref=f1e16]:
+    - listitem [ref=f1e17]:
+      - link "首页" [ref=f1e18] [cursor=pointer]:
+        - /url: ../../index.htm
+    - listitem [ref=f1e19]:
+      - link "硕士招生" [ref=f1e20] [cursor=pointer]:
+        - /url: ../../sszs/tzgg.htm
+    - listitem [ref=f1e21]:
+      - link "博士招生" [ref=f1e22] [cursor=pointer]:
+        - /url: ../../bszs/tzgg.htm
+    - listitem [ref=f1e23]:
+      - link "招生学院" [ref=f1e24] [cursor=pointer]:
+        - /url: ../../zsxy/lxfs.htm
+    - listitem [ref=f1e25]:
+      - link "历史数据" [ref=f1e26] [cursor=pointer]:
+        - /url: ../../lssj/sslnfsfsx.htm
+    - listitem [ref=f1e27]:
+      - link "管理规定" [ref=f1e28] [cursor=pointer]:
+        - /url: ../../glgd/glgd.htm
+    - listitem [ref=f1e29]:
+      - link "常见问题" [ref=f1e30] [cursor=pointer]:
+        - /url: ../../cjwt.htm
+    - listitem [ref=f1e31]:
+      - link "相关下载" [ref=f1e32] [cursor=pointer]:
+        - /url: ../../xgxz.htm
+  - link [ref=f1e36] [cursor=pointer]:
+    - /url: "#"
+  - generic [ref=f1e37]:
+    - generic [ref=f1e40]:
+      - generic [ref=f1e41]:
+        - heading "通知公告" [level=2] [ref=f1e42]
+        - generic [ref=f1e43]:
+          - link "首页" [ref=f1e44] [cursor=pointer]:
+            - /url: ../../index.htm
+          - text: "->"
+          - link "硕士招生" [ref=f1e45] [cursor=pointer]:
+            - /url: ../../sszs/tzgg.htm
+          - text: "->"
+          - link "通知公告" [ref=f1e46] [cursor=pointer]:
+            - /url: ../../sszs/tzgg.htm
+          - text: "->"
+          - link "正文" [ref=f1e47] [cursor=pointer]:
+            - /url: ""
+      - generic [ref=f1e49]:
+        - generic [ref=f1e50]:
+          - heading "2026年硕士招生一志愿递补及部分调剂拟录取名单公示" [level=2] [ref=f1e51]
+          - paragraph [ref=f1e52]: 发布时间：2026-05-06 作者：
+        - paragraph [ref=f1e55]:
+          - iframe [ref=f1e56]
+    - generic [ref=f1e57]:
+      - paragraph [ref=f1e59]: 您是第位浏览者
+      - generic [ref=f1e61]:
+        - paragraph [ref=f1e62]: 地址：南京信息工程大学研究生招生办公室 电话：025-58731201/58235871 传真：025-57792648 邮件：yzb@nuist.edu.cn
+        - paragraph [ref=f1e63]:
+          - text: Copyright©南京信息工程大学版权所有 All Rights Reserved
+          - link "苏ICP 备05007124号-1" [ref=f1e64] [cursor=pointer]:
+            - /url: https://beian.miit.gov.cn/#/Integrated/index
+          - link "苏公网安备 32011102010187号 NUIST备81012" [ref=f1e65] [cursor=pointer]:
+            - /url: http://www.beian.gov.cn/portal/registerSystemInfo?

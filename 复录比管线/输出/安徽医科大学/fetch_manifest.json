@@ -1,0 +1,836 @@
+{
+ "units": [
+  {
+   "code": "001",
+   "name": "基础医学院（一）",
+   "links": [
+    "https://jc.ahmu.edu.cn/index/articleInfo/85/1800.html",
+    "https://jc.ahmu.edu.cn/index/articleInfo/85/1814.html",
+    "https://jc.ahmu.edu.cn/index/nav/85.html"
+   ]
+  },
+  {
+   "code": "002",
+   "name": "基础医学院（二）",
+   "links": [
+    "https://jc.ahmu.edu.cn/index/articleInfo/85/1800.html",
+    "https://jc.ahmu.edu.cn/index/articleInfo/85/1814.html",
+    "https://jc.ahmu.edu.cn/index/nav/85.html"
+   ]
+  },
+  {
+   "code": "003",
+   "name": "生命科学学院",
+   "links": [
+    "https://bio.ahmu.edu.cn/2026/0330/c10210a197924/page.htm",
+    "https://bio.ahmu.edu.cn/2026/0405/c10210a198230/page.htm",
+    "https://bio.ahmu.edu.cn/zsdt_10210/list.htm"
+   ]
+  },
+  {
+   "code": "004",
+   "name": "公共卫生学院",
+   "links": [
+    "https://ggws.ahmu.edu.cn/1042/list.htm",
+    "https://ggws.ahmu.edu.cn/2026/0328/c1042a197846/page.htm",
+    "https://ggws.ahmu.edu.cn/2026/0404/c1042a198219/page.htm"
+   ]
+  },
+  {
+   "code": "005",
+   "name": "卫生管理学院",
+   "links": [
+    "https://wgxy.ahmu.edu.cn/2026/0329/c10866a197870/page.htm",
+    "https://wgxy.ahmu.edu.cn/2026/0405/c10866a198228/page.htm",
+    "https://wgxy.ahmu.edu.cn/tzgg/list.htm"
+   ]
+  },
+  {
+   "code": "006",
+   "name": "口腔医学院（附属口腔医院）",
+   "links": [
+    "https://ahskqyy.ahmu.edu.cn/Notice/info_71.aspx?itemid=8259",
+    "https://ahskqyy.ahmu.edu.cn/Notice/info_71.aspx?itemid=8295",
+    "https://ahskqyy.ahmu.edu.cn/Notice/list_71.aspx"
+   ]
+  },
+  {
+   "code": "008",
+   "name": "药学科学学院",
+   "links": [
+    "https://yxy.ahmu.edu.cn/2026/0330/c10322a197878/page.htm",
+    "https://yxy.ahmu.edu.cn/2026/0407/c10322a198277/page.htm",
+    "https://yxy.ahmu.edu.cn/tzgg_10322/list.htm"
+   ]
+  },
+  {
+   "code": "009",
+   "name": "马克思主义学院",
+   "links": [
+    "https://marx.ahmu.edu.cn/",
+    "https://marx.ahmu.edu.cn/2026/0330/c6138a197928/page.htm",
+    "https://marx.ahmu.edu.cn/2026/0407/c6138a198257/page.htm"
+   ]
+  },
+  {
+   "code": "010",
+   "name": "精神卫生与心理科学学院",
+   "links": [
+    "https://psy.ahmu.edu.cn/index/nav/58.html",
+    "https://psy.ahmu.edu.cn/index/show/58/1107.html"
+   ]
+  },
+  {
+   "code": "011",
+   "name": "护理学院",
+   "links": [
+    "https://hlxy.ahmu.edu.cn/11052/list.htm",
+    "https://hlxy.ahmu.edu.cn/2026/0327/c11080a197839/page.htm"
+   ]
+  },
+  {
+   "code": "012",
+   "name": "第一临床医学院（第一附属医院）",
+   "links": [
+    "https://www.ayfy.com/info/1686/28564.htm",
+    "https://www.ayfy.com/info/1686/28626.htm",
+    "https://www.ayfy.com/yyjx/yjsjypy/zs.htm"
+   ]
+  },
+  {
+   "code": "013",
+   "name": "第二临床医学院（第二附属医院）",
+   "links": [
+    "https://www.ay2fy.com/articleInfo/20949",
+    "https://www.ay2fy.com/articleInfo/21046",
+    "https://www.ay2fy.com/articleSon/56/57/59"
+   ]
+  },
+  {
+   "code": "015",
+   "name": "第四临床医学院（附属巢湖医院）",
+   "links": [
+    "https://www.aychfy.com/portal/channel_1339.html",
+    "https://www.aychfy.com/portal/channel_1339/202603/19624.html",
+    "https://www.aychfy.com/portal/channel_1339/202604/19645.html"
+   ]
+  },
+  {
+   "code": "016",
+   "name": "省立临床学院（附属省立医院）",
+   "links": [
+    "https://www.ahslyy.com.cn/col289/890762",
+    "https://www.ahslyy.com.cn/col289/890931",
+    "https://www.ahslyy.com.cn/col289/index"
+   ]
+  },
+  {
+   "code": "017",
+   "name": "第三附属医院（合肥市第一人民医院）",
+   "links": [
+    "https://www.hfyy.cn/col54/10753",
+    "https://www.hfyy.cn/col54/10767",
+    "https://www.hfyy.cn/col54/list"
+   ]
+  },
+  {
+   "code": "018",
+   "name": "附属合肥医院（合肥市第二人民医院）",
+   "links": [
+    "http://www.hfsey.com/list/1559.html",
+    "http://www.hfsey.com/list/1559/11573.html",
+    "http://www.hfsey.com/list/1559/11602.html"
+   ]
+  },
+  {
+   "code": "020",
+   "name": "儿童医学中心（安徽省儿童医院）",
+   "links": [
+    "http://www.ahetyy.com/list_24_1.html",
+    "http://www.ahetyy.com/news_14004.html"
+   ]
+  },
+  {
+   "code": "022",
+   "name": "妇幼医学中心（安徽省妇女儿童医学中心）",
+   "links": [
+    "https://www.hffy.com/cn/info_78.aspx?itemid=13743",
+    "https://www.hffy.com/cn/info_78.aspx?itemid=13750",
+    "https://www.hffy.com/cn/list_78.aspx"
+   ]
+  },
+  {
+   "code": "023",
+   "name": "安庆医学中心（安庆市立医院）",
+   "links": [
+    "https://www.aqslyy.com.cn/public.php?pid=260&ty=250",
+    "https://www.aqslyy.com.cn/show.php?Id=11874",
+    "https://www.aqslyy.com.cn/show.php?Id=11899"
+   ]
+  },
+  {
+   "code": "024",
+   "name": "附属六安医院（六安市人民医院）",
+   "links": [
+    "https://www.layy.cn/kytzgg/info.aspx?itemid=25921",
+    "https://www.layy.cn/kytzgg/info.aspx?itemid=25940",
+    "https://www.layy.cn/kytzgg/list.aspx"
+   ]
+  },
+  {
+   "code": "025",
+   "name": "附属滁州医院（滁州市第一人民医院）",
+   "links": [
+    "http://www.czdyrmyy.com/ShowNews.asp?cid=129&id=13368",
+    "http://www.czdyrmyy.com/ShowNews.asp?cid=34&id=13396",
+    "http://www.czdyrmyy.com/kyjx2.asp"
+   ]
+  },
+  {
+   "code": "026",
+   "name": "附属阜阳人民医院（阜阳市人民医院）",
+   "links": [
+    "https://www.fysyy.com/html/2026-03-30/179_1096249.html",
+    "https://www.fysyy.com/html/2026-04-07/179_1096275.html",
+    "https://www.fysyy.com/html/nav_tzgg/index.html"
+   ]
+  },
+  {
+   "code": "028",
+   "name": "附属宿州医院（宿州市立医院）",
+   "links": [
+    "https://www.sz120.net/list/3372/36662.html",
+    "https://www.sz120.net/list/3372/36697.html",
+    "https://www.sz120.net/list/4943.html"
+   ]
+  },
+  {
+   "code": "064",
+   "name": "第五附属医院（附属阜阳医院）",
+   "links": [
+    "https://www.ayfyfy.com/cn/yjszs/info_358.aspx?itemid=13967",
+    "https://www.ayfyfy.com/cn/yjszs/info_358.aspx?itemid=13997",
+    "https://www.ayfyfy.com/cn/yjszs/list_358.aspx"
+   ]
+  },
+  {
+   "code": "065",
+   "name": "生物医学工程学院",
+   "links": [
+    "https://bme.ahmu.edu.cn/2026/0328/c6512a197844/page.htm",
+    "https://bme.ahmu.edu.cn/2026/0405/c6512a198229/page.htm",
+    "https://bme.ahmu.edu.cn/yjszs/list.htm"
+   ]
+  },
+  {
+   "code": "066",
+   "name": "附属安庆第一人民医院（安庆市第一人民医院）",
+   "links": [
+    "https://www.aqhospital.com/list.php?pid=6&ty=46",
+    "https://www.aqhospital.com/show.php?Id=12141",
+    "https://www.aqhospital.com/show.php?Id=12173"
+   ]
+  },
+  {
+   "code": "067",
+   "name": "附属亳州医院（亳州市人民医院）",
+   "links": [
+    "https://www.ahbzyy.cn/News/show/19690.html",
+    "https://www.ahbzyy.cn/News/show/19798.html",
+    "https://www.ahbzyy.cn/News/showList/341/page_1.html"
+   ]
+  },
+  {
+   "code": "069",
+   "name": "法学院",
+   "links": [
+    "https://law.ahmu.edu.cn/2026/0330/c7898a198028/page.htm",
+    "https://law.ahmu.edu.cn/2026/0407/c7898a198307/page.htm",
+    "https://law.ahmu.edu.cn/7898/list.htm"
+   ]
+  }
+ ],
+ "manifest": [
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1800.html",
+   "file": "001基础医学院（一）/art_https___jc_ahmu_edu_cn_index_articleInfo_85_1800_html.html",
+   "title": "安徽医科大学基础医学院2026年硕士研究生招生复试录取办法-安徽医科大学基础医学院"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1814.html",
+   "file": "001基础医学院（一）/art_https___jc_ahmu_edu_cn_index_articleInfo_85_1814_html.html",
+   "title": "安徽医科大学基础医学院2026年硕士研究生招生生源调剂方案-安徽医科大学基础医学院"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1891.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1891_html.html",
+   "title": "2026-06-18基础医学院2026年“申请-考核”制博士研究生招生拟录取名单公示（第二批）"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1888.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1888_html.html",
+   "title": "2026-06-10基础医学院2026年硕博连读及“申请-考核”制博士研究生招生拟录取名单公示（第一批）"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1833.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1833_html.html",
+   "title": "2026-04-17基础医学院2026年硕士研究生招生二轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1832.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1832_html.html",
+   "title": "2026-04-152026年安徽医科大学基础医学院硕士研究生招生二轮调剂复试名单"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1829.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1829_html.html",
+   "title": "2026-04-11基础医学院2026年硕士研究生招生一轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "001基础医学院（一）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1828.html",
+   "file": "001基础医学院（一）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1828_html.html",
+   "title": "2026-04-092026年安徽医科大学基础医学院硕士研究生招生一轮调剂复试名单"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1800.html",
+   "file": "002基础医学院（二）/art_https___jc_ahmu_edu_cn_index_articleInfo_85_1800_html.html",
+   "title": "安徽医科大学基础医学院2026年硕士研究生招生复试录取办法-安徽医科大学基础医学院"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1814.html",
+   "file": "002基础医学院（二）/art_https___jc_ahmu_edu_cn_index_articleInfo_85_1814_html.html",
+   "title": "安徽医科大学基础医学院2026年硕士研究生招生生源调剂方案-安徽医科大学基础医学院"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1891.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1891_html.html",
+   "title": "2026-06-18基础医学院2026年“申请-考核”制博士研究生招生拟录取名单公示（第二批）"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1888.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1888_html.html",
+   "title": "2026-06-10基础医学院2026年硕博连读及“申请-考核”制博士研究生招生拟录取名单公示（第一批）"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1833.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1833_html.html",
+   "title": "2026-04-17基础医学院2026年硕士研究生招生二轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1832.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1832_html.html",
+   "title": "2026-04-152026年安徽医科大学基础医学院硕士研究生招生二轮调剂复试名单"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1829.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1829_html.html",
+   "title": "2026-04-11基础医学院2026年硕士研究生招生一轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "002基础医学院（二）",
+   "kind": "list_article",
+   "url": "https://jc.ahmu.edu.cn/index/articleInfo/85/1828.html",
+   "file": "002基础医学院（二）/lst_https___jc_ahmu_edu_cn_index_articleInfo_85_1828_html.html",
+   "title": "2026-04-092026年安徽医科大学基础医学院硕士研究生招生一轮调剂复试名单"
+  },
+  {
+   "unit": "003生命科学学院",
+   "kind": "article",
+   "url": "https://bio.ahmu.edu.cn/2026/0330/c10210a197924/page.htm",
+   "file": "003生命科学学院/art_https___bio_ahmu_edu_cn_2026_0330_c10210a197924_page_htm.html",
+   "title": "安徽医科大学生命科学学院2026年硕士研究生复试录取工作实施细则"
+  },
+  {
+   "unit": "003生命科学学院",
+   "kind": "article",
+   "url": "https://bio.ahmu.edu.cn/2026/0405/c10210a198230/page.htm",
+   "file": "003生命科学学院/art_https___bio_ahmu_edu_cn_2026_0405_c10210a198230_page_htm.html",
+   "title": "安徽医科大学生命科学学院2026年硕士研究生招生生源调剂方案"
+  },
+  {
+   "unit": "004公共卫生学院",
+   "kind": "article",
+   "url": "https://ggws.ahmu.edu.cn/2026/0328/c1042a197846/page.htm",
+   "file": "004公共卫生学院/art_https___ggws_ahmu_edu_cn_2026_0328_c1042a197846_page_htm.html",
+   "title": "公共卫生学院2026年硕士研究生招生复试、录取工作实施细则"
+  },
+  {
+   "unit": "004公共卫生学院",
+   "kind": "article",
+   "url": "https://ggws.ahmu.edu.cn/2026/0404/c1042a198219/page.htm",
+   "file": "004公共卫生学院/art_https___ggws_ahmu_edu_cn_2026_0404_c1042a198219_page_htm.html",
+   "title": "公共卫生学院2026年硕士研究生招生生源调剂细则"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0329/c10866a197870/page.htm",
+   "file": "005卫生管理学院/art_https___wgxy_ahmu_edu_cn_2026_0329_c10866a197870_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生复试录取工作实施细则"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0405/c10866a198228/page.htm",
+   "file": "005卫生管理学院/art_https___wgxy_ahmu_edu_cn_2026_0405_c10866a198228_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生调剂复试细则"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "list_article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0413/c10866a198677/page.htm",
+   "file": "005卫生管理学院/lst_https___wgxy_ahmu_edu_cn_2026_0413_c10866a198677_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生调剂拟录取考生名单公示2026-04-13"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "list_article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0409/c10866a198326/page.htm",
+   "file": "005卫生管理学院/lst_https___wgxy_ahmu_edu_cn_2026_0409_c10866a198326_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生调剂考生复试名单2026-04-09"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "list_article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0403/c10866a198186/page.htm",
+   "file": "005卫生管理学院/lst_https___wgxy_ahmu_edu_cn_2026_0403_c10866a198186_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生一志愿拟录取考生名单公示2026-04-03"
+  },
+  {
+   "unit": "005卫生管理学院",
+   "kind": "list_article",
+   "url": "https://wgxy.ahmu.edu.cn/2026/0330/c10866a197983/page.htm",
+   "file": "005卫生管理学院/lst_https___wgxy_ahmu_edu_cn_2026_0330_c10866a197983_page_htm.html",
+   "title": "卫生管理学院2026年硕士研究生招生复试名单2026-03-30"
+  },
+  {
+   "unit": "008药学科学学院",
+   "kind": "article",
+   "url": "https://yxy.ahmu.edu.cn/2026/0330/c10322a197878/page.htm",
+   "file": "008药学科学学院/art_https___yxy_ahmu_edu_cn_2026_0330_c10322a197878_page_htm.html",
+   "title": "药学科学学院2026年硕士研究生招生、复试、录取工作实施细则"
+  },
+  {
+   "unit": "008药学科学学院",
+   "kind": "article",
+   "url": "https://yxy.ahmu.edu.cn/2026/0407/c10322a198277/page.htm",
+   "file": "008药学科学学院/art_https___yxy_ahmu_edu_cn_2026_0407_c10322a198277_page_htm.html",
+   "title": "安徽医科大学药学科学学院2026年硕士研究生招生生源调剂细则"
+  },
+  {
+   "unit": "008药学科学学院",
+   "kind": "list_article",
+   "url": "https://yxy.ahmu.edu.cn/2026/0929/c10322a204519/page.htm",
+   "file": "008药学科学学院/lst_https___yxy_ahmu_edu_cn_2026_0929_c10322a204519_page_htm.html",
+   "title": "292026-09药学科学学院2027年接收推免生拟录取考生名单公示"
+  },
+  {
+   "unit": "009马克思主义学院",
+   "kind": "article",
+   "url": "https://marx.ahmu.edu.cn/",
+   "file": "009马克思主义学院/art_https___marx_ahmu_edu_cn_.html",
+   "title": "马克思主义学院"
+  },
+  {
+   "unit": "010精神卫生与心理科学学院",
+   "kind": "article",
+   "url": "https://psy.ahmu.edu.cn/index/show/58/1107.html",
+   "file": "010精神卫生与心理科学学院/art_https___psy_ahmu_edu_cn_index_show_58_1107_html.html",
+   "title": "安徽医科大学精神卫生与心理科学学院2026年硕士研究生招生生源调剂方案-安徽医科大学精神卫生与心理科学学院"
+  },
+  {
+   "unit": "010精神卫生与心理科学学院",
+   "kind": "list_article",
+   "url": "https://psy.ahmu.edu.cn/index/show/58/1116.html",
+   "file": "010精神卫生与心理科学学院/lst_https___psy_ahmu_edu_cn_index_show_58_1116_html.html",
+   "title": "092026.04精神卫生与心理科学学院学院2026年硕士研究生招生第一轮调剂考生复试名单"
+  },
+  {
+   "unit": "011护理学院",
+   "kind": "article",
+   "url": "https://hlxy.ahmu.edu.cn/2026/0327/c11080a197839/page.htm",
+   "file": "011护理学院/art_https___hlxy_ahmu_edu_cn_2026_0327_c11080a197839_page_htm.html",
+   "title": "安徽医科大学护理学院2026年硕士研究生招生复试录取工作实施细则"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "article",
+   "url": "https://www.ayfy.com/info/1686/28564.htm",
+   "file": "012第一临床医学院（第一附属医院）/art_https___www_ayfy_com_info_1686_28564_htm.html",
+   "title": "安徽医科大学第一附属医院2026年硕士研究生招生复试、录取工作实施细则-安徽医科大学第一附属医院"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "article",
+   "url": "https://www.ayfy.com/info/1686/28626.htm",
+   "file": "012第一临床医学院（第一附属医院）/art_https___www_ayfy_com_info_1686_28626_htm.html",
+   "title": "安徽医科大学第一附属医院2026年硕士研究生招生生源调剂细则-安徽医科大学第一附属医院"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/29779.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_29779_htm.html",
+   "title": "安徽医科大学第一附属医院2027年接收推荐免试生及5+3一体化转段生复试结果公示2026-10-15"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/29098.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_29098_htm.html",
+   "title": "关于我院2026年拟录取博士研究生陈泓旭放弃拟录取资格、递补拟录取陈立豪的公示2026-06-25"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/29004.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_29004_htm.html",
+   "title": "关于我院2026年拟录取博士生陈森林放弃拟录取资格的公示2026-06-15"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/28712.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_28712_htm.html",
+   "title": "第一临床医学院（第一附属医院）2026年硕士研究生招生二轮调剂考生拟录取名单2026-04-21"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/28679.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_28679_htm.html",
+   "title": "第一临床医学院（第一附属医院）2026年硕士研究生招生一轮调剂考生拟录取名单2026-04-16"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/28623.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_28623_htm.html",
+   "title": "第一临床医学院（第一附属医院）2026年硕士研究生招生一志愿考生拟录取名单2026-04-06"
+  },
+  {
+   "unit": "012第一临床医学院（第一附属医院）",
+   "kind": "list_article",
+   "url": "https://www.ayfy.com/info/1686/28587.htm",
+   "file": "012第一临床医学院（第一附属医院）/lst_https___www_ayfy_com_info_1686_28587_htm.html",
+   "title": "第一临床医学院（第一附属医院）2026年硕士研究生招生一志愿考生复试名单2026-03-31"
+  },
+  {
+   "unit": "013第二临床医学院（第二附属医院）",
+   "kind": "article",
+   "url": "https://www.ay2fy.com/articleInfo/20949",
+   "file": "013第二临床医学院（第二附属医院）/art_https___www_ay2fy_com_articleInfo_20949.html",
+   "title": "安徽医科大学第二附属医院2026年硕士研究生招生复试录取办法-教学科研-教学管理"
+  },
+  {
+   "unit": "013第二临床医学院（第二附属医院）",
+   "kind": "article",
+   "url": "https://www.ay2fy.com/articleInfo/21046",
+   "file": "013第二临床医学院（第二附属医院）/art_https___www_ay2fy_com_articleInfo_21046.html",
+   "title": "安徽医科大学第二附属医院2026年硕士研究生招生生源调剂方案-教学科研-教学管理"
+  },
+  {
+   "unit": "013第二临床医学院（第二附属医院）",
+   "kind": "article",
+   "url": "https://www.ay2fy.com/articleSon/56/57/59",
+   "file": "013第二临床医学院（第二附属医院）/art_https___www_ay2fy_com_articleSon_56_57_59.html",
+   "title": "安徽医科大学第二附属医院"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202610/20857.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202610_20857_html.html",
+   "title": "关于2027年接收推荐免试生及“5+3”一体化转段生复试结果的公示（第二轮）2026-10-09"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202609/20797.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202609_20797_html.html",
+   "title": "关于2027年接收推荐免试生及“5+3”一体化转段生复试结果的公示（第一轮）2026-09-23"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202606/20020.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202606_20020_html.html",
+   "title": "安徽医科大学第四临床医学院（附属巢湖医院）2026年硕博研究生、“申请-考核”制考生拟录取名单公示2026-06-12"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202604/19700.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202604_19700_html.html",
+   "title": "安徽医科大学第四临床医学院（附属巢湖医院）2026年硕士研究生招生第二轮调剂拟录取考生名单公示2026-04-16"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202604/19697.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202604_19697_html.html",
+   "title": "关于公布我院2026年硕士研究生招生第二轮调剂复试名单的通知2026-04-16"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202604/19668.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202604_19668_html.html",
+   "title": "安徽医科大学第四临床医学院（附属巢湖医院）2026年硕士研究生招生第一轮调剂拟录取考生名单公示2026-04-10"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202603/19626.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202603_19626_html.html",
+   "title": "关于公布我院2026年硕士研究生一志愿复试名单的通知"
+  },
+  {
+   "unit": "015第四临床医学院（附属巢湖医院）",
+   "kind": "list_article",
+   "url": "https://www.aychfy.com/portal/channel_1339/202604/19638.html",
+   "file": "015第四临床医学院（附属巢湖医院）/lst_https___www_aychfy_com_portal_channel_1339_202604_19638_html.html",
+   "title": "安徽医科大学第四临床医学院（附属巢湖医院）2026年硕士研究生招生一志愿拟录取考生名单公示"
+  },
+  {
+   "unit": "016省立临床学院（附属省立医院）",
+   "kind": "article",
+   "url": "https://www.ahslyy.com.cn/col289/890762",
+   "file": "016省立临床学院（附属省立医院）/art_https___www_ahslyy_com_cn_col289_890762.html",
+   "title": "安徽医科大学省立临床学院2026年硕士研究生招生复试录取工作实施办法"
+  },
+  {
+   "unit": "016省立临床学院（附属省立医院）",
+   "kind": "article",
+   "url": "https://www.ahslyy.com.cn/col289/890931",
+   "file": "016省立临床学院（附属省立医院）/art_https___www_ahslyy_com_cn_col289_890931.html",
+   "title": "安徽医科大学省立临床学院2026年硕士研究生招生生源调剂方案"
+  },
+  {
+   "unit": "016省立临床学院（附属省立医院）",
+   "kind": "article",
+   "url": "https://www.ahslyy.com.cn/col289/index",
+   "file": "016省立临床学院（附属省立医院）/art_https___www_ahslyy_com_cn_col289_index.html",
+   "title": "中国科学技术大学附属第一医院（安徽省立医院）"
+  },
+  {
+   "unit": "017第三附属医院（合肥市第一人民医院）",
+   "kind": "article",
+   "url": "https://www.hfyy.cn/col54/10753",
+   "file": "017第三附属医院（合肥市第一人民医院）/art_https___www_hfyy_cn_col54_10753.html",
+   "title": "合肥市第一人民医院"
+  },
+  {
+   "unit": "017第三附属医院（合肥市第一人民医院）",
+   "kind": "article",
+   "url": "https://www.hfyy.cn/col54/10767",
+   "file": "017第三附属医院（合肥市第一人民医院）/art_https___www_hfyy_cn_col54_10767.html",
+   "title": "合肥市第一人民医院"
+  },
+  {
+   "unit": "017第三附属医院（合肥市第一人民医院）",
+   "kind": "list_article",
+   "url": "https://www.hfyy.cn/col54/10777",
+   "file": "017第三附属医院（合肥市第一人民医院）/lst_https___www_hfyy_cn_col54_10777.html",
+   "title": "安徽医科大学第三附属医院2026年硕士研究生招生一轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "017第三附属医院（合肥市第一人民医院）",
+   "kind": "list_article",
+   "url": "https://www.hfyy.cn/col54/10770",
+   "file": "017第三附属医院（合肥市第一人民医院）/lst_https___www_hfyy_cn_col54_10770.html",
+   "title": "安徽医科大学第三附属医院2026年研究生招生复试工作具体安排表及复试名单（一轮调剂）"
+  },
+  {
+   "unit": "017第三附属医院（合肥市第一人民医院）",
+   "kind": "list_article",
+   "url": "https://www.hfyy.cn/col54/10762",
+   "file": "017第三附属医院（合肥市第一人民医院）/lst_https___www_hfyy_cn_col54_10762.html",
+   "title": "安徽医科大学第三附属医院2026年硕士研究生招生一志愿考生拟录取名单"
+  },
+  {
+   "unit": "018附属合肥医院（合肥市第二人民医院）",
+   "kind": "article",
+   "url": "http://www.hfsey.com/list/1559/11573.html",
+   "file": "018附属合肥医院（合肥市第二人民医院）/art_http___www_hfsey_com_list_1559_11573_html.html",
+   "title": "安徽医科大学附属合肥医院（合肥市第二人民医院）2026年安徽医科大学硕士研究生招生复试录取办法-科教动态-合肥市第二人民医院"
+  },
+  {
+   "unit": "018附属合肥医院（合肥市第二人民医院）",
+   "kind": "article",
+   "url": "http://www.hfsey.com/list/1559/11602.html",
+   "file": "018附属合肥医院（合肥市第二人民医院）/art_http___www_hfsey_com_list_1559_11602_html.html",
+   "title": "安徽医科大学附属合肥医院2026年硕士研究生招生生源调剂方案-科教动态-合肥市第二人民医院"
+  },
+  {
+   "unit": "018附属合肥医院（合肥市第二人民医院）",
+   "kind": "list_article",
+   "url": "http://www.hfsey.com/list/1559/11625.html",
+   "file": "018附属合肥医院（合肥市第二人民医院）/lst_http___www_hfsey_com_list_1559_11625_html.html",
+   "title": "2026年安徽医科大学附属合肥医院硕士研究生调剂复试结果公示"
+  },
+  {
+   "unit": "018附属合肥医院（合肥市第二人民医院）",
+   "kind": "list_article",
+   "url": "http://www.hfsey.com/list/1559/11620.html",
+   "file": "018附属合肥医院（合肥市第二人民医院）/lst_http___www_hfsey_com_list_1559_11620_html.html",
+   "title": "2026年安徽医科大学附属合肥医院研究生招生调剂复试名单"
+  },
+  {
+   "unit": "018附属合肥医院（合肥市第二人民医院）",
+   "kind": "list_article",
+   "url": "http://www.hfsey.com/list/1559/11591.html",
+   "file": "018附属合肥医院（合肥市第二人民医院）/lst_http___www_hfsey_com_list_1559_11591_html.html",
+   "title": "安徽医科大学附属合肥医院（合肥市第二人民医院）2026年硕士研究生招生一志愿考生拟录取名单"
+  },
+  {
+   "unit": "020儿童医学中心（安徽省儿童医院）",
+   "kind": "article",
+   "url": "http://www.ahetyy.com/news_14004.html",
+   "file": "020儿童医学中心（安徽省儿童医院）/art_http___www_ahetyy_com_news_14004_html.html",
+   "title": "安徽医科大学儿童医学中心2026年硕士研究生招生生源调剂细则-安徽省儿童医院-全国知名大型综合性三级甲等儿童专科医院"
+  },
+  {
+   "unit": "022妇幼医学中心（安徽省妇女儿童医学中心）",
+   "kind": "article",
+   "url": "https://www.hffy.com/cn/info_78.aspx?itemid=13743",
+   "file": "022妇幼医学中心（安徽省妇女儿童医学中心）/art_https___www_hffy_com_cn_info_78_aspx_itemid_13743.html",
+   "title": "安徽省妇女儿童医学中心"
+  },
+  {
+   "unit": "022妇幼医学中心（安徽省妇女儿童医学中心）",
+   "kind": "article",
+   "url": "https://www.hffy.com/cn/info_78.aspx?itemid=13750",
+   "file": "022妇幼医学中心（安徽省妇女儿童医学中心）/art_https___www_hffy_com_cn_info_78_aspx_itemid_13750.html",
+   "title": "安徽省妇女儿童医学中心"
+  },
+  {
+   "unit": "024附属六安医院（六安市人民医院）",
+   "kind": "article",
+   "url": "https://www.layy.cn/kytzgg/info.aspx?itemid=25921",
+   "file": "024附属六安医院（六安市人民医院）/art_https___www_layy_cn_kytzgg_info_aspx_itemid_25921.html",
+   "title": "六安市人民医院"
+  },
+  {
+   "unit": "024附属六安医院（六安市人民医院）",
+   "kind": "article",
+   "url": "https://www.layy.cn/kytzgg/info.aspx?itemid=25940",
+   "file": "024附属六安医院（六安市人民医院）/art_https___www_layy_cn_kytzgg_info_aspx_itemid_25940.html",
+   "title": "六安市人民医院"
+  },
+  {
+   "unit": "025附属滁州医院（滁州市第一人民医院）",
+   "kind": "article",
+   "url": "http://www.czdyrmyy.com/ShowNews.asp?cid=129&id=13368",
+   "file": "025附属滁州医院（滁州市第一人民医院）/art_http___www_czdyrmyy_com_ShowNews_asp_cid_129_id_13368.html",
+   "title": "еһҽԺٷվ"
+  },
+  {
+   "unit": "025附属滁州医院（滁州市第一人民医院）",
+   "kind": "article",
+   "url": "http://www.czdyrmyy.com/ShowNews.asp?cid=34&id=13396",
+   "file": "025附属滁州医院（滁州市第一人民医院）/art_http___www_czdyrmyy_com_ShowNews_asp_cid_34_id_13396.html",
+   "title": "еһҽԺٷվ"
+  },
+  {
+   "unit": "064第五附属医院（附属阜阳医院）",
+   "kind": "article",
+   "url": "https://www.ayfyfy.com/cn/yjszs/info_358.aspx?itemid=13967",
+   "file": "064第五附属医院（附属阜阳医院）/art_https___www_ayfyfy_com_cn_yjszs_info_358_aspx_itemid_13967.html",
+   "title": "安徽医科大学第五附属医院"
+  },
+  {
+   "unit": "064第五附属医院（附属阜阳医院）",
+   "kind": "article",
+   "url": "https://www.ayfyfy.com/cn/yjszs/info_358.aspx?itemid=13997",
+   "file": "064第五附属医院（附属阜阳医院）/art_https___www_ayfyfy_com_cn_yjszs_info_358_aspx_itemid_13997.html",
+   "title": "安徽医科大学第五附属医院"
+  },
+  {
+   "unit": "065生物医学工程学院",
+   "kind": "article",
+   "url": "https://bme.ahmu.edu.cn/2026/0328/c6512a197844/page.htm",
+   "file": "065生物医学工程学院/art_https___bme_ahmu_edu_cn_2026_0328_c6512a197844_page_htm.html",
+   "title": "安徽医科大学生物医学工程学院2026年硕士研究生招生复试录取工作实施办法"
+  },
+  {
+   "unit": "065生物医学工程学院",
+   "kind": "article",
+   "url": "https://bme.ahmu.edu.cn/2026/0405/c6512a198229/page.htm",
+   "file": "065生物医学工程学院/art_https___bme_ahmu_edu_cn_2026_0405_c6512a198229_page_htm.html",
+   "title": "安徽医科大学生物医学工程学院2026年硕士研究生招生生源调剂方案"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "article",
+   "url": "https://www.ahbzyy.cn/News/show/19690.html",
+   "file": "067附属亳州医院（亳州市人民医院）/art_https___www_ahbzyy_cn_News_show_19690_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生复试录取工作实施细则-亳州市人民医院"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "article",
+   "url": "https://www.ahbzyy.cn/News/show/19798.html",
+   "file": "067附属亳州医院（亳州市人民医院）/art_https___www_ahbzyy_cn_News_show_19798_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生生源调剂细则-亳州市人民医院"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "list_article",
+   "url": "https://www.ahbzyy.cn/News/show/19803.html",
+   "file": "067附属亳州医院（亳州市人民医院）/lst_https___www_ahbzyy_cn_News_show_19803_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生一轮调剂拟录取考生名单公示"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "list_article",
+   "url": "https://www.ahbzyy.cn/News/show/19802.html",
+   "file": "067附属亳州医院（亳州市人民医院）/lst_https___www_ahbzyy_cn_News_show_19802_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生一轮调剂考生复试名单、复试工作具体安排表"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "list_article",
+   "url": "https://www.ahbzyy.cn/News/show/19797.html",
+   "file": "067附属亳州医院（亳州市人民医院）/lst_https___www_ahbzyy_cn_News_show_19797_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生一志愿拟录取考生名单公示"
+  },
+  {
+   "unit": "067附属亳州医院（亳州市人民医院）",
+   "kind": "list_article",
+   "url": "https://www.ahbzyy.cn/News/show/19796.html",
+   "file": "067附属亳州医院（亳州市人民医院）/lst_https___www_ahbzyy_cn_News_show_19796_html.html",
+   "title": "安徽医科大学附属亳州医院2026年硕士研究生招生一志愿复试工作具体安排表及复试名单"
+  }
+ ]
+}

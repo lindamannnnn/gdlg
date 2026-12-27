@@ -1,0 +1,390 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>通知公告-安徽师范大学音乐学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="通知公告">
+<META Name="keywords" Content="安徽师范大学音乐学院,通知公告" />
+
+<link rel="stylesheet" href="../css/common.css">
+<link rel="stylesheet" href="../css/common2.css">
+<link rel="stylesheet" href="../css/list.css"> 
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307678475d505a5742000300034451 -->
+<link rel="stylesheet" type="text/css" href="../list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1063,'/list.jsp',-1,1553563270)</script>
+</head>
+
+<body>
+<div class="topWrap">
+    <div class="top"> 
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<img class="logo" src="../img/top/logo.png" alt="">
+        <div class="middle"><span id="today"></span><span> | </span><a href="http://www.ahnu.edu.cn">师大首页</a></div>
+        <div class="searchBox"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+         <input type="submit" value="" v-on:click="onSubmit()"/>
+            <input type="text" class="qwss" placeholder="全文搜索" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+           
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1553563270";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu1 = document.querySelector("#appu1");
+   if (appElementu1 && appElementu1.__vue__) {
+
+   } else {
+      $("#divu1").html($("#htmlu1").text());
+      var appOwner = "1553563270";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou1 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu1(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu1();
+        }
+      };
+
+      function onSubmitu1(e) {
+        queryInfou1.query.keyWord= $("#appu1  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou1.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+    </div>
+</div>
+<div class="navWrap">
+    <div class="nav"><ul>			
+<li class="mainmenu"> <a class="link" href="../index.htm" target="_self">首页</a>
+
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../xygk/xyjj1.htm" target="_self">学院概况</a>
+<dl style="display: none;">
+<dd><a href="../xygk/xyjj1.htm" target="_self">学院简介</a></dd>
+<dd><a href="../xygk/xrld1.htm" target="_self">现任领导</a></dd>
+<dd><a href="../xygk/jgsz1.htm" target="_self">机构设置</a></dd>
+<dd><a href="../xygk/gzzd.htm" target="_self">规章制度</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../dqgz/djgz/djdt1.htm" target="_self">党群工作</a>
+<dl style="display: none;">
+<dd><a href="../dqgz/djgz/djdt1.htm" target="_self">党建工作</a></dd>
+<dd><a href="../sdsf.htm" target="_self">师德师风</a></dd>
+<dd><a href="../dqgz/jgzj/zzjg.htm" target="_self">教工之家</a></dd>
+<dd><a href="../dqgz/ggwgz1.htm" target="_self">关工委工作</a></dd>
+<dd><a href="../dqgz/xygz/xyml.htm" target="_self">校友工作</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../szdw/jiao_zh_g/zzjzg.htm" target="_self">师资队伍</a>
+<dl style="display: none;">
+<dd><a href="../szdw/jiao_zh_g/zzjzg.htm" target="_self">教职工</a></dd>
+<dd><a href="../szdw/yjsds2.htm" target="_self">研究生导师</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../rcpy/zyjs1.htm" target="_self">人才培养</a>
+<dl style="display: none;">
+<dd><a href="../rcpy/zyjs1.htm" target="_self">专业介绍</a></dd>
+<dd><a href="../rcpy/bksjx1.htm" target="_self">本科生教学</a></dd>
+<dd><a href="../rcpy/yjsjx1.htm" target="_self">研究生教学</a></dd>
+<dd><a href="../rcpy/zyrz.htm" target="_self">专业认证</a></dd>
+<dd><a href="../rcpy/tmgz.htm" target="_self">推免工作</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../jxky/jkyjg1.htm" target="_self">教学科研</a>
+<dl style="display: none;">
+<dd><a href="../jxky/jkyjg1.htm" target="_self">教科研机构</a></dd>
+<dd><a href="../jxky/xsdt1.htm" target="_self">学术动态</a></dd>
+<dd><a href="../jxky/kxyj1.htm" target="_self">科学研究</a></dd>
+<dd><a href="../jxky/kycg1.htm" target="_self">科研成果</a></dd>
+<dd><a href="../jxky/jxyj1.htm" target="_self">教学研究</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../zsjy/zsgz.htm" target="_self">招生就业</a>
+<dl style="display: none;">
+<dd><a href="../zsjy/zsgz.htm" target="_self">招生工作</a></dd>
+<dd><a href="../zsjy/jygz1.htm" target="_self">就业工作</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../xtzx/xgdw1.htm" target="_self">学团在线</a>
+<dl style="display: none;">
+<dd><a href="../xtzx/xgdw1.htm" target="_self">学工队伍</a></dd>
+<dd><a href="../xtzx/xtdt1.htm" target="_self">学团动态</a></dd>
+<dd><a href="../xtzx/bjfc1.htm" target="_self">班级风采</a></dd>
+<dd><a href="../xtzx/xsfc1.htm" target="_self">学生风采</a></dd>
+<dd><a href="../xtzx/fzfd1.htm" target="_self">发展辅导</a></dd>
+<dd><a href="../xtzx/jzgz1.htm" target="_self">奖助工作</a></dd>
+<dd><a href="../xtzx/gzzd1.htm" target="_self">规章制度</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../yssj/zzjg.htm" target="_self">艺术实践</a>
+<dl style="display: none;">
+<dd><a href="../yssj/zzjg.htm" target="_self">组织机构</a></dd>
+<dd><a href="../yssj/gzzd.htm" target="_self">规章制度</a></dd>
+<dd><a href="../yssj/yst1.htm" target="_self">艺术团</a></dd>
+<dd><a href="../yssj/sjyjl1.htm" target="_self">实践与交流</a></dd>
+<dd><a href="../yssj/wtfc1.htm" target="_self">舞台风采</a></dd>
+</dl>
+
+ </li>
+			
+<li class="mainmenu"> <a class="link" href="../xzzx1.htm" target="_self">下载中心</a>
+
+ </li>
+			
+</ul></div>
+</div>
+<div class="containerWrap">
+    <div id="wrap">
+    <aside id="col-left">
+    <div id="sidebar-menu">        <div class="title">
+            首页
+        </div>
+            <ul class="nav-1st">
+                    <li><a href="xydt.htm" target="_self">学院动态</a></li>
+                    <li><a href="tzgg1.htm" target="_self">通知公告</a></li>
+            </ul>
+</div><!--end of sidebar-menu-->
+    <img class="divider-vline" alt="" src="../img/sidebar/vline.png" />
+    </aside>
+    <div id="main">
+        <div class="main_title">
+            <div class="title">
+通知公告</div>
+            <div class="location">您的位置：
+<a href="../index.htm" target="_self"><span>首页</span></a>
+&gt;<a href="tzgg1.htm" target="_self"><span style="color: rgb(165, 116, 53);">通知公告</span></a>
+</div>
+        </div>
+        <div class="main_list"><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><ul>
+           
+<li><a href="../info/1063/10569.htm" target="_self">
+               <span class="news_title">音乐学院书记、院长信箱及纪委监督联系方式</span><span class="news_date">2024-05-13</span>
+           </a></li>
+<li><a href="../info/1063/5061.htm" target="_self">
+               <span class="news_title">关于档案馆开展远程查档服务的通知</span><span class="news_date">2022-04-05</span>
+           </a></li>
+<li><a href="../info/1063/28109.htm" target="_self">
+               <span class="news_title">关于公布音乐学院第十二届“挑战杯”大学生课外学术科技作品竞赛获奖…</span><span class="news_date">2026-11-26</span>
+           </a></li>
+<li><a href="../info/1063/27919.htm" target="_self">
+               <span class="news_title">审计公告</span><span class="news_date">2026-11-13</span>
+           </a></li>
+<li><a href="../info/1063/27499.htm" target="_self">
+               <span class="news_title">关于安徽师范大学音乐学院2026年研究生学业奖学金推荐人选的公示</span><span class="news_date">2026-10-15</span>
+           </a></li>
+<li><a href="../info/1063/27059.htm" target="_self">
+               <span class="news_title">2027年音乐学院接收推荐免试攻读研究生复试细则</span><span class="news_date">2026-09-21</span>
+           </a></li>
+<li><a href="../info/1063/26769.htm" target="_self">
+               <span class="news_title">关于做好音乐学院2026-2027学年秋季学期研究生“三助”工作的通知</span><span class="news_date">2026-09-02</span>
+           </a></li>
+<li><a href="../info/1063/26459.htm" target="_self">
+               <span class="news_title">乐启新程，逐梦赭山——致音乐学院2026级全体新同学的一封信</span><span class="news_date">2026-08-03</span>
+           </a></li>
+<li><a href="../view.jsp?urltype=news.NewsContentUrl&wbtreeid=1063&wbnewsid=26109" target="_self">
+               <span class="news_title">中共安徽师范大学音乐学院委员会关于巡察整改情况的通报</span><span class="news_date">2026-07-14</span>
+           </a></li>
+<li class="lastLi"><a href="../info/1063/23769.htm" target="_self">
+               <span class="news_title">音乐学院2026年硕士研究生招生复试结果（一志愿）</span><span class="news_date">2026-03-30</span>
+           </a></li>
+</ul>
+           <div class="navpage">
+<link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style1" style="margin-top:10px;text-align:center;"><span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="tzgg1/39.htm">2</a></span><span class="p_no"><a href="tzgg1/38.htm">3</a></span><span class="p_no"><a href="tzgg1/37.htm">4</a></span><span class="p_no"><a href="tzgg1/36.htm">5</a></span><span class="p_dot">...</span><span class="p_no"><a href="tzgg1/1.htm">40</a></span><span class="p_next p_fun"><a href="tzgg1/39.htm">下页</a></span><span class="p_last p_fun"><a href="tzgg1/1.htm">尾页</a></span></span> <span class="p_t">共398条</span></div>
+
+</div>
+  <style>
+        .pb_sys_style1 .p_no_d {
+    border: 1px solid #E6DABC;
+    color: #fff;
+    background-color: #E6DABC;}
+.pb_sys_common {
+    font-size: 18px;
+    font-family: SimSun;
+    line-height:80px;
+    color:#666;}
+</style><script>_showDynClickBatch(['dynclicks_u6_10569','dynclicks_u6_5061','dynclicks_u6_28109','dynclicks_u6_27919','dynclicks_u6_27499','dynclicks_u6_27059','dynclicks_u6_26769','dynclicks_u6_26459','dynclicks_u6_26109','dynclicks_u6_23769'],[10569,5061,28109,27919,27499,27059,26769,26459,26109,23769],"wbnews", 1553563270)</script></div>  
+    </div>
+    
+    </div>
+    
+    
+    
+</div>
+<div class="footWrap clearfix">
+    <div class="foot">
+          <div class="copyright"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>学院：安徽师范大学音乐学院</p><p>地址：安徽省芜湖市镜湖区北京东路1号</p><p>邮编：241002</p></div>
+        <img src="../img/foot/ahnu_logo.png" alt="" class="logo" /> 
+        <div class="email"><script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p> 书记信箱<br> Xitailai_2006@163.com </p> 
+<hr> 
+<p> 院长信箱<br> Whyerhu@163.com </p> 
+<hr> 
+<p> 院纪委邮箱<br> yyxyjw.ahnu@ahnu.edu.cn </p></div>
+        <img src="../img/foot/wechat.png" alt="" class="wechat" /> 
+        <img src="../img/foot/qrcode.png" alt="" class="qrcode" />  
+    </div>
+</div>
+
+<script src="../js/jquery.js"></script>
+<script src="../js/common.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

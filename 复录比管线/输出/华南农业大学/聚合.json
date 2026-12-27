@@ -1,0 +1,141 @@
+{
+ "stats": {
+  "src_00_公共管理学院.html": {
+   "tables": 5,
+   "rows": 96
+  },
+  "src_01_公共管理学院.html": {
+   "tables": 3,
+   "rows": 105
+  },
+  "src_02_公共管理学院.html": {
+   "tables": 3,
+   "rows": 232
+  },
+  "src_03_公共管理学院.html": {
+   "tables": 3,
+   "rows": 128
+  },
+  "src_04_公共管理学院.html": {
+   "tables": 3,
+   "rows": 40
+  },
+  "src_05_水利与土木工程学院.html": {
+   "tables": 3,
+   "rows": 32
+  },
+  "src_06_生物质学院.html": {
+   "tables": 1,
+   "rows": 26
+  },
+  "src_07_兽医学院.html": {
+   "tables": 0,
+   "rows": 217
+  },
+  "src_08_兽医学院.html": {
+   "tables": 0,
+   "rows": 368
+  },
+  "src_09_材料与化学工程学院.html": {
+   "tables": 1,
+   "rows": 155
+  },
+  "src_10_资源环境学院.html": {
+   "tables": 1,
+   "rows": 85
+  },
+  "src_11_资源环境学院.html": {
+   "tables": 1,
+   "rows": 273
+  },
+  "src_12_马克思主义学院.html": {
+   "tables": 1,
+   "rows": 60
+  },
+  "src_13_工程学院.html": {
+   "tables": 0,
+   "rows": 405
+  },
+  "src_14_食品学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_15_食品学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_16_食品学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_17_外国语学院.html": {
+   "tables": 1,
+   "rows": 69
+  },
+  "src_18_人工智能与低空技术学院.html": {
+   "tables": 1,
+   "rows": 112
+  },
+  "src_19_人工智能与低空技术学院.html": {
+   "tables": 1,
+   "rows": 196
+  },
+  "src_20_林学与风景园林学院.html": {
+   "tables": 4,
+   "rows": 468
+  },
+  "src_21_动物科学学院.html": {
+   "tables": 1,
+   "rows": 591
+  },
+  "src_22_经济管理学院.html": {
+   "tables": 1,
+   "rows": 497
+  },
+  "src_23_经济管理学院.html": {
+   "tables": 1,
+   "rows": 493
+  },
+  "src_24_经济管理学院.html": {
+   "tables": 1,
+   "rows": 4
+  },
+  "src_25_人文与法学学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_26_植物保护学院.html": {
+   "tables": 0,
+   "rows": 656
+  },
+  "src_27_农学院.html": {
+   "tables": 1,
+   "rows": 561
+  },
+  "src_28_海洋学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_29_海洋学院.html": {
+   "error": "HTTP Error 410: "
+  },
+  "src_30_数学与信息学院、软件学院.html": {
+   "tables": 1,
+   "rows": 580
+  },
+  "src_31_园艺学院.html": {
+   "tables": 0,
+   "rows": 501
+  },
+  "src_32_艺术学院.html": {
+   "tables": 0,
+   "rows": 175
+  },
+  "src_33_生命科学学院.html": {
+   "tables": 0,
+   "rows": 406
+  }
+ },
+ "problems": [],
+ "report": [
+  "华南农业大学: 复试 4165 / 拟录取 3366（其中可识别调剂 0）→ 全校复录比 1.24"
+ ],
+ "mig": 222,
+ "rows_out": 82,
+ "groups": 82
+}

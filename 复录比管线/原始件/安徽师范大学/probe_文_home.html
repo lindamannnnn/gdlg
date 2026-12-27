@@ -1,0 +1,809 @@
+﻿<!DOCTYPE html>
+<html lang="zh-hans">
+
+<head>
+    <meta charset="gb2312">
+    
+    <title>安徽师范大学文学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="安徽师范大学文学院">
+<META Name="keywords" Content="安徽师范大学文学院,首页" />
+
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=10">
+    <link rel="stylesheet" href="dfiles/11283/new/css/bootstrap.css">
+    <link rel="stylesheet" href="dfiles/11283/new/css/style.css">
+   
+    <!--[if IE]>
+    <script src="dfiles/11283/new/js/html5shiv.min.js"></script>
+    <script src="dfiles/11283/new/js/respond.min.js"></script>
+    <![endif]-->
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="_sitegray/_sitegray_d.css" />
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307678475d505a5742000300034451 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1533872426)</script>
+</head>
+<style>
+.txt>ul>li{top: 319px !important;
+
+    width: 427px !important;}
+
+</style>
+<body>
+    <!--logo与搜索区开始 -->
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 col-sm-6 col-md-4 logo">
+                <a name="top">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="index.htm" title="文学院"><img src="dfiles/11283/new/images/logo.jpg" width="360" height="73" border="0" alt="文学院" title="文学院"></a></a>
+            </div>
+            <div class="col-xs-12 col-sm-6 col-md-8" style="margin-top:10px; float:right; text-align:right;">
+                <!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><style>
+    #appu1 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu1 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+           <form class="navbar-form" action="" method="post" id="au1a" name="au1a" onsubmit="return _nl_ys_check()" style="display: inline">
+            <div style="margin-top:5px;">
+            <input name="keyword" type="text" placeholder="搜索" class="form-control" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+                    <input name="option" type="hidden" value="site:wxy"/>
+                    <button type="submit"  v-on:click="onSubmit()"><span class="glyphicon glyphicon-search"> </span></button>
+                    </div>
+                    </from>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1533872426";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu1 = document.querySelector("#appu1");
+   if (appElementu1 && appElementu1.__vue__) {
+
+   } else {
+      $("#divu1").html($("#htmlu1").text());
+      var appOwner = "1533872426";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou1 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu1(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu1();
+        }
+      };
+
+      function onSubmitu1(e) {
+        queryInfou1.query.keyWord= $("#appu1  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou1.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script>
+            </div>
+        </div>
+    </div>
+    <!--logo与搜索区结束-->
+    <!--导航开始-->
+    <nav class="navbar navbar-inverse">
+        <div class="container">
+            <div class="navbar-header">
+                <button class="navbar-toggle  navbar-toggle-left" data-toggle="collapse" data-target="#responsive-navbar"><span class="icon-bar"></span> <span class="icon-bar"></span> <span class="icon-bar"></span></button>
+            </div>
+            <div class="collapse navbar-collapse" id="responsive-navbar">
+                <ul class="nav navbar-nav" style="margin: 0px -15px;">
+                    
+                </ul>
+                <ul class="nav navbar-nav homenav"><li><a href="index.htm">首页</a></li>
+    <li class="dropdown"><a class="dropdownhref" href="xygk.htm" href="xygk.htm" title="学院概况">学院概况<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="xygk/xyjj.htm" title="学院简介">学院简介</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="xygk/xyld1.htm" title="学院领导">学院领导</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="xygk/jgsz1.htm" title="机构设置">机构设置</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="dqgz.htm" href="dqgz.htm" title="党群工作">党群工作<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="dqgz/zzjg.htm" title="组织机构">组织机构</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="dqgz/djdt.htm" title="党建动态">党建动态</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="dqgz/ggw.htm" title="关工委">关工委</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="dqgz/tjx.htm" title="退教协">退教协</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="dqgz/fdx.htm" title="分党校">分党校</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="szdw.htm" href="szdw.htm" title="师资队伍">师资队伍<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="szdw/qbxr.htm" title="前辈学人">前辈学人</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="szdw/zzjs.htm" title="专职教师">专职教师</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="szdw/wpjs1.htm" title="外聘教师">外聘教师</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="szdw/xzjf.htm" title="行政教辅">行政教辅</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="szdw/rltx.htm" title="离退休教师">离退休教师</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="rcpy.htm" href="rcpy.htm" title="人才培养">人才培养<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li class="dropdown-submenu"><a href="rcpy/bksjy.htm" title="本科生教育">本科生教育</a>
+                <ul class="dropdown-menu">
+                        <li><a href="rcpy/bksjy/zyjj.htm" title="专业简介">专业简介</a></li>
+                        <li><a href="rcpy/bksjy/jxdt.htm" title="教学动态">教学动态</a></li>
+                        <li><a href="rcpy/bksjy/zlgc.htm" title="质量工程">质量工程</a></li>
+                        <li><a href="rcpy/bksjy/jxjl.htm" title="教学奖励">教学奖励</a></li>
+                        <li><a href="rcpy/bksjy/tmzl.htm" title="推免专栏">推免专栏</a></li>
+                 </ul>
+            </li>                      
+            <li class="dropdown-submenu"><a href="rcpy/yjsjy.htm" title="研究生教育">研究生教育</a>
+                <ul class="dropdown-menu">
+                        <li><a href="rcpy/yjsjy/zszy.htm" title="招生专业">招生专业</a></li>
+                        <li><a href="rcpy/yjsjy/dsml.htm" title="导师名录">导师名录</a></li>
+                 </ul>
+            </li>                      
+            <li><a href="rcpy/jxjy.htm" title="继续教育">继续教育</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="rcpy/lxsjy.htm" title="留学生教育">留学生教育</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="kxyj.htm" href="kxyj.htm" title="科学研究">科学研究<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="kxyj/xkjj.htm" title="学科简介">学科简介</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="kxyj/kypt.htm" title="科研平台">科研平台</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="kxyj/xscg.htm" title="学术成果">学术成果</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="http://wxystu.ahnu.edu.cn/" target="_blank" title="学生工作">学生工作<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="zsjiuy.htm" href="zsjiuy.htm" title="招生就业">招生就业<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="zsjiuy/zszx.htm" title="招生资讯">招生资讯</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="zsjiuy/jyzd.htm" title="就业指导">就业指导</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="zsjiuy/jyxx.htm" title="就业信息">就业信息</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="zsjiuy/zpzn.htm" title="招聘指南">招聘指南</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="jgzj1/jdh.htm" href="jgzj1/jdh.htm" title="教工之家">教工之家<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="jgzj1/jdh.htm" title="教代会">教代会</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="jgzj1/sddx.htm" title="师德典型">师德典型</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="jgzj1/jgfc.htm" title="巾帼风采">巾帼风采</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="xygz.htm" href="xygz.htm" title="校友工作">校友工作<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+            <li><a href="xygz/xydt.htm" title="校友动态">校友动态</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="xygz/xyml.htm" title="校友名录">校友名录</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+            <li><a href="xygz/xyfc.htm" title="校友风采">校友风采</a>
+                <ul class="dropdown-menu">
+                 </ul>
+            </li>                      
+        </ul>
+    </li>
+    <li class="dropdown"><a class="dropdownhref" href="zlxz.htm" title="资料下载">资料下载<span class="caret visible-xs visible-sm"></span></a>
+        <ul class="dropdown-menu dropdown-menu1 dropdownmenu">
+        </ul>
+    </li>
+</ul>
+            </div>
+        </div>
+    </nav>
+    <!--导航结束--><!--上部banner开始-->
+
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+        $(".item").first().addClass("active");
+    });
+</script>
+<!--给banner的第一个图片加上active类，让切换图片的脚本以启动-->
+<div class="banner">
+    <div id="carousel-ad" class="carousel slide" data-ride="carousel" data-interval="3500"><ol class="carousel-indicators">
+            <li data-target="#carousel-ad" data-slide-to="0" class="active"></li>
+            <li data-target="#carousel-ad" data-slide-to="1"></li>
+            <li data-target="#carousel-ad" data-slide-to="2"></li>
+        </ol>
+        <div class="carousel-inner" role="listbox">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script>    
+
+<div class="item">
+                        <img class="img-responsive" src="images/yuanxun.jpg" border="0">
+ </div> 
+
+
+
+<div class="item">
+                        <img class="img-responsive" src="26yuandan.jpg" border="0">
+ </div> 
+
+
+
+<div class="item">
+                        <img class="img-responsive" src="images/xuexixuanchuanguancheershidajingshen.jpg" border="0">
+ </div> 
+
+</div> <a class="left carousel-control" href="#carousel-ad" data-slide="prev"><span class="glyphicon glyphicon-chevron-left"></span></a> <a class="right carousel-control" href="#carousel-ad" data-slide="next"><span class="glyphicon glyphicon-chevron-right"></span></a></div>
+</div>
+<div class="clearfix" style="margin-bottom: 10px;"></div>
+<!--清除浮动-->
+<!--上部banner结束-->
+<!--正文部分开始-->
+<div class="container">
+    <!--第一行开始-->
+    <div class="row">
+        <div class="col-xs-12 col-sm-6 col-md-4" style="margin-top: 20px;">
+            <div>
+                <!--幻灯片开始-->
+                <div id="myFocus" style="    height: 347px !important;">
+                    <!--焦点图盒子-->
+                    <div class="loading"></div>
+                    <!--载入画面(可删除)-->
+                    <div class="pic" style="height: 319px !important;">
+                        <!--图片列表-->
+                        <ul><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script>   <li>
+   <a href="info/1059/35757.htm" target="_blank" title="校党委副书记曾黎明赴池州烈士陵园为文学院师生讲授思政课">
+   <img src="/__local/1/E5/34/05775BB4B47926A66E26E9F4E65_D6311FD8_119109F.jpg" alt="校党委副书记曾黎明赴池州烈士陵园为文学院师生讲授思政课" style="height: 319px !important;" /></a>
+                            </li>
+   <li>
+   <a href="info/1059/35747.htm" target="_blank" title="文学院举办第二十二届话剧汇演暨2027年“迎新生・迎新年”文艺晚会">
+   <img src="/__local/C/27/97/1EDB5FC4E06646E3971B2737C13_F14E74DF_7552DD.jpg" alt="文学院举办第二十二届话剧汇演暨2027年“迎新生・迎新年”文艺晚会" style="height: 319px !important;" /></a>
+                            </li>
+   <li>
+   <a href="info/1059/35777.htm" target="_blank" title="新生“开学第一课”：朱良志教授引领文苑学子“探绎高古之境，体悟中华艺魂”">
+   <img src="/__local/3/55/BA/F1B2AAD927CAD697CA56988FD71_FFCEC0DE_18D8F6.png" alt="新生“开学第一课”：朱良志教授引领文苑学子“探绎高古之境，体悟中华艺魂”" style="height: 319px !important;" /></a>
+                            </li>
+   <li>
+   <a href="info/1059/35767.htm" target="_blank" title="校党委常委、副校长章志远莅临文学院调研指导">
+   <img src="/__local/D/AF/E3/4EE4418822702C125DB66C27BB1_2442B666_5D2A77.jpg" alt="校党委常委、副校长章志远莅临文学院调研指导" style="height: 319px !important;" /></a>
+                            </li>
+   <li>
+   <a href="info/1059/29707.htm" target="_blank" title="省委教育工委书记、省教育厅厅长钱桂仑来校调研">
+   <img src="/__local/0/1C/4B/D7EBED291CC0E03BBD0E3F4BF80_FFEE504D_8FC7EF.jpg" alt="省委教育工委书记、省教育厅厅长钱桂仑来校调研" style="height: 319px !important;" /></a>
+                            </li>
+<script>_showDynClickBatch(['dynclicks_u4_35757','dynclicks_u4_35747','dynclicks_u4_35777','dynclicks_u4_35767','dynclicks_u4_29707'],[35757,35747,35777,35767,29707],"wbnews", 1533872426)</script>
+</ul>
+                    </div>
+                </div>
+
+                <!--幻灯片结束-->
+
+            </div>
+        </div>
+        <!--通知公告开始-->
+        <div class="col-xs-12 col-sm-6 col-md-4 col-md-push-4"><div class="visible-xs" style="height:10px;"></div>
+            <!--上一行代码作用：小屏下显示与上面版块的间距-->
+            <div class="coltitle"><a href="index/tzgg.htm">NOTICE / 通知公告 <span class="glyphicon glyphicon-menu-down"></span></a> </div>
+            <div class="colbody"> 
+                
+<div class="colcontent"><a href="info/1055/11651.htm" target="_blank" title="文学院院长信箱及学院工作监督联系方式">[11-21] | 文学院院长信箱及学院工作监督联系方式</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35987.htm" target="_blank" title="文学院2026年普通本科生校内转专业拟录取名单">[12-25] | 文学院2026年普通本科生校内转专业拟录取名单</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35897.htm" target="_blank" title="关于做好文学院第五届悦读红楼奖学金评审工作的通知">[12-23] | 关于做好文学院第五届悦读红楼奖学金评审工作的通知</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35867.htm" target="_blank" title="汉语言文字学/语言学及应用语言学 专业2025级硕士研究生学位论文开题公告（二）">[12-22] | 汉语言文字学/语言学及应用语言学 专业2025级硕...</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35857.htm" target="_blank" title="汉语言文字学/语言学及应用语言学 专业2025级硕士研究生学位论文开题公告（一）">[12-22] | 汉语言文字学/语言学及应用语言学 专业2025级硕...</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35847.htm" target="_blank" title="文学院国际中文教育专业2025级硕士研究生开题公告（1-3组）">[12-22] | 文学院国际中文教育专业2025级硕士研究生开题公...</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35717.htm" target="_blank" title="【学术沙龙】陈晓辉：中文创意写作学科的建设与发展">[12-17] | 【学术沙龙】陈晓辉：中文创意写作学科的建设与发展</a></div> 
+                
+<div class="colcontent"><a href="info/1055/35697.htm" target="_blank" title="【学术沙龙】冯国栋：文史之间：佛教史传研究断想">[12-17] | 【学术沙龙】冯国栋：文史之间：佛教史传研究断想</a></div> 
+                
+</div><script>_showDynClickBatch(['dynclicks_u5_11651','dynclicks_u5_35987','dynclicks_u5_35897','dynclicks_u5_35867','dynclicks_u5_35857','dynclicks_u5_35847','dynclicks_u5_35717','dynclicks_u5_35697'],[11651,35987,35897,35867,35857,35847,35717,35697],"wbnews", 1533872426)</script>
+</div>
+        <!--通知公告结束-->
+        <!--学院新闻开始-->
+        <div class="col-xs-12 col-sm-12 col-md-4 col-md-pull-4"><div class="visible-xs" style="height:10px;"></div>
+            <!--上一行代码作用：小屏下显示与上面版块的间距-->
+            <div class="coltitle"><a href="index/xyxw.htm">NEWS / 学院新闻 <span class="glyphicon glyphicon-menu-down"></span></a> </div>
+            <div class="colbody"> 
+                
+<div class="colcontent"><a href="info/1054/35977.htm" target="_blank" title="文学院召开2024级汉语言文学（师范）专业教育实习动员会">[12-24] | 文学院召开2024级汉语言文学（师范）专业教育实...</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35957.htm" target="_blank" title="文学院与安徽交控集团多家中心联合开展廉洁文化共建活动">[12-24] | 文学院与安徽交控集团多家中心联合开展廉洁文化...</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35907.htm" target="_blank" title="文学院“丰碑铸魂”项目开展红色研学暨英烈祭扫活动">[12-24] | 文学院“丰碑铸魂”项目开展红色研学暨英烈祭扫活动</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35877.htm" target="_blank" title="2026年安徽师范大学文学院学科专业建设专题研讨会暨第三届江南诗歌奖颁奖典礼顺利召开">[12-22] | 2026年安徽师范大学文学院学科专业建设专题研讨...</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35817.htm" target="_blank" title="文学院召开话剧汇演暨院史剧本创作工作座谈会">[12-21] | 文学院召开话剧汇演暨院史剧本创作工作座谈会</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35797.htm" target="_blank" title="文学院成功举办第三届“江南诗歌奖”颁奖典礼">[12-19] | 文学院成功举办第三届“江南诗歌奖”颁奖典礼</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35927.htm" target="_blank" title="国家语言文字推广基地（安徽师范大学）召开 2026年教育部“童语同音”计划师资培训研讨会">[12-18] | 国家语言文字推广基地（安徽师范大学）召开 2026...</a></div> 
+                
+<div class="colcontent"><a href="info/1054/35597.htm" target="_blank" title="校党委副书记曾黎明赴池州烈士陵园为文学院师生讲授思政课">[12-09] | 校党委副书记曾黎明赴池州烈士陵园为文学院师生...</a></div> 
+                
+</div><script>_showDynClickBatch(['dynclicks_u6_35977','dynclicks_u6_35957','dynclicks_u6_35907','dynclicks_u6_35877','dynclicks_u6_35817','dynclicks_u6_35797','dynclicks_u6_35927','dynclicks_u6_35597'],[35977,35957,35907,35877,35817,35797,35927,35597],"wbnews", 1533872426)</script>
+</div>
+        <!--学院新闻结束-->
+    </div>
+    <div class="clearfix" style="margin-bottom: 10px;"></div>
+    <!-- 上一行代码作用：清除浮动 -->
+    <!--第一行结束-->
+    <!--第二行开始-->
+    <div class="row">
+        <!--中间banner开始-->
+        <div class="col-xs-12 col-sm-12 col-md-12">
+            
+                    
+<a href="https://www.12371.cn/zqzjg/"><div style="background: url(images/QQtupian20260615093056.jpg) 50% 50% no-repeat;-webkit-background-size: 100%;background-size: cover;width: 100%;height: 121px;"></div></a>
+
+
+    
+        </div>
+        <!--中间banner结束-->
+    </div>
+    <div class="clearfix" style="margin-bottom: 10px;"></div>
+    <!-- 上一行代码作用：清除浮动 -->
+    <!--第二行结束-->
+    <!--第三行开始-->
+    <div class="row">
+        <!--图标导航开始-->
+        <div class="col-xs-12 col-sm-6 col-md-4">
+            <div class="row" style="margin-top:0px;">
+<div class="col-xs-6 col-sm-6 col-md-6">
+                    <script language="javascript" src="/system/resource/js/openlink.js"></script><div class="colnav">
+<a href="http://sx.ahnu.edu.cn/" title="" onclick="_addDynClicks(&#34;wburl&#34;, 1533872426, 1011)">
+<span class="glyphicon glyphicon-home"></span>
+<p>中国诗学中心</p>
+</a>
+</div>
+            
+<div class="colnav top13">
+<a href="jyjxzy.htm" title="" onclick="_addDynClicks(&#34;wburl&#34;, 1533872426, 64442)">
+<span class="glyphicon glyphicon-education"></span>
+<p>教学资源平台</p>
+</a>
+</div>
+            
+
+
+                </div>
+                <div class="col-xs-6 col-sm-6 col-md-6 horizontal"><div class="colnav">
+<a href="http://wxy.ahnu.edu.cn/xyw" title="" onclick="_addDynClicks(&#34;wburl&#34;, 1533872426, 1016)">
+<span class="glyphicon glyphicon-book"></span>
+<p>学语文</p>
+</a>
+</div>
+            
+<div class="colnav top13">
+<a href="tspp.htm" title="" onclick="_addDynClicks(&#34;wburl&#34;, 1533872426, 64443)">
+<span class="glyphicon glyphicon-list"></span>
+<p>育人品牌</p>
+</a>
+</div>
+            
+</div>
+</div>
+        </div>
+        <!--图标导航结束-->
+        <!--理论学习开始-->
+        <div class="col-xs-12 col-sm-6 col-md-4"><div class="visible-xs" style="height:10px;"></div>
+            <!--上一行代码作用：小屏下显示与上面版块的间距-->
+            <div class="coltitle"><a href="index/xsyj.htm">ACADEMIC RESEARCH / 学术研究 <span class="glyphicon glyphicon-menu-down"></span></a> </div>
+            <div class="colbody"> 
+                
+<div class="colcontent"><a href="info/1256/35887.htm" target="_blank" title="【学术讲座】史金生：从交际属性看汉语文化传统">[12-23] | 【学术讲座】史金生：从交际属性看汉语文化传统</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35837.htm" target="_blank" title="【学术沙龙】冯国栋：文史之间：佛教史传研究断想">[12-21] | 【学术沙龙】冯国栋：文史之间：佛教史传研究断想</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35827.htm" target="_blank" title="【学术沙龙】陈晓辉：中文创意写作学科的建设与发展">[12-21] | 【学术沙龙】陈晓辉：中文创意写作学科的建设与发展</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35727.htm" target="_blank" title="国家语言文字推广基地（安徽师范大学）召开 2026年教育部“童语同音”计划师资培训研讨会">[12-18] | 国家语言文字推广基地（安徽师范大学）召开 2026...</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35387.htm" target="_blank" title="【学术沙龙】李平：学术研究的方法与路径">[11-30] | 【学术沙龙】李平：学术研究的方法与路径</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35287.htm" target="_blank" title="【学术沙龙】王健：没有“谁”的方言如何问谁">[11-27] | 【学术沙龙】王健：没有“谁”的方言如何问谁</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35247.htm" target="_blank" title="【学术沙龙】卢新华：人生需读三本书—从我的创作说开去">[11-26] | 【学术沙龙】卢新华：人生需读三本书—从我的创...</a></div> 
+                
+<div class="colcontent"><a href="info/1256/35217.htm" target="_blank" title="【学术讲座】杨雨教授：工夫在诗外——古代诗词的第N种解读路径">[11-26] | 【学术讲座】杨雨教授：工夫在诗外——古代诗词...</a></div> 
+                
+</div><script>_showDynClickBatch(['dynclicks_u10_35887','dynclicks_u10_35837','dynclicks_u10_35827','dynclicks_u10_35727','dynclicks_u10_35387','dynclicks_u10_35287','dynclicks_u10_35247','dynclicks_u10_35217'],[35887,35837,35827,35727,35387,35287,35247,35217],"wbnews", 1533872426)</script>
+</div>
+        <!--理论学习结束-->
+        <!--学生风采开始-->
+        <div class="col-xs-12 col-sm-12 col-md-4"><div class="visible-xs" style="height:10px;"></div>
+            <!--上一行代码作用：小屏下显示与上面版块的间距-->
+            <div class="coltitle"><a href="index/xtdt.htm">STUDENT DYNAMICS / 学团动态 <span class="glyphicon glyphicon-menu-down"></span></a> </div>
+            <div class="colbody"> 
+                
+<div class="colcontent"><a href="info/1057/35947.htm" target="_blank" title="文学院召开七大球队及运动队工作总结例会">[12-24] | 文学院召开七大球队及运动队工作总结例会</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35937.htm" target="_blank" title="文学院开展考风考纪主题教育活动">[12-24] | 文学院开展考风考纪主题教育活动</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35787.htm" target="_blank" title="文学院召开学生骨干交流会">[12-18] | 文学院召开学生骨干交流会</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35737.htm" target="_blank" title="文学院举办第十一届研究生读书报告大赛">[12-18] | 文学院举办第十一届研究生读书报告大赛</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35707.htm" target="_blank" title="“丰碑铸魂”工作室成员见面会暨工作培训会">[12-17] | “丰碑铸魂”工作室成员见面会暨工作培训会</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35627.htm" target="_blank" title="五四爱心学校走进社区开展宪法宣讲活动">[12-14] | 五四爱心学校走进社区开展宪法宣讲活动</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35557.htm" target="_blank" title="文学院举办第三期 “秘书前辈说” 经验分享交流会">[12-07] | 文学院举办第三期 “秘书前辈说” 经验分享交流会</a></div> 
+                
+<div class="colcontent"><a href="info/1057/35537.htm" target="_blank" title="五四爱心学校开展社区公益课堂系列活动">[12-07] | 五四爱心学校开展社区公益课堂系列活动</a></div> 
+                
+</div><script>_showDynClickBatch(['dynclicks_u11_35947','dynclicks_u11_35937','dynclicks_u11_35787','dynclicks_u11_35737','dynclicks_u11_35707','dynclicks_u11_35627','dynclicks_u11_35557','dynclicks_u11_35537'],[35947,35937,35787,35737,35707,35627,35557,35537],"wbnews", 1533872426)</script>
+</div>
+        <!--学生风采结束-->
+    </div>
+    <div class="clearfix" style="margin-bottom: 10px;"></div>
+    <!-- 上一行代码作用：清除浮动 -->
+    <!--第三行结束-->
+
+</div>
+<!--正文部分结束-->
+<!--调用漂浮广告文件开始-->
+
+<style type="text/css">
+    #float {
+        visibility: visible;
+        position: absolute;
+        top: 43px;
+        left: 2px;
+        z-index: 1000;}
+    
+    #float div {
+        text-align: right;
+        padding-right: 3px;
+        font-size: 14px;}
+    
+    #float div a:link {
+        text-decoration: none;
+        color: white;}
+    
+    #float div a:hover {
+        color: red;
+        text-decoration: none;}
+    
+    #float img {
+        border: 0px solid black;
+        margin-top: -20px;}
+</style>
+<div id="float">
+    <div><a href="javascript:void(0);" onclick="float.style.display='none'" title="CLOSE"><span class="glyphicon glyphicon-remove"></span></a></div>
+    <!--以下为链接地址和图片地址-->
+  
+            
+</div>
+<script type="text/javascript">
+    var xPos = 0;
+    var yPos = 0;
+    var directionX = true;
+    var directionY = true;
+    var step = 1;
+    var speed = 30;
+    var float = document.getElementById("float");
+
+    function move() {
+        var height = document.documentElement.clientHeight;
+        var width = document.documentElement.clientWidth;
+        var imgHeight = float.offsetHeight;
+        var imgWidth = float.offsetWidth;
+        float.style.left = xPos + document.documentElement.scrollLeft + "px";
+        float.style.top = yPos + document.documentElement.scrollTop + "px";
+        if (directionX) {
+            xPos = xPos + step;
+        }
+        else {
+            xPos = xPos - step;
+        }
+        if (xPos <= 0) {
+            xPos = 0;
+            directionX = true;
+        }
+        if (xPos >= width - imgWidth) {
+            xPos = width - imgWidth;
+            directionX = false;
+        }
+        if (directionY) {
+            yPos = yPos + step;
+        }
+        else {
+            yPos = yPos - step;
+        }
+        if (yPos <= 0) {
+            yPos = 0;
+            directionY = true;
+        }
+        if (yPos >= height - imgHeight) {
+            yPos = height - imgHeight;
+            directionY = false;
+        }
+        t = setTimeout(move, speed);
+    }
+    float.onmouseover = function () {
+        clearTimeout(t);
+    }
+    float.onmouseout = function () {
+        t = setTimeout("move()", speed);
+    }
+    window.onload = move();
+</script>
+
+<div class="floathtml"></div>
+
+<!--调用漂浮广告文件结束--><!--底部开始-->
+<div class="footdiv">
+    <div class="container">
+        <div class="row">
+            <div class="col-xs-12 col-sm-12 col-md-12">
+                <div class="row">
+                    <div class="hidden-xs hidden-sm col-md-2"></div>
+                    <!--用来调整底部文字图片的位置效果-->
+                    <!--文字部分开始-->
+                    <div class="col-xs-12 col-sm-8 col-md-7 col-md-push-3 col-sm-push-4">
+                        <div class="copyrightdiv">
+                            <div class="hidden-xs" style="text-align:center;"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>Copyright@2016 School of Liberal Arts，AHNU 版权所有：文学院<br />中国·安徽·芜湖 安徽师范大学　邮编：241003<br />信箱：sxzx2633@mail.ahnu.edu.cn　电话（传真）：86-0553-5910500<br />自2016年9月1日起，您是第2007422位访问者 <a href="yscxsdn.htm" target="_self">栏目链接</a></p></div>
+                            <!--这段是显示在小屏以上屏幕尺寸里-->
+                            <div class="visible-xs" style="text-align:center;"><script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p style="margin: 0px;">Copyright@2016 School of Liberal Arts，AHNU &nbsp; &nbsp;</p> 
+<p style="margin: 0px;">中国·安徽·芜湖 安徽师范大学 &nbsp; &nbsp;</p> 
+<p style="margin: 0px;">电话（传真）：86-0553-5910500　邮编：241003 &nbsp;&nbsp;</p> 
+<p style="margin: 0px;">&nbsp;信箱：<a href="mailto:zjwxy942@mail.ahnu.edu.cn">zjwxy942@mail.ahnu.edu.cn</a> </p> 
+<p style="margin: 0px;"><br> </p></div>
+                            <!--这段是显示在小屏以下屏幕尺寸里-->
+                        </div>
+                    </div>
+                    <!--文字部分结束-->
+                    <div class="col-xs-12 col-sm-4 col-md-3 col-md-pull-7 col-sm-pull-8">
+                        <div class="copyrightdiv">    
+ <img src="images/er.png" style="margin-top: 10px;"> 
+
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="dfiles/11283/new/js/jquery.min.js"></script>
+    <script src="dfiles/11283/new/js/bootstrap.min.js"></script>
+    <script src="dfiles/11283/new/js/myfocus.min.js"></script>
+    <script src="dfiles/11283/new/js/js.js"></script>
+   
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,92 @@
+{
+ "stats": {
+  "jxcd_机械.pdf": {
+   "tables": 2,
+   "rows": 53
+  },
+  "cree_资环1_一志愿.pdf": {
+   "tables": 1,
+   "rows": 45
+  },
+  "cree_资环2.pdf": {
+   "tables": 6,
+   "rows": 251
+  },
+  "cree_资环3.pdf": {
+   "tables": 1,
+   "rows": 24
+  },
+  "cjxy_城建_调剂二轮.pdf": {
+   "tables": 4,
+   "rows": 55
+  },
+  "cjxy_城建_调剂四轮.pdf": {
+   "tables": 1,
+   "rows": 20
+  },
+  "wgy_外国语_一志愿.pdf": {
+   "tables": 1,
+   "rows": 58
+  },
+  "wgy_外国语_调剂.pdf": {
+   "tables": 3,
+   "rows": 117
+  },
+  "smkx_生科1.pdf": {
+   "tables": 2,
+   "rows": 85
+  },
+  "smkx_生科2.pdf": {
+   "tables": 2,
+   "rows": 53
+  },
+  "cl_材料_调剂二批.pdf": {
+   "tables": 1,
+   "rows": 9
+  },
+  "hxyhg_化工_调剂二批.pdf": {
+   "tables": 1,
+   "rows": 23
+  },
+  "my_马克思_一志愿.pdf": {
+   "tables": 4,
+   "rows": 167
+  },
+  "my_马克思_调剂.pdf": {
+   "tables": 2,
+   "rows": 62
+  },
+  "dx_电子.pdf": {
+   "tables": 2,
+   "rows": 46
+  },
+  "sph_公卫_调剂一批.pdf": {
+   "tables": 5,
+   "rows": 123
+  },
+  "qcyjt_汽车_调剂三批.pdf": {
+   "tables": 1,
+   "rows": 2
+  },
+  "qcyjt_汽车_补录.pdf": {
+   "tables": 1,
+   "rows": 2
+  },
+  "jsjkx_计算机_一志愿补录.pdf": {
+   "tables": 1,
+   "rows": 16
+  },
+  "ysxy_士兵计划.pdf": {
+   "tables": 1,
+   "rows": 52
+  }
+ },
+ "problems": [],
+ "total": {
+  "fushi": 796,
+  "luqu": 467,
+  "tiaoji": 289,
+  "groups": 40
+ },
+ "rows": 26
+}

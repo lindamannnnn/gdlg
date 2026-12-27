@@ -1,0 +1,4 @@
+[     891ms] [LOG] 30 @ https://yzb.nuist.edu.cn/info/1006/2968.htm:96
+[     891ms] [LOG] 0 @ https://yzb.nuist.edu.cn/info/1006/2968.htm:96
+[    1633ms] [ERROR] Permissions policy violation: unload is not allowed in this document. @ https://yzb.nuist.edu.cn/_dwr/engine.js:1052
+[    1968ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://yzb.nuist.edu.cn/favicon.ico:1

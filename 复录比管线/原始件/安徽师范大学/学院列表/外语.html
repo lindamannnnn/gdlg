@@ -1,0 +1,448 @@
+﻿<!DOCTYPE html><html lang="zh-cn"><head>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 重置样式 -->
+  <link href="template2020/css/reset.css?v=20221116" rel="stylesheet">
+  <!-- pc样式 -->
+  <link href="template2020/css/index.css?v=20221116" rel="stylesheet">
+  <!-- 移动样式 -->
+  <link rel="stylesheet" href="template2020/css/mobile.css">
+  <!-- 轮播图 -->
+  <link href="template2020/css/idangerous.swiper.css" rel="stylesheet">
+  <script src="template2020/js/jquery.js"></script>
+  <!-- 分页插件 -->
+  <script src="template2020/js/kkpager.js"></script>
+  <link href="template2020/css/kkpager_orange.css" rel="stylesheet">
+  <title>通知公告-外国语学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="通知公告">
+<META Name="keywords" Content="外国语学院" />
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="_sitegray/_sitegray_d.css" />
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307678475d505a5742000300034451 -->
+<link rel="stylesheet" type="text/css" href="template2020/list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1090,'/template2020/list.jsp',-1,1535416188)</script>
+</head>
+<body>
+<!-- 头部 -->
+<div class="common-top">
+  <div class="content clearfix pr">
+      <div class="pull-left common-logo">
+          <p class="common-welcome">WELCOME TO THE SCHOOL OF FOREIGN STUDIES, ANHUI NORMAL UNIVERSITY</p>
+          <h1 class="common-logo-content">
+              <a href="xysy1.htm">
+                  <img alt="" src="template2020/images/logo.png">
+              </a>
+          </h1>
+      </div>
+      <!--<div class="common-title">
+        <p class="common-title-p p-one">五&nbsp;&nbsp;&nbsp;&nbsp;讲：</p>
+        <p class="common-title-p p-two">四&nbsp;&nbsp;&nbsp;&nbsp;优：</p>
+        <p class="common-title-p p-three">三尊重： </p>
+      </div> -->
+      <div class="pull-right common-right">
+        <p class="common-welcome" style="left: 14px;"></p>
+        <p class="common-welcome common-welcome-top2" style="left: 14px;">有家国情怀&nbsp;&nbsp;&nbsp;有全球视野&nbsp;&nbsp;&nbsp;有专业本领</p>
+        <p class="common-welcome common-welcome-top3" style="left: 14px;"></p>
+    </div>
+    <div class="top-search-content"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><style>
+    #appu0 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu0 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+            <input type="text" class="qwss" placeholder="全文搜索" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj" name="submit_button" type="button" value="提交" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1535416188";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu0 = document.querySelector("#appu0");
+   if (appElementu0 && appElementu0.__vue__) {
+
+   } else {
+      $("#divu0").html($("#htmlu0").text());
+      var appOwner = "1535416188";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou0 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu0(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu0();
+        }
+      };
+
+      function onSubmitu0(e) {
+        queryInfou0.query.keyWord= $("#appu0  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou0.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+  </div>
+</div>
+
+<!-- 导航 -->
+<div class="nav">
+   
+<ul class="nav-content warpper">
+            <li>
+          <a href="xysy1.htm" title="学院首页">学院首页</a>
+        </li>
+        <li>
+          <a href="xygai_kuang/xyjj.htm" title="学院概况">学院概况</a>
+        </li>
+        <li>
+          <a href="szdw/fgyszcjs.htm" title="师资队伍">师资队伍</a>
+        </li>
+        <li>
+          <a href="rcpy/bksjy/zyjs.htm" title="人才培养">人才培养</a>
+        </li>
+        <li>
+          <a href="kxyj/kydt1.htm" title="科学研究">科学研究</a>
+        </li>
+        <li>
+          <a href="zsjy/bkszs.htm" title="招生就业">招生就业</a>
+        </li>
+        <li>
+          <a href="dxwy/jxyj1.htm" title="大学外语">大学外语</a>
+        </li>
+        <li>
+          <a href="xgzc_new.htm" title="学工之窗">学工之窗</a>
+        </li>
+        <li>
+          <a href="dqyd/djzc/zzjg.htm" title="党群园地">党群园地</a>
+        </li>
+        <li>
+          <a href="pjzl.htm" title="评建专栏">评建专栏</a>
+        </li>
+</ul> 
+</div>
+
+<!-- 导航区 -->
+<div class="pc-banner">
+  <div class="warpper">
+    <p class="pc-p">
+      <img class="img" alt="" src="template2020/images/pc-2.png">
+      <span class="pc-span">您当前的位置：</span>
+		<a class="pc-a" href="index.htm">欢迎页</a>
+		<span class="pc-jg">></span>
+		<a class="pc-a" href="tzgg1.htm">通知公告</a>
+
+    </p>
+  </div>
+</div>
+
+<!-- 移动端banner区 -->
+<div class="pc-banner-2">
+<p class="pc-p-title">
+    <span class="pc-span">您当前的位置：</span>
+		<a class="pc-a" href="index.htm">欢迎页</a>
+		<span class="pc-jg">></span>
+		<a class="pc-a" href="tzgg1.htm">通知公告</a>
+
+ </p>
+</div>
+
+<!-- 内容区 -->
+<div class="container">
+  <div class="warpper container-top"></div>
+    <div class="warpper container-main">
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script> <div class="container-warpper  container-table">
+					<a class="a-table" href="info/1090/52081.htm" target="_blank" title="外国语学院纪委监督联系方式">
+				<span class="table-content">外国语学院纪委监督联系方式</span>
+				<span class="table-time">2026-10-30</span>
+			</a>
+			<a class="a-table" href="info/1090/48371.htm" target="_blank" title="安徽师范大学外国语学院2026年度人才招聘公告">
+				<span class="table-content">安徽师范大学外国语学院2026年度人才招聘公告</span>
+				<span class="table-time">2026-04-22</span>
+			</a>
+			<a class="a-table" href="info/1090/52581.htm" target="_blank" title="安徽师范大学党委第二巡察组结束进驻工作公告">
+				<span class="table-content">安徽师范大学党委第二巡察组结束进驻工作公告</span>
+				<span class="table-time">2026-11-08</span>
+			</a>
+			<a class="a-table" href="info/1090/51031.htm" target="_blank" title="2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛国际传播综合能力和笔译赛项校园选拔赛报名通知">
+				<span class="table-content">2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛国际传播综合能力和笔译赛项校园选拔赛报名通知</span>
+				<span class="table-time">2026-09-14</span>
+			</a>
+			<a class="a-table" href="info/1090/50391.htm" target="_blank" title="2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛 英语组（短视频）和“四新”专项赛项校园选拔赛报名通知">
+				<span class="table-content">2026“外研社·国才杯”“理解当代中国”全国大学生外语能力大赛 英语组（短视频）和“四新”专项赛项校园选拔赛报名通知</span>
+				<span class="table-time">2026-07-14</span>
+			</a>
+			<a class="a-table" href="info/1090/50341.htm" target="_blank" title="外国语学院第三届“金牌师范生”（英语学科）评定结果公示">
+				<span class="table-content">外国语学院第三届“金牌师范生”（英语学科）评定结果公示</span>
+				<span class="table-time">2026-07-12</span>
+			</a>
+			<a class="a-table" href="info/1090/49271.htm" target="_blank" title="关于公布2026年全国大学生英语竞赛获奖名单的通知">
+				<span class="table-content">关于公布2026年全国大学生英语竞赛获奖名单的通知</span>
+				<span class="table-time">2026-05-25</span>
+			</a>
+			<a class="a-table" href="info/1090/47671.htm" target="_blank" title="外国语学院2026年硕士研究生招生复试结果（调剂）">
+				<span class="table-content">外国语学院2026年硕士研究生招生复试结果（调剂）</span>
+				<span class="table-time">2026-04-10</span>
+			</a>
+			<a class="a-table" href="info/1090/47631.htm" target="_blank" title="外国语学院2026年硕士研究生招生计划调整说明">
+				<span class="table-content">外国语学院2026年硕士研究生招生计划调整说明</span>
+				<span class="table-time">2026-04-10</span>
+			</a>
+			<a class="a-table" href="info/1090/47591.htm" target="_blank" title="外国语学院2026年硕士研究生招生调剂志愿名单 ">
+				<span class="table-content">外国语学院2026年硕士研究生招生调剂志愿名单 </span>
+				<span class="table-time">2026-04-08</span>
+			</a>
+			<a class="a-table" href="info/1090/47281.htm" target="_blank" title="外国语学院2026年硕士研究生招生复试结果（一志愿）">
+				<span class="table-content">外国语学院2026年硕士研究生招生复试结果（一志愿）</span>
+				<span class="table-time">2026-03-30</span>
+			</a>
+			<a class="a-table" href="info/1090/47211.htm" target="_blank" title="外国语学院2026年硕士研究生招生一志愿复试名单 ">
+				<span class="table-content">外国语学院2026年硕士研究生招生一志愿复试名单 </span>
+				<span class="table-time">2026-03-25</span>
+			</a>
+			<a class="a-table" href="info/1090/45601.htm" target="_blank" title="安徽师范大学AI数智一体化外语信息化核心素养平台建设项目方案征集公告">
+				<span class="table-content">安徽师范大学AI数智一体化外语信息化核心素养平台建设项目方案征集公告</span>
+				<span class="table-time">2025-12-03</span>
+			</a>
+			<a class="a-table" href="info/1090/43651.htm" target="_blank" title="学院关于做好2024-2025学年“十佳班集体”评选工作的通知">
+				<span class="table-content">学院关于做好2024-2025学年“十佳班集体”评选工作的通知</span>
+				<span class="table-time">2025-09-26</span>
+			</a>
+			<a class="a-table" href="info/1090/43461.htm" target="_blank" title="关于2025年下半年国才考试的通知">
+				<span class="table-content">关于2025年下半年国才考试的通知</span>
+				<span class="table-time">2025-09-22</span>
+			</a>
+			<a class="a-table" href="info/1090/42851.htm" target="_blank" title="2025年全国师范院校外语学院（系）院长（主任）联席会议2号通知">
+				<span class="table-content">2025年全国师范院校外语学院（系）院长（主任）联席会议2号通知</span>
+				<span class="table-time">2025-08-18</span>
+			</a>
+			<a class="a-table" href="info/1090/41821.htm" target="_blank" title="外国语学院第二届“金牌师范生”（英语学科）评定结果公示">
+				<span class="table-content">外国语学院第二届“金牌师范生”（英语学科）评定结果公示</span>
+				<span class="table-time">2025-07-09</span>
+			</a>
+			<a class="a-table" href="info/1090/41471.htm" target="_blank" title="2025年全国师范院校外语学院（系）院长（主任）联席会议1号通知">
+				<span class="table-content">2025年全国师范院校外语学院（系）院长（主任）联席会议1号通知</span>
+				<span class="table-time">2025-07-03</span>
+			</a>
+			<a class="a-table" href="info/1090/40161.htm" target="_blank" title="关于公布2025年全国大学生英语竞赛获奖名单的通知">
+				<span class="table-content">关于公布2025年全国大学生英语竞赛获奖名单的通知</span>
+				<span class="table-time">2025-05-26</span>
+			</a>
+			<a class="a-table" href="info/1090/39001.htm" target="_blank" title="关于公布外国语学院2025年硕士岗位招聘考核方案的通知">
+				<span class="table-content">关于公布外国语学院2025年硕士岗位招聘考核方案的通知</span>
+				<span class="table-time">2025-04-21</span>
+			</a>
+    </div>
+    <div class="list-page">
+		<div class="pb_sys_common pb_sys_normal pb_sys_style1"><span class="p_t">共409条</span> <span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="tzgg1/20.htm">2</a></span><span class="p_no"><a href="tzgg1/19.htm">3</a></span><span class="p_no"><a href="tzgg1/18.htm">4</a></span><span class="p_no"><a href="tzgg1/17.htm">5</a></span><span class="p_dot">...</span><span class="p_no"><a href="tzgg1/1.htm">21</a></span><span class="p_next p_fun"><a href="tzgg1/20.htm">下页</a></span><span class="p_last p_fun"><a href="tzgg1/1.htm">尾页</a></span></span>     </div>
+	</div><script>_showDynClickBatch(['dynclicks_u4_52081','dynclicks_u4_48371','dynclicks_u4_52581','dynclicks_u4_51031','dynclicks_u4_50391','dynclicks_u4_50341','dynclicks_u4_49271','dynclicks_u4_47671','dynclicks_u4_47631','dynclicks_u4_47591','dynclicks_u4_47281','dynclicks_u4_47211','dynclicks_u4_45601','dynclicks_u4_43651','dynclicks_u4_43461','dynclicks_u4_42851','dynclicks_u4_41821','dynclicks_u4_41471','dynclicks_u4_40161','dynclicks_u4_39001'],[52081,48371,52581,51031,50391,50341,49271,47671,47631,47591,47281,47211,45601,43651,43461,42851,41821,41471,40161,39001],"wbnews", 1535416188)</script>
+</div>
+  <div class="warpper container-bottom"></div>
+</div>
+
+<!-- 页脚部分一 -->
+<div class="footer-top">
+  <ul class="warpper footer-1">
+    <li class="li-left"></li>
+    <li class="li-right">
+      <p class="p-top">
+        <span class="span-left">地址：安徽省芜湖市九华南路189号安徽师范大学花津校区</span>
+        <span class="span-middle">邮编：241002</span>
+        <span class="span-right">联系电话：0553-5910580</span>
+      </p>
+      <p class="p-bottom">版权所有：安徽师范大学外国语学院&nbsp;COPYRIGHT?2016-2017&nbsp;ALL&nbsp;RIGHTS&nbsp;RESERVED&nbsp;POWERED&nbsp;BY&nbsp;<a class="c-name" href="https://www.yayuanzi.com/">YAYUANZI</a></p>
+    </li>
+    <li class="li-last"></li>
+  </ul>
+</div>
+
+<!-- 页脚部分二 -->
+<div class="footer-bottom">
+  <ul class="warpper footer-2">
+    <li class="li-left">
+      <a class="a-right" href="javascript:;">
+        <img class="img-left" src="template2020/images/footer-3.png" alt="">
+        <p class="p-right">
+          <span class="span-top">皖ICP备</span>
+          <span class="span-bottom">15022060号-1</span>
+        </p>
+      </a>
+    </li>
+    <li>
+      <a class="a-right" href="http://www.beian.gov.cn/portal/registerSystemInfo?recordcode=34020202000153" target="_blank">
+        <img class="img-left" src="template2020/images/footer-4.png" alt="">
+        <p class="p-right">
+          <span class="span-top">皖公网安备</span>
+          <span class="span-bottom">34020202000153号</span>
+        </p>
+      </a>
+    </li>
+  </ul>
+</div>
+
+
+
+
+
+
+</body><script src="template2020/js/index.js"></script><script src="template2020/js/idangerous.swiper.min.js"></script></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

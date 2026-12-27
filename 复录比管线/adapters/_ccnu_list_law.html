@@ -1,0 +1,590 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <!-- 为移动设备添加 viewport -->
+        <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+        <meta name="renderer" content="webkit">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <title>通知公告-华中师范大学法学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="通知公告">
+<META Name="keywords" Content="华中师范大学法学院" />
+
+        
+        <link rel="stylesheet" href="../static/css/swiper.min.css" />
+        <link rel="stylesheet" href="../static/css/jquery.mmenu.all.css" />
+        <link rel="stylesheet" href="../static/css/common.css" />  
+       
+        
+        <style>
+        .containerBox{background:#f8f8f8;}
+        </style>      
+    <!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f475c50575742000400034456 -->
+<link rel="stylesheet" type="text/css" href="../list_txt2.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1145,'/list_txt2.jsp',-1,1530726250)</script>
+</head>
+    <body>
+        <div id="page">
+            <div class="header">
+                <div class="w1366">
+
+                    <a class="logo top50 fl" href="../">
+                        <img src="../static/picture/logo.png" />
+                    </a>
+                    <a class="menu-btn fr" href="#menu"><span></span><span></span><span></span></a>
+                    <div class="searchIcon fr iconfont top50" style="display:none">&#xe66f;</div>
+                    <div class="right top50 fr">
+                        <div class="enter">
+                            <a href="http://www.ccnu.edu.cn" target="_blank">学校主页</a>
+                            <a class="en" href="http://one.ccnu.edu.cn" target="_blank">信息门户</a>
+                            <a class="en" href="http://fxy.ccnu.edu.cn" target="_blank">English</a>
+                        </div>
+                        <div class="searchBox">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu0 .qwss{}
+    #appu0 .tj{
+        background: #005768 url(../newweb/images/icon-search.png) no-repeat center;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+            <input type="text" class="qwss text" placeholder="请输入搜索关键词" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj btn iconfont" name="submit_button" type="button" value="" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1530726250";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+</div>
+                    </div>
+
+                </div>
+            </div>
+            <!--pc导航-->
+            <div class="nav-box">
+                <div class="w1420">
+                    <ul class="nav clearfix"><li class="on">
+    <a href="../index.htm" target="_blank">首页</a>
+
+</li>
+<li>
+    <a href="#" target="_blank">学院概况</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xygk/xyjj.htm" target="_blank">学院简介</a></li>
+    <li><a href="../xygk/xrld.htm" target="_blank">现任领导</a></li>
+    <li><a href="../xygk/jgsz.htm" target="_blank">机构设置</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">师资队伍</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../szdw/zzjs.htm" target="_blank">专职教师</a></li>
+    <li><a href="../szdw/jzjs.htm" target="_blank">兼职教师</a></li>
+    <li><a href="../szdw/gldw.htm" target="_blank">管理队伍</a></li>
+    <li><a href="../szdw/ltx.htm" target="_blank">离退休</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">科研工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../kygz/kydt.htm" target="_blank">科研动态</a></li>
+    <li><a href="../kygz/kyxm.htm" target="_blank">科研项目</a></li>
+    <li><a href="../kygz/kycg.htm" target="_blank">科研成果</a></li>
+    <li><a href="#" target="_blank">研究机构</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">人才培养</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../rcpy/jwjx.htm" target="_blank">教务教学</a></li>
+    <li><a href="../rcpy/bkspy/bkszy.htm" target="_blank">本科生培养</a></li>
+    <li><a href="../rcpy/ssspy/ssszy.htm" target="_blank">硕士生培养</a></li>
+    <li><a href="../rcpy/bsspy/bsszy.htm" target="_blank">博士生培养</a></li>
+    <li><a href="../rcpy/zsjy.htm" target="_blank">招生就业</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">党群工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../dqgz/zbjg.htm" target="_blank">支部结构</a></li>
+    <li><a href="../dqgz/llxx.htm" target="_blank">理论学习</a></li>
+    <li><a href="../dqgz/dwdt.htm" target="_blank">党务动态</a></li>
+    <li><a href="../dqgz/xygh.htm" target="_blank">学院工会</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">学生工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xsgz/jgsz.htm" target="_blank">机构设置</a></li>
+    <li><a href="../xsgz/xgdt.htm" target="_blank">学工动态</a></li>
+    <li><a href="../xsgz/gqtgz.htm" target="_blank">共青团工作</a></li>
+    <li><a href="../xsgz/fxyj.htm" target="_blank">法学英杰</a></li>
+    <li><a href="../xsgz/xstd.htm" target="_blank">学生天地</a></li>
+    <li><a href="../xsgz/fxxxfzzx.htm" target="_blank">灋行学习发展中心</a></li>
+    <li><a href="../xsgz/xljkjygzz.htm" target="_blank">心理健康教育工作站</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">校友之家</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xyzj/xydt.htm" target="_blank">校友动态</a></li>
+    <li><a href="../xyzj/xyfc.htm" target="_blank">校友风采</a></li>
+     </ul>
+</li>
+<li>
+    <a href="../contact.htm" target="_blank">联系我们</a>
+
+</li>
+</ul>
+
+                </div>
+            </div>
+            <script type="text/javascript" src="../static/js/jquery.js"></script>
+            <script type="text/javascript" src="../static/js/swiper.min.js"></script>      
+            <script type="text/javascript" src="../static/js/jquery.mmenu.min.all.js"></script>
+            <script src="../static/js/common.js"></script> 
+            <script>
+            $(".nav li").hover(
+                    function() {
+                        $(this).children('.nav-2nd').stop(true, true).slideDown('fast');
+                    },
+                    function() {
+                        $(this).children('.nav-2nd').stop(true, true).slideUp('fast');
+                    }
+             )
+            </script>
+            
+            <!-- 手机侧边菜单 -->
+            <nav id="menu" style="display: none;">
+                <ul><li class="on">
+    <a href="../index.htm" target="_blank">首页</a>
+
+</li>
+<li>
+    <a href="#" target="_blank">学院概况</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xygk/xyjj.htm" target="_blank">学院简介</a></li>
+    <li><a href="../xygk/xrld.htm" target="_blank">现任领导</a></li>
+    <li><a href="../xygk/jgsz.htm" target="_blank">机构设置</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">师资队伍</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../szdw/zzjs.htm" target="_blank">专职教师</a></li>
+    <li><a href="../szdw/jzjs.htm" target="_blank">兼职教师</a></li>
+    <li><a href="../szdw/gldw.htm" target="_blank">管理队伍</a></li>
+    <li><a href="../szdw/ltx.htm" target="_blank">离退休</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">科研工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../kygz/kydt.htm" target="_blank">科研动态</a></li>
+    <li><a href="../kygz/kyxm.htm" target="_blank">科研项目</a></li>
+    <li><a href="../kygz/kycg.htm" target="_blank">科研成果</a></li>
+    <li><a href="#" target="_blank">研究机构</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">人才培养</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../rcpy/jwjx.htm" target="_blank">教务教学</a></li>
+    <li><a href="../rcpy/bkspy/bkszy.htm" target="_blank">本科生培养</a></li>
+    <li><a href="../rcpy/ssspy/ssszy.htm" target="_blank">硕士生培养</a></li>
+    <li><a href="../rcpy/bsspy/bsszy.htm" target="_blank">博士生培养</a></li>
+    <li><a href="../rcpy/zsjy.htm" target="_blank">招生就业</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">党群工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../dqgz/zbjg.htm" target="_blank">支部结构</a></li>
+    <li><a href="../dqgz/llxx.htm" target="_blank">理论学习</a></li>
+    <li><a href="../dqgz/dwdt.htm" target="_blank">党务动态</a></li>
+    <li><a href="../dqgz/xygh.htm" target="_blank">学院工会</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">学生工作</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xsgz/jgsz.htm" target="_blank">机构设置</a></li>
+    <li><a href="../xsgz/xgdt.htm" target="_blank">学工动态</a></li>
+    <li><a href="../xsgz/gqtgz.htm" target="_blank">共青团工作</a></li>
+    <li><a href="../xsgz/fxyj.htm" target="_blank">法学英杰</a></li>
+    <li><a href="../xsgz/xstd.htm" target="_blank">学生天地</a></li>
+    <li><a href="../xsgz/fxxxfzzx.htm" target="_blank">灋行学习发展中心</a></li>
+    <li><a href="../xsgz/xljkjygzz.htm" target="_blank">心理健康教育工作站</a></li>
+     </ul>
+</li>
+<li>
+    <a href="#" target="_blank">校友之家</a>
+
+    <ul class="nav-2nd">
+    <li><a href="../xyzj/xydt.htm" target="_blank">校友动态</a></li>
+    <li><a href="../xyzj/xyfc.htm" target="_blank">校友风采</a></li>
+     </ul>
+</li>
+<li>
+    <a href="../contact.htm" target="_blank">联系我们</a>
+
+</li>
+</ul>
+            </nav>
+            
+            <!--banner-->
+            
+            <!--内页banner-->
+            <div class="nBan" style="background-image: url(../static/images/nban.jpg);">
+                <div class="text topleft50">
+                    <h3>慎思明辨&nbsp;&nbsp;法行天下</h3>
+                </div>
+            </div>
+            <!--内页banner结束-->
+            <div class="containerBox">
+                <div class="w1366 container">
+                    <div class="menuLeft">
+                        <div class="title">
+                            <h3>
+首页</h3>
+                            <p></p>
+                        </div>
+<ul class="expmenu">
+</ul>
+                    </div>
+                
+                    <div class="contanBox">
+                        <div class="contan">
+                            <div class="clib">
+                                <h3><img src="../static/picture/home_icon.png" />
+首页</h3>
+                                <div class="clibLink">
+                                    <div>
+    <span>当前位置: </span>        <a href="../index.htm">首页</a>
+
+</div>
+                                </div>
+                            </div>
+                            
+                            
+
+
+<div class="newList">
+
+
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><ul class="clearfix">
+<li>
+    <a class="tran300" href="../info/1145/8794.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="华中师范大学法学院教师招聘公告">华中师范大学法学院教师招聘公告</h3>
+        <div class="time">2025-10-24 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11294.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2026年跨学院转专业拟录取名单公示">法学院2026年跨学院转专业拟录取名单公示</h3>
+        <div class="time">2026-12-23 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11284.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2026年本科生转专业考核安排">法学院2026年本科生转专业考核安排</h3>
+        <div class="time">2026-12-18 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11274.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="2026年秋季法学院答辩分组公告">2026年秋季法学院答辩分组公告</h3>
+        <div class="time">2026-11-17 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11184.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于法学院2026年本科生博雅、树人奖学金评选工作的通知">关于法学院2026年本科生博雅、树人奖学金评选工作的通知</h3>
+        <div class="time">2026-09-22 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11174.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于法学院2026年本科生国家奖学金、国家励志奖学金评选工作的通知">关于法学院2026年本科生国家奖学金、国家励志奖学金评选工作的通知</h3>
+        <div class="time">2026-09-22 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11164.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于做好法学院2026年硕士研究生学业学金评选工作的通知">关于做好法学院2026年硕士研究生学业学金评选工作的通知</h3>
+        <div class="time">2026-09-20 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11154.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于开展法学院2026年研究生国家奖学金评选工作的通知">关于开展法学院2026年研究生国家奖学金评选工作的通知</h3>
+        <div class="time">2026-09-20 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11144.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="华中师范大学法学院2027年推荐免试硕士生复试成绩">华中师范大学法学院2027年推荐免试硕士生复试成绩</h3>
+        <div class="time">2026-09-19 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11124.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试名单公示">法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试名...</h3>
+        <div class="time">2026-09-13 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11114.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试录取工作细则">法学院2027年接收优秀应届本科毕业生推荐免试攻读全日制硕士研究生复试录...</h3>
+        <div class="time">2026-09-10 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11104.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于公开遴选华中师范大学法学院团学组织2026—2027学年主要骨干的通知">关于公开遴选华中师范大学法学院团学组织2026—2027学年主要骨干的通知</h3>
+        <div class="time">2026-09-08 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11094.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="关于公开选聘华中师范大学法学院团学组织2026—2027学年骨干的通知">关于公开选聘华中师范大学法学院团学组织2026—2027学年骨干的通知</h3>
+        <div class="time">2026-09-08 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/11034.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="华中师范大学法学院2027年接收优秀应届本科毕业生免试攻读研究生预报名通知">华中师范大学法学院2027年接收优秀应届本科毕业生免试攻读研究生预报名通...</h3>
+        <div class="time">2026-09-01 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/10494.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="2026年春季法学院博士答辩公告">2026年春季法学院博士答辩公告</h3>
+        <div class="time">2026-05-18 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/10434.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="2026年春季法学院答辩分组公告">2026年春季法学院答辩分组公告</h3>
+        <div class="time">2026-05-07 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/9804.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2025年跨学院转专业拟录取名单公示">法学院2025年跨学院转专业拟录取名单公示</h3>
+        <div class="time">2025-12-17 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/9494.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="法学院2025年本科生转专业考试安排">法学院2025年本科生转专业考试安排</h3>
+        <div class="time">2025-12-03 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/9484.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="2025年华中师范大学“百所观察”调查研究奖评审结果公示">2025年华中师范大学“百所观察”调查研究奖评审结果公示</h3>
+        <div class="time">2025-12-03 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+<li>
+    <a class="tran300" href="../info/1145/9084.htm" target="_blank">
+        <h3 class="tran300 TXTovehid-two" title="2025年秋季法学院博士答辩公告公共政策与法治博士答辩会">2025年秋季法学院博士答辩公告公共政策与法治博士答辩会</h3>
+        <div class="time">2025-11-11 <span>查看详情<i></i></span></div>
+        <div style="clear:both;height:0;"></div>
+    </a>
+</li>
+</ul>
+
+<style>
+@media screen and (min-width: 768px){
+    .newList li {
+    float: left;
+    width: 100%;
+    margin-top:10px;
+    border-bottom:1px dotted #eee;}
+    .newList li a{padding:10px;background:#fff;}
+    .newList li a h3{float:left;height:auto;}
+    .newList li a .time{float:right;height:auto;line-height:28px !important;border:none;margin-top:0;}
+    .newList li a .time span{display:none;}
+}
+</style>
+
+
+<div class="pb_sys_common pb_sys_normal pb_sys_style1 pagerblock animate fadeInUp" data-anim-type="fadeInUp" data-anim-delay="300" style="margin:20px;text-align:center;"><span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_no"><a href="tzgg/2.htm">2</a></span><span class="p_no"><a href="tzgg/1.htm">3</a></span><span class="p_next p_fun"><a href="tzgg/2.htm">下页</a></span><span class="p_last p_fun"><a href="tzgg/1.htm">尾页</a></span></span></div>
+<link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css">
+<style>
+.pb_sys_style1 .p_no_d {
+    border: 1px solid #005768;
+    color: #fff;
+    background-color: #005768;}
+</style>
+<script>_showDynClickBatch(['dynclicks_u7_8794','dynclicks_u7_11294','dynclicks_u7_11284','dynclicks_u7_11274','dynclicks_u7_11184','dynclicks_u7_11174','dynclicks_u7_11164','dynclicks_u7_11154','dynclicks_u7_11144','dynclicks_u7_11124','dynclicks_u7_11114','dynclicks_u7_11104','dynclicks_u7_11094','dynclicks_u7_11034','dynclicks_u7_10494','dynclicks_u7_10434','dynclicks_u7_9804','dynclicks_u7_9494','dynclicks_u7_9484','dynclicks_u7_9084'],[8794,11294,11284,11274,11184,11174,11164,11154,11144,11124,11114,11104,11094,11034,10494,10434,9804,9494,9484,9084],"wbnews", 1530726250)</script>
+</div>
+                            
+                            
+                            
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- new footer s -->
+            <footer class="footer-wrap">
+                <div class="gp-container footer gp-clearFix">
+                    <div class="footer-lf gp-fl">
+                        <div class="footer-addr">
+                            <a href="" class="f-logo"><img src="../static/images/logo2.png" alt=""></a>
+                            <p class="gp-f16">地址：武汉市珞喻路152号华中师范大学法学院<br>电话：027-67868796 &nbsp;&nbsp;邮编：430079<br>办公地点：华中师范大学法学院  </p>
+                        </div>
+                    </div>
+                    <div class="footer-md gp-fl">
+                        <div class="footer-links">
+                            <h2 class="gp-f18">部门链接</h2>
+                            <ul class="links-list gp-avg-xs-2 gp-avg-xxs-1">
+                                <li><a href="#"><span>部门链接</span></a></li>
+                                <li><a href="#"><span>兄弟院校</span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="footer-rt gp-fr">
+                        <table border="0" cellpadding="10">
+                            <tr>
+                                <td><img src="../static/images/01meiti.png" alt=""><p>QQ空间</p></td>
+                                <td><img src="../static/images/02qq.png" alt=""><p>微信</p></td>
+                                <td><img src="../static/images/03weibo.png" alt=""><p>微博</p></td>
+                            </tr>
+                        </table>
+                    </div>
+                </div>
+
+                <div id="three3link">
+                    <a href="http://www.ccnu.edu.cn" target="_blank">学校主页</a> |
+                    <a href="http://one.ccnu.edu.cn" target="_blank">信息门户</a> |
+                    <a href="http://fxy.ccnu.edu.cn/" target="_blank">English</a>
+                </div>
+
+                <div class="copyRight">
+                    <div class="gp-container ">华中师范大学法学院版权所有 @ 2021</div>
+                </div>
+            </footer>
+            <!-- new footer e -->            
+            
+        </div>
+    </body>
+</html>
