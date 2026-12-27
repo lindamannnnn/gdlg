@@ -1,0 +1,5 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+www.uhcmu.com	FALSE	/	FALSE		JSESSIONID	1E3DF2985D9FA98AC2CD97FC3EE384BB

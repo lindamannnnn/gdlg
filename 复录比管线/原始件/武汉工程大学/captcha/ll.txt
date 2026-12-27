@@ -1,0 +1,5 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+ll.wit.edu.cn	FALSE	/	FALSE		JSESSIONID	747BCBAA5A3229074DFCFA8518FA49EF

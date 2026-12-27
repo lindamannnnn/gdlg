@@ -1,0 +1,15 @@
+{
+ "school": "华北理工大学",
+ "code": "10081",
+ "status": "skip",
+ "mig_no_reserved": "0184(未使用)",
+ "reason": "复试/拟录取双端名单只发在研究生学院官网(硕士招生栏目col/1695864352045),公示期结束后整批撤稿:栏目现仅26条2026-09后文章,原一志愿现场页1775125361170.html等全部404(原始件中已存404页)。Wayback availability API 2026-12-27确认一志愿现场/远程两页均无任何快照(archived_snapshots为空);Common Crawl索引504不可用;educity转载仅前10行且考生编号脱敏(10081*****)、姓名脱敏;chinakaoyan仅转述指向原URL;学院站未单独公示(名单集中在研究生院)。双端数据均不可获得,按指南记skip。",
+ "tried": [
+  "https://yjsxy.ncst.edu.cn/col/1695864352045/2026/04/02/1775125361170.html (一志愿现场,404)",
+  "https://yjsxy.ncst.edu.cn/col/1695864352045/2026/04/02/1775125446486.html (一志愿远程,404)",
+  "web.archive.org availability API: 无快照",
+  "educity.cn/kyyy/5479170.html 等: 仅前10行+脱敏,且页面有反爬,全量不可得",
+  "chinakaoyan.com/info/article/id/661621.shtml: 仅指向原URL"
+ ],
+ "note": "若日后Wayback/CC恢复或有校内存档,可重做:数据形态为全校双端单表(现场/远程两批一志愿+五批调剂),表格列=序号/考生编号/姓名/学院/专业代码/专业名称/初试总分/复试总分/入学总分/学习方式/是否拟录取,解析可直接用parse_both_ends_table"
+}

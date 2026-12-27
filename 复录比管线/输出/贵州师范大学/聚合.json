@@ -1,0 +1,30 @@
+{
+ "stats": {
+  "fushi_art.html": {
+   "rows": 122,
+   "absent_skip": 2
+  },
+  "fushi_tyxy.html": {
+   "rows": 57,
+   "absent_skip": 0
+  },
+  "fushi_cjxy.html": {
+   "rows": 10,
+   "absent_skip": 0
+  },
+  "fushi_cmee.html": {
+   "rows": 71,
+   "absent_skip": 1
+  }
+ },
+ "problems": [
+  "partial: 全校20+学院仅美术/体育/材料与建筑工程/机械与电气4学院复试名单可用(其余学院公示页404或内容缺失)；录取端为第一批拟录取(图片OCR),第二批已撤无法获取"
+ ],
+ "report": [
+  "贵州师范大学: 复试 260 / 拟录取 233（其中可识别调剂 0）→ 全校复录比 1.12"
+ ],
+ "luqu_ocr_rows": 3542,
+ "matched": 233,
+ "mig": 181,
+ "rows": 15
+}
