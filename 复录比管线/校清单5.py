@@ -10,13 +10,19 @@
 
 SCHOOLS5 = [
     # U 组（迁移 0300-0309）——医科重镇
-    {'name': '徐州医科大学', 'code': '10313', 'agent': 'U', 'status': 'pending'},
-    {'name': '内蒙古医科大学', 'code': '10132', 'agent': 'U', 'status': 'pending'},
-    {'name': '锦州医科大学', 'code': '10160', 'agent': 'U', 'status': 'pending'},
-    {'name': '大连医科大学', 'code': '10161', 'agent': 'U', 'status': 'pending'},
-    {'name': '贵州医科大学', 'code': '10660', 'agent': 'U', 'status': 'pending'},
+    {'name': '徐州医科大学', 'code': '10313', 'agent': 'U', 'status': 'done', 'rows': 1, 'mig': '0300',
+     'note': 'partial：校级双端打码无专业列(死穴),全校单组1.14'},
+    {'name': '内蒙古医科大学', 'code': '10132', 'agent': 'U', 'status': 'done', 'rows': 96, 'mig': '0302',
+     'note': '0301调剂PDF列布局误解析已作废(_作废/),以0302为准'},
+    {'name': '锦州医科大学', 'code': '10160', 'agent': 'U', 'status': 'done', 'rows': 16, 'mig': '0305',
+     'note': '0303作废;12组录取>复试+21组仅录取已剔'},
+    {'name': '大连医科大学', 'code': '10161', 'agent': 'U', 'status': 'done', 'rows': 89, 'mig': '0304',
+     'note': '统考955与官方通报一致;修复8院系PDF无备注列漏行'},
+    {'name': '贵州医科大学', 'code': '10660', 'agent': 'U', 'status': 'skip',
+     'note': '一志愿复试页404,wayback被墙,学院仅QQ群通知'},
     # V 组（迁移 0310-0319）——211/双一流
-    {'name': '河海大学', 'code': '10294', 'agent': 'V', 'status': 'pending'},
+    {'name': '河海大学', 'code': '10294', 'agent': 'V', 'status': 'done', 'rows': 29, 'mig': '0312',
+     'note': 'agent连写3版修正(0310/0311/0312),以0312为准'},
     {'name': '西藏大学', 'code': '10694', 'agent': 'V', 'status': 'pending'},
     {'name': '四川农业大学', 'code': '10626', 'agent': 'V', 'status': 'pending'},
     {'name': '华东理工大学', 'code': '10251', 'agent': 'V', 'status': 'pending'},
@@ -24,9 +30,9 @@ SCHOOLS5 = [
     # W 组（迁移 0320-0329）——师范/民族
     {'name': '南宁师范大学', 'code': '10603', 'agent': 'W', 'status': 'pending'},
     {'name': '闽南师范大学', 'code': '10402', 'agent': 'W', 'status': 'pending'},
-    {'name': '曲阜师范大学', 'code': '10446', 'agent': 'W', 'status': 'pending'},
-    {'name': '湖北师范大学', 'code': '10513', 'agent': 'W', 'status': 'pending'},
-    {'name': '哈尔滨师范大学', 'code': '10231', 'agent': 'W', 'status': 'pending'},
+    {'name': '曲阜师范大学', 'code': '10446', 'agent': 'W', 'status': 'done', 'rows': 129, 'mig': '0322'},
+    {'name': '湖北师范大学', 'code': '10513', 'agent': 'W', 'status': 'done', 'rows': 54, 'mig': '0323'},
+    {'name': '哈尔滨师范大学', 'code': '10231', 'agent': 'W', 'status': 'done', 'rows': 66, 'mig': '0324'},
     # X 组（迁移 0330-0339）
     {'name': '南京林业大学', 'code': '10298', 'agent': 'X', 'status': 'pending'},
     {'name': '兰州交通大学', 'code': '10732', 'agent': 'X', 'status': 'pending'},

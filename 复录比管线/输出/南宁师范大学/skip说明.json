@@ -1,0 +1,17 @@
+{
+ "school": "南宁师范大学",
+ "code": "10603",
+ "ky_year": 2026,
+ "mig_no_planned": "0320",
+ "status": "skip",
+ "reason": "校级硕士复试/拟录取公示已全部撤页(404)：校研究生院招生公示栏 cj_lqxxgs.htm 最新页及 /1~/11.htm 分页中，2026年复试名单公示(info/1021/2956.htm 附近)、拟录取名单公示(info/1021/2976.htm 等)在 2956-2978 区间全部 404；各学院站点仅发布复试细则/工作方案，不发布含考生编号的复试或拟录取名单(名单统一由校研究生院公示)；镜像站(educity/chinakaoyan/kaoyan365)转载版本对考生编号脱敏(10390**)，无法做届次鉴定与调剂识别，按口径不可用。",
+ "urls_tried": [
+  "https://yjsxy.nnnu.edu.cn/cj_lqxxgs.htm (列表最新页,可访问,但正文链接已404)",
+  "https://yjsxy.nnnu.edu.cn/cj_lqxxgs/1.htm ~/11.htm (分页,同上)",
+  "https://yjsxy.nnnu.edu.cn/info/1021/2956.htm (404)",
+  "https://yjsxy.nnnu.edu.cn/info/1021/2976.htm (404,第二批拟录取公示)",
+  "https://yjsxy.nnnu.edu.cn/info/1021/2957.htm ~ /2978.htm 区间多篇 (404)",
+  "镜像站 educity.cn / chinakaoyan.com / kaoyan365.cn 转载页 (考生编号脱敏,不可用)"
+ ],
+ "note": "公示期(2026-04/05)结束后学校按惯例撤页；无学院级替代名单。"
+}

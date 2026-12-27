@@ -1,0 +1,11 @@
+[skip] 校级一志愿复试名单(5689)与第一/二批拟录取名单(5759等)公示期后撤页(404);学院级复试成绩公示多数附件走download.jsp验证码墙,可直连的__local附件(法学院/音乐学院/舞蹈学院/国际教育学院/教育学院)只有复试成绩无录取列;唯一含"是否拟录取"列的民社学院PDF被验证码墙挡住;第三方转载(educity/koolearn)考生编号打码且仅片段。无法凑齐任一组的双端数据。
+https://grs.muc.edu.cn/yjsyzsw/info/1065/5689.htm (一志愿复试名单公示页,404撤页)
+https://grs.muc.edu.cn/yjsyzsw/info/1065/5759.htm (第一批拟录取名单公示页,404撤页)
+https://grs.muc.edu.cn/yjsyzsw/sszs/fslq.htm (复试录取栏目,仅11条通知,名单已下架)
+web.archive.org (代理502不可达)
+https://msy.muc.edu.cn/info/1042/16772.htm (民社学院复试成绩PDF,download.jsp验证码墙)
+https://yxy.muc.edu.cn/info/1017/11839.htm (药学院,同验证码墙)
+https://ms.muc.edu.cn/info/1174/10750.htm (管理学院复试成绩,附件需下载,无拟录取列)
+https://art.muc.edu.cn/info/1094/6344.htm (美术学院内嵌表,考生编号打码且无拟录取列)
+educity/希赛转载 (考生编号打码,仅前10行片段)
+iqihang转载复试名单 (无录取端)

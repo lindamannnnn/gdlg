@@ -1,0 +1,751 @@
+{
+ "rep": [
+  "哈尔滨师范大学: 复试 1900 / 拟录取 2075（其中可识别调剂 359）→ 全校复录比 1.11"
+ ],
+ "problems": [
+  "全校拟录取(2075) > 复试(1900)，名单可能不全或口径错位",
+  "复录比<1 剔除: ('教育科学学院', '', '现代教育技术', '') 复试22/统考录取25",
+  "复录比<1 剔除: ('生命科学与技术学院', '', '植物学', '') 复试19/统考录取21",
+  "复录比<1 剔除: ('马克思主义学院', '', '思想政治教育', '') 复试5/统考录取6"
+ ],
+ "dropped": {
+  "('教育科学学院', '', '现代教育技术', '')": {
+   "fushi": 22,
+   "luqu": 31,
+   "tiaoji": 6
+  },
+  "('生命科学与技术学院', '', '植物学', '')": {
+   "fushi": 19,
+   "luqu": 21,
+   "tiaoji": 0
+  },
+  "('马克思主义学院', '', '思想政治教育', '')": {
+   "fushi": 5,
+   "luqu": 9,
+   "tiaoji": 3
+  }
+ },
+ "parse": {
+  "fushi": 1900,
+  "luqu": 2075,
+  "bad_fushi": [],
+  "bad_luqu": [],
+  "wrong_year": []
+ },
+ "agg": {
+  "('文学院', '', '学科教学（语文）', '')": {
+   "fushi": 8,
+   "luqu": 10,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '中国语言文学', '')": {
+   "fushi": 62,
+   "luqu": 52,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '中国古代史', '')": {
+   "fushi": 3,
+   "luqu": 10,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '中国近现代史', '')": {
+   "fushi": 3,
+   "luqu": 8,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '世界史', '')": {
+   "fushi": 12,
+   "luqu": 23,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '教育学原理', '')": {
+   "fushi": 1,
+   "luqu": 5,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '课程与教学论', '')": {
+   "fushi": 2,
+   "luqu": 10,
+   "luqu_tiaoji": 9,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '高等教育学', '')": {
+   "fushi": 2,
+   "luqu": 7,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '教育技术学', '')": {
+   "fushi": 1,
+   "luqu": 7,
+   "luqu_tiaoji": 6,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '心理学', '')": {
+   "fushi": 4,
+   "luqu": 6,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '小学教育', '')": {
+   "fushi": 41,
+   "luqu": 34,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '心理健康教育', '')": {
+   "fushi": 17,
+   "luqu": 20,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '学前教育', '')": {
+   "fushi": 10,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '学科教学（英语）', '')": {
+   "fushi": 91,
+   "luqu": 74,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '英语语言文学', '')": {
+   "fushi": 27,
+   "luqu": 28,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言学', '')": {
+   "fushi": 1,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '英语笔译', '')": {
+   "fushi": 11,
+   "luqu": 30,
+   "luqu_tiaoji": 20,
+   "luqu_unknown_id": 0
+  },
+  "('东语学院', '', '日语笔译', '')": {
+   "fushi": 8,
+   "luqu": 11,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('斯拉夫语学院', '', '俄语语言文学', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('斯拉夫语学院', '', '俄语笔译', '')": {
+   "fushi": 36,
+   "luqu": 32,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('国际教育学院', '', '国际中文教育', '')": {
+   "fushi": 56,
+   "luqu": 52,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '应用统计', '')": {
+   "fushi": 14,
+   "luqu": 25,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '学科教学（数学）', '')": {
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '数学', '')": {
+   "fushi": 84,
+   "luqu": 70,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('计算机科学与信息工程学院', '', '计算机技术', '')": {
+   "fushi": 6,
+   "luqu": 57,
+   "luqu_tiaoji": 51,
+   "luqu_unknown_id": 0
+  },
+  "('物理与电子工程学院', '', '学科教学（物理）', '')": {
+   "fushi": 3,
+   "luqu": 7,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('物理与电子工程学院', '', '物理学', '')": {
+   "fushi": 70,
+   "luqu": 70,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工学院', '', '化学', '')": {
+   "fushi": 79,
+   "luqu": 68,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '学科教学（生物）', '')": {
+   "fushi": 4,
+   "luqu": 9,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '动物学', '')": {
+   "fushi": 23,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '遗传学', '')": {
+   "fushi": 37,
+   "luqu": 38,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学', '')": {
+   "fushi": 5,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物与医药', '')": {
+   "fushi": 2,
+   "luqu": 16,
+   "luqu_tiaoji": 14,
+   "luqu_unknown_id": 0
+  },
+  "('地理科学学院', '', '地理学', '')": {
+   "fushi": 131,
+   "luqu": 111,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('地理科学学院', '', '环境工程', '')": {
+   "fushi": 2,
+   "luqu": 6,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('地理科学学院', '', '测绘工程', '')": {
+   "fushi": 4,
+   "luqu": 8,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('音乐学院', '', '学科教学（音乐）', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('音乐学院', '', '艺术学', '')": {
+   "fushi": 1,
+   "luqu": 8,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('音乐学院', '', '音乐', '')": {
+   "fushi": 136,
+   "luqu": 121,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('美术学院', '', '美术与书法', '')": {
+   "fushi": 131,
+   "luqu": 123,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('美术学院', '', '设计', '')": {
+   "fushi": 41,
+   "luqu": 52,
+   "luqu_tiaoji": 12,
+   "luqu_unknown_id": 0
+  },
+  "('美术学院', '', '设计学', '')": {
+   "fushi": 18,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('传媒学院', '', '新闻与传播', '')": {
+   "fushi": 7,
+   "luqu": 10,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('传媒学院', '', '艺术学', '')": {
+   "fushi": 1,
+   "luqu": 5,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('传媒学院', '', '戏剧与影视', '')": {
+   "fushi": 90,
+   "luqu": 89,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '运动人体科学', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '体育教育训练学', '')": {
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '体育教学', '')": {
+   "fushi": 21,
+   "luqu": 21,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '运动训练', '')": {
+   "fushi": 23,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '社会体育指导', '')": {
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（思政）', '')": {
+   "fushi": 24,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（语文）', '')": {
+   "fushi": 52,
+   "luqu": 47,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（数学）', '')": {
+   "fushi": 50,
+   "luqu": 44,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（物理）', '')": {
+   "fushi": 27,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（化学）', '')": {
+   "fushi": 36,
+   "luqu": 29,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（生物）', '')": {
+   "fushi": 33,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（历史）', '')": {
+   "fushi": 30,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教师教育学院', '', '学科教学（地理）', '')": {
+   "fushi": 13,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律（非法学）', '')": {
+   "fushi": 7,
+   "luqu": 32,
+   "luqu_tiaoji": 25,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律（法学）', '')": {
+   "fushi": 6,
+   "luqu": 16,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义基本原理', '')": {
+   "fushi": 26,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究', '')": {
+   "fushi": 20,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '国外马克思主义研究', '')": {
+   "fushi": 15,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('国际美术学院', '', '美术与书法', '')": {
+   "fushi": 20,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济与管理学院', '', '公共管理学', '')": {
+   "fushi": 40,
+   "luqu": 36,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济与管理学院', '', '公共管理', '')": {
+   "fushi": 6,
+   "luqu": 28,
+   "luqu_tiaoji": 22,
+   "luqu_unknown_id": 0
+  },
+  "('经济与管理学院', '', '会计', '')": {
+   "fushi": 80,
+   "luqu": 69,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('光电带隙材料教育部重点实验室', '', '凝聚态物理', '')": {
+   "fushi": 7,
+   "luqu": 18,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('光电带隙材料教育部重点实验室', '', '物理化学', '')": {
+   "fushi": 2,
+   "luqu": 4,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学378', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('计算机科学与信息工程学院', '', '计算机科学与技术', '')": {
+   "fushi": 0,
+   "luqu": 19,
+   "luqu_tiaoji": 19,
+   "luqu_unknown_id": 0
+  },
+  "('美术学院', '', '艺术学', '')": {
+   "fushi": 0,
+   "luqu": 9,
+   "luqu_tiaoji": 9,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究379', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '历史文献学（含∶敦煌345', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学386', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '教育管理', '')": {
+   "fushi": 0,
+   "luqu": 9,
+   "luqu_tiaoji": 8,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '历史文献学（含∶敦煌346', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究352', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究355', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '学前教育学', '')": {
+   "fushi": 0,
+   "luqu": 4,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '比较教育学', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学338', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究378', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济与管理学院', '', '应用经济学', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学359', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '民族传统体育学', '')": {
+   "fushi": 0,
+   "luqu": 3,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言358', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学313', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究375', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育科学学院', '', '体育人文社会学', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究329', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究369', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学283', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学380', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学363', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '教育经济与管理', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究411', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究395', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究399', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言365', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '历史文献学（含∶敦煌349', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究386', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言379', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究336', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言380', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究350', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究354', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言383', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学301', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '历史文献学（含∶敦煌361', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究376', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('西语学院', '', '外国语言学及应用语言367', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '历史文献学（含∶敦煌344', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究390', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学288', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学325', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生命科学与技术学院', '', '生物化学与分子生物学294', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究405', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究380', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ }
+}
