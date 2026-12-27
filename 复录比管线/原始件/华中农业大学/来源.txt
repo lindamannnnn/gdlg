@@ -1,0 +1,70 @@
+[校级拟录取] 2026-12-27 https://yjs.hzau.edu.cn/317ssnlq2026.pdf
+[fetch] 301_26KCXS.pdf <- https://cpst.hzau.edu.cn/26KCXS.pdf
+[fetch] 301_26KCZS.pdf <- https://cpst.hzau.edu.cn/26KCZS.pdf
+[fetch] 301_26BLXS.pdf <- https://cpst.hzau.edu.cn/26BLXS.pdf
+[fetch] 301_26BLZS.pdf <- https://cpst.hzau.edu.cn/26BLZS.pdf
+[fetch] 301_26ZPXS.pdf <- https://cpst.hzau.edu.cn/26ZPXS.pdf
+[fetch] 301_26ZPZS.pdf <- https://cpst.hzau.edu.cn/26ZPZS.pdf
+[fetch] 301_26ZHX.pdf <- https://cpst.hzau.edu.cn/26ZHX.pdf
+[fetch] 301_26ZHZ.pdf <- https://cpst.hzau.edu.cn/26ZHZ.pdf
+[fetch] 301_26YY.pdf <- https://cpst.hzau.edu.cn/26YY.pdf
+[fetch] 301_26YYZW.pdf <- https://cpst.hzau.edu.cn/26YYZW.pdf
+[fetch] 301_26NY.pdf <- https://cpst.hzau.edu.cn/26NY.pdf
+[fetch] 301_26YZ.pdf <- https://cpst.hzau.edu.cn/26YZ.pdf
+[fetch] 301_26LSYZ.pdf <- https://cpst.hzau.edu.cn/26LSYZ.pdf
+[fetch] 301_26JJYZG.pdf <- https://cpst.hzau.edu.cn/26JJYZG.pdf
+[fetch] 302_dongwuyichuanyuzhongyufanzhizhuanye0105fangxianggongshi.pdf <- https://my.hzau.edu.cn/dongwuyichuanyuzhongyufanzhizhuanye0105fangxianggongshi.pdf
+[fetch] 302_dongwuyichuanyuzhongyufanzhi02fangxianggongshi.pdf <- https://my.hzau.edu.cn/dongwuyichuanyuzhongyufanzhi02fangxianggongshi.pdf
+[fetch] 302_dongwuyichuanyuzhongyufanzhizhuanye03fangxianggongshi.pdf <- https://my.hzau.edu.cn/dongwuyichuanyuzhongyufanzhizhuanye03fangxianggongshi.pdf
+[fetch] 302_dongwuyingyangyusiliaokexuechengjigongshi.pdf <- https://my.hzau.edu.cn/dongwuyingyangyusiliaokexuechengjigongshi.pdf
+[fetch] 302_jichushouyixue0103fangxiangjigongshi.pdf <- https://my.hzau.edu.cn/jichushouyixue0103fangxiangjigongshi.pdf
+[fetch] 302_jichushouyixue0407fangxiangchengjigongshi.pdf <- https://my.hzau.edu.cn/jichushouyixue0407fangxiangchengjigongshi.pdf
+[fetch] 302_yufangshouyixue010509fangxianggongshijiabeizhu.pdf <- https://my.hzau.edu.cn/yufangshouyixue010509fangxianggongshijiabeizhu.pdf
+[fetch] 302_yufangshouyixue0607fangxianggongshi.pdf <- https://my.hzau.edu.cn/yufangshouyixue0607fangxianggongshi.pdf
+[fetch] 302_yufangshouyixue08fangxianggongshi.pdf <- https://my.hzau.edu.cn/yufangshouyixue08fangxianggongshi.pdf
+[fetch] 302_shouyigonggongweishengyushipinanquangongshi.pdf <- https://my.hzau.edu.cn/shouyigonggongweishengyushipinanquangongshi.pdf
+[fetch] 302_linchuangshouyixuegongshi.pdf <- https://my.hzau.edu.cn/linchuangshouyixuegongshi.pdf
+[fetch] 302_chumuzhuanshuogongshi.pdf <- https://my.hzau.edu.cn/chumuzhuanshuogongshi.pdf
+[fetch] 302_shouyizhuanshuogongshi.pdf <- https://my.hzau.edu.cn/shouyizhuanshuogongshi.pdf
+[fetch] 302_2026nianshouyizhuanyebulugongshi2.pdf <- https://my.hzau.edu.cn/2026nianshouyizhuanyebulugongshi2.pdf
+[fetch] 303_26zscj.pdf <- https://zyhj.hzau.edu.cn/26zscj.pdf
+[fetch] 303_bulu.pdf <- https://zyhj.hzau.edu.cn/2026nianhuazhongnongyedaxueziyuanyuhuanjingxueyuanyanjiushengzengbuluquqingkuanggongshi.pdf
+[fetch] 303_ZBTJ_MD.pdf <- https://zyhj.hzau.edu.cn/ZBTJ_MD.pdf
+[fetch] 304_学硕名单_31691.html <- https://lst.hzau.edu.cn/info/1047/31691.htm
+[fetch] 304_生物与医药名单_31701.html <- https://lst.hzau.edu.cn/info/1047/31701.htm
+[fetch] 305_复试线名单.pdf <- https://chfs.hzau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1394512590&wbfileid=184
+[fetch] 306_一志愿复试结果_19243.html <- https://emc.hzau.edu.cn/info/1174/19243.htm
+[fetch] 306_调剂复试结果_19393.html <- https://emc.hzau.edu.cn/info/1174/19393.htm
+[fetch] 306_追加计划_19493.html <- https://emc.hzau.edu.cn/info/1174/19493.htm
+[fetch] 306_信息汇总_19603.html <- https://emc.hzau.edu.cn/info/1174/19603.htm
+[fetch] 307_一志愿综合成绩.pdf <- https://cet.hzau.edu.cn/__local/8/A2/FF/605174DFF4E19875CFC7A957845_7CBBEAB4_32950.pdf
+[fetch] 308_水生生物学.pdf <- https://cf.hzau.edu.cn/__local/3/2F/BB/66C94264F3ADC67263178B6BF69_6017D2AE_F7E2.pdf
+[fetch] 308_渔业发展.pdf <- https://cf.hzau.edu.cn/__local/7/DD/D4/E205808FDF11E017B99B56BCACA_360182A8_EC6B.pdf
+[fetch] 308_水产.pdf <- https://cf.hzau.edu.cn/__local/1/82/DF/8E68552A4F632A96F3E6B71CB56_71AC7046_F31D.pdf
+[fetch] 309_成绩公示页_2891.html <- https://ecdlab.hzau.edu.cn/info/1032/2891.htm
+[fetch] 310_复试成绩.pdf <- https://chem.hzau.edu.cn/huaxuexueyuan2026nianshuoshiyanjiushengfushichengjizuizhongban0329.pdf
+[fetch] 310_复试名单.pdf <- https://chem.hzau.edu.cn/0325HXFSMD.pdf
+[fetch] 311_法学成绩_19638.html <- https://wf.hzau.edu.cn/info/1098/19638.htm
+[fetch] 311_社工成绩_19658.html <- https://wf.hzau.edu.cn/info/1098/19658.htm
+[fetch] 311_社会学调剂成绩_19848.html <- https://wf.hzau.edu.cn/info/1098/19848.htm
+[fetch] 314_方案名单_15348.html <- https://mks.hzau.edu.cn/info/1034/15348.htm
+[fetch] 315_行管成绩_10667.html <- https://ggxy.hzau.edu.cn/info/1045/10667.htm
+[fetch] 315_土管成绩_10697.html <- https://ggxy.hzau.edu.cn/info/1045/10697.htm
+[fetch] 315_MPA通知栏.html <- https://mpa.hzau.edu.cn/tzgg.htm
+[fetch] 317_综合成绩_61591.html <- https://coi.hzau.edu.cn/info/1611/61591.htm
+[fetch] 317_拟录取一批_61661.html <- https://coi.hzau.edu.cn/info/1611/61661.htm
+[fetch] 317_拟录取二批_61731.html <- https://coi.hzau.edu.cn/info/1611/61731.htm
+[run] 0134 -> 29 rows
+[run] 0134 -> 40 rows
+[run] 0134 -> 43 rows
+[run] 0134 -> 56 rows
+[run] 0134 -> 63 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows
+[run] 0134 -> 65 rows

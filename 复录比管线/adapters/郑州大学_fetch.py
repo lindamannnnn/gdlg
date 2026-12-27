@@ -97,7 +97,10 @@ def solve_download(base, rel):
         if not m:
             return None, 'gate_no_captcha'
         img_url = urllib.request.urljoin(url, m.group(1))
-        code = OCR.classification(get(img_url, binary=True))
+        try:
+            code = OCR.classification(get(img_url, binary=True))
+        except Exception as e:
+            return None, f'captcha_ocr_err:{type(e).__name__}'
         sep = '&' if '?' in url else '?'
         url = re.sub(r'&codeValue=[^&]*', '', url) + f'{sep}codeValue={code}'
         time.sleep(0.5)

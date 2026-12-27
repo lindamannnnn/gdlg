@@ -1,0 +1,603 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+<title>通知公告-华中农业大学园艺林学学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="通知公告">
+<META Name="keywords" Content="华中农业大学园艺林学学院,HUAZHONG AGRICULTURAL UNIVERSITY,college of horticulture forestry sciences,HZAU,通知公告" />
+
+
+<meta name="Description" content="">
+<meta name="format-detection" content="telephone=no">
+<link rel="alternate" hreflang="en" href="http://chfs.hzau.edu.cn/en/HOME.htm">
+<link rel="alternate" hreflang="zh" href="http://chfs.hzau.edu.cn">
+<link rel="stylesheet" href="dfiles/12791/css/index.css">
+<script src="dfiles/12791/js/jquery.min.js"></script>
+<script src="dfiles/12791/js/jquery.superslide.js"></script>
+<script src="dfiles/12791/js/tab.js"></script>
+<script src="dfiles/12791/js/jing.js"></script>
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f465553525742000400034351 -->
+<link rel="stylesheet" type="text/css" href="list.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1080,'/list.jsp',-1,1394512590)</script>
+</head>
+
+<body>
+ <div class="top">
+        <div class="header">
+           <div class="headR"><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script><A href="https://chfs-en.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1394512590, 59484)">ENGLISH</A> 
+</div>
+           
+            
+<div class="ss_input"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+        <input class="ss" type="text" value="请输入关键词" name="SearchValue" id="SearchValue" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit" />
+           <input type="button" class="btn" value v-on:click="onSubmit()"/> 
+           <input type="hidden" name="SearchSiteID" id="SearchSiteID" value="133" />
+           <input type="hidden" name="searchtarget" id="searchtarget" value="doctitle" />
+            
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1394512590";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu1 = document.querySelector("#appu1");
+   if (appElementu1 && appElementu1.__vue__) {
+
+   } else {
+      $("#divu1").html($("#htmlu1").text());
+      var appOwner = "1394512590";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou1 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu1(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu1();
+        }
+      };
+
+      function onSubmitu1(e) {
+        queryInfou1.query.keyWord= $("#appu1  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou1.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+    <div class="clear"></div>
+            
+       
+        <div id="nav" class="menu"><ul class="navmenu">
+            <li class="m">
+            <h3><a href="index.htm" target="_blank" style="color:#fff;">网站首页</a></h3>
+        </li>
+        <li class="m">
+            <h3><a href="xygk.htm" target="_blank" style="color:#fff;">学院概况</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="xygk/xyjj.htm" target="_blank">学院简介</a>
+                        </li>
+                        <li>
+                            <a href="xygk/xyld.htm" target="_blank">学院领导</a>
+                        </li>
+                        <li>
+                            <a href="xygk/zzjg1.htm" target="_blank">组织架构</a>
+                        </li>
+                        <li>
+                            <a href="xygk/gzry.htm" target="_blank">工作人员</a>
+                        </li>
+                        <li>
+                            <a href="xygk/tjgl.htm" target="_blank">统计概览</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="szdw.htm" target="_blank" style="color:#fff;">师资队伍</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="szdw/zzjs/gsx.htm" target="_blank">在职教师</a>
+                        </li>
+                        <li>
+                            <a href="szdw/kytd.htm" target="_blank">科研团队</a>
+                        </li>
+                        <li>
+                            <a href="szdw/bsh.htm" target="_blank">博士后</a>
+                        </li>
+                        <li>
+                            <a href="szdw/rxjg.htm" target="_blank">荣休教工</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="kxyj.htm" target="_blank" style="color:#fff;">科学研究</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="kxyj/kyjg.htm" target="_blank">科研机构</a>
+                        </li>
+                        <li>
+                            <a href="kxyj/kycg.htm" target="_blank">科研成果</a>
+                        </li>
+                        <li>
+                            <a href="kxyj/xsjl.htm" target="_blank">学术交流</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="rcpy.htm" target="_blank" style="color:#fff;">人才培养</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="rcpy/bkspy.htm" target="_blank">本科生培养</a>
+                        </li>
+                        <li>
+                            <a href="rcpy/yjspy.htm" target="_blank">研究生培养</a>
+                        </li>
+                        <li>
+                            <a href="https://chfs-en.hzau.edu.cn/" target="_blank">国际交流</a>
+                        </li>
+                        <li>
+                            <a href="rcpy/jxjy.htm" target="_blank">继续教育</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="xsyd.htm" target="_blank" style="color:#fff;">学生园地</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="xsyd/bksyd.htm" target="_blank">本科生园地</a>
+                        </li>
+                        <li>
+                            <a href="xsyd/yjsyd.htm" target="_blank">研究生园地</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="jyfw.htm" target="_blank" style="color:#fff;">就业服务</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="jyfw/zsxx.htm" target="_blank">招生信息</a>
+                        </li>
+                        <li>
+                            <a href="jyfw/jyxx.htm" target="_blank">就业信息</a>
+                        </li>
+                        <li>
+                            <a href="jyfw/dyjh.htm" target="_blank">答疑解惑</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="dtgz.htm" target="_blank" style="color:#fff;">党团工作</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="dtgz/djxw.htm" target="_blank">党建新闻</a>
+                        </li>
+                        <li>
+                            <a href="dtgz/dxtx.htm" target="_blank">党校团校</a>
+                        </li>
+                        <li>
+                            <a href="dtgz/zthd.htm" target="_blank">主题活动</a>
+                        </li>
+                        <li>
+                            <a href="xzzq.htm" target="_blank">下载专区</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="xyqs.htm" target="_blank" style="color:#fff;">校友情深</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="xyqs/xygzwyh.htm" target="_blank">校友工作委员会</a>
+                        </li>
+                        <li>
+                            <a href="xyqs/qyjxj.htm" target="_blank">企业奖学金</a>
+                        </li>
+                        <li>
+                            <a href="xyqs/xyzx.htm" target="_blank">校友资讯</a>
+                        </li>
+                        <li>
+                            <a href="xyqs/sgjy.htm" target="_blank">时光剪影</a>
+                        </li>
+                </ul>
+        </li>
+        <li class="m">
+            <h3><a href="xzzq.htm" target="_blank" style="color:#fff;">下载专区</a></h3>
+                <ul class="sub">
+                        <li>
+                            <a href="xzzq/jgxz.htm" target="_blank">教工下载</a>
+                        </li>
+                        <li>
+                            <a href="xzzq/bksxz.htm" target="_blank">本科生下载</a>
+                        </li>
+                        <li>
+                            <a href="xzzq/yjsxz.htm" target="_blank">研究生下载</a>
+                        </li>
+                </ul>
+        </li>
+</ul></div>
+    </div>
+ </div>
+ <script id="jsID" type="text/javascript">
+  jQuery("#nav").slide({ 
+      type:"menu",// 效果类型，针对菜单/导航而引入的参数（默认slide）
+      titCell:".m", //鼠标触发对象
+      targetCell:".sub", //titCell里面包含的要显示/消失的对象
+      effect:"slideDown", //targetCell下拉效果
+      delayTime:300 , //效果时间
+      triggerTime:0, //鼠标延迟触发时间（默认150）
+      returnDefault:true //鼠标移走后返回默认状态，例如默认频道是“预告片”，鼠标移走后会返回“预告片”（默认false）
+  });
+</script>
+<div class="banner_ny"></div>
+ <div class="content">
+  <div class="con_top">
+    <div class="w1180">
+     <div class="t_title">
+        <p>        
+            
+                <a href="index.htm" target="_blank">网站首页</a>
+
+            &nbsp;>&nbsp;
+                <a href="tzgg.htm" target="_blank">通知公告</a>
+</p>
+      </div>
+    </div>
+  </div>
+   <div class="con_main">
+    <div class="w1180 clearfix">
+     <div class="con_left fl">
+      <dl class="lanmu-list"><dt>
+通知公告</dt><dd style="font:normal 14px/46px Georgia;"><a class="current" href="tzgg.htm" target="_blank">通知公告</a></dd>               
+</dl>
+<div id="move" class="leftLink left_con clearfix">    <dl>
+    <dt style="opacity: 1; top: -1px;"><a href="#" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39836)"><img src="dfiles/12791/images/weixin.png" alt /></a></dt>
+    <dd>
+        <a href="#" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39836)">团学微信</a>
+    </dd>
+</dl>
+<dl class="opct90">
+    <dt style="opacity: 1; top: -1px;"><a href="#" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39837)"><img src="dfiles/12791/images/weibo.png" alt /></a></dt>
+    <dd>
+        <a href="#" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39837)">知道微博</a>
+    </dd>
+</dl>
+<dl class="opct80">
+    <dt style="opacity: 1; top: -1px;"><a href="#" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39838)"><img src="dfiles/12791/images/notice.png" alt /></a></dt>
+    <dd>
+        <a href="#" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39838)">通知公告</a>
+    </dd>
+</dl>
+<dl class="opct70">
+    <dt style="opacity: 1; top: -1px;"><a href="#" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39839)"><img src="dfiles/12791/images/back_home.png" alt /></a></dt>
+    <dd>
+        <a href="#" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 1394512590, 39839)">返回首页</a>
+    </dd>
+</dl>
+</div>
+
+ </div> 
+    <div class="con_right fr">
+
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><div class="ny_nr_news">
+    <ul class="ny_nr_news_list">
+                    <li class="search_list">
+                <a href="https://jxjy.hzau.edu.cn/info/1047/8795.htm" class="over_hidden" target="_blank">华中农业大学2027年同等学力人员申请园艺和林学等专业硕士学位招生简章</a>
+                <span class="date">2026-11-02</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/42322.htm" class="over_hidden" target="_blank">园艺林学学院学生参加国际学术会议资助管理办法（暂行）</a>
+                <span class="date">2026-10-22</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/8802.htm" class="over_hidden" target="_blank">华中农业大学园艺林学学院诚聘海内外优秀人才</a>
+                <span class="date">2025-12-29</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/44222.htm" class="over_hidden" target="_blank">华中农业大学“崇华马铃薯奖励基金”评选通知</a>
+                <span class="date">2026-12-17</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/44072.htm" class="over_hidden" target="_blank">园艺林学学院2026年狮景教育基金项目“景承”优秀研究生助学金推荐名单公示</a>
+                <span class="date">2026-12-15</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/43882.htm" class="over_hidden" target="_blank">园艺林学学院2026年章文才奖学金推荐名单公示</a>
+                <span class="date">2026-12-10</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/43872.htm" class="over_hidden" target="_blank">园艺林学学院2026年 广州缤纷园艺助学金 推荐名单公示</a>
+                <span class="date">2026-12-10</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/43132.htm" class="over_hidden" target="_blank">园艺林学学院2026年本科生转专业考核方案</a>
+                <span class="date">2026-11-23</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/32412.htm" class="over_hidden" target="_blank">续聘-园林学院在岗研究生行业产业导师续聘工作（2026年12月底前聘期届满）</a>
+                <span class="date">2026-11-20</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/16370.htm" class="over_hidden" target="_blank">新聘-园艺林学学院关于开展2026年专业学位研究生行业产业导师选聘工作的通知</a>
+                <span class="date">2026-11-20</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/42432.htm" class="over_hidden" target="_blank">2026年园艺植物生物学国际研讨会暨《园艺进展》编委会第二轮通知</a>
+                <span class="date">2026-10-27</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/42262.htm" class="over_hidden" target="_blank">学院2027年全国硕士研究生招生考试部分专业公开招考招生计划公告</a>
+                <span class="date">2026-10-22</span>
+            </li>
+            <li class="search_list">
+                <a href="https://rsc.hzau.edu.cn/info/1028/6284.htm" class="over_hidden" target="_blank">华中农业大学宁国贵课题组诚聘博士后</a>
+                <span class="date">2026-10-16</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41972.htm" class="over_hidden" target="_blank">园艺林学学院“嘉树菁英班”首期拟录取学员名单公示</a>
+                <span class="date">2026-10-13</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41922.htm" class="over_hidden" target="_blank">园艺林学学院2026年度博士后奖励津贴拟资助人员公示</a>
+                <span class="date">2026-10-10</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41852.htm" class="over_hidden" target="_blank">【大赛启动】2026年“鄂更和美·乡当有为”和美乡村创意设计大赛开始报名</a>
+                <span class="date">2026-09-30</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41832.htm" class="over_hidden" target="_blank">园艺林学学院2026年研究生国家奖学金、学业奖学金信息公布平台</a>
+                <span class="date">2026-09-29</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41572.htm" class="over_hidden" target="_blank">关于组建“嘉树菁英班”并开展项目制科技创新学员选拔的通知</a>
+                <span class="date">2026-09-17</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41532.htm" class="over_hidden" target="_blank">华中农业大学园艺林学学院林学学科专任教师招聘公告</a>
+                <span class="date">2026-09-15</span>
+            </li>
+            <li class="search_list">
+                <a href="info/1080/41432.htm" class="over_hidden" target="_blank">园艺林学学院2027届推荐优秀应届本科毕业生免试攻读研究生拟推荐名单补充公示</a>
+                <span class="date">2026-09-14</span>
+            </li>
+    </ul>
+    <div class="fy"><INPUT TYPE="hidden" NAME="actiontype" VALUE=""><input type="hidden" name="_scode_" value="1798017614691"><input type="hidden" name="urltype" value="tree.TreeTempUrl"><input type="hidden" name="wbtreeid" value="1080"><input type="hidden" name="outFlag" value="false">
+<style type="text/css">
+.headStyle10ibjs2vmv, .headStyle10ibjs2vmv td, .headStyle10ibjs2vmv div {font-size: 12px;font-family:宋体; color: #000000; margin-left: auto; margin-right: auto; line-height:14px;}
+.defaultButtonStyle {font-size: 12px;font-family:宋体; height:20px;color: #000000;BORDER: #AFD5F5 1px solid; margin: 0px;padding: 0px; FILTER:progid:DXImageTransform.Microsoft.Gradient(GradientType=0,StartColorStr=#ffffff, EndColorStr=#BDDBF7);  CURSOR: pointer; line-height:14px;background:-webkit-gradient(linear, 0 0, 0 100%, from(#ffffff), to(#BDDBF7));background: -moz-linear-gradient( top,#ffffff,#BDDBF7);background:-ms-linear-gradient(top,#ffffff 0%,#bddbf7 100%);}
+.defaultinputStyle {font-size: 12px;font-family:宋体; height:20px; border:1px solid #AFD5F5; line-height:14px;}
+.colHeader {font-size: 12px;font-family:宋体; line-height:14px;}
+.headStyle10ibjs2vmv a, .pageList .this-page {font-size: 12px;font-family:宋体; display:inline-block; height:14px; padding: 2px 4px; border: solid 1px #AFD5F5; background: #fff; text-decoration: none; MARGIN-RIGHT: 1px;line-height:14px;}
+.headStyle10ibjs2vmv a:visited {font-size: 12px;font-family:宋体; color: #000000; text-decoration: none; line-height:14px;}
+.headStyle10ibjs2vmv .PrevDisabled {font-size: 12px;font-family:宋体; display:inline-block;height:14px;  margin-right: 3px; padding: 2px 4px; background: #fff;color:#ccc;border: solid 1px #AFD5F5; line-height:14px;}
+.headStyle10ibjs2vmv .SelectList {font-size: 12px;font-family:宋体;line-height:14px;}
+.headStyle10ibjs2vmv .Prev { font-size: 12px;font-family:宋体; margin-right: 3px; padding: 2px 4px;line-height:14px;}
+.headStyle10ibjs2vmv .break {font-size: 12px;font-family:宋体; border: none; text-decoration: none; line-height:14px;}
+.headStyle10ibjs2vmv .NextDisabled { font-size: 12px;font-family:宋体;display:inline-block; height:14px; margin-left: 2px; padding: 2px 4px;background: #fff;color:#ccc;border: solid 1px #AFD5F5; line-height:14px;}
+.headStyle10ibjs2vmv .Next { font-size: 12px;font-family:宋体; margin-left: 2px; padding: 2px 4px;line-height:14px;}
+.headStyle10ibjs2vmv .this-page {font-size: 12px;font-family:宋体;display:inline-block;height:14px;padding: 2px 4px; border: solid 1px #AFD5F5; background: #E1F0FD; font-weight: bold; color:black; MARGIN-RIGHT: 1px;line-height:14px;}
+.headStyle10ibjs2vmv a:hover {font-size: 12px;font-family:宋体;color: black; background: #EFF7FE; border-color: #AFD5F5; text-decoration: none;line-height:14px;}
+.headStyle10ibjs2vmv a:link {font-size: 12px;font-family:宋体;color: #000000; text-decoration: none;line-height:14px;}
+.headStyle10ibjs2vmv a:active { font-size: 12px;font-family:宋体;color: black; text-decoration: none; background: #EFF7FE; line-height:14px;}
+</style><script language="javascript" src="/system/resource/js/gotopage.js"></script><script type="text/javascript">function a204330_gopage_fun(){_simple_list_gotopage_fun(9,'a204330GOPAGE',2)}</script><table cellspacing="0" cellpadding="0" border="0"><TR><td colspan="0"><table cellspacing="0" class="headStyle10ibjs2vmv" width="100%" cellpadding="1"><tr valign="middle"><TD nowrap align="left" width="1%" id="fanye204330">共171条&nbsp;&nbsp;1/9&nbsp;</td><td nowrap align="left"><div><span class="PrevDisabled">首页</span><span class="PrevDisabled">上页</span><a href="tzgg/8.htm" class="Next">下页</a><a href="tzgg/1.htm" class="Next">尾页</a>&nbsp;&nbsp;<input align="absmiddle" type="button" class="defaultButtonStyle" id="gotopagebut" name="a204330Find" value="转到" onclick="javascript:a204330_gopage_fun()"><INPUT size="2" align="absmiddle" class="defaultInputStyle" NAME="a204330GOPAGE" id="a204330GOPAGE" VALUE="" style="margin-left:1px;margin-right:1px">页</div></td></tr></table></table></div>
+</div><script>_showDynClickBatch(['dynclicks_u8_42602','dynclicks_u8_42322','dynclicks_u8_8802','dynclicks_u8_44222','dynclicks_u8_44072','dynclicks_u8_43882','dynclicks_u8_43872','dynclicks_u8_43132','dynclicks_u8_32412','dynclicks_u8_16370','dynclicks_u8_42432','dynclicks_u8_42262','dynclicks_u8_42102','dynclicks_u8_41972','dynclicks_u8_41922','dynclicks_u8_41852','dynclicks_u8_41832','dynclicks_u8_41572','dynclicks_u8_41532','dynclicks_u8_41432'],[42602,42322,8802,44222,44072,43882,43872,43132,32412,16370,42432,42262,42102,41972,41922,41852,41832,41572,41532,41432],"wbnews", 1394512590)</script></div>
+    </div>
+  </div>
+</div>
+<div class="footbg"></div>
+<div class="footer">
+ <div class="foot clearfix">
+  <div class="footLeft">
+   
+<!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>
+    电话：027-87282010 <br />
+</p>
+<p>
+    学院邮箱（院长信箱）：yly@mail.hzau.edu.cn
+</p>
+<p>
+    地址：湖北省武汉市洪山区狮子山街1号
+</p>
+<p>
+    Copyright © &nbsp;华中农业大学园艺林学学院 &nbsp;All Rights Reserved
+</p>
+</div>
+  <div class="footRight">
+
+<ul>
+<li>
+<a href="http://csc.hzau.edu.cn/" target="_blank"><img src="/__local/5/61/FA/DEC142E3977197BE10C575B1813_D027F284_6C7E.jpg" width="90" height="90">
+<span></span></a><a href="http://csc.hzau.edu.cn/" title="中国柑桔学会" target="_blank">中国柑桔学会</a>
+</li>
+<li>
+<a href="info/1083/4653.htm" target="_blank"><img src="/__local/6/42/26/F23EC82F81B26A7E2BAE59A9806_F45ACE3F_A991.jpg" width="90" height="90">
+<span></span></a><a href="info/1083/4653.htm" title="学院公共平台" target="_blank">学院公共平台</a>
+</li>
+<li>
+<a href="info/1083/1005.htm" target="_blank"><img src="/__local/0/62/52/B4C5F9643508F7EB75DF813E372_9CFFBCCE_6DE5.jpg" width="90" height="90">
+<span></span></a><a href="info/1083/1005.htm" title="狮山园林" target="_blank">狮山园林</a>
+</li>
+</ul><script>_showDynClickBatch(['dynclicks_u10_4901','dynclicks_u10_4653','dynclicks_u10_1005'],[4901,4653,1005],"wbnews", 1394512590)</script>
+</div>
+ </div>
+</div>
+<script language="javascript">
+$(function(){$('.btn').click(function(){if($('#SearchValue').val()=='搜索'||$('#SearchValue').val()==''){alert('请输入要搜索的内容');$('#SearchValue').focus();return false;}$('#searchform').submit();});
+    $('.headerR_2 ul li').hover(function(){                     
+        $(this).find('.loc_nav').slideDown();
+    },function(){                       
+        $(this).find('.loc_nav').hide();
+    });});
+
+</script>
+
+<script type="text/javascript">
+    $(function() {
+
+        $(".cylink h5").click(function() {
+            if($(this).parent(".cylink").hasClass("on")){
+                $(".cylink ul").stop().slideUp(300);
+                $(".cylink").removeClass("on");
+            }else{
+                $(".cylink ul").stop().slideUp(0);
+                $(".cylink").removeClass("on");
+                $(this).next("ul").stop().slideDown(300);
+                $(this).parent(".cylink").addClass("on");
+                return false;
+            }
+        });
+
+        $(".links h5").click(function(){
+            var e = event || window.event;  
+                if(e.stopPropagation) { //W3C阻止冒泡方法
+                e.stopPropagation();
+            } else {
+                e.cancelBubble = true; //IE阻止冒泡方法
+            }
+        });
+
+        $(document).click(function(){
+            $(".cylink ul").stop().slideUp(300);
+            $(".cylink").removeClass("on");
+        })
+    });
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
