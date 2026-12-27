@@ -59,8 +59,10 @@ def scan(toks):
             if len(mparts) >= 3:
                 break
         major = ''.join(mparts).strip('、（）()')
-        # 拟录取侧专业名可能粘连学习方式+类别：'肿瘤学全日制非定向就业'
-        major = re.sub(r'(非?全日制)(非?定向就业)?$', '', major)
+        # 拟录取侧专业名可能粘连学习方式+类别：'肿瘤学全日制非定向就业'/'...全日制非定向'
+        major = re.sub(r'(非?全日制)(非?定向(就业|就)?)?$', '', major)
+        # 括注专项/说明差异（两端写法不一）：统一去掉括注
+        major = re.sub(r'[（(].*$', '', major).strip('、 ')
         for x in seq[ki + 1:]:
             if '非全' in x:
                 direction = '非全日制'

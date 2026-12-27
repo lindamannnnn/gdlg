@@ -1,0 +1,290 @@
+{
+ "图书馆": {
+  "fushi": [
+   "图书馆_fushi_page.html"
+  ],
+  "luqu": [
+   "图书馆_luqu_page.html"
+  ]
+ },
+ "文学院": {
+  "fushi": [
+   "文学院_fushi_page.html",
+   "文学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "文学院_luqu_page.html",
+   "文学院_luqu_0.xlsx"
+  ]
+ },
+ "马克思主义学院": {
+  "fushi": [
+   "马克思主义学院_fushi_page.html",
+   "马克思主义学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "马克思主义学院_luqu_page.html",
+   "马克思主义学院_luqu_0.pdf"
+  ]
+ },
+ "教育科学学院": {
+  "fushi": [
+   "教育科学学院_fushi_page.html",
+   "教育科学学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "教育科学学院_luqu_page.html",
+   "教育科学学院_luqu_0.pdf"
+  ]
+ },
+ "外国语学院": {
+  "fushi": [
+   "外国语学院_fushi_page.html",
+   "外国语学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "外国语学院_luqu_page.html"
+  ]
+ },
+ "化学化工学院": {
+  "fushi": [
+   "化学化工学院_fushi_page.html"
+  ],
+  "luqu": [
+   "化学化工学院_luqu_page.html"
+  ]
+ },
+ "生命科学学院": {
+  "fushi": [
+   "生命科学学院_fushi_page.html",
+   "生命科学学院_fushi_0.pdf",
+   "生命科学学院_fushi_1.pdf",
+   "生命科学学院_fushi_2.pdf",
+   "生命科学学院_fushi_3.pdf",
+   "生命科学学院_fushi_4.pdf",
+   "生命科学学院_fushi_5.pdf"
+  ],
+  "luqu": [
+   "生命科学学院_luqu_page.html"
+  ]
+ },
+ "机械工程学院": {
+  "fushi": [
+   "机械工程学院_fushi_page.html",
+   "机械工程学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "机械工程学院_luqu_page.html",
+   "机械工程学院_luqu_0.pdf"
+  ]
+ },
+ "电气与自动化学院": {
+  "fushi": [
+   "电气与自动化学院_fushi_page.html",
+   "电气与自动化学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "电气与自动化学院_luqu_page.html",
+   "电气与自动化学院_luqu_0.pdf"
+  ]
+ },
+ "纺织服装学院": {
+  "fushi": [
+   "纺织服装学院_fushi_page.html",
+   "纺织服装学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "纺织服装学院_luqu_page.html",
+   "纺织服装学院_luqu_0.xlsx"
+  ]
+ },
+ "公共卫生学院": {
+  "fushi": [
+   "公共卫生学院_fushi_page.html",
+   "公共卫生学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "公共卫生学院_luqu_page.html",
+   "公共卫生学院_luqu_0.pdf"
+  ]
+ },
+ "体育科学学院": {
+  "fushi": [
+   "体育科学学院_fushi_page.html"
+  ],
+  "luqu": [
+   "体育科学学院_luqu_page.html",
+   "体育科学学院_luqu_0.pdf"
+  ]
+ },
+ "地理科学学院": {
+  "fushi": [
+   "地理科学学院_fushi_page.html",
+   "地理科学学院_fushi_0.xls"
+  ],
+  "luqu": [
+   "地理科学学院_luqu_page.html",
+   "地理科学学院_luqu_0.xlsx"
+  ]
+ },
+ "药学院": {
+  "fushi": [
+   "药学院_fushi_page.html",
+   "药学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "药学院_luqu_page.html",
+   "药学院_luqu_0.pdf"
+  ]
+ },
+ "神经再生重点实验室": {
+  "fushi": [
+   "神经再生重点实验室_fushi_page.html"
+  ],
+  "luqu": [
+   "神经再生重点实验室_luqu_page.html"
+  ]
+ },
+ "特种医学研究院": {
+  "fushi": [
+   "特种医学研究院_fushi_page.html",
+   "特种医学研究院_fushi_0.xls"
+  ],
+  "luqu": [
+   "特种医学研究院_luqu_page.html",
+   "特种医学研究院_luqu_0.xlsx"
+  ]
+ },
+ "信息科学技术学院": {
+  "fushi": [
+   "信息科学技术学院_fushi_page.html",
+   "信息科学技术学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "信息科学技术学院_luqu_page.html",
+   "信息科学技术学院_luqu_0.pdf"
+  ]
+ },
+ "医学院": {
+  "fushi": [
+   "医学院_fushi_page.html",
+   "医学院_fushi_0.pdf",
+   "医学院_fushi_1.pdf",
+   "医学院_fushi_2.pdf",
+   "医学院_fushi_3.pdf"
+  ],
+  "luqu": [
+   "医学院_luqu_page.html",
+   "医学院_luqu_0.pdf"
+  ]
+ },
+ "艺术学院": {
+  "fushi": [
+   "艺术学院_fushi_page.html",
+   "艺术学院_fushi_0.pdf",
+   "艺术学院_fushi_1.pdf",
+   "艺术学院_fushi_2.pdf",
+   "艺术学院_fushi_3.pdf"
+  ],
+  "luqu": [
+   "艺术学院_luqu_page.html",
+   "艺术学院_luqu_0.pdf"
+  ]
+ },
+ "交通与土木工程学院": {
+  "fushi": [
+   "交通与土木工程学院_fushi_page.html"
+  ],
+  "luqu": [
+   "交通与土木工程学院_luqu_page.html"
+  ]
+ },
+ "商学院": {
+  "fushi": [
+   "商学院_fushi_page.html"
+  ],
+  "luqu": [
+   "商学院_luqu_page.html"
+  ]
+ },
+ "教师教育学院": {
+  "fushi": [
+   "教师教育学院_fushi_page.html",
+   "教师教育学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "教师教育学院_luqu_page.html",
+   "教师教育学院_luqu_0.pdf"
+  ]
+ },
+ "微电子学院": {
+  "fushi": [
+   "微电子学院_fushi_page.html",
+   "微电子学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "微电子学院_luqu_page.html",
+   "微电子学院_luqu_0.pdf"
+  ]
+ },
+ "历史文化学院": {
+  "fushi": [
+   "历史文化学院_fushi_page.html"
+  ],
+  "luqu": [
+   "历史文化学院_luqu_page.html",
+   "历史文化学院_luqu_0.xlsx"
+  ]
+ },
+ "数学与统计学院": {
+  "fushi": [
+   "数学与统计学院_fushi_page.html",
+   "数学与统计学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "数学与统计学院_luqu_page.html",
+   "数学与统计学院_luqu_0.pdf"
+  ]
+ },
+ "物理科学与技术学院": {
+  "fushi": [
+   "物理科学与技术学院_fushi_page.html",
+   "物理科学与技术学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "物理科学与技术学院_luqu_page.html",
+   "物理科学与技术学院_luqu_0.pdf"
+  ]
+ },
+ "护理与康复学院": {
+  "fushi": [
+   "护理与康复学院_fushi_page.html",
+   "护理与康复学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "护理与康复学院_luqu_page.html",
+   "护理与康复学院_luqu_0.pdf"
+  ]
+ },
+ "人工智能与计算机学院": {
+  "fushi": [
+   "人工智能与计算机学院_fushi_page.html",
+   "人工智能与计算机学院_fushi_0.pdf"
+  ],
+  "luqu": [
+   "人工智能与计算机学院_luqu_page.html",
+   "人工智能与计算机学院_luqu_0.pdf"
+  ]
+ },
+ "人工智能研究院": {
+  "fushi": [
+   "人工智能研究院_fushi_page.html",
+   "人工智能研究院_fushi_0.pdf",
+   "人工智能研究院_fushi_1.pdf"
+  ],
+  "luqu": [
+   "人工智能研究院_luqu_page.html",
+   "人工智能研究院_luqu_0.pdf"
+  ]
+ }
+}

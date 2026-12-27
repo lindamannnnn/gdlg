@@ -1,0 +1,25 @@
+https://yjszs.ntu.edu.cn/2026/0318/c7623a287434/page.htm | 各学院一志愿复试资格名单汇总页
+https://yjszs.ntu.edu.cn/2026/0402/c7623a288559/page.htm | 各学院一志愿拟录取名单公示汇总页
+https://jttm.ntu.edu.cn/2026/0327/c5262a288138/page.htm | 交通土木一志愿复试成绩公示(替代502页)
+https://tzyx.ntu.edu.cn/2026/0507/c2277a290505/page.htm | 特种医学研究院拟录取名册(含一志愿xlsx)
+[run] 0174 -> 27 rows
+https://yjszs.ntu.edu.cn/2026/0318/c7623a287434/page.htm | 各学院一志愿复试资格名单汇总页
+https://yjszs.ntu.edu.cn/2026/0402/c7623a288559/page.htm | 各学院一志愿拟录取名单公示汇总页
+https://jttm.ntu.edu.cn/2026/0327/c5262a288138/page.htm | 交通土木一志愿复试成绩公示(替代502页)
+https://tzyx.ntu.edu.cn/2026/0507/c2277a290505/page.htm | 特种医学研究院拟录取名册(含一志愿xlsx)
+[run] 0174 -> 31 rows
+https://yjszs.ntu.edu.cn/2026/0318/c7623a287434/page.htm | 各学院一志愿复试资格名单汇总页
+https://yjszs.ntu.edu.cn/2026/0402/c7623a288559/page.htm | 各学院一志愿拟录取名单公示汇总页
+https://jttm.ntu.edu.cn/2026/0327/c5262a288138/page.htm | 交通土木一志愿复试成绩公示(替代502页)
+https://tzyx.ntu.edu.cn/2026/0507/c2277a290505/page.htm | 特种医学研究院拟录取名册(含一志愿xlsx)
+[run] 0174 -> 39 rows
+https://yjszs.ntu.edu.cn/2026/0318/c7623a287434/page.htm | 各学院一志愿复试资格名单汇总页
+https://yjszs.ntu.edu.cn/2026/0402/c7623a288559/page.htm | 各学院一志愿拟录取名单公示汇总页
+https://jttm.ntu.edu.cn/2026/0327/c5262a288138/page.htm | 交通土木一志愿复试成绩公示(替代502页)
+https://tzyx.ntu.edu.cn/2026/0507/c2277a290505/page.htm | 特种医学研究院拟录取名册(含一志愿xlsx)
+[run] 0174 -> 38 rows
+https://yjszs.ntu.edu.cn/2026/0318/c7623a287434/page.htm | 各学院一志愿复试资格名单汇总页
+https://yjszs.ntu.edu.cn/2026/0402/c7623a288559/page.htm | 各学院一志愿拟录取名单公示汇总页
+https://jttm.ntu.edu.cn/2026/0327/c5262a288138/page.htm | 交通土木一志愿复试成绩公示(替代502页)
+https://tzyx.ntu.edu.cn/2026/0507/c2277a290505/page.htm | 特种医学研究院拟录取名册(含一志愿xlsx)
+[run] 0174 -> 38 rows

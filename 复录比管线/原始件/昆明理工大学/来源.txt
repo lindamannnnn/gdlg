@@ -4,3 +4,9 @@ https://www.kmust.edu.cn/info/1166/56845.htm | 拟录取名单公示(pdf, 同上
 https://www.kmust.edu.cn/info/1166/56400.htm | 复试分数线及一志愿复试名单通知(附件1pdf, download.jsp验证码墙,已人工识别下载)
 https://www.kmust.edu.cn/info/1166/56845.htm | 拟录取名单公示(pdf, 同上)
 [run] 0172 -> 155 rows
+https://www.kmust.edu.cn/info/1166/56400.htm | 复试分数线及一志愿复试名单通知(附件1pdf, download.jsp验证码墙,已人工识别下载)
+https://www.kmust.edu.cn/info/1166/56845.htm | 拟录取名单公示(pdf, 同上)
+[run] 0172 -> 175 rows
+https://www.kmust.edu.cn/info/1166/56400.htm | 复试分数线及一志愿复试名单通知(附件1pdf, download.jsp验证码墙,已人工识别下载)
+https://www.kmust.edu.cn/info/1166/56845.htm | 拟录取名单公示(pdf, 同上)
+[run] 0172 -> 176 rows

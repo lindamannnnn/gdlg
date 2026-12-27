@@ -1,0 +1,5 @@
+# Netscape HTTP Cookie File
+# http://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file!  Do not edit.
+
+econ.beihua.edu.cn	FALSE	/	FALSE		JSESSIONID	1FDBD21D32BA1E349782BBBFFEBDCC3F

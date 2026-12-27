@@ -1,0 +1,29 @@
+https://marxism.ucass.edu.cn/info/1011/4018.htm
+http://iolaw.cssn.cn/gg/jx/202603/W020260327850154371205.pdf
+https://shymzxy.ucass.edu.cn/gongbuwangzhan2026nianshehuixueshuoshiyanjiushengfushijieguogongshi.pdf
+https://mf.ucass.edu.cn/zhongguoshehuikexueyuandaxue2026nianjinrongshuoshizhuanyexueweiyanjiushengyizhiyuanfushijieguogongshi.pdf
+https://mf.ucass.edu.cn/info/1041/1682.htm
+https://mt.ucass.edu.cn/__local/C/85/FB/592B708A21DC49F021E51FCBF82_FC4490FD_198D6.pdf
+https://mt.ucass.edu.cn/info/1042/2909.htm
+https://skdzs.ucass.edu.cn/__local/E/8D/DB/DD1B73894B6B2607D71D8612003_75600C50_6BF79.pdf
+
+== notes ==
+马克思主义学院 [马克思_一志愿复试结果.md]: 20行 复试19 录取17
+法学院 [法学院_法律硕士复试结果.pdf]: 锚定231 复试231 录取186
+社会与民族学院 [社会学_复试结果.pdf]: 锚定16 复试16 录取11
+跨页续页 金融_一志愿复试结果.pdf 第2页: 30个编号无表头（锚点法已覆盖）
+跨页续页 金融_一志愿复试结果.pdf 第3页: 30个编号无表头（锚点法已覆盖）
+跨页续页 金融_一志愿复试结果.pdf 第4页: 20个编号无表头（锚点法已覆盖）
+应用经济学院 金融 [金融_一志愿复试结果.pdf]: 锚定103 复试103 配对录取103/103
+跨页续页 税务_一志愿复试结果.pdf 第2页: 23个编号无表头（锚点法已覆盖）
+跨页续页 税务_一志愿复试结果.pdf 第3页: 23个编号无表头（锚点法已覆盖）
+跨页续页 税务_一志愿复试结果.pdf 第4页: 9个编号无表头（锚点法已覆盖）
+应用经济学院 税务 [税务_一志愿复试结果.pdf]: 锚定74 复试73 配对录取61/61
+中国社会科学院大学: 复试 442 / 拟录取 377（其中可识别调剂 0）→ 全校复录比 1.17
+migration: G:\会计考研工作台交付包\考研工作台\migrations\0202_中国社会科学院大学2026复录比推算.py rows=12
+
+== problems ==
+哲学院/文学院/外国语学院/经济学院/商学院/新闻传播学院/历史学院(历史系5184已404)/政府管理学院等: 一志愿复试结果公示页未检索到或已下线，复试端不可得，相关学院不产出
+世界历史系(iwh.cssn.cn)/边疆历史系(bjs.cssn.cn)虽有复试结果页但未及采集，校级拟录取名单已存原始件备查
+社会与民族学院民族学: 仅见调剂批次排名公示(编号非本校前缀)，一志愿结果未检索到
+校级对照: 2026硕士生拟录取名单.pdf(38页,1266人,本校984/外校282调剂)已存原始件

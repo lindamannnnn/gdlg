@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>欢迎访问武汉理工大学艺术与设计学院</title>
+<script src="../../../images/jquery-1.10.2.min.js"></script>
+<script src="../../../images/jquery.textPlaceholder.js"></script>
+<script src="../../../images/koala.min.1.5.js"></script><!-- 幻灯片 -->
+<link href="../../../images/main.css" rel="stylesheet" type="text/css" />
+<script>
+	
+	
+	$(document).ready(function(){
+
+		$(function(){//placeholder 用于搜索初始文字替换兼容IE
+				$(".reseachinput").textPlaceholder();
+		});
+		
+	}); 
+	
+	//下拉菜单
+	
+	var timeout         = 500;
+	var closetimer		= 0;
+	var ddmenuitem      = 0;
+
+	function jsddm_open()
+	{	jsddm_canceltimer();
+		jsddm_close();
+		ddmenuitem = $(this).find('ul').eq(0).css('visibility', 'visible');}
+
+	function jsddm_close()
+	{	if(ddmenuitem) ddmenuitem.css('visibility', 'hidden');}
+
+	function jsddm_timer()
+	{	closetimer = window.setTimeout(jsddm_close, timeout);}
+
+	function jsddm_canceltimer()
+	{	if(closetimer)
+		{	window.clearTimeout(closetimer);
+			closetimer = null;}}
+
+	$(document).ready(function()
+	{	$('#jsddm > li').bind('mouseover', jsddm_open);
+		$('#jsddm > li').bind('mouseout',  jsddm_timer);});
+
+	document.onclick = jsddm_close;
+	
+	//搜索显示隐藏
+	function SelectShowTr(TrName)
+        {
+	        var TrObj = document.getElementById(TrName);
+	        if (TrObj.style.display=="none") 
+		         TrObj.style.display="";
+	        else
+		        TrObj.style.display="none";
+        }
+		
+	
+</script>
+
+
+
+</head>
+
+<body class="in_pages">
+
+<div class="in_top">
+	<div class="wrap">	
+		<div class="nav_box">
+			<ul id="jsddm">
+<li><a href="http://a-d.whut.edu.cn">首页</a></li>
+				<li><a href="http://a-d.whut.edu.cn/gy/">关于</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/gy/xyjj/">学院简介</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/xyld/">学院领导</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/xsjg/">学术机构</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/zzjg/">组织机构</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/jsdw/">教师队伍</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/xkjs/">学科建设</a></li>
+						<li><a href="http://a-d.whut.edu.cn/gy/kxyj/">科学研究</a></li>						
+					</ul>
+				</li>
+				<li><a href="http://a-d.whut.edu.cn/jy/">教育</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/jy/bkjx/">本科教学</a></li>
+						<li><a href="http://a-d.whut.edu.cn/jy/yjspy/">研究生培养</a></li>
+						<li><a href="http://a-d.whut.edu.cn/jy/jlhz/">交流合作</a></li>
+					</ul>
+				</li>
+				<li><a href="http://a-d.whut.edu.cn/zs/">招生</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/zs/yjszs/">研究生招生</a></li>
+						<li><a href="http://a-d.whut.edu.cn/zs/bkszs/">本科生招生</a></li>
+					</ul>
+				</li>
+				<li><a href="http://a-d.whut.edu.cn/wh/">文化</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/wh/xyfc/">学院风采</a></li>
+						<li><a href="http://a-d.whut.edu.cn/wh/whhd/">文化活动</a></li>
+						<li><a href="http://a-d.whut.edu.cn/wh/zyjs/">专业竞赛</a></li>
+						<li><a href="http://a-d.whut.edu.cn/wh/dqdt/">党群动态</a></li>
+					</ul>
+				</li>
+				<li><a href="http://a-d.whut.edu.cn/xs/">学生</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/xs/xszz/">学生组织</a></li>
+						<li><a href="http://a-d.whut.edu.cn/xs/xgxx/">学工信息</a></li>
+						<li><a href="http://a-d.whut.edu.cn/xs/jyxx/">就业信息</a></li>
+					</ul>
+				</li>
+				<li><a href="http://a-d.whut.edu.cn/ss/">设施</a>
+					<ul>
+						<li><a href="http://a-d.whut.edu.cn/ss/ysg/">艺术馆</a></li>
+						<li><a href="http://a-d.whut.edu.cn/ss/tsfg/">图书分馆</a></li>
+						<li><a href="http://a-d.whut.edu.cn/ss/sxzx/">实验实训中心</a></li>
+					</ul>
+				</li> 
+			</ul>
+		</div>
+		<div class="inpage_logo"><img src="../../../images/inpage_logo.png" /></div>
+	</div>
+</div>
+
+<div class="main">
+	<div class="wrap clearfix">
+		<div class="inpage_box clearfix">
+			<div class="side_box">
+				<div class="title_box">
+					<h2>招生</h2>
+					<span>-ADMISSIONS</span>
+				</div>
+				<div class="in_menu">
+					<ul>
+					<li class="first_li"><a href="../">研究生招生</a></li>
+					<li class="first_li"><a href="../../bkszs/">本科生招生</a></li>
+					</ul>
+				</div>
+				<div class="ad_pic">
+					<img src="../../../images/ad.jpg" />
+				</div>
+			</div>
+			<div class="crumbs_nav">
+				<a href="../../../" title="首页" class="CurrChnlCls">首页</a>&nbsp;&gt;&nbsp;<a href="../../" title="招生" class="CurrChnlCls">招生</a>&nbsp;&gt;&nbsp;<a href="../" title="研究生招生" class="CurrChnlCls">研究生招生</a>
+			</div>
+			<div class="cont_box">
+				<div class="text_cont">
+					<div class="art_tit2"><h2>武汉理工大学艺术与设计学院2026年硕士研究生招生考试复试成绩公示</h2></div>
+					<div class="art_info2">发布时间：2026-03-31</div>
+					<div class="art_text2" id="art_content">
+				          <div class=TRS_Editor><div style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; 根据《2026年全国硕士研究生招生工作管理规定》《武汉理工大学2026年硕士研究生招生复试录取工作方案》和《武汉理工大学艺术与设计学院2026年硕士研究生招生复试录取工作实施细则》等精神和要求，经学院组织笔试和面试考核，确定所有第一志愿考生的复试成绩（详情见附件）。</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;">&nbsp; &nbsp; &nbsp; &nbsp; 现将考生复试成绩予以公示，公示期自2026年3月31日至2026年4月2日。如有异议，请于2026年4月2日（周四）下午17：00之前以书面形式并签署实名向艺术与设计学院研究生工作办公室或纪委反映。</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"> &nbsp; &nbsp; &nbsp; &nbsp;联系咨询电话：027-87885181</div>
+<div style="text-align: justify;">&nbsp;</div>
+<div style="text-align: justify;"> &nbsp; &nbsp; &nbsp; &nbsp;纪委监督电话：027-87394719</div>
+<div style="text-align: right;">&nbsp;</div>
+<div style="text-align: right;">                                                   艺术与设计学院</div>
+<div style="text-align: right;">&nbsp;</div>
+<div style="text-align: right;">                                           &nbsp; &nbsp; &nbsp; 2026年3月31日</div></div>	
+						   <div class="art_file">
+                                <br><a href="./P020260331847890444597.pdf">武汉理工大学艺术与设计学院2026年硕士研究生招生考试复试成绩公示.pdf</a>
+					         </div>		
+					</div>	
+				</div>
+			</div>
+		</div>
+
+	</div>	
+</div>
+
+<div class="foot">
+	<div class="wrap">
+		<div class="en_link">
+<a href="http://a-d.whut.edu.cn" style="margin-right:84px;">HOME</a>
+			<a href="http://a-d.whut.edu.cn/gy/" style="margin-right:88px;">ABOUT</a>
+			<a href="http://a-d.whut.edu.cn/jy/" style="margin-right:92px;">EDUCATION</a>
+			<a href="http://a-d.whut.edu.cn/zs/" style="margin-right:90px;">ADMISSIONS</a>
+			<a href="http://a-d.whut.edu.cn/wh/" style="margin-right:74px;">CULTURE</a>
+			<a href="http://a-d.whut.edu.cn/xs/" style="margin-right:74px;">STUDENTS</a>
+			<a href="http://a-d.whut.edu.cn/ss/">FACILITY</a>
+		</div>
+		<div class="copyright">
+<p><a href="http://a-d.whut.edu.cn/xxgk/">信息公开</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;     学院邮箱：ysxydxh@whut.edu.cn&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<p>版权所有&copy;武汉理工大学艺术与设计学院  学院地址：湖北省武汉市珞狮路122号  ALL RIGHTS RESERVED.   
+		</div>
+	</div>
+</div>	
+  
+</body>
+</html>

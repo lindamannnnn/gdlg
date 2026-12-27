@@ -1,0 +1,190 @@
+{
+ "lzxy": {
+  "url": "https://lzxy.gznu.edu.cn/info/1101/90545.htm",
+  "status": 200,
+  "tables": 38,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "fxy": {
+  "url": "https://fxy.gznu.edu.cn/info/1009/89965.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "wxy": {
+  "url": "https://wxy.gznu.edu.cn/info/2095/95365.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "ioe": {
+  "url": "https://ioe.gznu.edu.cn/info/1195/107395.htm",
+  "error": "ProxyError(MaxRetryError(\"HTTPSConnectionPool(host='ioe.gznu.edu.cn', port=443):"
+ },
+ "sfl": {
+  "url": "https://sfl.gznu.edu.cn/info/1039/98175.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "mc": {
+  "url": "https://mc.gznu.edu.cn/info/2091/92825.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "phy": {
+  "url": "https://phy.gznu.edu.cn/info/1084/100215.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "chem": {
+  "url": "https://chem.gznu.edu.cn/info/1003/91715.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "dhxy": {
+  "url": "https://dhxy.gznu.edu.cn/info/1018/97226.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "sjxy": {
+  "url": "https://sjxy.gznu.edu.cn/info/1790/93805.htm",
+  "status": 200,
+  "tables": 12,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "tyxy": {
+  "url": "https://tyxy.gznu.edu.cn/info/1036/90285.htm",
+  "status": 200,
+  "tables": 60,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 57
+ },
+ "yyxy": {
+  "url": "https://yyxy.gznu.edu.cn/info/1035/92945.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "art": {
+  "url": "https://art.gznu.edu.cn/info/1042/90915.htm",
+  "status": 200,
+  "tables": 126,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 124
+ },
+ "sem": {
+  "url": "https://sem.gznu.edu.cn/xydt/xygg.htm",
+  "status": 200,
+  "tables": 0,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "ismapee": {
+  "url": "https://ismapee.gznu.edu.cn/info/1007/5305.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "sck": {
+  "url": "https://sck.gznu.edu.cn/info/1674/90245.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "marx": {
+  "url": "https://marx.gznu.edu.cn/info/1650/89265.htm",
+  "status": 200,
+  "tables": 0,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "cjxy": {
+  "url": "https://cjxy.gznu.edu.cn/info/1096/88865.htm",
+  "status": 200,
+  "tables": 11,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 10
+ },
+ "cmee": {
+  "url": "https://cmee.gznu.edu.cn/info/1022/95896.htm",
+  "status": 200,
+  "tables": 74,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 72
+ },
+ "ics": {
+  "url": "https://ics.gznu.edu.cn/info/1032/86405.htm",
+  "status": 200,
+  "tables": 11,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "lyxy": {
+  "url": "https://lyxy.gznu.edu.cn/info/1345/106345.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "bc": {
+  "url": "https://bc.gznu.edu.cn/info/1043/26721.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "cmxy": {
+  "url": "https://cmxy.gznu.edu.cn/tzgg.htm",
+  "status": 200,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ },
+ "xlxy": {
+  "url": "https://xlxy.gznu.edu.cn/info/1048/116475.htm",
+  "status": 404,
+  "tables": 2,
+  "imgs": 0,
+  "atts": 0,
+  "cands": 0
+ }
+}

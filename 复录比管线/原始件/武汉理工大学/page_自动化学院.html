@@ -1,0 +1,50 @@
+<html>
+<head>
+<meta http-equiv="Content-Language" content="zh-cn">
+<meta HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=gb2312">
+<title>Զת</title>
+</head>
+<body>
+<div align="center">
+<p></p>
+	<table border="0" width="500" id="table1">
+		<tr>
+			<td align="center"><font size="5" color="#000080">ʵվʹµַµķ</font></td>
+		</tr>
+		<tr>
+			<td align="center"><font size="5">ϵͳԶתµַµķ</font></td>
+		</tr>
+		<tr>
+			<td align="center"><font size="5">ûת</font></td>
+		</tr>
+		<tr>
+			<td align="center"><font size="5" color="#FF0000"><a href="https://sneee.whut.edu.cn/" target="_blank">https://sneee.whut.edu.cn/</a></font></td>
+		</tr>
+				</table>
+</div>
+<form name=loading>
+<P align=center>
+<FONT face=Arial color=#0066ff size=2>תУԺ...</FONT>
+<INPUT style="PADDING-RIGHT: 0px; PADDING-LEFT: 0px; FONT-WEIGHT: bolder; PADDING-BOTTOM: 0px; COLOR: #0066ff; BORDER-TOP-style: none; PADDING-TOP: 0px; FONT-FAMILY: Arial; BORDER-RIGHT-style: none; BORDER-LEFT-style: none; BACKGROUND-COLOR: white; BORDER-BOTTOM-style: none" size=46 name=chart>
+          
+<INPUT style="BORDER-RIGHT: medium none; BORDER-TOP: medium none; BORDER-LEFT: medium none; COLOR: #0066ff; BORDER-BOTTOM: medium none; TEXT-ALIGN: center" size=47 name=percent>
+<SCRIPT>
+var bar=0
+var line=""
+var amount=""
+count()
+function count(){
+bar=bar+1
+amount =amount + line
+document.loading.chart.value=amount
+document.loading.percent.value=bar+"%"
+if (bar<100)
+{setTimeout("count()",20);}
+else
+{window.location = "https://sneee.whut.edu.cn/";}
+}
+</SCRIPT>
+</P>
+</form>
+</body>
+</html>
