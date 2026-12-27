@@ -1,0 +1,212 @@
+{
+ "agg": {
+  "('MBA中心(经济管理学院)', '', '', '')": {
+   "fushi": 406,
+   "luqu": 390,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('交通运输与物流学院', '', '', '')": {
+   "fushi": 265,
+   "luqu": 191,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('人文学院', '', '', '')": {
+   "fushi": 66,
+   "luqu": 48,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('体育学院', '', '', '')": {
+   "fushi": 36,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('信息科学与技术学院', '', '', '')": {
+   "fushi": 283,
+   "luqu": 175,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('力学与航空航天学院', '', '', '')": {
+   "fushi": 108,
+   "luqu": 74,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('医学院', '', '', '')": {
+   "fushi": 129,
+   "luqu": 113,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('唐山研究院', '', '', '')": {
+   "fushi": 161,
+   "luqu": 121,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('土木工程学院', '', '', '')": {
+   "fushi": 357,
+   "luqu": 290,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('地球科学与工程学院', '', '', '')": {
+   "fushi": 230,
+   "luqu": 165,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('外国语学院', '', '', '')": {
+   "fushi": 58,
+   "luqu": 45,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('宜宾研究院', '', '', '')": {
+   "fushi": 63,
+   "luqu": 51,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('建筑学院', '', '', '')": {
+   "fushi": 118,
+   "luqu": 86,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('心理研究与咨询中心', '', '', '')": {
+   "fushi": 37,
+   "luqu": 30,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('智慧城市与交通学院', '', '', '')": {
+   "fushi": 20,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('机械工程学院', '', '', '')": {
+   "fushi": 300,
+   "luqu": 232,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('物理科学与技术学院', '', '', '')": {
+   "fushi": 109,
+   "luqu": 96,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('环境科学与工程学院', '', '', '')": {
+   "fushi": 91,
+   "luqu": 72,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('生命科学与工程学院', '', '', '')": {
+   "fushi": 172,
+   "luqu": 134,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('经济管理学院', '', '', '')": {
+   "fushi": 183,
+   "luqu": 143,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('计算机与人工智能学院', '', '', '')": {
+   "fushi": 179,
+   "luqu": 127,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('轨道交通运载系统全国重点实验室', '', '', '')": {
+   "fushi": 122,
+   "luqu": 92,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('集成电路科学与工程学院', '', '', '')": {
+   "fushi": 34,
+   "luqu": 29,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('马克思主义学院', '', '', '')": {
+   "fushi": 68,
+   "luqu": 47,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('公共管理学院', '0301', '', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('公共管理学院', '0351', '', '')": {
+   "fushi": 21,
+   "luqu": 17,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('公共管理学院', '0857', '', '')": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  },
+  "('公共管理学院', '1204', '', '')": {
+   "fushi": 58,
+   "luqu": 44,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": null
+  }
+ },
+ "problems": [
+  "联合培养专项: 统考录取104>复试66，复试端不全，组剔除",
+  "公共管理学院[0000段]: 复试0/统考录取1，端缺失不产出",
+  "公共管理学院[1252段]: 复试0/统考录取321，端缺失不产出",
+  "公共管理学院1252(MPA)段: 复试名单未获得(官网仅见扫描件学硕名单)，统考录取321人不产出",
+  "电气工程学院: 复试名单未获得(官网未发布/已撤下)，统考录取224人不产出",
+  "材料科学与工程学院: 复试名单未获得(官网未发布/已撤下)，统考录取175人不产出",
+  "数学学院: 复试名单未获得(官网未发布/已撤下)，统考录取44人不产出",
+  "设计艺术学院: 复试名单未获得(官网未发布/已撤下)，统考录取44人不产出",
+  "化学学院: 复试名单未获得(官网未发布/已撤下)，统考录取44人不产出",
+  "超高速真空管道磁浮交通研究中心: 复试名单未获得(官网未发布/已撤下)，统考录取1人不产出"
+ ]
+}

@@ -1,0 +1,479 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="renderer" content="webkit">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, user-scalable=yes, initial-scale=0.26, maxmum-scale=1.0, minimum-scale=0.26">
+<title>研究生培养-武汉工程大学化学与环境工程学院</title><meta name="pageType" content="2">
+<meta name="pageTitle" content="研究生培养">
+<META Name="keywords" Content="武汉工程大学化学与环境工程学院,研究生培养" />
+
+<!-- Style file -->
+<link rel="stylesheet" href="../css/j_reset.css">
+<link rel="stylesheet" href="../css/j_web.css">
+<script type="text/javascript" src="../js/jquery.min.js"></script>
+<script type="text/javascript" src="../js/j_reset.js"></script>
+<script type="text/javascript" src="../js/j_web.js"></script>
+<script type="text/javascript" src="../js/jquery.superslide.js"></script>
+<!-- Compatible files -->
+<script type="text/JavaScript">
+<!--
+function MM_jumpMenu(targ,selObj,restore){ //v3.0
+  eval(targ+".location='"+selObj.options[selObj.selectedIndex].value+"'");
+  if (restore) selObj.selectedIndex=0;
+}
+//-->
+</script>
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="../_sitegray/_sitegray_d.css" />
+<script language="javascript" src="../_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f475752535742000300014550 -->
+<link rel="stylesheet" type="text/css" href="../list2021.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1532,'/list2021.jsp',-1,1204281168)</script>
+</head>
+<body>
+<!--=============================================header=============================================-->
+<header id="header">
+  <div class="top">
+    <div class="w1580">
+      <div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="../index.htm" title="化学与环境工程学院"><img src="../images/logo.png" alt="化学与环境工程学院"></a></div>
+      <div id="search_box"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><style>
+    #appu1 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 180px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: 5px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;float: left;
+        background-color: #fff;}
+    #appu1 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 33px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #008959;
+        position: relative;
+        top: 0px;
+        width: 20%;float: left;
+        margin-top: 5px;}
+</style>
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+            <input type="text" class="qwss" placeholder="全文搜索" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj" name="submit_button" type="button" value="搜索" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1204281168";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu1 = document.querySelector("#appu1");
+   if (appElementu1 && appElementu1.__vue__) {
+
+   } else {
+      $("#divu1").html($("#htmlu1").text());
+      var appOwner = "1204281168";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou1 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu1(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu1();
+        }
+      };
+
+      function onSubmitu1(e) {
+        queryInfou1.query.keyWord= $("#appu1  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou1.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+      <div class="link_box">
+        <ul><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script><li><a class="a a1 " href="http://www.wit.edu.cn/" title="" target="">学校官网</a></li> |
+        
+<li><a class="a  a2" href="mailto:hhxy_wit@163.com" title="" target="">院长/书记信箱</a></li> 
+        
+<div class="clear"></div></ul>
+      </div>
+    </div>
+    <div class="clear"></div>
+  </div>
+  </div>
+  <div class="clear"></div>
+  <section id="nav_box">
+    <div class="w1580">
+    
+      <div id="nav"><ul>
+          
+<li>
+<a class="a" href="../index.htm" title=""><strong>首页</strong></a>
+ </li>
+<li>
+<a class="a" href="../xyjj.htm" title=""><strong>学院简介</strong></a>
+ <ul class="sub">
+ <li><a href="../xyjj/xyjj.htm">学院简介</a></li>
+ <li><a href="../xyjj/xyld.htm">学院领导</a></li>
+ <li><a href="../xyjj/ysjg.htm">院设机构</a></li>
+ <li><a href="../xyjj/xyfc.htm">学院风采</a></li>
+ <li><a href="../xyjj/gzjhyzj.htm">工作计划与总结</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="../szdw/ssyjsds.htm" title=""><strong>师资队伍</strong></a>
+ <ul class="sub">
+ <li><a href="../szdw/ssyjsds.htm">硕士研究生导师</a></li>
+ <li><a href="../szdw/bssds.htm">博士生导师</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="../xkjs.htm" title=""><strong>学科建设</strong></a>
+ </li>
+<li class="on_a">
+<a class="a" href="../bksjy.htm" title=""><strong>人才培养</strong></a>
+ <ul class="sub">
+ <li><a href="../bksjy/zyjs.htm">本科生教育</a></li>
+ <li><a href="yjspy.htm">研究生培养</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="../kxyj/kypt.htm" title=""><strong>科学研究</strong></a>
+ <ul class="sub">
+ <li><a href="../kxyj/kypt.htm">科研平台</a></li>
+ <li><a href="../kxyj/zyzxkyxm.htm">主要纵向科研项目</a></li>
+ <li><a href="../kxyj/zyhxkyxm.htm">主要横向科研项目</a></li>
+ <li><a href="../kxyj/yqhzjd.htm">院企合作基地</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="../xsgz/xgdt.htm" title=""><strong>学生工作</strong></a>
+ <ul class="sub">
+ <li><a href="../xsgz/xgdt.htm">学工动态</a></li>
+ <li><a href="../xsgz/xsdj.htm">学生党建</a></li>
+ <li><a href="../xsgz/szjy.htm">思政教育</a></li>
+ <li><a href="../xsgz/jlzz.htm">奖励资助</a></li>
+ <li><a href="../xsgz/glzd.htm">管理制度</a></li>
+ <li><a href="../xsgz/jyfw.htm">就业服务</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="../dqgz/dwgg.htm" title=""><strong>党群工作</strong></a>
+ <ul class="sub">
+ <li><a href="../dqgz/dwgg.htm">党务公告</a></li>
+ <li><a href="../dqgz/zzjs.htm">组织建设</a></li>
+ <li><a href="../dqgz/llxx.htm">理论学习</a></li>
+ <li><a href="../dqgz/qtgz.htm">群团工作</a></li>
+ </ul>
+ </li>
+<li>
+<a class="a" href="" title=""><strong>English</strong></a>
+ <ul class="sub">
+ <li><a href="../English/About_the_School.htm">About the School</a></li>
+ <li><a href="../English/Leadership.htm">Leadership</a></li>
+ <li><a href="../English/News_Events.htm">News&amp;Events</a></li>
+ </ul>
+ </li>
+<div class="clear"></div>
+        </ul></div>      
+    </div>
+  </section>
+</header>
+<!--=============================================header_end=============================================-->
+<!--=============================================content=============================================-->
+<section id="banner2">
+  <div></div>
+</section>
+<section class="n_main_box">
+  <div class="main_box">
+    <section class="n_left">
+      <div class="title">
+      <span class="windowstyle1052824">
+研究生培养</span>
+      <strong></strong>
+      </div>
+      <div class="content"><a href="../bksjy/zyjs.htm" class="on"><strong>本科生教育</strong><i></i></a> 
+<a href="yjspy.htm" class="on"><strong>研究生培养</strong><i></i></a> 
+</div>
+     
+    </section>
+    <section class="n_right">
+      <section class="n_title">
+        <h1><span><span>
+人才培养</span></span></h1>
+        <div class="position">  
+<table class="winstyle1052933" cellspacing="0" cellpadding="0"><tr><td nowrap>您的位置：   
+<a href="../index.htm"><span class="fontstyle1052933">首页</span></a><span class="splitflagstyle1052933">></span><a href="../bksjy.htm"><span class="fontstyle1052933">人才培养</span></a><span class="splitflagstyle1052933">></span><a href="yjspy.htm"><span class="fontstyle1052933">研究生培养</span></a></td></tr></table></div>
+      </section>
+      <section class="n_content">
+        <section id="n_news"><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><div class="un_box">
+            <div class="content ">
+              <ul>
+                          <li id="lineu9_0">
+<div class="box">
+                    <h1>
+
+            <a href="../info/1532/14953.htm" class="c1052983" target="_blank" title="大理大学农学与生物科学学院副院长朱丹一行来我院调研交流">大理大学农学与生物科学学院副院长朱丹一行来我院调研交流<span class="c1052983_date">
+            [2026-12-03]</span></a></h1>
+                  </div></li>
+            <li id="lineu9_0">
+<div class="box">
+                    <h1>
+
+            <a href="../info/1532/9723.htm" class="c1052983" target="_blank" title="姚槐应带队开展访企拓岗促就业专项行动">姚槐应带队开展访企拓岗促就业专项行动<span class="c1052983_date">
+            [2025-05-30]</span></a></h1>
+                  </div></li>
+            <li id="lineu9_0">
+<div class="box">
+                    <h1>
+
+            <a href="../info/1532/9713.htm" class="c1052983" target="_blank" title="香港中文大学黄陟峰教授受邀来我校作学术报告">香港中文大学黄陟峰教授受邀来我校作学术报告<span class="c1052983_date">
+            [2025-05-30]</span></a></h1>
+                  </div></li>
+            <li id="lineu9_0">
+<div class="box">
+                    <h1>
+
+            <a href="../info/1532/2344.htm" class="c1052983" target="_blank" title="化学与环境工程学院关于2023年接收推荐免试研究生工作实施细则">化学与环境工程学院关于2023年接收推荐免试研究生工作实施细则<span class="c1052983_date">
+            [2022-10-04]</span></a></h1>
+                  </div></li>
+            <li id="lineu9_0">
+<div class="box">
+                    <h1>
+
+            <a href="../info/1532/1608.htm" class="c1052983" target="_blank" title="研究生培养">研究生培养<span class="c1052983_date">
+            [2016-08-29]</span></a></h1>
+                  </div></li>
+                  
+                  </UL>
+                  <div id="fanye" align="center"> <link rel="stylesheet" Content-type="text/css" href="/system/resource/css/pagedown/sys.css"><div class="pb_sys_common pb_sys_normal pb_sys_style3" style="margin-top:10px;text-align:center;"><span class="p_t">共5条</span> <span class="p_pages"><span class="p_first_d p_fun_d">首页</span><span class="p_prev_d p_fun_d">上页</span><span class="p_no_d">1</span><span class="p_next_d p_fun_d">下页</span><span class="p_last_d p_fun_d">尾页</span></span></div>
+
+</div></div>
+
+
+<script>_showDynClickBatch(['dynclicks_u9_14953','dynclicks_u9_9723','dynclicks_u9_9713','dynclicks_u9_2344','dynclicks_u9_1608'],[14953,9723,9713,2344,1608],"wbnews", 1204281168)</script></section>
+      </section>
+    </section>
+    <div class="clear"></div>
+  </div>
+</section>
+<!--=============================================content_end=============================================-->
+<!--===============================footer====================================-->
+<!-- 底部 开始 -->
+<footer>
+  <div class="index_footer">
+    <div class="w1580 clearFloat">
+      <div class="foot_left fl">
+        <ul class="clearFloat">
+          <li><a href="#" title=""><img src="../images/dilogo.png" alt=""></a></li>
+          <li><script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p>地址：中国.湖北.武汉.东湖新技术开发区光谷一路206号 &nbsp; &nbsp;&nbsp;</p> 
+<p>Tel(FaX):+86-27-87195680 &nbsp; &nbsp;邮编:430205&nbsp;</p> 
+<p>院长信箱：hhxy_wit@163.com &nbsp;学院信箱：hhxy2014@vip.sina.com</p></li>
+          
+        </ul>
+      </div>
+      <div class="foot_center fl" style="margin-right: 0px">
+      
+          <div class=" link">
+          <div><span><img class="fl" src="../images/icon3.png">友情链接</span></div>
+          <ul>
+            
+            <li><form name="form1">
+                <select name="menu1" onchange="MM_jumpMenu('parent',this,0)">
+                  
+
+<option>— 兄弟院校 —</option>
+      <option value="https://www.ccnu.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80706)" target="_blank">华中师范大学</option>               
+   <option value="https://www.scuec.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80705)" target="_blank">中南民族大学</option>               
+   <option value="https://www.scu.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80862)" target="_blank">四川大学</option>               
+   <option value="https://www.scut.edu.cn/new/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80863)" target="_blank">华南理工大学</option>               
+   <option value="http://www.whut.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80864)" target="_blank">武汉理工大学</option>               
+   <option value="https://www.hust.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80865)" target="_blank">华中科技大学</option>               
+   <option value="https://www.whu.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80866)" target="_blank">武汉大学</option>               
+   <option value="https://www.fudan.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80867)" target="_blank">复旦大学</option>               
+   <option value="https://www.sjtu.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80868)" target="_blank">上海交大</option>               
+   <option value="https://www.cug.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80869)" target="_blank">中国地质大学</option>               
+</select>
+              </form></li>
+            <li><form name="form1">
+                <select name="menu1" onchange="MM_jumpMenu('parent',this,0)">
+                  
+
+<option>— 学校行政—</option>
+      <option value="http://xb.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80713)" target="_blank">武汉工程大学学校办公室</option>               
+   <option value="http://fzghb.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80710)" target="_blank">武汉工程大学发展与规划处</option>               
+   <option value="http://kyc.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80714)" target="_blank">武汉工程大学科技处</option>               
+   <option value="http://zzrsb.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80715)" target="_blank">武汉工程大学组织人事部</option>               
+   <option value="http://jwc.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80716)" target="_blank">武汉工程大学教务处</option>               
+   <option value="http://zwc.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80711)" target="_blank">武汉工程大学总务处</option>               
+   <option value="http://student1.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80712)" target="_blank">武汉工程大学学生处</option>               
+   <option value="http://yjs.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80717)" target="_blank">武汉工程大学研究生处</option>               
+</select>
+              </form></li>
+            <li><form name="form1">
+                <select name="menu1" onchange="MM_jumpMenu('parent',this,0)">
+                  
+
+<option>— 国家部委 —</option>
+      <option value="http://www.moe.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80709)" target="_blank">中华人民共和国教育部</option>               
+   <option value="http://www.most.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80702)" target="_blank">中华人民共和国科学技术部</option>               
+   <option value="http://www.zhb.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80703)" target="_blank">中华人民共和国环境保护部</option>               
+   <option value="http://www.nsfc.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80699)" target="_blank">国家自然科学基金委员会</option>               
+   <option value="http://www.hbstd.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80700)" target="_blank">湖北省科学技术厅</option>               
+   <option value="http://www.hbepb.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80704)" target="_blank">湖北省环境保护厅</option>               
+   <option value="http://www.hbe.gov.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1204281168, 80701)" target="_blank">湖北省教育厅</option>               
+</select>
+              </form></li>
+            
+            <div class="clear"></div>
+          </ul>
+        </div>
+        <div class="clear"></div>
+       <p class="copyright"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>
+   Copyright ©2022 武汉工程大学化学与环境工程学院 All rights reserved.&nbsp;
+</p>
+</p>
+    </div>
+        <div class="foot_right fr">    <div class="fl"><img src="../images/code1.png"><p>学校官方微信</p></div>
+          
+<div class="clear"></div></div>
+        
+      </div>
+      
+    </div>
+  </div>
+ 
+</footer>
+<!-- 底部 结束 -->
+</body>
+</html>

@@ -1,0 +1,235 @@
+{
+ "107": {
+  "name": "药学院",
+  "pages": [
+   "107_13393_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "121": {
+  "name": "国际商学院",
+  "pages": [
+   "121_21761_page.html",
+   "121_22021_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "127": {
+  "name": "国际旅游与公共管理学院",
+  "pages": [
+   "127_79531_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "301": {
+  "name": "法学院",
+  "pages": [
+   "301_18827_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "305": {
+  "name": "马克思主义学院",
+  "pages": [
+   "305_12332_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "308": {
+  "name": "纪检监察学院",
+  "pages": [
+   "308_2091_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "501": {
+  "name": "人文学院",
+  "pages": [
+   "501_yjszs_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "502": {
+  "name": "外国语学院",
+  "pages": [
+   "502_19682_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "503": {
+  "name": "国际传播与艺术学院",
+  "pages": [
+   "503_10832_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "701": {
+  "name": "数学与统计学院",
+  "pages": [],
+  "atts": [
+   "701_B9BC5F69077F1BCBBDD721EFDCB_E415B4ED_25A28_细则.pdf"
+  ],
+  "errors": []
+ },
+ "702": {
+  "name": "物理与光电工程学院",
+  "pages": [
+   "702_31401_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "703": {
+  "name": "化学化工学院",
+  "pages": [
+   "703_11793_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "707": {
+  "name": "海洋科学学院",
+  "pages": [
+   "707_5211_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "710": {
+  "name": "生命健康学院",
+  "pages": [
+   "710_21993_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "713": {
+  "name": "生态学院",
+  "pages": [
+   "713_12320_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "802": {
+  "name": "机电工程学院",
+  "pages": [
+   "802_8703_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "805": {
+  "name": "材料科学与工程学院",
+  "pages": [
+   "805_13663_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "809": {
+  "name": "电子科学与技术学院",
+  "pages": [
+   "809_5394_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "810": {
+  "name": "信息与通信工程学院",
+  "pages": [
+   "810_9883_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "812": {
+  "name": "计算机科学与技术学院",
+  "pages": [
+   "812_11860_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "814": {
+  "name": "土木建筑工程学院",
+  "pages": [
+   "814_13933_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "824": {
+  "name": "海洋技术与装备学院",
+  "pages": [
+   "824_6881_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "830": {
+  "name": "环境科学与工程学院",
+  "pages": [
+   "830_5384_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "831": {
+  "name": "生物医学工程学院",
+  "pages": [],
+  "atts": [
+   "831_A54C8605D2A3D8FEDBA4EEB157B_E29105EA_3E8D5_细则.pdf"
+  ],
+  "errors": []
+ },
+ "832": {
+  "name": "食品科学与工程学院",
+  "pages": [
+   "832_12894_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "839": {
+  "name": "网络空间安全学院",
+  "pages": [
+   "839_7802_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "901": {
+  "name": "热带农林学院",
+  "pages": [
+   "901_27531_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "908": {
+  "name": "海洋生物与水产学院",
+  "pages": [
+   "908_8644_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ },
+ "911": {
+  "name": "南繁学院",
+  "pages": [
+   "911_9586_page.html"
+  ],
+  "atts": [],
+  "errors": []
+ }
+}

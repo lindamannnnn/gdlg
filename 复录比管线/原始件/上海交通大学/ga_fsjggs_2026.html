@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title></title>
+    <style>
+    .sorry-box {
+        width: 680px;
+        margin: 0 auto;
+    }
+    .sorry-info {
+        margin-top: 40px;
+        border-top: 1px solid #ccc;
+        padding-top: 20px;
+    }
+    .sorry-info li {
+        color: #666;
+        margin: 15px 0;
+    }
+    .sorry-info li .text-red {
+        color: #f00;
+    }
+    </style>    
+    <script language="javascript">
+        function login() {
+            top.location.href = 'logout.aspx';
+        }
+        function loging() {
+            window.parent.frames["PageFrame"].location.href = "loging.aspx";
+        }
+    </script>
+</head>
+
+<body style="padding: 40px;">
+    <div class="sorry-box">
+        <img src="images/sorry.jpg" alt="">
+        <div class="sorry-info">
+            <h4>我们建议您：</h4>
+            <ul>
+                <li><a href="#" onclick="login()">重新登录</a> 或 <a href="#" onclick="loging()">返回首页</a>后再试 ！</li>
+                <!--li>如仍有问题，请将<span class="text-red">问题详细情况</span>反馈至系统管理人员或发送邮件（southsoft_service@126.com，务必注明学校名称、系统登录用户名等信息），谢谢！</li-->
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

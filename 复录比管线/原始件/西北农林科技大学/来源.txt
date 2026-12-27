@@ -1,0 +1,16 @@
+https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/../../docs//2026-03/6102265fcbe9453e9e2846dcf3825575.pdf	化学与药学院_00.pdf
+https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/../../docs//2026-03/36b4764fd2a04302b40f4d72103a0dd2.pdf	化学与药学院_01.pdf
+https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/../../docs//2026-03/84f18483614d4715a06f037f4e236579.pdf	化学与药学院_02.pdf
+https://hxyyxy.nwafu.edu.cn/yjsjy/yjszsB/../../docs//2026-03/e50f69145fcf487ba5f8b5191d3fba33.pdf	化学与药学院_03.pdf
+https://cie.nwafu.edu.cn/dtytz/tzgg/../../docs//2026-03/a681f79d07304604903377ddd1e007fd.pdf	信息工程学院_00.pdf
+https://zhxy.nwafu.edu.cn/tzgg/../docs//2026-10/ead28422bee1428495090799d3928f7a.pdf	资源环境学院_一志愿_00.pdf
+https://zhxy.nwafu.edu.cn/tzgg/../docs//2026-10/4e06fab259e04965a4434cd76a76fbc6.pdf	资源环境学院_调剂_00.pdf
+https://life.nwsuaf.edu.cn/yjsjy/zsjy/../../docs//2026-04/e2a0fa2058af4c57a1df1036df024e69.pdf	生命科学学院_调剂_00.pdf
+https://dyxy.nwafu.edu.cn/gsl/../docs//2026-04/946fd666eb3e4602a4cb22749338bfc2.pdf	动物医学院_00.pdf
+https://dyxy.nwafu.edu.cn/gsl/../docs//2026-04/e18be399775446729d298578789ed8af.pdf	动物医学院_01.pdf
+https://ppc.nwafu.edu.cn/tzgg/../docs//2026-03/abddf149475d48f1a092fb12207e088d.pdf	植物保护学院_复试名单_00.pdf
+https://ppc.nwafu.edu.cn/tzgg/../docs//2026-03/c23de1de0ffa42f1bd5cb957d165386e.pdf	植物保护学院_复试名单_01.pdf
+https://cf.nwafu.edu.cn/pub/lxy/docs/2026-03/70fe0c84f7d94fb2ae9050df847202db.pdf	林学院_一志愿.pdf
+https://cf.nwsuaf.edu.cn/docs/2026-04/b4197b58215b4ea7afc889efb4a1b38b.pdf	林学院_调剂.pdf
+https://cmee.nwafu.edu.cn/docs/2026-04/7d0084f3b5f44c53b06ccfd96f05a536.pdf	机械与电子工程学院_调剂.pdf
+[run] -> 14 rows, mig 0161

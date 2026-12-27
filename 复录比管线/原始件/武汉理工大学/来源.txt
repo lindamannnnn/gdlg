@@ -27,3 +27,4 @@ FAIL 国家卓越工程师学院 http://wyy.whut.edu.cn/rcpy/zsxx.htm HTTP Error
 FAIL 创业学院 http://sen.whut.edu.cn/tzgg.htm HTTP Error 404: Not Found
 http://slsip.whut.edu.cn/yjsjy/202604/P020260401735358192318.pdf | 法学与人文社会学院复试成绩公示(第一志愿)
 http://wyy.whut.edu.cn/tzgg/202604/P020260401623272750374.pdf | 国家卓越工程师学院复试成绩公示(一志愿)
+[run] mig 0163 rows 103 matched 2883

@@ -1,0 +1,77 @@
+{
+ "stats": {
+  "交通与物流工程学院": {
+   "rows": 457,
+   "absent_skip": 3
+  },
+  "信息工程学院": {
+   "rows": 281,
+   "absent_skip": 4
+  },
+  "国家卓越工程师学院": {
+   "rows": 69,
+   "absent_skip": 2
+  },
+  "土木工程与建筑学院": {
+   "rows": 253,
+   "absent_skip": 4
+  },
+  "外国语学院": {
+   "rows": 73,
+   "absent_skip": 0
+  },
+  "安全科学与应急管理学院": {
+   "rows": 182,
+   "absent_skip": 0
+  },
+  "数学与统计学院": {
+   "rows": 102,
+   "absent_skip": 0
+  },
+  "机电工程学院": {
+   "rows": 357,
+   "absent_skip": 9
+  },
+  "汽车工程学院": {
+   "rows": 371,
+   "absent_skip": 9
+  },
+  "法学与人文社会学院": {
+   "rows": 179,
+   "absent_skip": 2
+  },
+  "物理与力学学院": {
+   "rows": 83,
+   "absent_skip": 0
+  },
+  "管理学院": {
+   "rows": 261,
+   "absent_skip": 16
+  },
+  "航运学院": {
+   "rows": 139,
+   "absent_skip": 1
+  },
+  "船海与能源动力工程学院": {
+   "rows": 385,
+   "absent_skip": 5
+  },
+  "艺术与设计学院": {
+   "rows": 143,
+   "absent_skip": 0
+  },
+  "资源与环境工程学院": {
+   "rows": 166,
+   "absent_skip": 4
+  }
+ },
+ "problems": [],
+ "report": [
+  "武汉理工大学: 复试 3501 / 拟录取 2883（其中可识别调剂 0）→ 全校复录比 1.21"
+ ],
+ "luqu_ocr": 5722,
+ "tuimian": 1191,
+ "matched": 2883,
+ "mig": 163,
+ "rows": 103
+}
