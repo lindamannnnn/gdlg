@@ -32,13 +32,15 @@ SCHOOLS5 = [
     {'name': '中央民族大学', 'code': '10052', 'agent': 'V', 'status': 'skip',
      'note': '校级双端公示撤页,学院级验证码墙,转载打码'},
     # W 组（迁移 0320-0329）——师范/民族
-    {'name': '南宁师范大学', 'code': '10603', 'agent': 'W', 'status': 'pending'},
+    {'name': '南宁师范大学', 'code': '10603', 'agent': 'W', 'status': 'skip',
+     'note': '校级双端公示全撤(2956-2978区间404),镜像编号脱敏不可用'},
     {'name': '闽南师范大学', 'code': '10402', 'agent': 'W', 'status': 'pending'},
     {'name': '曲阜师范大学', 'code': '10446', 'agent': 'W', 'status': 'done', 'rows': 129, 'mig': '0322'},
     {'name': '湖北师范大学', 'code': '10513', 'agent': 'W', 'status': 'done', 'rows': 54, 'mig': '0323'},
     {'name': '哈尔滨师范大学', 'code': '10231', 'agent': 'W', 'status': 'done', 'rows': 66, 'mig': '0324'},
     # X 组（迁移 0330-0339）
-    {'name': '南京林业大学', 'code': '10298', 'agent': 'X', 'status': 'pending'},
+    {'name': '南京林业大学', 'code': '10298', 'agent': 'X', 'status': 'done', 'rows': 143, 'mig': '0330',
+     'note': '官方报考/推免/统考录取统计表, data_kind=官方'},
     {'name': '兰州交通大学', 'code': '10732', 'agent': 'X', 'status': 'pending'},
     {'name': '中南民族大学', 'code': '10524', 'agent': 'X', 'status': 'pending'},
     {'name': '山东科技大学', 'code': '10424', 'agent': 'X', 'status': 'pending'},
