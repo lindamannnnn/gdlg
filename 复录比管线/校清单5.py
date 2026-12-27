@@ -23,10 +23,14 @@ SCHOOLS5 = [
     # V 组（迁移 0310-0319）——211/双一流
     {'name': '河海大学', 'code': '10294', 'agent': 'V', 'status': 'done', 'rows': 29, 'mig': '0312',
      'note': 'agent连写3版修正(0310/0311/0312),以0312为准'},
-    {'name': '西藏大学', 'code': '10694', 'agent': 'V', 'status': 'pending'},
-    {'name': '四川农业大学', 'code': '10626', 'agent': 'V', 'status': 'pending'},
-    {'name': '华东理工大学', 'code': '10251', 'agent': 'V', 'status': 'pending'},
-    {'name': '中央民族大学', 'code': '10052', 'agent': 'V', 'status': 'pending'},
+    {'name': '西藏大学', 'code': '10694', 'agent': 'V', 'status': 'skip',
+     'note': '研招站持续502,镜像打码/小程序付费墙,wayback被封'},
+    {'name': '四川农业大学', 'code': '10626', 'agent': 'V', 'status': 'done', 'rows': 19, 'mig': '0316',
+     'note': 'VSB验证码绕过;23单位拟录取源失效记problems;0315前身入_作废'},
+    {'name': '华东理工大学', 'code': '10251', 'agent': 'V', 'status': 'done', 'rows': 16, 'mig': '0314',
+     'note': 'MPAcc128/103=1.24;0313前身入_作废'},
+    {'name': '中央民族大学', 'code': '10052', 'agent': 'V', 'status': 'skip',
+     'note': '校级双端公示撤页,学院级验证码墙,转载打码'},
     # W 组（迁移 0320-0329）——师范/民族
     {'name': '南宁师范大学', 'code': '10603', 'agent': 'W', 'status': 'pending'},
     {'name': '闽南师范大学', 'code': '10402', 'agent': 'W', 'status': 'pending'},

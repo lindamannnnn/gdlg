@@ -1,0 +1,105 @@
+$(function () {
+    var bp = document.createElement('script');
+    var curProtocol = window.location.protocol.split(':')[0];
+    if (curProtocol === 'https') {
+        bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+    }
+    else {
+        bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+    }
+    var s = document.getElementsByTagName("script")[0];
+    s.parentNode.insertBefore(bp, s);
+    $(".top_html_replace").load('/cms/mpacc/common/top.html', function (html) {
+        $('.top_html_replace').replaceWith(html);
+    })
+    $(".tail_html_replace").load('/cms/mpacc/common/tail.html', function (html) {
+        $('.tail_html_replace').replaceWith(html);
+        otherInit();
+    })
+    $(".left_html_replace").load('/cms/mpacc/common/left.html', function (html) {
+        $('.left_html_replace').replaceWith(html);
+    })
+})
+
+function otherInit() {
+    //轮播图
+    var bannerSwiper = new Swiper('.banner .swiper-container', {
+        pagination: '.banner .pagination',
+        loop: true,
+        grabCursor: true,
+        paginationClickable: true,
+        calculateHeight: true,
+        autoplay: 3000,
+    })
+    $('.banner .prev').on('click', function (e) {
+        e.preventDefault()
+        bannerSwiper.swipePrev()
+    })
+    $('.banner .next').on('click', function (e) {
+        e.preventDefault()
+        bannerSwiper.swipeNext()
+    })
+    //首页最下面的选项卡
+    $('.index_tabs_title li').on('click', function () {
+        var index = $('.index_tabs li').index(this);
+        $('.index_tabs li').removeClass('active').eq(index).addClass('active');
+        $('.index_tabs_content').removeClass('active').eq(index).addClass('active');
+    })
+    //合作院校 边距调整
+    var hzyxLen = $('.hzyx_content_listTop li').length;
+    var hzyxImgLen = $('.hzyx_content_list li').length;
+    for (let i = 0; i < hzyxLen; i++) {
+        if ((i + 1) % 7 == 0 && i != 0) {
+            console.log(i)
+            $('.hzyx_content_listTop li').eq(i).css('margin-right', 0)
+        }
+    }
+    for (let i = 0; i < hzyxImgLen; i++) {
+        if ((i + 1) % 3 == 0 && i != 0) {
+            $('.hzyx_content_list li').eq(i).css('margin-right', 0)
+        }
+    }
+    if ($('.banner').length) {
+        var X = $('.banner').offset().top;
+        $(window).scroll(function () {
+            var st = $(this).scrollTop();
+            if (st > X + $('.banner').height()) {
+                $('.fixed_nav').slideDown();
+                $('.toTop').show();
+            } else {
+                $('.fixed_nav').slideUp();
+                $('.toTop').hide();
+            }
+        });
+    }
+    $('.toTop').on('click', function () {
+        $(window).scrollTop(0);
+    })
+    $('#xiangmu_nav li').on('click', function () {
+        var index = $('#xiangmu_nav li').index(this);
+        $('#xiangmu_nav li').removeClass('active').eq(index).addClass('active');
+    })
+    initNavActive();
+}
+
+function initNavActive() {
+
+    var mianbao = []
+
+    $(".mianbao > li").each((index, e) => {
+        mianbao.push($(e).find('a').text())
+    })
+    console.log(mianbao)
+    var lis = $("nav.nav.wrap.clearFix > ul li")
+    for (let index = 0; index < lis.length; index++) {
+        var element = lis[index];
+        var title = $(element).find('a').text();
+        if (mianbao.indexOf(title) > 0) {
+            $(element).addClass('active')
+            return;
+        }
+    }
+    if (lis.length > 0) {
+        $(lis[0]).addClass('active')
+    }
+}

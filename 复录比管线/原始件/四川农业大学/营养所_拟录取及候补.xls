@@ -1,0 +1,2591 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="ProgId" content="Excel.Sheet">
+  <meta name="Generator" content="WPS Office ET">
+  <!--[if gte mso 9]>
+   <xml>
+    <o:DocumentProperties>
+     <o:Created>2026-04-03T14:38:38</o:Created>
+     <o:LastAuthor>WPS_719982435</o:LastAuthor>
+     <o:LastSaved>2026-04-03T16:45:06</o:LastSaved>
+    </o:DocumentProperties>
+    <o:CustomDocumentProperties>
+     <o:ICV dt:dt="string">D70BCCF4AD51401284439A02A24A7031_12</o:ICV>
+     <o:KSOProductBuildVer dt:dt="string">2052-12.1.0.23542</o:KSOProductBuildVer>
+    </o:CustomDocumentProperties>
+   </xml>
+  <![endif]-->
+  <style>
+<!-- @page
+	{margin:1.00in 0.75in 1.00in 0.75in;
+	mso-header-margin:0.50in;
+	mso-footer-margin:0.50in;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font1
+	{color:#000000;
+	font-size:10.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial Unicode MS";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font2
+	{color:#000000;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial Unicode MS";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font3
+	{color:windowtext;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font4
+	{color:windowtext;
+	font-size:9.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial Unicode MS";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font5
+	{color:#0000FF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font6
+	{color:#800080;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font7
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font8
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font9
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font10
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font11
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font12
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font13
+	{color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font14
+	{color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font15
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font16
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font17
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font18
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font19
+	{color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font20
+	{color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font21
+	{color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font22
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font23
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.style0
+	{mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;
+	mso-style-name:"常规";
+	mso-style-id:0;}
+.style16
+	{mso-number-format:"_ * \#\,\#\#0\.00_ \;_ * \\-\#\,\#\#0\.00_ \;_ * \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"千位分隔";
+	mso-style-id:3;}
+.style17
+	{mso-number-format:"_ \\¥* \#\,\#\#0\.00_ \;_ \\¥* \\-\#\,\#\#0\.00_ \;_ \\¥* \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"货币";
+	mso-style-id:4;}
+.style18
+	{mso-number-format:"0%";
+	mso-style-name:"百分比";
+	mso-style-id:5;}
+.style19
+	{mso-number-format:"_ * \#\,\#\#0_ \;_ * \\-\#\,\#\#0_ \;_ * \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"千位分隔[0]";
+	mso-style-id:6;}
+.style20
+	{mso-number-format:"_ \\¥* \#\,\#\#0_ \;_ \\¥* \\-\#\,\#\#0_ \;_ \\¥* \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"货币[0]";
+	mso-style-id:7;}
+.style21
+	{color:#0000FF;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"超链接";
+	mso-style-id:8;}
+.style22
+	{color:#800080;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"已访问的超链接";
+	mso-style-id:9;}
+.style23
+	{mso-pattern:auto none;
+	background:#FFFFCC;
+	border:.5pt solid #B2B2B2;
+	mso-style-name:"注释";}
+.style24
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"警告文本";}
+.style25
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	mso-style-name:"标题";}
+.style26
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"解释性文本";}
+.style27
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 1";}
+.style28
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 2";}
+.style29
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #ACCCEA;
+	mso-style-name:"标题 3";}
+.style30
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	mso-style-name:"标题 4";}
+.style31
+	{mso-pattern:auto none;
+	background:#FFCC99;
+	color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"输入";}
+.style32
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border:.5pt solid #3F3F3F;
+	mso-style-name:"输出";}
+.style33
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"计算";}
+.style34
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border:2.0pt double #3F3F3F;
+	mso-style-name:"检查单元格";}
+.style35
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border-bottom:2.0pt double #FF8001;
+	mso-style-name:"链接单元格";}
+.style36
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	border-top:.5pt solid #5B9BD5;
+	border-bottom:2.0pt double #5B9BD5;
+	mso-style-name:"汇总";}
+.style37
+	{mso-pattern:auto none;
+	background:#C6EFCE;
+	color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"好";}
+.style38
+	{mso-pattern:auto none;
+	background:#FFC7CE;
+	color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"差";}
+.style39
+	{mso-pattern:auto none;
+	background:#FFEB9C;
+	color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"适中";}
+.style40
+	{mso-pattern:auto none;
+	background:#5B9BD5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 1";}
+.style41
+	{mso-pattern:auto none;
+	background:#DDEBF7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 1";}
+.style42
+	{mso-pattern:auto none;
+	background:#BDD7EE;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 1";}
+.style43
+	{mso-pattern:auto none;
+	background:#9BC2E6;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 1";}
+.style44
+	{mso-pattern:auto none;
+	background:#ED7D31;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 2";}
+.style45
+	{mso-pattern:auto none;
+	background:#FCE4D6;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 2";}
+.style46
+	{mso-pattern:auto none;
+	background:#F8CBAD;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 2";}
+.style47
+	{mso-pattern:auto none;
+	background:#F4B084;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 2";}
+.style48
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 3";}
+.style49
+	{mso-pattern:auto none;
+	background:#EDEDED;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 3";}
+.style50
+	{mso-pattern:auto none;
+	background:#DBDBDB;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 3";}
+.style51
+	{mso-pattern:auto none;
+	background:#C9C9C9;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 3";}
+.style52
+	{mso-pattern:auto none;
+	background:#FFC000;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 4";}
+.style53
+	{mso-pattern:auto none;
+	background:#FFF2CC;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 4";}
+.style54
+	{mso-pattern:auto none;
+	background:#FFE699;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 4";}
+.style55
+	{mso-pattern:auto none;
+	background:#FFD966;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 4";}
+.style56
+	{mso-pattern:auto none;
+	background:#4472C4;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 5";}
+.style57
+	{mso-pattern:auto none;
+	background:#D9E1F2;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 5";}
+.style58
+	{mso-pattern:auto none;
+	background:#B4C6E7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 5";}
+.style59
+	{mso-pattern:auto none;
+	background:#8EA9DB;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 5";}
+.style60
+	{mso-pattern:auto none;
+	background:#70AD47;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 6";}
+.style61
+	{mso-pattern:auto none;
+	background:#E2EFDA;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 6";}
+.style62
+	{mso-pattern:auto none;
+	background:#C6E0B4;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 6";}
+.style63
+	{mso-pattern:auto none;
+	background:#A9D08E;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 6";}
+td
+	{mso-style-parent:style0;
+	padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;}
+.xl65
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	font-size:10.0pt;
+	font-weight:700;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl66
+	{mso-style-parent:style0;
+	mso-number-format:"\@";
+	white-space:normal;
+	font-size:10.0pt;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl67
+	{mso-style-parent:style0;
+	text-align:right;
+	white-space:normal;
+	font-size:10.0pt;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl68
+	{mso-style-parent:style0;
+	text-align:left;
+	color:windowtext;
+	font-size:10.0pt;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl69
+	{mso-style-parent:style0;
+	text-align:right;
+	white-space:normal;
+	color:windowtext;
+	font-size:9.0pt;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl70
+	{mso-style-parent:style0;
+	mso-number-format:"\@";
+	text-align:left;
+	color:windowtext;
+	font-size:10.0pt;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+ -->  </style>
+  <!--[if gte mso 9]>
+   <xml>
+    <x:ExcelWorkbook>
+     <x:ExcelWorksheets>
+      <x:ExcelWorksheet>
+       <x:Name>sslq414</x:Name>
+       <x:WorksheetOptions>
+        <x:DefaultRowHeight>270</x:DefaultRowHeight>
+        <x:Selected/>
+        <x:TopRowVisible>30</x:TopRowVisible>
+        <x:Panes>
+         <x:Pane>
+          <x:Number>3</x:Number>
+          <x:ActiveCol>0</x:ActiveCol>
+          <x:ActiveRow>62</x:ActiveRow>
+          <x:RangeSelection>63:64</x:RangeSelection>
+         </x:Pane>
+        </x:Panes>
+        <x:DoNotDisplayGridlines/>
+        <x:ProtectContents>False</x:ProtectContents>
+        <x:ProtectObjects>False</x:ProtectObjects>
+        <x:ProtectScenarios>False</x:ProtectScenarios>
+        <x:PageBreakZoom>100</x:PageBreakZoom>
+        <x:Print>
+         <x:ValidPrinterInfo/>
+         <x:PaperSizeIndex>9</x:PaperSizeIndex>
+        </x:Print>
+       </x:WorksheetOptions>
+      </x:ExcelWorksheet>
+     </x:ExcelWorksheets>
+     <x:ProtectStructure>False</x:ProtectStructure>
+     <x:ProtectWindows>False</x:ProtectWindows>
+     <x:SelectedSheets>0</x:SelectedSheets>
+     <x:WindowHeight>13515</x:WindowHeight>
+     <x:WindowWidth>28800</x:WindowWidth>
+    </x:ExcelWorkbook>
+   </xml>
+  <![endif]-->
+ </head>
+ <body link="blue" vlink="purple">
+  <table width="803" border="0" cellpadding="0" cellspacing="0" style='width:602.25pt;border-collapse:collapse;table-layout:fixed;'>
+   <col width="120" style='mso-width-source:userset;mso-width-alt:3840;'/>
+   <col width="63" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="39" style='mso-width-source:userset;mso-width-alt:1248;'/>
+   <col width="67" style='mso-width-source:userset;mso-width-alt:2144;'/>
+   <col width="133" style='mso-width-source:userset;mso-width-alt:4256;'/>
+   <col width="67" span="3" style='mso-width-source:userset;mso-width-alt:2144;'/>
+   <col width="53" style='mso-width-source:userset;mso-width-alt:1696;'/>
+   <col width="55" style='mso-width-source:userset;mso-width-alt:1760;'/>
+   <col width="72" style='mso-width-source:userset;mso-width-alt:2304;'/>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl65" height="18" width="120" style='height:13.50pt;width:90.00pt;' x:str>考生编号</td>
+    <td class="xl65" width="63" style='width:47.25pt;' x:str>姓名</td>
+    <td class="xl65" width="39" style='width:29.25pt;' x:str>性别</td>
+    <td class="xl65" width="67" style='width:50.25pt;' x:str>专业代码</td>
+    <td class="xl65" width="133" style='width:99.75pt;' x:str>专业名称</td>
+    <td class="xl65" width="67" style='width:50.25pt;' x:str>学习方式</td>
+    <td class="xl65" width="67" style='width:50.25pt;' x:str>初试成绩</td>
+    <td class="xl65" width="67" style='width:50.25pt;' x:str>复试成绩</td>
+    <td class="xl65" width="53" style='width:39.75pt;' x:str>总成绩</td>
+    <td class="xl65" width="55" style='width:41.25pt;' x:str>备注1</td>
+    <td class="xl65" width="72" style='width:54.00pt;' x:str>备注2</td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500123</td>
+    <td class="xl66" x:str>古悦儿</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>414</td>
+    <td class="xl66" x:str>81.98</td>
+    <td class="xl67" x:num>82.39</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500224</td>
+    <td class="xl66" x:str>陈宽</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>391</td>
+    <td class="xl66" x:str>82.99</td>
+    <td class="xl67" x:num>80.6</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500232</td>
+    <td class="xl66" x:str>姚梦婷</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>390</td>
+    <td class="xl66" x:str>82.53</td>
+    <td class="xl67" x:num>80.27</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500158</td>
+    <td class="xl66" x:str>袁瑞燕</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>393</td>
+    <td class="xl66" x:str>80.31</td>
+    <td class="xl67" x:num>79.46</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500104</td>
+    <td class="xl66" x:str>陈扬</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>391</td>
+    <td class="xl66" x:str>80.2</td>
+    <td class="xl67" x:num>79.2</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500212</td>
+    <td class="xl66" x:str>陈思含</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>373</td>
+    <td class="xl66" x:str>83.44</td>
+    <td class="xl67" x:num>79.02</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500136</td>
+    <td class="xl66" x:str>唐绣红</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>400</td>
+    <td class="xl66" x:str>77.64</td>
+    <td class="xl67" x:num>78.82</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500192</td>
+    <td class="xl66" x:str>何杰</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>388</td>
+    <td class="xl66" x:str>79.85</td>
+    <td class="xl67" x:num>78.73</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500190</td>
+    <td class="xl66" x:str>杨荣</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>398</td>
+    <td class="xl66" x:str>77.78</td>
+    <td class="xl67" x:num>78.69</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500198</td>
+    <td class="xl66" x:str>木洛小明</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>384</td>
+    <td class="xl66" x:str>79.95</td>
+    <td class="xl67" x:num>78.38</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500179</td>
+    <td class="xl66" x:str>李雪</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>363</td>
+    <td class="xl66" x:str>82.86</td>
+    <td class="xl67" x:num>77.73</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500130</td>
+    <td class="xl66" x:str>刘越洋</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>389</td>
+    <td class="xl66" x:str>76.9</td>
+    <td class="xl67" x:num>77.35</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500143</td>
+    <td class="xl66" x:str>王静靖</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>371</td>
+    <td class="xl66" x:str>80.22</td>
+    <td class="xl67" x:num>77.21</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500222</td>
+    <td class="xl66" x:str>杨欣钰</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>381</td>
+    <td class="xl66" x:str>78.07</td>
+    <td class="xl67" x:num>77.14</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500173</td>
+    <td class="xl66" x:str>杨楠</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>355</td>
+    <td class="xl66" x:str>83.22</td>
+    <td class="xl67" x:num>77.11</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500117</td>
+    <td class="xl66" x:str>李宇航</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>385</td>
+    <td class="xl66" x:str>75.78</td>
+    <td class="xl67" x:num>76.39</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500103</td>
+    <td class="xl66" x:str>龙起航</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>379</td>
+    <td class="xl66" x:str>76.26</td>
+    <td class="xl67" x:num>76.03</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500178</td>
+    <td class="xl66" x:str>冷雪</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>385</td>
+    <td class="xl66" x:str>74.02</td>
+    <td class="xl67" x:num>75.51</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500128</td>
+    <td class="xl66" x:str>胡子曰</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>386</td>
+    <td class="xl66" x:str>72.5</td>
+    <td class="xl67" x:num>74.85</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500142</td>
+    <td class="xl66" x:str>彭清原</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>349</td>
+    <td class="xl66" x:str>79.84</td>
+    <td class="xl67" x:num>74.82</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500206</td>
+    <td class="xl66" x:str>刘宏艳</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>340</td>
+    <td class="xl66" x:str>81.19</td>
+    <td class="xl67" x:num>74.6</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500188</td>
+    <td class="xl66" x:str>王帆</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>385</td>
+    <td class="xl66" x:str>71.88</td>
+    <td class="xl67" x:num>74.44</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500246</td>
+    <td class="xl66" x:str>谢俊豪</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>348</td>
+    <td class="xl66" x:str>78.56</td>
+    <td class="xl67" x:num>74.08</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500132</td>
+    <td class="xl66" x:str>张浩</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>356</td>
+    <td class="xl66" x:str>76.85</td>
+    <td class="xl67" x:num>74.03</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500228</td>
+    <td class="xl66" x:str>邹涵宇</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>364</td>
+    <td class="xl66" x:str>75.18</td>
+    <td class="xl67" x:num>73.99</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500137</td>
+    <td class="xl66" x:str>王随心</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>316</td>
+    <td class="xl66" x:str>83.7</td>
+    <td class="xl67" x:num>73.45</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500172</td>
+    <td class="xl66" x:str>丁佳雯</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>359</td>
+    <td class="xl66" x:str>74.94</td>
+    <td class="xl67" x:num>73.37</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500125</td>
+    <td class="xl66" x:str>李成超</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>376</td>
+    <td class="xl66" x:str>71.4</td>
+    <td class="xl67" x:num>73.3</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500111</td>
+    <td class="xl66" x:str>赵子硕</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>353</td>
+    <td class="xl66" x:str>74.84</td>
+    <td class="xl67" x:num>72.72</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500133</td>
+    <td class="xl66" x:str>邓杰文</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>357</td>
+    <td class="xl66" x:str>73.99</td>
+    <td class="xl67" x:num>72.7</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500201</td>
+    <td class="xl66" x:str>罗文康</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>341</td>
+    <td class="xl66" x:str>77.1</td>
+    <td class="xl67" x:num>72.65</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500217</td>
+    <td class="xl66" x:str>张智炎</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>329</td>
+    <td class="xl66" x:str>79.29</td>
+    <td class="xl67" x:num>72.55</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500176</td>
+    <td class="xl66" x:str>赵鑫</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>352</td>
+    <td class="xl66" x:str>74.36</td>
+    <td class="xl67" x:num>72.38</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500121</td>
+    <td class="xl66" x:str>郑睿</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>337</td>
+    <td class="xl66" x:str>77.24</td>
+    <td class="xl67" x:num>72.32</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500191</td>
+    <td class="xl66" x:str>唐鸿俊</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>385</td>
+    <td class="xl66" x:str>67.62</td>
+    <td class="xl67" x:num>72.31</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500245</td>
+    <td class="xl66" x:str>张乐</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>334</td>
+    <td class="xl66" x:str>77.41</td>
+    <td class="xl67" x:num>72.11</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500233</td>
+    <td class="xl66" x:str>倪涛</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>335</td>
+    <td class="xl66" x:str>75.99</td>
+    <td class="xl67" x:num>71.5</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500169</td>
+    <td class="xl66" x:str>熊梓帆</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>359</td>
+    <td class="xl66" x:str>70.78</td>
+    <td class="xl67" x:num>71.29</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500223</td>
+    <td class="xl66" x:str>侯吉</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>347</td>
+    <td class="xl66" x:str>72.59</td>
+    <td class="xl67" x:num>71</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500162</td>
+    <td class="xl66" x:str>赵曲池</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>352</td>
+    <td class="xl66" x:str>71.46</td>
+    <td class="xl67" x:num>70.93</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500167</td>
+    <td class="xl66" x:str>马天意</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>328</td>
+    <td class="xl66" x:str>75.89</td>
+    <td class="xl67" x:num>70.75</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500165</td>
+    <td class="xl66" x:str>高裕禄</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>343</td>
+    <td class="xl66" x:str>72.7</td>
+    <td class="xl67" x:num>70.65</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500138</td>
+    <td class="xl66" x:str>邓贵江</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>351</td>
+    <td class="xl66" x:str>70.91</td>
+    <td class="xl67" x:num>70.56</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500126</td>
+    <td class="xl66" x:str>李恢超</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>335</td>
+    <td class="xl66" x:str>73.9</td>
+    <td class="xl67" x:num>70.45</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500140</td>
+    <td class="xl66" x:str>卢淋伟</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>324</td>
+    <td class="xl66" x:str>76.04</td>
+    <td class="xl67" x:num>70.42</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500184</td>
+    <td class="xl66" x:str>熊子健</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>324</td>
+    <td class="xl66" x:str>76.02</td>
+    <td class="xl67" x:num>70.41</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500168</td>
+    <td class="xl66" x:str>梁涵晴</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>345</td>
+    <td class="xl66" x:str>71.78</td>
+    <td class="xl67" x:num>70.39</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500112</td>
+    <td class="xl66" x:str>杨钰霖</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>340</td>
+    <td class="xl66" x:str>72.76</td>
+    <td class="xl67" x:num>70.38</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500199</td>
+    <td class="xl66" x:str>田瑞</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>352</td>
+    <td class="xl66" x:str>70.33</td>
+    <td class="xl67" x:num>70.37</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500124</td>
+    <td class="xl66" x:str>李安琪</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>332</td>
+    <td class="xl66" x:str>74.15</td>
+    <td class="xl67" x:num>70.28</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500219</td>
+    <td class="xl66" x:str>姜悦</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>322</td>
+    <td class="xl66" x:str>76.1</td>
+    <td class="xl67" x:num>70.25</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500204</td>
+    <td class="xl66" x:str>贺烨</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>316</td>
+    <td class="xl66" x:str>77.06</td>
+    <td class="xl67" x:num>70.13</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500153</td>
+    <td class="xl66" x:str>简秀艳</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>327</td>
+    <td class="xl66" x:str>74.86</td>
+    <td class="xl67" x:num>70.13</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500097</td>
+    <td class="xl66" x:str>段雨菲</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>328</td>
+    <td class="xl66" x:str>74.64</td>
+    <td class="xl67" x:num>70.12</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500160</td>
+    <td class="xl66" x:str>刘畅</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>319</td>
+    <td class="xl66" x:str>76.4</td>
+    <td class="xl67" x:num>70.1</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500151</td>
+    <td class="xl66" x:str>任思盈</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>311</td>
+    <td class="xl66" x:str>77.98</td>
+    <td class="xl67" x:num>70.09</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500209</td>
+    <td class="xl66" x:str>马辰</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>310</td>
+    <td class="xl66" x:str>78.11</td>
+    <td class="xl67" x:num>70.06</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500141</td>
+    <td class="xl66" x:str>杨鸿鲜</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>326</td>
+    <td class="xl66" x:str>74.89</td>
+    <td class="xl67" x:num>70.05</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500241</td>
+    <td class="xl66" x:str>江松鸿</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>331</td>
+    <td class="xl66" x:str>73.88</td>
+    <td class="xl67" x:num>70.04</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500110</td>
+    <td class="xl66" x:str>牛根青</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>313</td>
+    <td class="xl66" x:str>77.46</td>
+    <td class="xl67" x:num>70.03</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266090500105</td>
+    <td class="xl66" x:str>熊俊峰</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>336</td>
+    <td class="xl66" x:str>72.8</td>
+    <td class="xl67" x:num>70</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl68" height="18" style='height:13.50pt;' x:str>106266090500148</td>
+    <td class="xl68" x:str>赵家福</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl69" x:num>334</td>
+    <td class="xl70" x:str>73.06</td>
+    <td class="xl67" x:num>69.93</td>
+    <td class="xl66" x:str>候补1</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl68" height="18" style='height:13.50pt;' x:str>106266090500194</td>
+    <td class="xl68" x:str>周小梅</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>090502</td>
+    <td class="xl66" x:str>动物营养与饲料科学</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl69" x:num>314</td>
+    <td class="xl70" x:str>76.86</td>
+    <td class="xl67" x:num>69.83</td>
+    <td class="xl66" x:str>候补2</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100798</td>
+    <td class="xl66" x:str>张鑫元</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>395</td>
+    <td class="xl66" x:str>82.64</td>
+    <td class="xl67" x:num>80.82</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100820</td>
+    <td class="xl66" x:str>冷田铭朗</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>398</td>
+    <td class="xl66" x:str>81.46</td>
+    <td class="xl67" x:num>80.53</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100844</td>
+    <td class="xl66" x:str>高兴钰</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>373</td>
+    <td class="xl66" x:str>84.38</td>
+    <td class="xl67" x:num>79.49</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100800</td>
+    <td class="xl66" x:str>侯圣彤</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>384</td>
+    <td class="xl66" x:str>82.06</td>
+    <td class="xl67" x:num>79.43</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100763</td>
+    <td class="xl66" x:str>董亚峰</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>378</td>
+    <td class="xl66" x:str>81.32</td>
+    <td class="xl67" x:num>78.46</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100821</td>
+    <td class="xl66" x:str>邓家兴</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>389</td>
+    <td class="xl66" x:str>78.88</td>
+    <td class="xl67" x:num>78.34</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100846</td>
+    <td class="xl66" x:str>董锦彬</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>366</td>
+    <td class="xl66" x:str>81.76</td>
+    <td class="xl67" x:num>77.48</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100775</td>
+    <td class="xl66" x:str>闫志鹏</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>380</td>
+    <td class="xl66" x:str>78.92</td>
+    <td class="xl67" x:num>77.46</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100829</td>
+    <td class="xl66" x:str>阳小乐</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>377</td>
+    <td class="xl66" x:str>78.77</td>
+    <td class="xl67" x:num>77.09</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100815</td>
+    <td class="xl66" x:str>邹冉</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>372</td>
+    <td class="xl66" x:str>78.74</td>
+    <td class="xl67" x:num>76.57</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100797</td>
+    <td class="xl66" x:str>潘蒙琪</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>378</td>
+    <td class="xl66" x:str>77.01</td>
+    <td class="xl67" x:num>76.31</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100776</td>
+    <td class="xl66" x:str>侯代旭</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>381</td>
+    <td class="xl66" x:str>76.06</td>
+    <td class="xl67" x:num>76.13</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100782</td>
+    <td class="xl66" x:str>李苑</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>362</td>
+    <td class="xl66" x:str>79.28</td>
+    <td class="xl67" x:num>75.84</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100817</td>
+    <td class="xl66" x:str>谢梦雅</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>360</td>
+    <td class="xl66" x:str>79.31</td>
+    <td class="xl67" x:num>75.66</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100796</td>
+    <td class="xl66" x:str>李科晨</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>367</td>
+    <td class="xl66" x:str>77.72</td>
+    <td class="xl67" x:num>75.56</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100774</td>
+    <td class="xl66" x:str>宋雨欣</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>368</td>
+    <td class="xl66" x:str>77.47</td>
+    <td class="xl67" x:num>75.54</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100764</td>
+    <td class="xl66" x:str>王露睿</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>369</td>
+    <td class="xl66" x:str>76.72</td>
+    <td class="xl67" x:num>75.26</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100804</td>
+    <td class="xl66" x:str>李明丽</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>369</td>
+    <td class="xl66" x:str>76.04</td>
+    <td class="xl67" x:num>74.92</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100772</td>
+    <td class="xl66" x:str>卢合毅</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>362</td>
+    <td class="xl66" x:str>77.39</td>
+    <td class="xl67" x:num>74.9</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100759</td>
+    <td class="xl66" x:str>付伊</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>344</td>
+    <td class="xl66" x:str>80.38</td>
+    <td class="xl67" x:num>74.59</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100802</td>
+    <td class="xl66" x:str>赵昂</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>359</td>
+    <td class="xl66" x:str>76.96</td>
+    <td class="xl67" x:num>74.38</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100849</td>
+    <td class="xl66" x:str>陈晨</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>345</td>
+    <td class="xl66" x:str>79.56</td>
+    <td class="xl67" x:num>74.28</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100769</td>
+    <td class="xl66" x:str>许邦</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>360</td>
+    <td class="xl66" x:str>74.8</td>
+    <td class="xl67" x:num>73.4</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100762</td>
+    <td class="xl66" x:str>陈美玲</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>342</td>
+    <td class="xl66" x:str>78.22</td>
+    <td class="xl67" x:num>73.31</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100777</td>
+    <td class="xl66" x:str>翟甜甜</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>369</td>
+    <td class="xl66" x:str>72.8</td>
+    <td class="xl67" x:num>73.3</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100795</td>
+    <td class="xl66" x:str>钟光宁</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>366</td>
+    <td class="xl66" x:str>73.26</td>
+    <td class="xl67" x:num>73.23</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100840</td>
+    <td class="xl66" x:str>卢小林</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>343</td>
+    <td class="xl66" x:str>77.85</td>
+    <td class="xl67" x:num>73.23</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100767</td>
+    <td class="xl66" x:str>凌冲</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>346</td>
+    <td class="xl66" x:str>77.12</td>
+    <td class="xl67" x:num>73.16</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100791</td>
+    <td class="xl66" x:str>徐梦源</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>365</td>
+    <td class="xl66" x:str>73.22</td>
+    <td class="xl67" x:num>73.11</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100771</td>
+    <td class="xl66" x:str>陈珊珊</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>354</td>
+    <td class="xl66" x:str>75.11</td>
+    <td class="xl67" x:num>72.96</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100779</td>
+    <td class="xl66" x:str>邢伊晴</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>349</td>
+    <td class="xl66" x:str>75.38</td>
+    <td class="xl67" x:num>72.59</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100855</td>
+    <td class="xl66" x:str>谢鹏</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>321</td>
+    <td class="xl66" x:str>80.8</td>
+    <td class="xl67" x:num>72.5</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100801</td>
+    <td class="xl66" x:str>胡佳莹</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>340</td>
+    <td class="xl66" x:str>75.32</td>
+    <td class="xl67" x:num>71.66</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100854</td>
+    <td class="xl66" x:str>郑权</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>345</td>
+    <td class="xl66" x:str>73.49</td>
+    <td class="xl67" x:num>71.25</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100850</td>
+    <td class="xl66" x:str>李晋</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>345</td>
+    <td class="xl66" x:str>73.24</td>
+    <td class="xl67" x:num>71.12</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100780</td>
+    <td class="xl66" x:str>李正</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>337</td>
+    <td class="xl66" x:str>74.76</td>
+    <td class="xl67" x:num>71.08</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100827</td>
+    <td class="xl66" x:str>昝蔓钰</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>338</td>
+    <td class="xl66" x:str>74.5</td>
+    <td class="xl67" x:num>71.05</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100824</td>
+    <td class="xl66" x:str>杨鑫</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>344</td>
+    <td class="xl66" x:str>72</td>
+    <td class="xl67" x:num>70.4</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100794</td>
+    <td class="xl66" x:str>高一博</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>339</td>
+    <td class="xl66" x:str>72.82</td>
+    <td class="xl67" x:num>70.31</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100788</td>
+    <td class="xl66" x:str>沈子涵</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>353</td>
+    <td class="xl66" x:str>69.92</td>
+    <td class="xl67" x:num>70.26</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100799</td>
+    <td class="xl66" x:str>欧阳宇航</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>334</td>
+    <td class="xl66" x:str>73.59</td>
+    <td class="xl67" x:num>70.2</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100831</td>
+    <td class="xl66" x:str>孙兰</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>333</td>
+    <td class="xl66" x:str>73.1</td>
+    <td class="xl67" x:num>69.85</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100809</td>
+    <td class="xl66" x:str>黄佩瑶</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>309</td>
+    <td class="xl66" x:str>75.6</td>
+    <td class="xl67" x:num>68.7</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100819</td>
+    <td class="xl66" x:str>王思懿</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>321</td>
+    <td class="xl66" x:str>73.12</td>
+    <td class="xl67" x:num>68.66</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100832</td>
+    <td class="xl66" x:str>卢庆</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>332</td>
+    <td class="xl66" x:str>70.76</td>
+    <td class="xl67" x:num>68.58</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100778</td>
+    <td class="xl66" x:str>吕事成</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>367</td>
+    <td class="xl66" x:str>63.7</td>
+    <td class="xl67" x:num>68.55</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100845</td>
+    <td class="xl66" x:str>马雨红</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>317</td>
+    <td class="xl66" x:str>73.56</td>
+    <td class="xl67" x:num>68.48</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100811</td>
+    <td class="xl66" x:str>戚景妍</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>326</td>
+    <td class="xl66" x:str>71.34</td>
+    <td class="xl67" x:num>68.27</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100768</td>
+    <td class="xl66" x:str>周小云</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>325</td>
+    <td class="xl66" x:str>71.23</td>
+    <td class="xl67" x:num>68.12</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100828</td>
+    <td class="xl66" x:str>唐金艳</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>311</td>
+    <td class="xl66" x:str>73.83</td>
+    <td class="xl67" x:num>68.02</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100770</td>
+    <td class="xl66" x:str>王洑力</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>338</td>
+    <td class="xl66" x:str>68.24</td>
+    <td class="xl67" x:num>67.92</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100784</td>
+    <td class="xl66" x:str>丁鑫垚</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>311</td>
+    <td class="xl66" x:str>72.32</td>
+    <td class="xl67" x:num>67.26</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100810</td>
+    <td class="xl66" x:str>谢家豪</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>342</td>
+    <td class="xl66" x:str>64.47</td>
+    <td class="xl67" x:num>66.44</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100787</td>
+    <td class="xl66" x:str>张阳阳</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>310</td>
+    <td class="xl66" x:str>70.44</td>
+    <td class="xl67" x:num>66.22</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100816</td>
+    <td class="xl66" x:str>李兵</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>316</td>
+    <td class="xl66" x:str>69.01</td>
+    <td class="xl67" x:num>66.11</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100839</td>
+    <td class="xl66" x:str>则阿支</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>336</td>
+    <td class="xl66" x:str>64.96</td>
+    <td class="xl67" x:num>66.08</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100773</td>
+    <td class="xl66" x:str>马冠雄</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>308</td>
+    <td class="xl66" x:str>70.53</td>
+    <td class="xl67" x:num>66.07</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100818</td>
+    <td class="xl66" x:str>刘紫璇</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>325</td>
+    <td class="xl66" x:str>66.48</td>
+    <td class="xl67" x:num>65.74</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100790</td>
+    <td class="xl66" x:str>冯春雨</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>335</td>
+    <td class="xl66" x:str>62.54</td>
+    <td class="xl67" x:num>64.77</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100808</td>
+    <td class="xl66" x:str>仁青邓珠</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>318</td>
+    <td class="xl66" x:str>65.76</td>
+    <td class="xl67" x:num>64.68</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100793</td>
+    <td class="xl66" x:str>郭唯雨</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>324</td>
+    <td class="xl66" x:str>62.79</td>
+    <td class="xl67" x:num>63.8</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100852</td>
+    <td class="xl66" x:str>魏聪</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>302</td>
+    <td class="xl66" x:str>66.98</td>
+    <td class="xl67" x:num>63.69</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100836</td>
+    <td class="xl66" x:str>邓春婷</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>272</td>
+    <td class="xl66" x:str>72.78</td>
+    <td class="xl67" x:num>63.59</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;mso-height-source:userset;mso-height-alt:270;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100833</td>
+    <td class="xl66" x:str>曾泓淞</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>303</td>
+    <td class="xl66" x:str>66.22</td>
+    <td class="xl67" x:num>63.41</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl66" x:str>士兵计划</td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100834</td>
+    <td class="xl66" x:str>韩冰冰</td>
+    <td class="xl66" x:str>女</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>282</td>
+    <td class="xl66" x:str>70.2</td>
+    <td class="xl67" x:num>63.3</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100814</td>
+    <td class="xl66" x:str>伏少卿</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>279</td>
+    <td class="xl66" x:str>70.48</td>
+    <td class="xl67" x:num>63.14</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100805</td>
+    <td class="xl66" x:str>戴镆昀</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>284</td>
+    <td class="xl66" x:str>69.22</td>
+    <td class="xl67" x:num>63.01</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;' x:str>106266095100758</td>
+    <td class="xl66" x:str>苏华</td>
+    <td class="xl66" x:str>男</td>
+    <td class="xl66" x:str>095133</td>
+    <td class="xl66" x:str>畜牧</td>
+    <td class="xl66" x:str>全日制</td>
+    <td class="xl67" x:num>287</td>
+    <td class="xl66" x:str>68.6</td>
+    <td class="xl67" x:num>63</td>
+    <td class="xl66" x:str>拟录取</td>
+    <td class="xl67"></td>
+   </tr>
+   <![if supportMisalignedColumns]>
+    <tr width="0" style='display:none;'>
+     <td width="120" style='width:90;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="39" style='width:29;'></td>
+     <td width="67" style='width:50;'></td>
+     <td width="133" style='width:100;'></td>
+     <td width="67" style='width:50;'></td>
+     <td width="53" style='width:40;'></td>
+     <td width="55" style='width:41;'></td>
+     <td width="72" style='width:54;'></td>
+    </tr>
+   <![endif]>
+  </table>
+ </body>
+</html>

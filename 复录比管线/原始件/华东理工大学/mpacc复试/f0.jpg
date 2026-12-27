@@ -1,0 +1,62 @@
+body,
+input,
+button,
+form,
+p,
+a,
+figcaption,
+figure {
+margin: 0;
+padding: 0;
+font-family: '微软雅黑';
+border: none;
+}
+input {
+outline: none;
+}
+ul,
+dl {
+margin: 0;
+padding: 0;
+list-style: none;
+}
+dd {
+margin: 0;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong {
+font-weight: normal;
+margin: 0;
+}
+a {
+text-decoration: none;
+color: inherit;
+}
+em,
+i,
+dfn {
+font-style: normal;
+}
+img {
+vertical-align: top;
+border: none;
+}
+.clearFix {
+*zoom: 1;
+}
+.clearFix:after {
+content: '';
+display: block;
+clear: both;
+}
+.wp_pdf_player{border:0px;}
+.wp_pdf_player{width:100%;height:700px;}
+.MsoNormal_title{padding:0px 0px 0px 0px ;text-autospace:ideograph-numeric;mso-pagination:widow-orphan;text-align:center;line-height:150%;background:#ffffff;text-align:center;margin-top:0px;margin-right:0px;margin-bottom:0px;}
+.MsoNormal_title_sub{font-family:仿宋;line-height:150%;letter-spacing:0px;font-size:19px;background-image:initial;background-position:initial;background-size:initial;background-repeat:initial;background-attachment:initial;background-origin:initial;background-clip:initial;}
+.MsoNormal_title_bar{padding:0px;line-height:150%;background:#ffffff;margin-top:0px;margin-right:0px;margin-bottom:0px;}

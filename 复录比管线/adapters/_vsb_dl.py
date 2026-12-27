@@ -38,7 +38,7 @@ def get(url, tag, code, out):
     sep = '&' if '?' in url else '?'
     d = op.open(url + sep + 'codeValue=' + code, timeout=60).read()
     print(d[:10], len(d))
-    assert d[:4] == b'%PDF' or d[:2] == b'PK', 'not a file (captcha wrong?)'
+    assert d[:4] == b'%PDF' or d[:2] == b'PK' or d[:4] == b'\xd0\xcf\x11\xe0', 'not a file (captcha wrong?)'
     path = out if os.path.isabs(out) else os.path.join(BASE, out)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     open(path, 'wb').write(d)

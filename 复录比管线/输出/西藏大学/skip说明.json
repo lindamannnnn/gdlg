@@ -1,0 +1,20 @@
+{
+  "school": "西藏大学",
+  "code": "10694",
+  "status": "skip",
+  "time": "2026-12-28 00:53",
+  "reason": "研招站点 yjszs.utibet.edu.cn 持续不可达(https ProxyError/http 502),官方一志愿复试名单(14页)与一志愿拟录取名单(18页,info/1006/1599.htm)均无法获取;第三方镜像(educity/希赛)考生编号脱敏且内容被小程序付费墙截断(仅前10行);gaokaozhitongche为App内页;web.archive.org被代理502阻断;微信公众号文章为图片版且源不可访问。综合判定为死路,标skip。",
+  "urls_tried": [
+    "https://yjszs.utibet.edu.cn/ (ProxyError/502)",
+    "https://yjszs.utibet.edu.cn/info/1006/1599.htm 一志愿拟录取名单 (502/fetch failed)",
+    "http://yjszs.utibet.edu.cn/ (502)",
+    "https://yjszs.utibet.edu.cn/__local/D/9B/...xls (旧届次,第6位=8,已排除)",
+    "https://web.archive.org/web/*/yjszs.utibet.edu.cn (502 Tunnel)",
+    "https://m.educity.cn/kyyy/5479470.html 一志愿拟录取镜像 (编号脱敏+小程序截断)",
+    "https://www.educity.cn/kyyy/5513019.html 调剂拟录取镜像 (脱敏+截断)",
+    "https://m.educity.cn/kbyy/5516809.html 一志愿拟录取补录镜像 (脱敏+截断)",
+    "https://app.gaokaozhitongche.com/newsguide/h/oG7kWekG (App gated)",
+    "https://yz.chsi.com.cn/zsgs/fslq/detail.action?schCode=10694 (仅工作方案,无名单)"
+  ],
+  "note": "已确认一志愿拟录取名单存在(18页,考生编号10694 6开头=2026届,含学院/专业代码/专业名称/学习方式是/否拟录取),若日后官网恢复可直接按 route c 采集;educity镜像编号脱敏无法做调剂判定,故未采用。"
+}
