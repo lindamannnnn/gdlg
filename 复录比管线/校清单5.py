@@ -46,13 +46,16 @@ SCHOOLS5 = [
      'note': 'partial：WAF412+校级撤页, __local附件拼5学院; 弃用2份旧届次PDF'},
     {'name': '中南民族大学', 'code': '10524', 'agent': 'W2', 'status': 'done', 'rows': 24, 'mig': '0326',
      'note': 'partial：13学院404; 法学院附件鉴定为2018旧届次弃用'},
-    {'name': '山东科技大学', 'code': '10424', 'agent': 'X', 'status': 'pending'},
-    {'name': '西北民族大学', 'code': '10742', 'agent': 'X', 'status': 'pending'},
+    {'name': '山东科技大学', 'code': '10424', 'agent': 'X2', 'status': 'done', 'rows': 38, 'mig': '0331',
+     'note': '6学院双端单表; 地科学院404已记'},
+    {'name': '西北民族大学', 'code': '10742', 'agent': 'X2', 'status': 'done', 'rows': 64, 'mig': '0332',
+     'note': '三计划复试+拟录取配对, VSB验证码下载6PDF, 0 problem'},
     # Y 组（迁移 0340-0349）
-    {'name': '渤海大学', 'code': '10167', 'agent': 'Y', 'status': 'pending'},
+    {'name': '渤海大学', 'code': '10167', 'agent': 'X2', 'status': 'done', 'rows': 53, 'mig': '0333',
+     'note': '扫描件OCR1086行+1614人配对, 300dpi重OCR双核验'},
     {'name': '沈阳农业大学', 'code': '10157', 'agent': 'Y', 'status': 'pending'},
-    {'name': '浙江中医药大学', 'code': '10344', 'agent': 'Y', 'status': 'pending'},
-    {'name': '河北医科大学', 'code': '10089', 'agent': 'Y', 'status': 'pending'},
+    {'name': '浙江中医药大学', 'code': '10344', 'agent': 'Y', 'status': 'done', 'rows': 56, 'mig': '0340'},
+    {'name': '河北医科大学', 'code': '10089', 'agent': 'Y', 'status': 'done', 'rows': 68, 'mig': '0341'},
     {'name': '川北医学院', 'code': '10634', 'agent': 'Y', 'status': 'pending'},
 ]
 

@@ -1,0 +1,398 @@
+{
+ "problems": [
+  "拟录取名单中8人未出现在一志愿复试成绩PDF(OCR总行数=官方口径1086,高dpi重OCR姓名/编号双核验), 判定为非一志愿复试渠道(推免/校内调剂), 已从统考录取剔除: ['101676000000730', '101676000000794', '101676000000863', '101676000001193', '101676000001202', '101676000001220', '101676000001221', '101676000002862']",
+  "另有3名未录取考生(101676000002280/101676000001153/101676000001187)复试行专业列OCR整体丢失无法归组, 复试端少计3人(分布于历史文化/外国语学院相关组, 不影响统考录取口径)",
+  "全校拟录取(1501) > 复试(1080)，名单可能不全或口径错位"
+ ],
+ "report": [
+  "渤海大学: 复试 1080 / 拟录取 1501（其中可识别调剂 583）→ 全校复录比 1.18"
+ ],
+ "mig": 333,
+ "rows": 53,
+ "groups": {
+  "('教育科学学院', '', '教育学', '全日制')": {
+   "fushi": 4,
+   "luqu": 32,
+   "luqu_tiaoji": 28,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '教育管理', '非全日制')": {
+   "fushi": 9,
+   "luqu": 21,
+   "luqu_tiaoji": 12,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '现代教育技术', '全日制')": {
+   "fushi": 11,
+   "luqu": 22,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '小学教育', '非全日制')": {
+   "fushi": 16,
+   "luqu": 23,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '小学教育', '全日制')": {
+   "fushi": 88,
+   "luqu": 70,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '心理健康教育', '非全日制')": {
+   "fushi": 8,
+   "luqu": 20,
+   "luqu_tiaoji": 12,
+   "luqu_unknown_id": 0
+  },
+  "('教育科学学院', '', '心理健康教育', '全日制')": {
+   "fushi": 24,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '学科教学(语文)', '非全日制')": {
+   "fushi": 17,
+   "luqu": 17,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '学科教学(语文)', '全日制')": {
+   "fushi": 55,
+   "luqu": 37,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '国际中文教育', '非全日制')": {
+   "fushi": 1,
+   "luqu": 10,
+   "luqu_tiaoji": 9,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '国际中文教育', '全日制')": {
+   "fushi": 15,
+   "luqu": 25,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '国际文教育', '全日制')": {
+   "fushi": 1,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '中国语言文学', '全日制')": {
+   "fushi": 27,
+   "luqu": 41,
+   "luqu_tiaoji": 14,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '学科教学(历史)', '非全日制')": {
+   "fushi": 12,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '学科教学(历史)', '全日制')": {
+   "fushi": 26,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '中国史', '全日制')": {
+   "fushi": 13,
+   "luqu": 45,
+   "luqu_tiaoji": 33,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '世界史', '全日制')": {
+   "fushi": 4,
+   "luqu": 14,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '博物馆', '非全日制')": {
+   "fushi": 10,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('历史文化学院', '', '博物馆', '全日制')": {
+   "fushi": 22,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义理论', '全日制')": {
+   "fushi": 48,
+   "luqu": 44,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '学科教学(思政)', '非全日制')": {
+   "fushi": 7,
+   "luqu": 14,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '学科教学(思政)', '全日制')": {
+   "fushi": 38,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '学科教学(英语)', '非全日制')": {
+   "fushi": 18,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '学科教学(英语)', '全日制')": {
+   "fushi": 59,
+   "luqu": 42,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '英语语言文学', '全日制')": {
+   "fushi": 3,
+   "luqu": 9,
+   "luqu_tiaoji": 6,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律(非法学)', '全日制')": {
+   "fushi": 17,
+   "luqu": 56,
+   "luqu_tiaoji": 40,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律(非法学)', '非全日制')": {
+   "fushi": 1,
+   "luqu": 2,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('控制科学与工程学院', '', '控制科学与工程', '全日制')": {
+   "fushi": 1,
+   "luqu": 59,
+   "luqu_tiaoji": 58,
+   "luqu_unknown_id": 0
+  },
+  "('信息科学与技术学院', '', '软件工程', '全日制')": {
+   "fushi": 1,
+   "luqu": 23,
+   "luqu_tiaoji": 22,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '学科教学(数学)', '非全日制')": {
+   "fushi": 16,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '学科教学(数学)', '全日制')": {
+   "fushi": 29,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学科学学院', '', '数学', '全日制')": {
+   "fushi": 30,
+   "luqu": 57,
+   "luqu_tiaoji": 28,
+   "luqu_unknown_id": 0
+  },
+  "('管理学院', '', '物流工程与管理', '非全日制')": {
+   "fushi": 4,
+   "luqu": 11,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('管理学院', '', '物流工程与管理', '全日制')": {
+   "fushi": 92,
+   "luqu": 59,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '学科教学(物理)', '非全日制')": {
+   "fushi": 15,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '学科教学(物理)', '全日制')": {
+   "fushi": 4,
+   "luqu": 15,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '科学与技术教育', '全日制')": {
+   "fushi": 1,
+   "luqu": 11,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '物理学', '全日制')": {
+   "fushi": 23,
+   "luqu": 37,
+   "luqu_tiaoji": 14,
+   "luqu_unknown_id": 0
+  },
+  "('新闻与传播学院', '', '新闻传播学', '全日制')": {
+   "fushi": 10,
+   "luqu": 26,
+   "luqu_tiaoji": 16,
+   "luqu_unknown_id": 0
+  },
+  "('新闻与传播学院', '', '戏剧与影视', '全日制')": {
+   "fushi": 14,
+   "luqu": 15,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '', '金融', '全日制')": {
+   "fushi": 7,
+   "luqu": 27,
+   "luqu_tiaoji": 20,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '', '会计', '全日制')": {
+   "fushi": 12,
+   "luqu": 28,
+   "luqu_tiaoji": 16,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '', '审计', '全日制')": {
+   "fushi": 12,
+   "luqu": 20,
+   "luqu_tiaoji": 8,
+   "luqu_unknown_id": 0
+  },
+  "('食品科学与工程学院', '', '食品科学与工程', '全日制')": {
+   "fushi": 11,
+   "luqu": 90,
+   "luqu_tiaoji": 79,
+   "luqu_unknown_id": 0
+  },
+  "('食品科学与工程学院', '', '食品与营养', '非全日制')": {
+   "fushi": 2,
+   "luqu": 0,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('食品科学与工程学院', '', '食品与营养', '全日制')": {
+   "fushi": 75,
+   "luqu": 104,
+   "luqu_tiaoji": 32,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '', '体育', '非全日制')": {
+   "fushi": 6,
+   "luqu": 7,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '', '体育', '全日制')": {
+   "fushi": 22,
+   "luqu": 40,
+   "luqu_tiaoji": 21,
+   "luqu_unknown_id": 0
+  },
+  "('美术学院', '', '美术与书法', '全日制')": {
+   "fushi": 56,
+   "luqu": 42,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('音乐学院', '', '学科教学(音乐)', '全日制')": {
+   "fushi": 3,
+   "luqu": 6,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('化学学院', '', '学科教学(化学)', '非全日制')": {
+   "fushi": 7,
+   "luqu": 23,
+   "luqu_tiaoji": 16,
+   "luqu_unknown_id": 0
+  },
+  "('化学学院', '', '学科教学(化学)', '全日制')": {
+   "fushi": 1,
+   "luqu": 8,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('化学学院', '', '化学', '全日制')": {
+   "fushi": 61,
+   "luqu": 58,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('材料与环境工程学院', '', '资源利用与植物保护', '全日制')": {
+   "fushi": 13,
+   "luqu": 15,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '哲学', '全日制')": {
+   "fushi": 1,
+   "luqu": 8,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '外国语言学及应用语言学', '全日制')": {
+   "fushi": 0,
+   "luqu": 6,
+   "luqu_tiaoji": 6,
+   "luqu_unknown_id": 0
+  },
+  "('控制科学与工程学院', '', '能源动力', '全日制')": {
+   "fushi": 0,
+   "luqu": 11,
+   "luqu_tiaoji": 11,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '科学与技术教育', '非全日制')": {
+   "fushi": 0,
+   "luqu": 10,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('物理科学与技术学院', '', '电子信息', '全日制')": {
+   "fushi": 0,
+   "luqu": 14,
+   "luqu_tiaoji": 14,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '', '国际商务', '全日制')": {
+   "fushi": 0,
+   "luqu": 22,
+   "luqu_tiaoji": 22,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '', '微会计学', '全日制')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('化学学院', '', '材料与化工', '全日制')": {
+   "fushi": 0,
+   "luqu": 12,
+   "luqu_tiaoji": 12,
+   "luqu_unknown_id": 0
+  },
+  "('材料与环境工程学院', '', '材料科学与工程', '全日制')": {
+   "fushi": 0,
+   "luqu": 18,
+   "luqu_tiaoji": 18,
+   "luqu_unknown_id": 0
+  },
+  "('材料与环境工程学院', '', '化学工程与技术', '全日制')": {
+   "fushi": 0,
+   "luqu": 18,
+   "luqu_tiaoji": 18,
+   "luqu_unknown_id": 0
+  }
+ }
+}

@@ -128,7 +128,7 @@ def main():
         if tongkao <= 0:
             problems.append(f'录取为0 {k} 复试{g["fushi"]}')
             continue
-        agg[k] = {kk: g[kk] for kk in ('fushi', 'luqu', 'luqu_tiaoji', 'luqu_unknown_id')}
+        agg[(k[0], k[1], k[2], '')] = {kk: g[kk] for kk in ('fushi', 'luqu', 'luqu_tiaoji', 'luqu_unknown_id')}
 
     probs2, report = verify(agg, SCHOOL)
     problems += probs2

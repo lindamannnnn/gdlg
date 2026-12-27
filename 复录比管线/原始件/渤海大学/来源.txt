@@ -1,0 +1,35 @@
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 37
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 35
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 40
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 43
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 48
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 53
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179993/detail | 一志愿考生复试成绩 | 扫描PDF 20页 OCR 1086行
+https://yjszsxxw.bhu.edu.cn/engine2/general/4180357/detail | 拟录取考生名单公示 | PDF 32页 1614人
+https://yjszsxxw.bhu.edu.cn/engine2/general/4179859/detail | 复试录取工作办法(附件一志愿复试名单,扫描件未用)
+复试成绩PDF为扫描件,rapidocr识别; 拟录取PDF跨页无表头→继承首页列映射
+mig 0333 rows 53
