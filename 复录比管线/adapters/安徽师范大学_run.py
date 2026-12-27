@@ -71,7 +71,12 @@ def parse_table(tbl, college, stats):
     c_cand = find_col(header, '考生编号')
     c_fs = find_col(header, '复试成绩', '复试总成绩')
     c_code = find_col(header, '专业代码')
-    c_major = find_col(header, '专业名称', '拟录取专业')
+    c_major = find_col(header, '专业名称')
+    if c_major is None:  # 计算机表头为「拟录取专业」精确列
+        for i, h in enumerate(header):
+            if norm(h) == '拟录取专业':
+                c_major = i
+                break
     c_dir = find_col(header, '研究方向')
     c_note = find_col(header, '录取意见')
     c_note2 = find_col(header, '备注', '是否拟录取')

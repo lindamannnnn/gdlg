@@ -1,0 +1,17 @@
+{
+ "school": "广西大学",
+ "school_code": "10593",
+ "mig_no": 210,
+ "status": "skip",
+ "ky_year": 2026,
+ "reason": "双端名单不齐: 校级一志愿拟录取名单公示页(yjsc.gxu.edu.cn/info/1007/4435.htm)及其附件(wbfileid=17915800)在公示期结束后已撤下(404), 相邻info/1021/4434-4435亦404; chinakaoyan镜像页hotlink同一失效附件; kybgz镜像附件仅为png截图不可用; educity补录名单已脱敏。学院级复试结果公示(如土木学院第一批)只有复试成绩无录取标记, 无法作为录取端。",
+ "tried": [
+  "https://yjsc.gxu.edu.cn/info/1007/4435.htm (404)",
+  "https://yjsc.gxu.edu.cn/info/1021/4434.htm (404)",
+  "https://yjsc.gxu.edu.cn/info/1021/4435.htm (404)",
+  "chinakaoyan/kybgz/educity 镜像 (附件失效或脱敏)",
+  "学院级复试结果公示 (仅复试端)"
+ ],
+ "note": "若后续公示期重开或找到有效镜像可恢复采集; 复试端学院名单分散在各学院网站可另行枚举。",
+ "date": "2026-12-27"
+}

@@ -34,7 +34,8 @@ SCHOOLS4 = [
     {'name': '佳木斯大学', 'code': '10222', 'agent': 'Q→S3', 'status': 'running'},
     {'name': '广东外语外贸大学', 'code': '11846', 'agent': 'Q', 'status': 'done', 'rows': 218, 'mig': '0242'},
     {'name': '广西医科大学', 'code': '10598', 'agent': 'Q→S3', 'status': 'running'},
-    {'name': '安徽师范大学', 'code': '10370', 'agent': 'Q', 'status': 'done', 'rows': 122, 'mig': '0244'},
+    {'name': '安徽师范大学', 'code': '10370', 'agent': 'Q', 'status': 'done', 'rows': 127, 'mig': '0244',
+     'note': 'agent改已应用迁移+5行, 已重放同步(122→127)'},
     # R 组（迁移 0250-0259）
     {'name': '燕山大学', 'code': '10216', 'agent': 'R', 'status': 'skip', 'note': '公示撤页'},
     {'name': '武汉科技大学', 'code': '10488', 'agent': 'R2', 'status': 'done', 'rows': 26, 'mig': '0251'},
