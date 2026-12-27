@@ -1,0 +1,13 @@
+2026-12-28 采集: 学院级PDF双端拼接
+  dqxy_fushi_gonggao.pdf https://dqxy.lzjtu.edu.cn/__local/7/0D/1D/66F233F877EB06339A4C819F9E5_FB1CFD0B_B1CEF.pdf
+  dqxy_luqu_1v.pdf https://dqxy.lzjtu.edu.cn/__local/5/09/74/C017F3F87EA00B3FE66396680E1_9CD8D819_2FF2C.pdf
+  tmgc_fushi_xize.pdf / tmgc_luqu_1v.pdf (tmgcxy.lzjtu.edu.cn __local)
+  jdxy_fushi_online.pdf https://jdxy.lzjtu.edu.cn/__local/B/27/4E/BFC2B83C961231E065F39EBED6A_561C99C8_7D80C.pdf
+  jdxy_fushi_offline.pdf https://jdxy.lzjtu.edu.cn/__local/6/64/6A/67C7CD93CF061D01B496CA1C0F1_7B7D0C31_C3ACC.pdf
+  jdxy_luqu_1v.pdf https://jdxy.lzjtu.edu.cn/__local/4/91/7A/C19CCE1EE62742356B93A0E4A0F_0C6B18CC_7B8BC.pdf
+  xnyxy_fushi_xize.pdf https://xnyxy.lzjtu.edu.cn/__local/7/30/7A/915ED78ACCDB5D1517566BA06EB_83531DC8_61913.pdf
+  xnyxy_luqu_1v.pdf https://xnyxy.lzjtu.edu.cn/__local/4/07/5A/D36BCA629A551D21F9A7054EDB2_B8168ED2_2F947.pdf
+  wy_fushi_xize.pdf https://wy.lzjtu.edu.cn/__local/B/77/1A/73644534F0AEC80C69C79836CA6_1A2CBBBA_218F4.pdf
+  wy_luqu_1v.pdf https://wy.lzjtu.edu.cn/__local/1/5D/3E/F628C15FBDA81F1893F5608679D_AA921756_F69C.pdf
+  届次鉴定: 全部考生编号第6位=6 (2026届); 弃用旧届次文件: yjsc __local/C/F5/0E (2025届邮寄名单,第6位=5)、__local/F/EB/EA (2020届校级名单,第6位=0)
+  未采用(缺复试端): hgxweb/jzxy/slxy/ysxy/jjgl/mks/dxxy(缺录取端)/jtys/hgxy/cdxy/wenxue/mse/swyzy/MBA — .htm页面WAF412封锁

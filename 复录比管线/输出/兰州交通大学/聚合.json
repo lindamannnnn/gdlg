@@ -1,0 +1,74 @@
+{
+ "rep": [
+  "兰州交通大学: 复试 630 / 拟录取 525（其中可识别调剂 0）→ 全校复录比 1.20"
+ ],
+ "problems": {
+  "year": [],
+  "fetch": [],
+  "verify": []
+ },
+ "dropped": {},
+ "zero_fushi_groups": {},
+ "agg": {
+  "('自动化与电气工程学院', '', '', '')": {
+   "fushi": 191,
+   "luqu": 146,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('土木工程学院', '', '', '')": {
+   "fushi": 172,
+   "luqu": 164,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '080201', '机械制造及其自动化', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '080204', '车辆工程', '')": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '080701', '工程热物理', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '085802', '动力工程', '')": {
+   "fushi": 12,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '085501', '机械工程', '')": {
+   "fushi": 119,
+   "luqu": 95,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('机电工程学院', '085502', '车辆工程', '')": {
+   "fushi": 61,
+   "luqu": 53,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('新能源与动力工程学院', '', '', '')": {
+   "fushi": 53,
+   "luqu": 36,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '', '')": {
+   "fushi": 13,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ }
+}

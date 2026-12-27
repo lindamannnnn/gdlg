@@ -1,0 +1,374 @@
+{
+ "rep": [
+  "中南民族大学: 复试 242 / 拟录取 244（其中可识别调剂 0）→ 全校复录比 0.99"
+ ],
+ "problems": {
+  "parse": [],
+  "fetch": [
+   "页面失败 https://www.scuec.edu.cn/fxy/info/1061/2770.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/fxy/info/1061/2781.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/mz2025/info/1045/2359.htm: Can't find workbook in OLE2 compound document",
+   "页面失败 https://www.scuec.edu.cn/gggl/info/1103/7599.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/gggl/info/1103/7604.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/economics/info/1045/3189.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/economics/info/1045/3193.htm: HTTP Error 404: Not Found",
+   "页面失败 https://dxxy.scuec.edu.cn/info/1015/3304.htm: HTTP Error 404: Not Found",
+   "页面失败 https://dxxy.scuec.edu.cn/info/1015/3306.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/hxx/info/1040/5065.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/hxx/info/1040/5070.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/jky/info/1167/5773.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/jky/info/1167/5778.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/smkx/info/1035/3948.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/smkx/info/1035/3955.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/wyxy/info/1037/4719.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/wyxy/info/1037/4721.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/art/info/1011/4600.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/art/info/1011/4618.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/mkszyxy/info/1052/5290.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/mkszyxy/info/1052/5293.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/som/info/1057/6581.htm: File contains no valid workbook part",
+   "页面失败 https://www.scuec.edu.cn/yxy/info/1002/3485.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/yxy/info/1002/3493.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/musicdancing/info/1052/3028.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/musicdancing/info/1052/3030.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/jyxy/info/1036/3280.htm: Can't find workbook in OLE2 compound document",
+   "页面失败 https://www.scuec.edu.cn/zhxy/info/1032/4222.htm: HTTP Error 404: Not Found",
+   "页面失败 https://www.scuec.edu.cn/zhxy/info/1032/4224.htm: HTTP Error 404: Not Found"
+  ],
+  "year": [
+   "105248000000006",
+   "105248000000044",
+   "105248000000038",
+   "105208666603817",
+   "104868106014087",
+   "105248000000028",
+   "105208666605010",
+   "102768210602375",
+   "100538210020941",
+   "105248000000045",
+   "100538210144964",
+   "105208666612665",
+   "105248000000002",
+   "104228510907520",
+   "105208666616102",
+   "105208666609867",
+   "105118126413450",
+   "105208666604151",
+   "106108030100209",
+   "105208666604189",
+   "104868106005033",
+   "105208666615653",
+   "105248000000037",
+   "105248000000016",
+   "105248000000135",
+   "105248000000104",
+   "105248000000162",
+   "105248000000063",
+   "105248000000057",
+   "105248000000172",
+   "105248000000133",
+   "105248000000098",
+   "100538260102734",
+   "106108035100460",
+   "105208666601600",
+   "105208666601520",
+   "106528351011141",
+   "104878000103530",
+   "104878000103746",
+   "104868106005244",
+   "105208666601985",
+   "105208666601561",
+   "100038066013409",
+   "105248000000209",
+   "105248000000242",
+   "104868106015102",
+   "104868106005506",
+   "104868106005384",
+   "106528301062200",
+   "105208666601165",
+   "105208666606923",
+   "105208666601044",
+   "105208666615650",
+   "100028612118560",
+   "102768263803543",
+   "106528351021650",
+   "106528301050244",
+   "106528351021686",
+   "104868106014292",
+   "101408007005638",
+   "104868106014997",
+   "105208666601381",
+   "105248000000179",
+   "105248000000256"
+  ],
+  "verify": [
+   "全校拟录取(244) > 复试(242)，名单可能不全或口径错位"
+  ]
+ },
+ "per_page": {
+  "https://www.scuec.edu.cn/mz2025/info/1045/2362.htm": {
+   "college": "民族学与社会学学院",
+   "role": "luqu",
+   "rows": 47,
+   "fushi": 23,
+   "luqu": 24
+  },
+  "https://www.scuec.edu.cn/literature/info/1067/6594.htm": {
+   "college": "文学与新闻传播学院",
+   "role": "fushi",
+   "rows": 16,
+   "fushi": 16,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/literature/info/1067/6605.htm": {
+   "college": "文学与新闻传播学院",
+   "role": "luqu",
+   "rows": 48,
+   "fushi": 24,
+   "luqu": 24
+  },
+  "https://www.scuec.edu.cn/som/info/1057/6589.htm": {
+   "college": "管理学院",
+   "role": "luqu",
+   "rows": 68,
+   "fushi": 34,
+   "luqu": 34
+  },
+  "https://www.scuec.edu.cn/syxy/info/1296/4376.htm": {
+   "college": "生物医学工程学院",
+   "role": "fushi",
+   "rows": 25,
+   "fushi": 25,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/syxy/info/1297/4377.htm": {
+   "college": "生物医学工程学院",
+   "role": "luqu",
+   "rows": 61,
+   "fushi": 30,
+   "luqu": 31
+  },
+  "https://www.scuec.edu.cn/math/info/1038/3480.htm": {
+   "college": "数学与统计学学院",
+   "role": "fushi",
+   "rows": 28,
+   "fushi": 28,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/math/info/1038/3485.htm": {
+   "college": "数学与统计学学院",
+   "role": "luqu",
+   "rows": 56,
+   "fushi": 28,
+   "luqu": 28
+  },
+  "https://www.scuec.edu.cn/tyxy/info/1136/2033.htm": {
+   "college": "体育学院",
+   "role": "fushi",
+   "rows": 15,
+   "fushi": 15,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/tyxy/info/1136/2037.htm": {
+   "college": "体育学院",
+   "role": "luqu",
+   "rows": 29,
+   "fushi": 14,
+   "luqu": 15
+  },
+  "https://www.scuec.edu.cn/jyxy/info/1036/3283.htm": {
+   "college": "教育学院",
+   "role": "luqu",
+   "rows": 113,
+   "fushi": 56,
+   "luqu": 57
+  },
+  "https://www.scuec.edu.cn/gttyjy/info/1040/2844.htm": {
+   "college": "中华民族共同体学院",
+   "role": "fushi",
+   "rows": 1,
+   "fushi": 1,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/gttyjy/info/1040/2857.htm": {
+   "college": "中华民族共同体学院",
+   "role": "luqu",
+   "rows": 2,
+   "fushi": 1,
+   "luqu": 1
+  },
+  "https://www.scuec.edu.cn/__local/D/02/43/08556A1C5095FB03569E2E6C0DF_411346DE_555F.xlsx": {
+   "college": "法学院",
+   "role": "extra",
+   "rows": 0,
+   "fushi": 0,
+   "luqu": 0
+  },
+  "https://www.scuec.edu.cn/hcxy/info/1082/4045.htm": {
+   "college": "化学与材料科学学院",
+   "role": "extra",
+   "rows": 60,
+   "fushi": 30,
+   "luqu": 30
+  }
+ },
+ "dropped": {
+  "('民族学与社会学学院', '030301', '社会学', '全日制')": {
+   "fushi": 7,
+   "luqu": 8,
+   "tiaoji": 0
+  },
+  "('教育学院', '045400', '应用心理', '全日制')": {
+   "fushi": 16,
+   "luqu": 17,
+   "tiaoji": 0
+  }
+ },
+ "zero_fushi_groups": {},
+ "agg": {
+  "('民族学与社会学学院', '030303', '人类学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('民族学与社会学学院', '030400', '民族学', '全日制')": {
+   "fushi": 12,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('民族学与社会学学院', '035200', '社会工作', '全日制')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学与新闻传播学院', '050100', '中国语言文学', '全日制')": {
+   "fushi": 24,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('管理学院', '120200', '120200', '全日制')": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('管理学院', '125100', '工商管理', '非全日制')": {
+   "fushi": 30,
+   "luqu": 30,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生物医学工程学院', '077700', '生物医学工程', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生物医学工程学院', '085409', '生物医学工程', '')": {
+   "fushi": 30,
+   "luqu": 30,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学学院', '025200', '应用统计', '全日制')": {
+   "fushi": 13,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学学院', '070104', '应用数学', '全日制')": {
+   "fushi": 14,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学学院', '070105', '运筹学与控制论', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '045200', '体育', '全日制')": {
+   "fushi": 15,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育学院', '040100', '教育学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育学院', '045114', '现代教育技术', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育学院', '045115', '小学教育', '全日制')": {
+   "fushi": 33,
+   "luqu": 33,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育学院', '045116', '心理健康教育', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('教育学院', '045115', '小学教育', '非全日制')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('中华民族共同体学院', '0304J1', '中华民族共同体学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '070301', '无机化学', '全日制')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '070302', '分析化学', '全日制')": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '070303', '有机化学', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '070304', '物理化学', '全日制')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '070305', '高分子化学与物理', '全日制')": {
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学与材料科学学院', '085600', '材料与化工', '全日制')": {
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ }
+}

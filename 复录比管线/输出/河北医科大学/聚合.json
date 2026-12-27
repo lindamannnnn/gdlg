@@ -1,0 +1,347 @@
+{
+ "groups": {
+  "|071010|生物化学与分子生物学|全日制": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0
+  },
+  "|100100|基础医学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100102|免疫学|全日制": {
+   "fushi": 31,
+   "luqu": 21,
+   "luqu_tiaoji": 0
+  },
+  "|100103|病原生物学|全日制": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0
+  },
+  "|100104|病理学与病理生理学|全日制": {
+   "fushi": 14,
+   "luqu": 14,
+   "luqu_tiaoji": 0
+  },
+  "|1001Z1|医学生物化学与分子生物学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|1001Z4|医学教育学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100201|内科学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|100202|儿科学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100204|神经病学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100205|精神病与精神卫生学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100206|皮肤病与性病学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100207|影像医学与核医学|全日制": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0
+  },
+  "|100208|临床检验诊断学|全日制": {
+   "fushi": 12,
+   "luqu": 8,
+   "luqu_tiaoji": 0
+  },
+  "|100210|外科学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|100212|眼科学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100213|耳鼻咽喉科学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100214|肿瘤学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100217|麻醉学|全日制": {
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0
+  },
+  "|100218|急诊医学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100300|口腔医学|全日制": {
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0
+  },
+  "|100401|流行病与卫生统计学|全日制": {
+   "fushi": 30,
+   "luqu": 26,
+   "luqu_tiaoji": 0
+  },
+  "|100402|劳动卫生与环境卫生学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100403|营养与食品卫生学|全日制": {
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0
+  },
+  "|100405|卫生毒理学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|1004Z2|社会医学与卫生事业管理学|全日制": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0
+  },
+  "|1004Z3|卫生检验与检疫|全日制": {
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0
+  },
+  "|100601|中西医结合基础|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|100701|药物化学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|100702|药剂学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|100703|生药学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|100704|药物分析学|全日制": {
+   "fushi": 9,
+   "luqu": 9,
+   "luqu_tiaoji": 0
+  },
+  "|100706|药理学|全日制": {
+   "fushi": 18,
+   "luqu": 16,
+   "luqu_tiaoji": 0
+  },
+  "|1007Z1|临床药学|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|1007Z2|生物与智能医药|全日制": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0
+  },
+  "|101100|护理学|全日制": {
+   "fushi": 5,
+   "luqu": 3,
+   "luqu_tiaoji": 0
+  },
+  "|101200|法医学|全日制": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0
+  },
+  "|105101|内科学|全日制": {
+   "fushi": 289,
+   "luqu": 203,
+   "luqu_tiaoji": 0
+  },
+  "|105102|儿科学|全日制": {
+   "fushi": 25,
+   "luqu": 19,
+   "luqu_tiaoji": 0
+  },
+  "|105104|神经病学|全日制": {
+   "fushi": 86,
+   "luqu": 71,
+   "luqu_tiaoji": 0
+  },
+  "|105105|精神病与精神卫生学|全日制": {
+   "fushi": 9,
+   "luqu": 6,
+   "luqu_tiaoji": 0
+  },
+  "|105106|皮肤病与性病学|全日制": {
+   "fushi": 11,
+   "luqu": 8,
+   "luqu_tiaoji": 0
+  },
+  "|105107|急诊医学|全日制": {
+   "fushi": 45,
+   "luqu": 31,
+   "luqu_tiaoji": 0
+  },
+  "|105108|重症医学|全日制": {
+   "fushi": 36,
+   "luqu": 24,
+   "luqu_tiaoji": 0
+  },
+  "|105109|全科医学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|105110|康复医学与理疗学|全日制": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0
+  },
+  "|105111|外科学|全日制": {
+   "fushi": 226,
+   "luqu": 168,
+   "luqu_tiaoji": 0
+  },
+  "|105112|儿外科学|全日制": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0
+  },
+  "|105113|骨科学|全日制": {
+   "fushi": 77,
+   "luqu": 53,
+   "luqu_tiaoji": 0
+  },
+  "|105115|妇产科学|全日制": {
+   "fushi": 41,
+   "luqu": 41,
+   "luqu_tiaoji": 0
+  },
+  "|105116|眼科学|全日制": {
+   "fushi": 43,
+   "luqu": 28,
+   "luqu_tiaoji": 0
+  },
+  "|105117|耳鼻咽喉科学|全日制": {
+   "fushi": 26,
+   "luqu": 18,
+   "luqu_tiaoji": 0
+  },
+  "|105118|麻醉学|全日制": {
+   "fushi": 46,
+   "luqu": 32,
+   "luqu_tiaoji": 0
+  },
+  "|105119|临床病理|全日制": {
+   "fushi": 14,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|105121|肿瘤学|全日制": {
+   "fushi": 27,
+   "luqu": 18,
+   "luqu_tiaoji": 0
+  },
+  "|105122|放射肿瘤学|全日制": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0
+  },
+  "|105123|放射影像学|全日制": {
+   "fushi": 51,
+   "luqu": 33,
+   "luqu_tiaoji": 0
+  },
+  "|105124|超声医学|全日制": {
+   "fushi": 24,
+   "luqu": 16,
+   "luqu_tiaoji": 0
+  },
+  "|105125|核医学|全日制": {
+   "fushi": 15,
+   "luqu": 9,
+   "luqu_tiaoji": 0
+  },
+  "|105200|口腔医学|全日制": {
+   "fushi": 81,
+   "luqu": 56,
+   "luqu_tiaoji": 0
+  },
+  "|105300|公共卫生|全日制": {
+   "fushi": 39,
+   "luqu": 39,
+   "luqu_tiaoji": 0
+  },
+  "|105400|护理|全日制": {
+   "fushi": 9,
+   "luqu": 7,
+   "luqu_tiaoji": 0
+  },
+  "|105500|药学|全日制": {
+   "fushi": 122,
+   "luqu": 99,
+   "luqu_tiaoji": 0
+  },
+  "|105701|中医内科学|全日制": {
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0
+  },
+  "|105702|中医外科学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|105707|针灸推拿学|全日制": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0
+  },
+  "|105709|中西医结合临床|全日制": {
+   "fushi": 9,
+   "luqu": 6,
+   "luqu_tiaoji": 0
+  },
+  "|105800|医学技术|全日制": {
+   "fushi": 54,
+   "luqu": 43,
+   "luqu_tiaoji": 0
+  }
+ },
+ "fushi_total": 1673,
+ "luqu_total": 1283,
+ "problems": []
+}

@@ -1,0 +1,704 @@
+{
+ "rep": [
+  "闽南师范大学: 复试 400 / 拟录取 667（其中可识别调剂 229）→ 全校复录比 0.91"
+ ],
+ "problems": {
+  "fetch": [],
+  "parse": [],
+  "verify": [
+   "全校拟录取(667) > 复试(400)，名单可能不全或口径错位"
+  ]
+ },
+ "per_page": {
+  "https://cs.mnnu.edu.cn/info/1055/9523.htm": {
+   "college": "计算机学院",
+   "role": "fushi",
+   "rows": 10,
+   "fushi": 10,
+   "luqu": 0
+  },
+  "https://cs.mnnu.edu.cn/info/1055/9563.htm": {
+   "college": "计算机学院",
+   "role": "result_luqu",
+   "rows": 10,
+   "fushi": 0,
+   "luqu": 10
+  },
+  "https://cs.mnnu.edu.cn/info/1055/9713.htm": {
+   "college": "计算机学院",
+   "role": "tj_result",
+   "rows": 17,
+   "fushi": 0,
+   "luqu": 17
+  },
+  "https://cs.mnnu.edu.cn/info/1055/9733.htm": {
+   "college": "计算机学院",
+   "role": "tj_result",
+   "rows": 20,
+   "fushi": 0,
+   "luqu": 20
+  },
+  "https://cs.mnnu.edu.cn/info/1055/9833.htm": {
+   "college": "计算机学院",
+   "role": "tj_result",
+   "rows": 13,
+   "fushi": 0,
+   "luqu": 13
+  },
+  "https://cs.mnnu.edu.cn/info/1055/9963.htm": {
+   "college": "计算机学院",
+   "role": "tj_result",
+   "rows": 3,
+   "fushi": 0,
+   "luqu": 3
+  },
+  "https://law.mnnu.edu.cn/info/1099/8835.htm": {
+   "college": "法学院",
+   "role": "fushi",
+   "rows": 20,
+   "fushi": 20,
+   "luqu": 0
+  },
+  "https://law.mnnu.edu.cn/info/1099/8895.htm": {
+   "college": "法学院",
+   "role": "luqu",
+   "rows": 20,
+   "fushi": 0,
+   "luqu": 20
+  },
+  "https://law.mnnu.edu.cn/info/1099/9035.htm": {
+   "college": "法学院",
+   "role": "luqu",
+   "rows": 37,
+   "fushi": 0,
+   "luqu": 37
+  },
+  "https://law.mnnu.edu.cn/info/1099/9055.htm": {
+   "college": "法学院",
+   "role": "luqu",
+   "rows": 2,
+   "fushi": 0,
+   "luqu": 2
+  },
+  "https://hxxy.mnnu.edu.cn/info/1047/9573.htm": {
+   "college": "化学化工与环境学院",
+   "role": "luqu",
+   "rows": 51,
+   "fushi": 0,
+   "luqu": 51
+  },
+  "https://hxxy.mnnu.edu.cn/info/1047/9603.htm": {
+   "college": "化学化工与环境学院",
+   "role": "luqu",
+   "rows": 16,
+   "fushi": 0,
+   "luqu": 16
+  },
+  "https://hxxy.mnnu.edu.cn/info/1047/9663.htm": {
+   "college": "化学化工与环境学院",
+   "role": "luqu",
+   "rows": 2,
+   "fushi": 0,
+   "luqu": 2
+  },
+  "https://hxxy.mnnu.edu.cn/info/1047/9673.htm": {
+   "college": "化学化工与环境学院",
+   "role": "luqu",
+   "rows": 7,
+   "fushi": 0,
+   "luqu": 7
+  },
+  "https://bio.mnnu.edu.cn/info/1051/14358.htm": {
+   "college": "生物科学与技术学院",
+   "role": "result",
+   "rows": 24,
+   "fushi": 12,
+   "luqu": 12
+  },
+  "https://bio.mnnu.edu.cn/info/1051/14458.htm": {
+   "college": "生物科学与技术学院",
+   "role": "tj_result",
+   "rows": 13,
+   "fushi": 0,
+   "luqu": 13
+  },
+  "https://bio.mnnu.edu.cn/info/1051/14478.htm": {
+   "college": "生物科学与技术学院",
+   "role": "tj_result",
+   "rows": 2,
+   "fushi": 0,
+   "luqu": 2
+  },
+  "https://bio.mnnu.edu.cn/info/1051/14508.htm": {
+   "college": "生物科学与技术学院",
+   "role": "tj_result",
+   "rows": 3,
+   "fushi": 0,
+   "luqu": 3
+  },
+  "https://math.mnnu.edu.cn/info/1091/24711.htm": {
+   "college": "数学与统计学院",
+   "role": "result",
+   "rows": 54,
+   "fushi": 27,
+   "luqu": 27
+  },
+  "https://sxy.mnnu.edu.cn/info/1581/35301.htm": {
+   "college": "商学院",
+   "role": "fushi",
+   "rows": 25,
+   "fushi": 25,
+   "luqu": 0
+  },
+  "https://sxy.mnnu.edu.cn/info/1581/35281.htm": {
+   "college": "商学院",
+   "role": "result_luqu",
+   "rows": 18,
+   "fushi": 0,
+   "luqu": 18
+  },
+  "https://sxy.mnnu.edu.cn/info/1581/35251.htm": {
+   "college": "商学院",
+   "role": "tj_result",
+   "rows": 7,
+   "fushi": 0,
+   "luqu": 7
+  },
+  "https://tyxy.mnnu.edu.cn/info/1033/7079.htm": {
+   "college": "体育学院",
+   "role": "result",
+   "rows": 30,
+   "fushi": 16,
+   "luqu": 14
+  },
+  "https://tyxy.mnnu.edu.cn/info/1033/7169.htm": {
+   "college": "体育学院",
+   "role": "tj_result",
+   "rows": 3,
+   "fushi": 0,
+   "luqu": 3
+  },
+  "https://mnwh.mnnu.edu.cn/info/1012/6388.htm": {
+   "college": "闽南文化研究院",
+   "role": "result",
+   "rows": 12,
+   "fushi": 6,
+   "luqu": 6
+  },
+  "https://mnwh.mnnu.edu.cn/info/1012/6468.htm": {
+   "college": "闽南文化研究院",
+   "role": "tj_result",
+   "rows": 6,
+   "fushi": 0,
+   "luqu": 6
+  },
+  "https://marx.mnnu.edu.cn/info/1024/14542.htm": {
+   "college": "马克思主义学院",
+   "role": "result",
+   "rows": 136,
+   "fushi": 68,
+   "luqu": 68
+  },
+  "https://zwx.mnnu.edu.cn/info/1101/57753.htm": {
+   "college": "文学院",
+   "role": "result",
+   "rows": 204,
+   "fushi": 102,
+   "luqu": 102
+  },
+  "https://zwx.mnnu.edu.cn/info/1101/57853.htm": {
+   "college": "文学院",
+   "role": "tj_result",
+   "rows": 44,
+   "fushi": 0,
+   "luqu": 44
+  },
+  "https://yishu.mnnu.edu.cn/info/1094/11336.htm": {
+   "college": "艺术学院",
+   "role": "result",
+   "rows": 34,
+   "fushi": 17,
+   "luqu": 17
+  },
+  "https://yishu.mnnu.edu.cn/info/1094/11616.htm": {
+   "college": "艺术学院",
+   "role": "tj_result",
+   "rows": 6,
+   "fushi": 0,
+   "luqu": 6
+  },
+  "https://sjc.mnnu.edu.cn/info/1058/7054.htm": {
+   "college": "新闻传播学院",
+   "role": "fushi",
+   "rows": 9,
+   "fushi": 9,
+   "luqu": 0
+  },
+  "https://sjc.mnnu.edu.cn/info/1058/7074.htm": {
+   "college": "新闻传播学院",
+   "role": "luqu",
+   "rows": 9,
+   "fushi": 0,
+   "luqu": 9
+  },
+  "https://sjc.mnnu.edu.cn/info/1090/7234.htm": {
+   "college": "新闻传播学院",
+   "role": "tj_result",
+   "rows": 22,
+   "fushi": 0,
+   "luqu": 22
+  },
+  "https://sjc.mnnu.edu.cn/info/1090/7324.htm": {
+   "college": "新闻传播学院",
+   "role": "tj_result",
+   "rows": 4,
+   "fushi": 0,
+   "luqu": 4
+  },
+  "https://dfl.mnnu.edu.cn/info/1018/7396.htm": {
+   "college": "外国语学院",
+   "role": "fushi",
+   "rows": 60,
+   "fushi": 60,
+   "luqu": 0
+  },
+  "https://dfl.mnnu.edu.cn/info/1018/7426.htm": {
+   "college": "外国语学院",
+   "role": "result_luqu",
+   "rows": 51,
+   "fushi": 0,
+   "luqu": 51
+  },
+  "https://dfl.mnnu.edu.cn/info/1018/7476.htm": {
+   "college": "外国语学院",
+   "role": "tj_result",
+   "rows": 7,
+   "fushi": 0,
+   "luqu": 7
+  },
+  "https://wxxy.mnnu.edu.cn/info/1032/10190.htm": {
+   "college": "物理与信息工程学院",
+   "role": "result",
+   "rows": 56,
+   "fushi": 28,
+   "luqu": 28
+  }
+ },
+ "dropped": {},
+ "agg": {
+  "('计算机学院', '', '计算机技术', '')": {
+   "fushi": 4,
+   "luqu": 21,
+   "luqu_tiaoji": 17,
+   "luqu_unknown_id": 0
+  },
+  "('计算机学院', '', '大数据技术与工程', '')": {
+   "fushi": 1,
+   "luqu": 11,
+   "luqu_tiaoji": 10,
+   "luqu_unknown_id": 0
+  },
+  "('计算机学院', '', '密码', '')": {
+   "fushi": 5,
+   "luqu": 20,
+   "luqu_tiaoji": 15,
+   "luqu_unknown_id": 0
+  },
+  "('计算机学院', '', '计算机应用技术', '')": {
+   "fushi": 0,
+   "luqu": 8,
+   "luqu_tiaoji": 8,
+   "luqu_unknown_id": 0
+  },
+  "('计算机学院', '', '网络与信息安全', '')": {
+   "fushi": 0,
+   "luqu": 3,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '社会工作', '')": {
+   "fushi": 20,
+   "luqu": 29,
+   "luqu_tiaoji": 9,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律（非法学）', '')": {
+   "fushi": 0,
+   "luqu": 14,
+   "luqu_tiaoji": 14,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '', '法律（法学）', '')": {
+   "fushi": 0,
+   "luqu": 16,
+   "luqu_tiaoji": 16,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '无机化学', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '分析化学', '')": {
+   "fushi": 0,
+   "luqu": 22,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '有机化学', '')": {
+   "fushi": 0,
+   "luqu": 6,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '物理化学', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '环境化学', '')": {
+   "fushi": 0,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '材料与化工', '')": {
+   "fushi": 0,
+   "luqu": 5,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '学科教学（化学）', '')": {
+   "fushi": 0,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '环境工程', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '科学与技术教育', '')": {
+   "fushi": 0,
+   "luqu": 5,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('化学化工与环境学院', '', '备注：1.复试总成绩=初试成绩÷5×60%+复试成绩×40%', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 1
+  },
+  "('化学化工与环境学院', '', '2.根据闽南师范大学化学化工与环境学院2026年硕士研究生复试录取工作实施细则第十二项录取办法中的第4条不予录取情况：复试成绩不及格（60分以下）者不予录取；', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 1
+  },
+  "('化学化工与环境学院', '', '3.未被拟录取考生名单未列出', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 1
+  },
+  "('生物科学与技术学院', '', '学科教学（生物）', '')": {
+   "fushi": 4,
+   "luqu": 7,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('生物科学与技术学院', '', '风景园林 01方向：大地景观规划与生态修复', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生物科学与技术学院', '', '风景园林 02方向：闽台园林植物与应用', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('生物科学与技术学院', '', '生物与医药', '')": {
+   "fushi": 4,
+   "luqu": 12,
+   "luqu_tiaoji": 8,
+   "luqu_unknown_id": 0
+  },
+  "('生物科学与技术学院', '', '风景园林', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '基础数学', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '计算数学', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '学科教学（数学）', '')": {
+   "fushi": 15,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '应用数学', '')": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '应用统计', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('数学与统计学院', '', '运筹学与控制论', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('商学院', '', '旅游管理', '')": {
+   "fushi": 21,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('商学院', '', '国际商务', '')": {
+   "fushi": 4,
+   "luqu": 11,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '', '体育教学', '')": {
+   "fushi": 14,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '', '社会体育指导', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('体育学院', '', '学科教学（体育）', '')": {
+   "fushi": 0,
+   "luqu": 3,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('闽南文化研究院', '', '闽南民俗文化与民间文艺', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('闽南文化研究院', '', '闽南文化与家族社会', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('闽南文化研究院', '0501Z1', '闽南民俗文化与民间文艺', '')": {
+   "fushi": 0,
+   "luqu": 4,
+   "luqu_tiaoji": 4,
+   "luqu_unknown_id": 0
+  },
+  "('闽南文化研究院', '0501Z2', '闽南文化与家族社会', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('闽南文化研究院', '注：采取分数优先办法，如果考生的总成绩完全相同而招生计划有限，则比较初试总成绩，成绩高者被录取；如果初试总成绩相同，则比较满分大于100分的单科成绩之和，成绩之和高者被录取；如果满分大于100分的单科成绩之和再相同，则比较满分100分的单科成绩之和，成绩之和高者被录取。\\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 专业素质和能力测试×55%+综合素质及能力测试×30%+外语测试×15%；\\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 总成绩=初试成绩÷5×60％+复试成绩（百分制）×40％（保留两位小数）。', '注：采取分数优先办法，如果考生的总成绩完全相同而招生计划有限，则比较初试总成绩，成绩高者被录取；如果初试总成绩相同，则比较满分大于100分的单科成绩之和，成绩之和高者被录取；如果满分大于100分的单科成绩之和再相同，则比较满分100分的单科成绩之和，成绩之和高者被录取。\\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 专业素质和能力测试×55%+综合素质及能力测试×30%+外语测试×15%；\\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 \\xa0 总成绩=初试成绩÷5×60％+复试成绩（百分制）×40％（保留两位小数）。', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 1
+  },
+  "('马克思主义学院', '', '马克思主义基本原理', '')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '马克思主义中国化研究', '')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '中国近现代史基本问题研究', '')": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '思想政治教育', '')": {
+   "fushi": 22,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '', '学科教学（思政）', '')": {
+   "fushi": 32,
+   "luqu": 32,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '汉语言文字学', '')": {
+   "fushi": 3,
+   "luqu": 8,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '国际中文教育', '')": {
+   "fushi": 1,
+   "luqu": 20,
+   "luqu_tiaoji": 19,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '中国古典文献学', '')": {
+   "fushi": 1,
+   "luqu": 4,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '中国古代文学', '')": {
+   "fushi": 8,
+   "luqu": 15,
+   "luqu_tiaoji": 7,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '比较文学与世界文学', '')": {
+   "fushi": 2,
+   "luqu": 7,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '文艺学', '')": {
+   "fushi": 1,
+   "luqu": 4,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '中国现当代文学', '')": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '学科教学（语文）', '')": {
+   "fushi": 76,
+   "luqu": 76,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文学院', '', '语言学及应用语言学', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('艺术学院', '', '美术与书法', '')": {
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('艺术学院', '', '学科教学（美术）', '')": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('艺术学院', '', '音乐', '')": {
+   "fushi": 6,
+   "luqu": 9,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('艺术学院', '', '学科教学（音乐）', '')": {
+   "fushi": 0,
+   "luqu": 3,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('新闻传播学院', '', '新闻与传播', '')": {
+   "fushi": 8,
+   "luqu": 26,
+   "luqu_tiaoji": 18,
+   "luqu_unknown_id": 0
+  },
+  "('新闻传播学院', '', '出版', '')": {
+   "fushi": 1,
+   "luqu": 6,
+   "luqu_tiaoji": 5,
+   "luqu_unknown_id": 0
+  },
+  "('新闻传播学院', '', '传播学', '')": {
+   "fushi": 0,
+   "luqu": 1,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('新闻传播学院', '', '新闻传播学', '')": {
+   "fushi": 0,
+   "luqu": 2,
+   "luqu_tiaoji": 2,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '学科教学（英语）', '')": {
+   "fushi": 51,
+   "luqu": 42,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '英语笔译', '')": {
+   "fushi": 6,
+   "luqu": 12,
+   "luqu_tiaoji": 6,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '', '英语口译', '')": {
+   "fushi": 3,
+   "luqu": 4,
+   "luqu_tiaoji": 1,
+   "luqu_unknown_id": 0
+  },
+  "('物理与信息工程学院', '', '学科教学（物理）', '')": {
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('物理与信息工程学院', '', '新一代电子信息技术（含量子技术等）', '')": {
+   "fushi": 11,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('物理与信息工程学院', '', '人工智能', '')": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ }
+}

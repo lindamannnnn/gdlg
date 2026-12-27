@@ -1,0 +1,21 @@
+{
+ "school": "沈阳农业大学",
+ "code": "10157",
+ "status": "skip",
+ "reason": "一志愿拟录取名单PDF(8664页附件)公示期满后被撤下, 多方镜像/存档均无副本; 仅有一志愿复试名单1693人, 缺录取端无法成组",
+ "tried_urls": [
+  "https://grs.syau.edu.cn/info/1118/8659.htm",
+  "https://grs.syau.edu.cn/info/1118/8664.htm",
+  "https://grs.syau.edu.cn/info/1118/8685.htm",
+  "https://web.archive.org/web/2026/https://grs.syau.edu.cn/info/1118/8664.htm",
+  "https://archive.ph/newest/https://grs.syau.edu.cn/info/1118/8664.htm",
+  "https://www.chinakaoyan.com/info/article/id/671159.shtml",
+  "https://www.offcn.com/kaoyan/2026/0724/292370.html",
+  "https://kaoyan.koolearn.com/20260408/1939699.html",
+  "https://www.axtky.com/news/202605/3217.html",
+  "http://download.chinakaoyan.com/list-school-717.html",
+  "ima.qq.com/wiki (付费知识库, 不可访问)"
+ ],
+ "fushi_total": 1693,
+ "mig": null
+}
