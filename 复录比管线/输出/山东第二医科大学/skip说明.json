@@ -1,0 +1,31 @@
+{
+ "school": "山东第二医科大学",
+ "code": "10438",
+ "status": "skip",
+ "原因": "校研究生院及各二级学院2026年复试名单、一志愿/调剂拟录取名单公示均已结束，正文与附件被系统整体撤下（页面仅剩'公示已结束'），复试端与录取端完整名单均无法获取；第三方镜像不可用：educity仅展示前10行且考生编号打码并引导付费小程序、htkaoyan为OCR残缺文本（编号截断含字母）、ima.qq.com知识库PDF需付费订阅（playwright渲染确认'剩余内容请订阅知识库后查看'）、研究生硕士网附件付费下载。无法凑齐任一（学院,专业）的复试+录取配对，按质量红线不产出。",
+ "试过的URL": [
+  "https://yjshb.sdsmu.edu.cn/yjszsxxw/2026/0331/c9465a163325/page.htm (一志愿拟录取,公示已结束)",
+  "https://yjshb.sdsmu.edu.cn/yjszsxxw/2026/0420/c9465a163972/page.htm (调剂拟录取,公示已结束)",
+  "https://yjshb.wfmc.edu.cn/yjszsxxw/zslqxxgs/list.htm (录取信息公示列表)",
+  "https://yxxy.sdsmu.edu.cn/2026/0323/c1259a163011/page.htm (药学院一志愿复试名单,公示已结束)",
+  "https://kqyxy.sdsmu.edu.cn/_t146/2026/0323/c734a162996/page.htm (口腔医学院,公示已结束)",
+  "https://lcyxy.sdsmu.edu.cn (临床医学院调剂复试名单,公示已结束)",
+  "https://www.educity.cn/kyyy/5511527.html (调剂名单镜像,仅10行+打码)",
+  "https://www.htkaoyan.com/nd.jsp?id=82074 (调剂名单OCR残缺)",
+  "https://ima.qq.com/wiki/?shareId=a8f54ff2...&mediaId=pdf_2c05...786184 (一志愿拟录取PDF,付费墙)",
+  "https://www.yanshuoshi.com (研究生硕士网,附件付费)"
+ ],
+ "已存原始件": [
+  "yzy_luqu_page.html",
+  "tiaoji_luqu_page.html",
+  "yzy_luqu_live.html",
+  "tiaoji_luqu_live.html",
+  "lcyxy_tiaoji2_page.html",
+  "lcyxy_tzgg.html",
+  "yss_fsmd_list1-3.html",
+  "yss_yx_fushi_page.html",
+  "ima_wiki_page.html",
+  "yxxy_tzgg_list.html",
+  "yxxy_yzy_fsmd_page.html"
+ ]
+}

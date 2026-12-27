@@ -1,0 +1,739 @@
+<!doctype html>
+<html>
+<head>
+<link href="/Public/favicon.ico" type="image/x-icon" rel="shortcut icon"/>
+<meta http-equiv="Content-Type" content="text/html;charset=utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="renderer" content="webkit">
+<meta name="author" content="http://www.fractal-technology.com">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="format-detection" content="telephone=no,email=no,adress=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name=“ColumnName” content=“”>
+<meta name="ColumnDescription" content="">
+<meta name="ColumnType" content="">
+<meta name="ColumnKeywords" content="">
+<title>中国艺术研究院</title>
+<meta name="SiteName" content="中国艺术研究院">
+<meta name="SiteDomain" content="www.zgysyjy.org.cn">
+<meta name="keywords" content="中国艺术研究院" />
+<meta name="description" content="中国艺术研究院是我国唯一一所集艺术研究、艺术教育、艺术创作、非物质文化遗产保护和文化艺术智库为一体的国家级综合性学术机构。" />
+<script type="text/javascript">
+if(!window.matchMedia){
+var el = document.createElement('div');
+el.style.cssText = "position: fixed; left: 0; top: 0; width: 100%; height: 100%; background-color: #575757; z-index: 999999;";
+el.innerHTML = '<div style="position: absolute; top: 40%; left: 0; right: 0; margin: auto; width: 80%; font-family: Microsoft YaHei; font-size: 2em; font-weight: bold; text-align: center; color: #fff;">您当前使用的浏览器版本过低，<br>建议尽快升级您的浏览器，以获得更好的浏览体验！</div>';
+document.documentElement.appendChild(el);
+}
+</script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?4d59dc13e1f967d277b63d97eb924af0";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();
+</script>
+
+<script>
+var _hmt = _hmt || [];
+(function() { 
+var hm = document.createElement("script");
+hm.src = "https://hm.baidu.com/hm.js?cc0eed63ffdb026d1f1ad60b7b958b0a";
+var s = document.getElementsByTagName("script")[0];
+s.parentNode.insertBefore(hm, s);
+})();
+</script>
+<link rel="stylesheet" type="text/css" href="/Public/static/themes/css/base.min.css">
+<link rel="stylesheet" type="text/css" href="/Public/static/themes/css/base-responsive.min.css">
+<link rel="stylesheet" type="text/css" href="/Public/static/themes/css/csss.css">
+<link rel="stylesheet" type="text/css" href="/Public/static/themes/css/css.css">
+<link rel="stylesheet" href="/Public/static/themes/css/page.css">
+<script type="text/javascript" src="/Public/static/themes/js/page.js"></script>
+<script type="text/javascript" src="/Public/static/themes/js/jquery.min.js"></script>
+<script type="text/javascript" src="/Public/static/themes/js/bootstrap.min.js"></script>
+<!-- endinject -->
+</head>
+
+<body class="home">
+        <script>
+    $(function(){
+        $('.x-header .widget-area-edit-bg,.x-header .widget-area-edit-title').remove();
+        $('.x-footer .widget-area-edit-bg,.x-footer .widget-area-edit-title').remove();
+        $('.rightNav .widget-area-edit-bg,.rightNav .widget-area-edit-title').remove();
+    });
+
+    </script>
+        <style>
+    .empty-data{ width:100%; font-size:25px; padding-top:8%; padding-bottom:8%; text-align: center;}
+    </style>
+    
+    <style>
+#myalert{ display:none; }
+.recruit .block1{ height: auto}
+.layer{background:url(/Public/static/images/con_mask.png);;position:fixed;left:0;right: 0;top:0;bottom: 0;width:100%;height:100%;z-index: 1000000;}
+.layer .myalert{padding:30px;background:#fff;width:240px;position:absolute;margin-top:-100px;top:50%;left:50%;margin-left:-120px;text-align:center; z-index: 100000}
+.layer .guan{background:url(/Public/static/images/close.png) no-repeat center; display:block;width:23px;height:23px;position:absolute;top:10px;right:10px;}
+.layer .text{padding-bottom:15px;font-size:16px;color:#474747;}
+.layer .button{background:none;border:1px solid #bbbbbb;width:91px;height:29px;font:14px/100% "Microsoft YaHei", Arial, Tahoma, Helvetica, sans-serif;color: #707070;}
+</style>
+<div id="myalert" class="layer">
+    <div class="myalert">
+        <a href="javascript:;" onclick="myalert_hide();" class="guan"></a>
+        <div class="text">请输入关键字</div>
+        <a><button class="button" id="my_ok" style="cursor:pointer ;opacity: 1;transform: translateY(0px);">确定</button></a>
+    </div>
+</div>
+<script>
+function my_alert(text,callback) {
+    $('#myalert').show();
+    $('#myalert .myalert div').html(text);
+
+    $('#my_ok').click( function() {
+        $('#myalert').hide();
+
+        if (typeof(callback) == 'function') {
+            callback();
+            return false;
+        }
+    });
+}
+function myalert_hide(){
+    $('#myalert').hide();
+}
+</script>
+
+    <script>
+    $(function (){
+        //ajax请求，进入页面就触发的
+        var cid = "";
+        $.ajax({
+            url: "/searchs/column.html",
+            type: 'POST',
+            data: {
+                cid: cid
+                },
+            success: function(data){
+            }
+        });
+    });
+</script>
+
+<nav></nav>
+<div class="navbar">
+    <div class="navbar-inner">
+        <div class="container">
+            <button type="button" class="btn btn-navbar one" data-toggle="collapse" data-target=".nav-collapse">
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </button>
+            <span class="navbar-form pull-right navsearch form-inline respon one">
+                <input class="span2 navsearchinput" type="text" placeholder="">
+                <a href="javascript:;" class="search_btn"><img src="/Public/static/themes/img/search.png"></a>
+                <a>中文</a>
+                <div class="data"></div>
+                <a>EN</a>
+            </span>
+
+            <style>
+                .logo button{left: 400px !important;}
+            </style>
+            <div class="logo"><img src="/Uploads/Picture/2022/08/01/s62e7885104095.png" title="logo" alt="logo" class="logoimg" style="z-index: 999;"></div>
+            <div class="nav-collapse collapse">
+                <div class="chinglish">
+                    <span class="navbar-form pull-right navsearch form-inline">
+                      <a href="javascript:;" class="search_btn home-search-sumbmit"><img src="/Public/static/themes/img/search.png"></a>
+                      <input class="span2 navsearchinput home-search-input" type="text" placeholder="搜索" id="search">
+                    </span>
+                    <style>
+                        .header_qrcode_class .widget-area-edit-btn{left: 1131px !important;top:-50px !important;}
+                    </style>
+                    <div class="header_qrcode_class"><a  href="/matrix_qrcode.html" target="_blank" rel="noopener norefferrer" >
+	<div class="code" ></div>
+</a></div>                </div>
+                <div class="navmenu"><div class="container navbg">
+    <ul class="navs">
+                    <li >
+                <a  href="/"  >首页</a>
+                            </li>            <li class="dropdowns">
+                <a   >我院概况</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/introduction.html">我院简介</a></li><li><a  href="/current_leader.html">现任领导</a></li><li><a  href="/historyleader.html">历任领导</a></li><li><a  href="/departsetting.html">机构设置</a></li><li><a  href="/major_incident.html">大事记</a></li>                    </ul>            </li>            <li >
+                <a  href="/management.html"  >综合管理</a>
+                            </li>            <li class="dropdowns">
+                <a   >艺术研究</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/opera_research.html">戏曲研究所</a></li><li><a  href="/music_research.html">音乐研究所</a></li><li><a  href="/painting_research.html">美术研究所</a></li><li><a  href="/dance_research.html">舞蹈研究所</a></li><li><a  href="/modern_research.html">话剧研究所</a></li><li><a  href="/film_research.html">电影电视研究所</a></li><li><a  href="/red_research.html">红楼梦研究所</a></li><li><a  href="/theory_research.html">马克思主义文艺理论研究所</a></li><li><a  href="/quyi_research.html">曲艺研究所</a></li><li><a  href="/photography_research.html">摄影与数字艺术研究所</a></li><li><a  href="/architecture_research.html">建筑与公共艺术研究所</a></li><li><a  href="/china_research.html">中国文化研究所</a></li><li><a  href="/art_research.html">艺术学研究所</a></li><li><a  href="/workmanship_research.html">工艺美术研究所</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >艺术教育</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/yjsy.html">研究生院</a></li><li><a  href="/yspxzx.html">艺术培训中心</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >非遗保护</a>
+                <ul class="dropdown-menus">
+                        <li><a  onClick="a_click(this)" data-href="https://www.ihchina.cn/" href="javascript:void(0)" rel="noopener noreferrer">非遗办</a></li><li><a  href="/ytzx.html">亚太中心</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >艺术创作</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/ghy.html">国画院</a></li><li><a  href="/sfy.html">书法院</a></li><li><a  href="/yhy.html">油画院</a></li><li><a  href="/zky.html">篆刻院</a></li><li><a  href="/dsy.html">雕塑院</a></li><li><a  href="/gbhy.html">工笔画院</a></li><li><a  href="/wxysy.html">文学艺术院</a></li><li><a >艺术创作平台</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >文化艺术智库</a>
+                <ul class="dropdown-menus">
+                        <li><a >习近平文化思想研究中心文化和旅游部协同研究基地秘书处</a></li><li><a  href="/fzzl_research.html">文化发展战略研究中心</a></li><li><a  href="/single_detail/43.html">国家文化公园专家咨询委员会秘书处</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >收藏服务</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/ysywxg.html">艺术与文献馆</a></li>                    </ul>            </li>            <li class="dropdowns">
+                <a   >期刊出版</a>
+                <ul class="dropdown-menus">
+                        <li><a  href="/pub_detail/44.html">《文艺研究》杂志社</a></li><li><a  href="/pub_detail/45.html">《美术观察》杂志社</a></li><li><a  href="/pub_detail/46.html">《中国文化》杂志社</a></li><li><a  href="/pub_detail/47.html">《中国摄影家》杂志社</a></li><li><a  href="/pub_detail/48.html">《炎黄春秋》杂志社</a></li><li><a  href="/pub_detail/49.html">《中华英才》半月刊社</a></li><li><a  href="/pub_detail/50.html">《中国音乐学》编辑部</a></li><li><a  href="/pub_detail/51.html">《红楼梦学刊》编辑部</a></li><li><a  href="/pub_detail/52.html">《文艺理论与批评》编辑部</a></li><li><a  href="/pub_detail/53.html">《艺术学研究》编辑部</a></li><li><a  href="/pub_detail/54.html">《传记文学》编辑部</a></li><li><a  href="/pub_detail/55.html">《艺术评论》编辑部</a></li><li><a  href="/pub_detail/56.html">《中国非物质文化遗产》编辑部</a></li><li><a  href="/pub_detail/57.html">《戏曲研究》编辑部</a></li><li><a  href="/pub_detail/58.html">《中国艺术年鉴》编辑部</a></li><li><a  href="/pub_detail/59.html">文化艺术出版社有限公司</a></li>                    </ul>            </li>    </ul>
+</div></div>                <!--navmenu-->
+            </div>
+            <!--nav collpase-->
+        </div>
+        <!--container-->
+    </div>
+    <!--nav inner-->
+</div><!-- /.navbar -->
+<script>
+    $(function (){
+        $('.home-search-sumbmit').click(function(){
+            var keywords =$('.home-search-input').val();
+
+            if(keywords == '' || keywords == 'search...' || keywords == '.'  ){
+                my_alert("请输入搜索关键词");
+                return false;
+            }else{
+                var keys = "";
+                if(!keys){
+
+                    window.open("/searchs/keywords/" + encodeURI(keywords));
+                }else{
+                    window.location.href = "/searchs/keywords/" + encodeURI(keywords);
+                }
+            }
+        });
+        $('.home-search-input').keypress(function(e){
+            var keycode = (e.keyCode ? e.keyCode : e.which)
+            if(keycode == 13){
+                var keywords =$('.home-search-input').val();
+                if(keywords == '' || keywords == 'search...' || keywords == '.'  ){
+                    my_alert("请输入搜索关键词");
+                    return false;
+                }else{
+                    var keys = "";
+                    if(!keys){
+
+                        window.open("/searchs/keywords/" + encodeURI(keywords));
+                    }else{
+                        window.location.href = "/searchs/keywords/" + encodeURI(keywords);
+                    }
+                }
+            }
+        });
+    });
+</script>
+
+        <div class="zwch index_minh">
+    <div class="BANNERS">
+        <div class="container">
+            <div id="bannerBanner" class="bannerposition"><div class="bannerContainer">
+	<a href="#" onclick="preBanner()" class="bannerControl" style="position:absolute;top:128px;left:0;z-index:1000;">
+	    	<img src="/Public/static/themes/img/arrL.png">
+	    </a>
+	    <a href="#" onclick="nextBanner()" class="bannerControl" style="position:absolute;top:128px;right:0;z-index:1000;">
+	    	<img src="/Public/static/themes/img/arrR.png">
+	    </a>
+	    <div>
+	    	<div  class="banner banner-container" id="banner-1" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/wuxiaobang.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2026/12/16/s6b224f5542724.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>吴晓邦数字档案资源库</span>
+				    </div>
+				</div><div style="display: none" class="banner banner-container" id="banner-2" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/four_timing.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2026/12/14/s6b1f5ce7314f5.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>中国艺术研究院第四届学术提名活动</span>
+				    </div>
+				</div><div style="display: none" class="banner banner-container" id="banner-3" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/mural.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2026/10/29/s6ae3113bbb403.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>摹壁寻古 丹青致远——广胜寺《药师佛佛会图》及中国古代壁画传摹展</span>
+				    </div>
+				</div><div style="display: none" class="banner banner-container" id="banner-4" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/home_cz.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2026/03/02/s69a53e7a94112.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>伟大征程——中国艺术研究院长征主题创作实践与展览</span>
+				    </div>
+				</div><div style="display: none" class="banner banner-container" id="banner-5" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/events.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2023/09/14/s65026b707da6e.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>中国艺术研究院活动资讯</span>
+				    </div>
+				</div><div style="display: none" class="banner banner-container" id="banner-6" onmouseover="clearInterval(bannerAuto);this.style.cursor='pointer'" onmouseout="setBanner();">
+				    <a  href="/park_video.html" target="_blank" rel="noopener norefferrer"  >
+				        <img src="/Uploads/Picture/2023/09/14/s6502cd6837d2f.jpg" title="" alt="">
+				    </a>
+				    <div class="bannername">
+				        <span>国家文化公园系列视频</span>
+				    </div>
+				</div>		</div></div></div>        </div>
+    </div>
+
+    <div class="container-fluid container index">
+        <div class="row-fluid">
+            <div class="span7">
+                                <div class="row-fluid indexzhuanti">
+                    <div class="col-md-3 col-xs-6" style="margin: 0;">
+                                                        <p class="title">
+                                <a  href="/newlists.html" target="_blank" rel="noopener norefferrer">
+                                    <font style="color:black">新闻</font>
+                                </a>
+                                <span class="more">
+                                    <a  href="/newlists.html" target="_blank" rel="noopener norefferrer">
+                                        <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                                    </a>
+                                </span>
+                            </p>
+                                <div><a  href="/newlists.html" target="_blank" rel="noopener norefferrer" style="cursor:pointer;display: block;">
+<img src="/Uploads/Picture/2023/09/22/s650d278367de3.jpg" title="新闻" alt="新闻" height="120" width="100%">
+</a></div>                            <style type="text/css">
+                                .chose_class .widget-area-edit{width:1px !important;}
+                                .chose1_class .widget-area-edit{width:1px !important;}
+                                .empty_class .widget-area-edit{width:1px !important;}
+                                .chose_class .widget-area-edit-btn{display:none;}
+                                .chose1_class .widget-area-edit-btn{bottom: -45px !important;}
+                                .empty_class .widget-area-edit-btn{bottom: -112px !important;}
+                            </style>
+                                                        <div class="news_title empty_class"></div>                            
+                            <div class="newsul chose_class">    <div>
+        <span></span>
+        <div>
+                            <a title="“文脉传珍——中国艺术研究院院藏基本陈列展”开幕"  href="/new_detail/22355.html" target="_blank" rel="noopener norefferrer"  >
+                    “文脉传珍——中国艺术研究院院藏基本陈列展”开幕                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="2026年国家社科基金艺术学重大项目“中国音乐非遗基础理论体系构建研究”开题论证会在中国艺术研究院召开"  href="/new_detail/22351.html" target="_blank" rel="noopener norefferrer"  >
+                    2026年国家社科基金艺术学重大项目“中国音乐非遗基础理论体系构建研究”开题论证会在中国艺术研究院召开                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="中伊文化艺术与人工智能学术研讨会举办"  href="/new_detail/22333.html" target="_blank" rel="noopener norefferrer"  >
+                    中伊文化艺术与人工智能学术研讨会举办                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="“大河长歌——中国艺术研究院大运河国家文化公园艺术展”在京开幕"  href="/new_detail/22325.html" target="_blank" rel="noopener norefferrer"  >
+                    “大河长歌——中国艺术研究院大运河国家文化公园艺术展”在京开幕                </a>        </div>
+    </div></div>                        </div><div class="col-md-3 col-xs-6" >
+                                                        <p class="title">
+                                <a  href="/monograph.html" target="_blank" rel="noopener norefferrer">
+                                    <font style="color:black">科研</font>
+                                </a>
+                                <span class="more">
+                                    <a  href="/monograph.html" target="_blank" rel="noopener norefferrer">
+                                        <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                                    </a>
+                                </span>
+                            </p>
+                                <div><a  href="/monograph.html" target="_blank" rel="noopener norefferrer" style="cursor:pointer;display: block;">
+<img src="/Uploads/Picture/2023/05/29/s64744ecc56a64.png" title="" alt="" height="120" width="100%">
+</a></div>                            <style type="text/css">
+                                .chose_class .widget-area-edit{width:1px !important;}
+                                .chose1_class .widget-area-edit{width:1px !important;}
+                                .empty_class .widget-area-edit{width:1px !important;}
+                                .chose_class .widget-area-edit-btn{display:none;}
+                                .chose1_class .widget-area-edit-btn{bottom: -45px !important;}
+                                .empty_class .widget-area-edit-btn{bottom: -112px !important;}
+                            </style>
+                                                        <div class="news_title empty_class"></div>                            
+                            <div class="newsul chose_class">    <div>
+        <span></span>
+        <div>
+                            <a title="《以时行政：出土文献所见汉代月令制度》"  href="/monograph_detail/22261.html" target="_blank" rel="noopener norefferrer"  >
+                    《以时行政：出土文献所见汉代月令制度》                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="中国艺术研究院艺术与人文丛书（第一辑）"  href="/monograph_detail/21513.html" target="_blank" rel="noopener norefferrer"  >
+                    中国艺术研究院艺术与人文丛书（第一辑）                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="《曲艺发展论》"  href="/monograph_detail/20873.html" target="_blank" rel="noopener norefferrer"  >
+                    《曲艺发展论》                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="《成性与写意：重铸中国香学》"  href="/monograph_detail/20779.html" target="_blank" rel="noopener norefferrer"  >
+                    《成性与写意：重铸中国香学》                </a>        </div>
+    </div></div>                        </div><div class="col-md-3 col-xs-6" >
+                                                        <p class="title">
+                                <a  href="/activity.html" target="_blank" rel="noopener norefferrer">
+                                    <font style="color:black">创作</font>
+                                </a>
+                                <span class="more">
+                                    <a  href="/activity.html" target="_blank" rel="noopener norefferrer">
+                                        <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                                    </a>
+                                </span>
+                            </p>
+                                <div><a  href="/activity.html" target="_blank" rel="noopener norefferrer" style="cursor:pointer;display: block;">
+<img src="/Uploads/Picture/2022/03/29/s6242a093782b3.jpg" title="" alt="" height="120" width="100%">
+</a></div>                            <style type="text/css">
+                                .chose_class .widget-area-edit{width:1px !important;}
+                                .chose1_class .widget-area-edit{width:1px !important;}
+                                .empty_class .widget-area-edit{width:1px !important;}
+                                .chose_class .widget-area-edit-btn{display:none;}
+                                .chose1_class .widget-area-edit-btn{bottom: -45px !important;}
+                                .empty_class .widget-area-edit-btn{bottom: -112px !important;}
+                            </style>
+                                                        <div class="news_title empty_class"></div>                            
+                            <div class="newsul chose_class">    <div>
+        <span></span>
+        <div>
+                            <a title="时代的生力——中国艺术研究院青年艺术家推荐计划汇报展"  href="/vitality.html" target="_blank" rel="noopener norefferrer"  >
+                    时代的生力——中国艺术研究院青年艺术家推荐计划汇报展                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="隽笔行笺——管峻书法作品展"  href="/creative_detail/8049.html" target="_blank" rel="noopener norefferrer"  >
+                    隽笔行笺——管峻书法作品展                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="真心独朗——杨涛书法作品展"  href="/creative_detail/8050.html" target="_blank" rel="noopener norefferrer"  >
+                    真心独朗——杨涛书法作品展                </a>        </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                            <a title="骨韵之象——陈海良书法作品展"  href="/creative_detail/8048.html" target="_blank" rel="noopener norefferrer"  >
+                    骨韵之象——陈海良书法作品展                </a>        </div>
+    </div></div>                        </div><div class="col-md-3 col-xs-6" >
+                                                        <p class="title">
+                                <a  href="/scholar.html" target="_blank" rel="noopener norefferrer">
+                                    <font style="color:black">专家</font>
+                                </a>
+                                <span class="more">
+                                    <a  href="/scholar.html" target="_blank" rel="noopener norefferrer">
+                                        <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                                    </a>
+                                </span>
+                            </p>
+                                <div><a  href="/scholar.html" target="_blank" rel="noopener norefferrer" style="cursor:pointer;display: block;">
+<img src="/Uploads/Picture/2022/03/29/s6242a7238ec4b.jpg" title="" alt="" height="120" width="100%">
+</a></div>                            <style type="text/css">
+                                .chose_class .widget-area-edit{width:1px !important;}
+                                .chose1_class .widget-area-edit{width:1px !important;}
+                                .empty_class .widget-area-edit{width:1px !important;}
+                                .chose_class .widget-area-edit-btn{display:none;}
+                                .chose1_class .widget-area-edit-btn{bottom: -45px !important;}
+                                .empty_class .widget-area-edit-btn{bottom: -112px !important;}
+                            </style>
+                                                        <div class="news_title empty_class"></div>                            
+                            <div class="newsul chose_class">    <div>
+        <span></span>
+        <div>
+                                <a title="张庚"  href="/character_detail/3564.html" target="_blank" rel="noopener norefferrer"  >
+                        张庚                    </a>                    <a title="杨荫浏"  href="/character_detail/3365.html" target="_blank" rel="noopener norefferrer"  >
+                        杨荫浏                    </a>                    <a title="缪天瑞"  href="/character_detail/3318.html" target="_blank" rel="noopener norefferrer"  >
+                        缪天瑞                    </a>                    <a title="黄宾虹"  href="/character_detail/3601.html" target="_blank" rel="noopener norefferrer"  >
+                        黄宾虹                    </a>                    </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                                <a title="王朝闻 "  href="/character_detail/3527.html" target="_blank" rel="noopener norefferrer"  >
+                        王朝闻                     </a>                    <a title="郭汉城"  href="/character_detail/3513.html" target="_blank" rel="noopener norefferrer"  >
+                        郭汉城                    </a>                    <a title="周汝昌"  href="/character_detail/3329.html" target="_blank" rel="noopener norefferrer"  >
+                        周汝昌                    </a>                    <a title="冯其庸"  href="/character_detail/3783.html" target="_blank" rel="noopener norefferrer"  >
+                        冯其庸                    </a>                    </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                                <a title="葛一虹"  href="/character_detail/3512.html" target="_blank" rel="noopener norefferrer"  >
+                        葛一虹                    </a>                    <a title="陆梅林"  href="/character_detail/3382.html" target="_blank" rel="noopener norefferrer"  >
+                        陆梅林                    </a>                    <a title="李少白"  href="/character_detail/3255.html" target="_blank" rel="noopener norefferrer"  >
+                        李少白                    </a>                    <a title="资华筠"  href="/character_detail/3366.html" target="_blank" rel="noopener norefferrer"  >
+                        资华筠                    </a>                    </div>
+    </div>    <div>
+        <span></span>
+        <div>
+                                <a title="莫言"  href="/character_detail/3630.html" target="_blank" rel="noopener norefferrer"  >
+                        莫言                    </a>                    <a title="朱乐耕"  href="/character_detail/3633.html" target="_blank" rel="noopener norefferrer"  >
+                        朱乐耕                    </a>                    <a title="杨飞云"  href="/character_detail/3613.html" target="_blank" rel="noopener norefferrer"  >
+                        杨飞云                    </a>                    <a title="田黎明"  href="/character_detail/3901.html" target="_blank" rel="noopener norefferrer"  >
+                        田黎明                    </a>                    </div>
+    </div></div>                        </div>                </div>
+            </div>
+            <div class="span3 gonggao">
+                <div class="gonggaotz">
+                                        <p class="title">
+                        <a  href="/special_lists.html" target="_blank" rel="noopener norefferrer">
+                            <font style="color:black">专题</font>
+                        </a>
+                        <span class="more">
+                            
+                            <a  href="/special_lists.html" target="_blank" rel="noopener norefferrer">
+                                <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                            </a>
+                        </span>
+                    </p>
+                    <div class="newsul" style="height: 120px;">
+                        <div><a  href="/events.html" target="_blank" rel="noopener norefferrer" style="cursor:pointer;display: block;">
+<img src="/Uploads/Picture/2023/06/02/s647957718db3c.jpg" title="" alt="" height="120" width="100%">
+</a></div>                    </div>
+               
+                    <p class="title tit1">
+                        <a  href="/notice.html" target="_blank" rel="noopener norefferrer">
+                            <font style="color:black">公告通知</font>
+                        </a>
+                        <span class="more">
+                            <a  href="/notice.html" target="_blank" rel="noopener norefferrer">
+                                <img src="/Public/static/themes/img/more.png" width="18" height="18">
+                            </a>
+                        </span>
+                    </p>
+                    <div class="newsul chose1_class">
+    <div>
+        <span class="span"></span>
+        <div>
+            <a title="2026年习近平文化思想研究中心文化和旅游部协同研究基地一般项目拟立项名单公示"  href="/notice_detail/21553.html" target="_blank" rel="noopener norefferrer"  >
+                <span class="new_title">
+                    2026年习近平文化思想研究中心文化和旅游部协同研究基地一般项目拟立项名单公示                </span>
+                <span class="newstime">2026-12-10</span>
+            </a>
+        </div>
+    </div>    <div>
+        <span class="span"></span>
+        <div>
+            <a title="2026年习近平文化思想研究中心文化和旅游部协同研究基地一般项目申报公告"  href="/notice_detail/20475.html" target="_blank" rel="noopener norefferrer"  >
+                <span class="new_title">
+                    2026年习近平文化思想研究中心文化和旅游部协同研究基地一般项目申报公告                </span>
+                <span class="newstime">2026-10-15</span>
+            </a>
+        </div>
+    </div>    <div>
+        <span class="span"></span>
+        <div>
+            <a title="公告"  href="/notice_detail/20095.html" target="_blank" rel="noopener norefferrer"  >
+                <span class="new_title">
+                    公告                </span>
+                <span class="newstime">2026-09-18</span>
+            </a>
+        </div>
+    </div></div>                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 新增 -->
+<div class="pop-pc">
+    <style>
+        .pop-pc .pop-right .widget-area-edit{width: 100px !important;height: 10px !important;left:14px !important;top: -10px !important;}
+    </style>
+    <div class="pop-right"></div></div>
+<script>
+    $(function() {
+        $(".pop-pc .close1").on('click', function() {
+            $(".pop-pc").hide();
+        });
+    });
+</script>
+<script type="text/javascript">
+    $('body').attr('class','home');
+</script>
+
+    <div class="footer">
+    <div class="bottom">
+        <div class="container">
+            <div class="some" style="margin: 0px auto;">
+                <div class="row-fluid">
+                    <style type="text/css">
+                        .img2_class .widget-area-edit{width: 1px !important;}
+                        .img2_class .widget-area-edit-btn{top: -35px !important;}
+                    </style>
+                    <div class="img2_class"><div class="item" style="margin: 0;">
+	    <div class="bottomthing">
+	        <a  onClick="a_click(this)" data-href="https://lib.zgysyjy.org.cn/" href="javascript:void(0)" rel="noopener noreferrer" >
+	            <img src="/Uploads/Picture/2021/10/28/s617a433d8fa7a.png" title="" alt="">
+	        </a>
+	    </div>
+	    <div class="bottomp">
+	        <h4>
+	        	<a  onClick="a_click(this)" data-href="https://lib.zgysyjy.org.cn/" href="javascript:void(0)" rel="noopener noreferrer" > 艺术与文献馆</a>
+	        </h4>
+	    </div>
+	</div></div>                    <div class="img2_class"><div class="item">
+        <div class="bottomthing">
+            <a  href="/signdetail/12993.html" target="_blank" rel="noopener norefferrer" >
+            <img src="/Uploads/Picture/2025/07/01/s6863abfab7ede.png" title="" alt="">
+            </a>
+        </div>
+        <div class="bottomp">
+            <h4>
+                <a  href="/signdetail/12993.html" target="_blank" rel="noopener norefferrer" >
+                隐私政策</a>
+            </h4>
+        </div>
+    </div></div>
+                    <!--<div class="img2_class"><div class="item">
+        <div class="bottomthing">
+                                <a  href="/ky_list.html" target="_blank" rel="noopener norefferrer" >
+                    <img src="/Uploads/Picture/2021/10/26/s6177c2107e452.png" title="" alt="">
+                </a>
+            </div>
+            <div class="bottomp">
+                <h4><a href="javascript:;">隐私政策</a></h4>
+                <span class="more">
+                        <div class="linkdiv">
+                            <ul class="fr_link">
+                                                                <li>
+                                        <a  href="/signdetail/12993.html" target="_blank" rel="noopener norefferrer" >隐私政策</a>
+                                    </li>                            </ul>
+                        </div>
+                    </span>            </div>    </div></div>-->
+
+                    <div class="img2_class"><div class="item">
+        <div class="bottomthing">
+                                <a  href="/link_lists.html" target="_blank" rel="noopener norefferrer" >
+                    <img src="/Uploads/Picture/2021/10/28/s617a43a63d8ca.png" title="" alt="">
+                </a>
+            </div>
+            <div class="bottomp">
+                <h4><a href="javascript:;">友情链接</a></h4>
+                <span class="more">
+                        <div class="linkdiv">
+                            <ul class="fr_link">
+                                                                <li>
+                                        <a  onClick="a_click(this)" data-href="https://www.mct.gov.cn/" href="javascript:void(0)" rel="noopener noreferrer" >中华人民共和国文化和旅游部</a>
+                                    </li>                            </ul>
+                        </div>
+                    </span>            </div>    </div></div>
+                    <div class="img2_class"><div class="item">
+    <div class="bottomthing">
+        <a  href="/signdetail/8995.html" target="_blank" rel="noopener norefferrer" >
+            <img src="/Uploads/Picture/2022/09/28/s6333f66ede748.png" title="" alt="">
+        </a>
+    </div>
+    <div class="bottomp">
+            <h4><a  href="/signdetail/8995.html" target="_blank" rel="noopener norefferrer"  >著作权与<br />
+免责声明</a></h4>
+        </div></div></div>                    <div class="img2_class"><div class="item">
+	    <div class="bottomthing">
+	        <a  href="/contact_us.html" target="_blank" rel="noopener norefferrer" >
+	        	<img src="/Uploads/Picture/2021/10/28/s617a43c38a720.png" title="" alt="">
+	        </a>
+	    </div>
+	    <div class="bottomp">
+	        <h4>
+	        	<a  href="/contact_us.html" target="_blank" rel="noopener norefferrer" >
+	        		 联系我们				</a>
+	        </h4>
+	    </div>
+	</div></div>                    <div class="img2_class"><div class="item">
+	    <div class="bottomthing">
+	        <a  href="/sitemap.html" >
+			<img src="/Public/static/themes/img/index_bottom_five.png" title="" alt="">
+	        </a>
+	    </div>
+	    <div class="bottomp">
+	        <h4><a  href="/sitemap.html" >
+	         网站地图</a></h4>
+	    </div>
+	</div></div>                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="right">
+            <div>
+                <span>中国艺术研究院</span>
+                <span>版权所有</span>
+                <span>CopyRight 2014 All right reserved</span>
+            </div>
+                        <div style="margin-top: 5px;">
+                <span class="sp">备案序号：<a  onClick="a_click(this)" data-href="https://beian.miit.gov.cn/" href="javascript:void(0)" rel="noopener noreferrer" >京ICP备07504941号-1</a> </span>
+                <span class="sp"><img src="/Public/static/themes/img/pl.png" alt=""><a  onClick="a_click(this)" data-href="http://www.beian.gov.cn/portal/registersy&lt;x&gt;stemInfo?recordcode=11010502048926" href="javascript:void(0)" rel="noopener noreferrer">京公网安备：11010502048926号</a></span>
+            </div>
+            <style type="text/css">
+                .posi_class .widget-area-edit-btn{left:-100px !important; }
+            </style>
+             <div class="posi posi_class"></div>        </div>
+    </div>
+</div>
+
+    <!-- 20260304jhy -->
+ <!-- showd -->
+<link rel="stylesheet" href="/Public/static/themes/css/pop-link.css">
+<style>
+    .pop-link .box::before {
+        background: url(/Public/static/themes/images/jhy/popbg.png) center no-repeat ;background-size: 100% 100%;
+    }
+    .pop-link .box .link .l1 {
+        background-image: url(/Public/static/themes/images/jhy/png6.png);
+    }
+    .pop-link .box .link .l2 {
+        background-image: url(/Public/static/themes/images/jhy/png7.png);
+    }
+</style>
+<div class="pop-link a_href_link" >
+    <div class="box" >
+        <div class="closebtn">×</div>
+        <div class="cont">
+            <div class="tit">温馨提示</div>
+            <div class="txt">您即将离开中国艺术研究院门户网站，跳转至外部链接，请您注意个人信息<br>及财产的安全。是否继续？请选择</div>
+            <div class="link">
+                <div class="l l1" data-href="">继续</div>
+                <div class="l l2">返回</div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    
+    function a_click(obj){
+        console.log(obj);
+        var href = $(obj).data('href');
+        if(href){
+            $(".a_href_link .box .link .l1").attr("data-href", href);
+        }else{
+            $(".a_href_link .box .link .l1").attr("data-href","");
+        }
+        console.log(href);
+        $(".a_href_link").show();
+    }
+    $("#a_href").on('click', function() {
+        var href = $(this).data('href');
+        if(href){
+            $(".a_href_link .box .link .l1").attr("data-href", $(this).data("href"));
+        }else{
+            $(".a_href_link .box .link .l1").attr("data-href","");
+        }
+        console.log(href);
+        $(".a_href_link").show();
+    });
+    $(".a_href_link .box .link .l1").on('click', function() {
+        var href = $(this).attr("data-href");
+        $(".pop-link").hide();
+        if(href){
+            window.open(href, '_blank');
+        }
+    });
+    $(".pop-link .closebtn,.pop-link .box .link .l2").on('click', function() {
+        $(".pop-link").hide();
+    });
+
+</script>
+</body>
+<script type="text/javascript" src="/Public/static/themes/js/js.js"></script>
+</html>

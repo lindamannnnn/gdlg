@@ -1,0 +1,732 @@
+{
+ "agg": {
+  "('马克思主义学院', '010100', '哲学', '')": {
+   "fushi": 31,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('马克思主义学院', '030200', '政治学', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('马克思主义学院', '030500', '马克思主义理论', '')": {
+   "fushi": 88,
+   "luqu": 73,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('马克思主义学院', '045102', '学科教学（思政）', '')": {
+   "fushi": 60,
+   "luqu": 45,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('经济与工商管理学院', '020200', '应用经济学', '')": {
+   "fushi": 33,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('经济与工商管理学院', '025100', '金融', '')": {
+   "fushi": 29,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('经济与工商管理学院', '120200', '工商管理学', '')": {
+   "fushi": 6,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('经济与工商管理学院', '125100', '工商管理', '')": {
+   "fushi": 95,
+   "luqu": 120,
+   "luqu_tiaoji": 25,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('经济与工商管理学院', '125300', '会计', '')": {
+   "fushi": 52,
+   "luqu": 45,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('政治与国际关系学院', '030200', '政治学', '')": {
+   "fushi": 120,
+   "luqu": 96,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育学院', '040100', '教育学', '')": {
+   "fushi": 90,
+   "luqu": 73,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育学院', '045101', '教育管理', '')": {
+   "fushi": 36,
+   "luqu": 30,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育学院', '045115', '小学教育', '')": {
+   "fushi": 22,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育学院', '045118', '学前教育', '')": {
+   "fushi": 18,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育学院', '045119', '特殊教育', '')": {
+   "fushi": 15,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('心理学院', '040200', '心理学', '')": {
+   "fushi": 59,
+   "luqu": 49,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('心理学院', '045116', '心理健康教育', '')": {
+   "fushi": 57,
+   "luqu": 48,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('心理学院', '045400', '应用心理', '')": {
+   "fushi": 205,
+   "luqu": 165,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('文学院', '045103', '学科教学（语文）', '')": {
+   "fushi": 27,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('文学院', '045300', '国际中文教育', '')": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('文学院', '050100', '中国语言文学', '')": {
+   "fushi": 40,
+   "luqu": 31,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('语言研究所', '045300', '国际中文教育', '')": {
+   "fushi": 20,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('语言研究所', '050100', '中国语言文学', '')": {
+   "fushi": 42,
+   "luqu": 33,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('历史文化学院', '045109', '学科教学（历史）', '')": {
+   "fushi": 29,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('历史文化学院', '060200', '中国史', '')": {
+   "fushi": 80,
+   "luqu": 66,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('历史文化学院', '060300', '世界史', '')": {
+   "fushi": 30,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('外国语学院', '045108', '学科教学（英语）', '')": {
+   "fushi": 66,
+   "luqu": 51,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('外国语学院', '050200', '外国语言文学', '')": {
+   "fushi": 40,
+   "luqu": 33,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('外国语学院', '055100', '翻译', '')": {
+   "fushi": 23,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('数学与统计学学院', '025200', '应用统计', '')": {
+   "fushi": 42,
+   "luqu": 35,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('数学与统计学学院', '045104', '学科教学（数学）', '')": {
+   "fushi": 28,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('数学与统计学学院', '070100', '数学', '')": {
+   "fushi": 90,
+   "luqu": 75,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('数学与统计学学院', '071400', '统计学', '')": {
+   "fushi": 15,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('物理科学与技术学院', '045105', '学科教学（物理）', '')": {
+   "fushi": 9,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('物理科学与技术学院', '070200', '物理学', '')": {
+   "fushi": 51,
+   "luqu": 75,
+   "luqu_tiaoji": 27,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('物理科学与技术学院', '080900', '电子科学与技术', '')": {
+   "fushi": 15,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('物理科学与技术学院', '081000', '信息与通信工程', '')": {
+   "fushi": 22,
+   "luqu": 17,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('物理科学与技术学院', '085400', '电子信息', '')": {
+   "fushi": 58,
+   "luqu": 46,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('化学学院—绿色农药全国重点实验室', '045106', '学科教学（化学）', '')": {
+   "fushi": 14,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('化学学院—绿色农药全国重点实验室', '070300', '化学', '')": {
+   "fushi": 150,
+   "luqu": 122,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('化学学院—绿色农药全国重点实验室', '085600', '材料与化工', '')": {
+   "fushi": 29,
+   "luqu": 28,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('化学学院—绿色农药全国重点实验室', '090400', '植物保护', '')": {
+   "fushi": 19,
+   "luqu": 19,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('城市与环境科学学院', '045110', '学科教学（地理）', '')": {
+   "fushi": 29,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('城市与环境科学学院', '070500', '地理学', '')": {
+   "fushi": 52,
+   "luqu": 43,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('城市与环境科学学院', '085700', '资源与环境', '')": {
+   "fushi": 15,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('城市与环境科学学院', '095138', '农村发展', '')": {
+   "fushi": 49,
+   "luqu": 40,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('城市与环境科学学院', '125400', '旅游管理', '')": {
+   "fushi": 15,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('生命科学学院', '040102', '课程与教学论', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('生命科学学院', '045107', '学科教学（生物）', '')": {
+   "fushi": 18,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('生命科学学院', '071000', '生物学', '')": {
+   "fushi": 58,
+   "luqu": 47,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('生命科学学院', '071300', '生态学', '')": {
+   "fushi": 22,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('生命科学学院', '086000', '生物与医药', '')": {
+   "fushi": 41,
+   "luqu": 34,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('体育学院', '040300', '体育学', '')": {
+   "fushi": 29,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('体育学院', '045201', '体育教学', '')": {
+   "fushi": 43,
+   "luqu": 39,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('体育学院', '045202', '运动训练', '')": {
+   "fushi": 10,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('美术学院', '045113', '学科教学（美术）', '')": {
+   "fushi": 10,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('美术学院', '130100', '艺术学', '')": {
+   "fushi": 14,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('美术学院', '135600', '美术与书法', '')": {
+   "fushi": 85,
+   "luqu": 72,
+   "luqu_tiaoji": 30,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('美术学院', '135700', '设计', '')": {
+   "fushi": 18,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('美术学院', '137000', '设计学', '')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('信息管理学院', '095136', '农业工程与信息技术', '')": {
+   "fushi": 21,
+   "luqu": 17,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('信息管理学院', '120100', '管理科学与工程', '')": {
+   "fushi": 15,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('信息管理学院', '120500', '信息资源管理', '')": {
+   "fushi": 50,
+   "luqu": 42,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('信息管理学院', '125500', '图书情报', '')": {
+   "fushi": 174,
+   "luqu": 114,
+   "luqu_tiaoji": 23,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('计算机学院', '081200', '计算机科学与技术', '')": {
+   "fushi": 29,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('计算机学院', '085404', '计算机技术', '')": {
+   "fushi": 45,
+   "luqu": 37,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('计算机学院', '085405', '软件工程', '')": {
+   "fushi": 23,
+   "luqu": 19,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('社会学院', '030300', '社会学', '')": {
+   "fushi": 29,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('社会学院', '035200', '社会工作', '')": {
+   "fushi": 72,
+   "luqu": 83,
+   "luqu_tiaoji": 34,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('国家文化产业研究中心', '050100', '中国语言文学', '')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('国家文化产业研究中心', '095138', '农村发展', '')": {
+   "fushi": 47,
+   "luqu": 45,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('国家文化产业研究中心', '1204J2', '文化资源与文化产业', '')": {
+   "fushi": 26,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('国家文化产业研究中心', '120500', '信息资源管理', '')": {
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('新闻传播学院', '050300', '新闻传播学', '')": {
+   "fushi": 29,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('新闻传播学院', '055200', '新闻与传播', '')": {
+   "fushi": 90,
+   "luqu": 77,
+   "luqu_tiaoji": 36,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('政治学与国家治理研究院（中国农村研究院）', '030200', '政治学', '')": {
+   "fushi": 73,
+   "luqu": 71,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('政治学与国家治理研究院（中国农村研究院）', '095138', '农村发展', '')": {
+   "fushi": 32,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育大数据应用技术国家工程研究中心（国家数字化学习工程技术研究中心）', '078401', '教育技术学', '')": {
+   "fushi": 22,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育大数据应用技术国家工程研究中心（国家数字化学习工程技术研究中心）', '081200', '计算机科学与技术', '')": {
+   "fushi": 63,
+   "luqu": 52,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育大数据应用技术国家工程研究中心（国家数字化学习工程技术研究中心）', '085405', '软件工程', '')": {
+   "fushi": 63,
+   "luqu": 52,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育大数据应用技术国家工程研究中心（国家数字化学习工程技术研究中心）', '085410', '人工智能', '')": {
+   "fushi": 32,
+   "luqu": 26,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('教育大数据应用技术国家工程研究中心（国家数字化学习工程技术研究中心）', '0871J3', '教育信息技术', '')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '0401J7', '科学传播与科学教育', '')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '045114', '现代教育技术', '')": {
+   "fushi": 27,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '078401', '教育技术学', '')": {
+   "fushi": 33,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '081200', '计算机科学与技术', '')": {
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '0812J4', '数字媒体技术', '')": {
+   "fushi": 20,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('人工智能教育学部', '085410', '人工智能', '')": {
+   "fushi": 54,
+   "luqu": 45,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('公共管理学院', '120400', '公共管理学', '')": {
+   "fushi": 0,
+   "luqu": 50,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('公共管理学院', '125200', '公共管理', '')": {
+   "fushi": 0,
+   "luqu": 250,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('音乐学院', '130100', '艺术学', '')": {
+   "fushi": 0,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('音乐学院', '135200', '音乐', '')": {
+   "fushi": 0,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('音乐学院', '135300', '舞蹈', '')": {
+   "fushi": 0,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('法学院', '030100', '法学', '')": {
+   "fushi": 0,
+   "luqu": 29,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('法学院', '035101', '法律（非法学）', '')": {
+   "fushi": 0,
+   "luqu": 38,
+   "luqu_tiaoji": 23,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('法学院', '035102', '法律（法学）', '')": {
+   "fushi": 0,
+   "luqu": 74,
+   "luqu_tiaoji": 43,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('伍伦贡联合研究院', '085402', '通信工程（含宽带网', '')": {
+   "fushi": 0,
+   "luqu": 51,
+   "luqu_tiaoji": 25,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('伍伦贡联合研究院', '085404', '计算机技术', '')": {
+   "fushi": 0,
+   "luqu": 54,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('伍伦贡联合研究院', '085405', '软件工程', '')": {
+   "fushi": 0,
+   "luqu": 19,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  },
+  "('伍伦贡联合研究院', '085410', '人工智能', '')": {
+   "fushi": 0,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0,
+   "names": "set()"
+  }
+ },
+ "problems": [
+  "全校拟录取(3712) > 复试(3590)，名单可能不全或口径错位",
+  "复试(4)<统考录取(5)，组剔除: ('物理科学与技术学院', '070400', '天文学', '')",
+  "复试(16)<统考录取(18)，组剔除: ('体育学院', '045204', '社会体育指导', '')",
+  "公共管理学院(006)复试名单缺失(gs主站验证码拦截/学院站附件无直链),该单位拟录取组不出行",
+  "音乐学院(017)复试名单缺失(gs主站验证码拦截/学院站附件无直链),该单位拟录取组不出行",
+  "法学院(026)复试名单缺失(gs主站验证码拦截/学院站附件无直链),该单位拟录取组不出行",
+  "伍伦贡联合研究院(037)复试名单缺失(gs主站验证码拦截/学院站附件无直链),该单位拟录取组不出行",
+  "复试专业名未匹配丢弃0行(详见聚合.json)"
+ ],
+ "report": [
+  "华中师范大学: 复试 3590 / 拟录取 3712（其中可识别调剂 303）→ 全校复录比 1.05"
+ ],
+ "unmatched_fs": [],
+ "dropped": [
+  [
+   "('物理科学与技术学院', '070400', '天文学', '')",
+   "4",
+   "10",
+   "5"
+  ],
+  [
+   "('体育学院', '045204', '社会体育指导', '')",
+   "16",
+   "50",
+   "18"
+  ]
+ ]
+}

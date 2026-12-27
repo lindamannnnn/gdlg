@@ -1,0 +1,25 @@
+{
+ "school": "广西医科大学",
+ "code": "10598",
+ "status": "skip",
+ "原因": "①复试端：校级《2026年全国硕士研究生招生复试名单》PDF仍在官网可下载（P020260321851956498142.pdf，37页约1900人），但仅含准考证号/姓名/各科分数/备注，无学院、专业字段（按准考证号排序），无法按（学院,专业）聚合复试人数；②录取端：《复试公告（六）2026年硕士研究生拟录取名单公示》(2026-04-03）已过7日公示期被删除（页面404，同批名单类公告如调剂拟录取一t232096也404；通知类如公告七t231527仍在），第三方镜像只有片段：educity仅前10行且编号打码+引导付费小程序、聚创宏医WeChat仅内科/外科等部分专业截图、ima.qq.com付费墙、Wayback被代理502；③复试端缺专业字段+录取端不全双重阻断，任何专业组都无法凑齐复试+录取配对，按质量红线不产出。",
+ "试过的URL": [
+  "https://yjs.gxmu.edu.cn/tzxw/tzgg/P020260321851956498142.pdf (校级复试名单,有效但无专业列)",
+  "https://yjs.gxmu.edu.cn/zsgz/zsgg/t231380..t231526 (公告六ID区间探测,全404)",
+  "https://yjs.gxmu.edu.cn/zsgz/zsgg/t232096.html (调剂拟录取一,404已删)",
+  "https://www.educity.cn/kyyy/5482456.html (公告六镜像,仅10行+打码)",
+  "https://m.educity.cn/kyyy/5506551.html 等 (调剂批镜像,不适用口径)",
+  "https://www.chinakaoyan.com/graduate/InfoList/class/sszs/schoolID/434.shtml (无公告六镜像)",
+  "web.archive.org CDX (代理502不可达)"
+ ],
+ "已存原始件": [
+  "一志愿复试名单.pdf/fushi_list.pdf(有效但无专业列)",
+  "gg2_page.html",
+  "gg6_educity_full.html",
+  "gg8_page.html",
+  "gg19_page.html",
+  "zsgg_t230312/230322/230398.html",
+  "公告_拟录取_t231527.html(实为公告七)",
+  "公告六PDF_P020260428.pdf(实为调档函模板)"
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "school": "佳木斯大学",
+ "code": "10222",
+ "status": "skip",
+ "原因": "录取端完整（一志愿拟录取名单PDF 22页519人，全校各专业，全部为102226开头一志愿编号，已解析成功），但复试端完全不可得：学校未发布校级一志愿复试名单，各学院2026年3月复试名单已过公示期撤下（学院站仅剩复试工作方案）；唯一镜像（幂学WeChat文章）仅截会计125300首尾数行（237→219共11行后跳199/199/186，中间24行缺失），且会计拟录取35人>可见复试14行，违反ratio>=1.0红线。无任何（学院,专业）可凑齐复试+录取配对，按质量红线不产出。",
+ "试过的URL": [
+  "https://yjs.jmsu.edu.cn/info/1061/3688.htm (一志愿拟录取,附件可用)",
+  "https://yjs.jmsu.edu.cn/info/1061/3758.htm (调剂拟录取,附件触发验证码)",
+  "https://yjs.jmsu.edu.cn/info/1061/3668.htm (各学院复试方案汇总,无名单)",
+  "https://jgxy.jmsu.edu.cn/yjsjy/zsgz.htm (经管学院招生列表,无名单)",
+  "https://lcyxy.jmsu.edu.cn/ (临床医学院首页)",
+  "https://jcyxy.jmsu.edu.cn/ (基础医学院首页)",
+  "幂学WeChat文章 (会计复试名单残缺片段)",
+  "http://m.sa.kaoyan365.cn/yanzhaoxinxi/sakylq/67345.html (仅转载拟录取公示)"
+ ],
+ "已存原始件": [
+  "一志愿拟录取名单.pdf(有效,519人)",
+  "yzy_luqu.pdf(验证码页)",
+  "调剂拟录取名单.pdf(验证码页)",
+  "tiaoji_luqu_article.html",
+  "scout_15个学院.html",
+  "jgxy_home.html",
+  "jgxy_yjsjy_zsgz.htm"
+ ]
+}

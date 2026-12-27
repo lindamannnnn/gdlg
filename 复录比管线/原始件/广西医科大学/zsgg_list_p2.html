@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<meta name="robots" content="all" />
+		<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+		<meta name="renderer" content="webkit">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+		<meta name="Keywords" content="-广西医科大学研究生院、研工部" />
+		<meta name="Description" content="-广西医科大学研究生院、研工部" />
+		<title>广西医科大学研究生院、研工部</title>
+
+		<!-- CSS嵌套 -->
+		<link type="text/css" rel="stylesheet" href="../../images/yjs2024_index_v1.css" />
+<link rel="stylesheet" href="../../images/yjs2024_swiper.min.css" />
+<script type="text/javascript" src="../../images/yjs2024_jquery1.42.min.js"></script>
+<script type="text/javascript" src="../../images/yjs2024_script.js"></script>
+<script type="text/javascript" src="../../images/yjs2024_jquery.SuperSlide.2.1.1.js"></script>
+<script type="text/javascript" src="../../images/yjs2024_lazyImg.js"></script>
+<script src="../../images/yjs2024_index.js"></script>
+<script type="text/javascript" src="../../images/yjs2024_swiper.min.js"></script>
+
+		<script type="text/javascript">
+			function createPageHTML(_nPageCount, _nCurrIndex, _sPageName, _sPageExt) {
+		
+				if (_nPageCount == null || _nPageCount <= 1) {
+					return;
+				}
+				var startNum = 1;
+				var endNum = _nPageCount < 5 ? _nPageCount : 5;
+				var nCurrIndex = _nCurrIndex || 0;
+		
+				if (_nPageCount >= 2 && nCurrIndex >= 1) {
+					if (nCurrIndex == 1) {
+						document.write("<a href=\"" + _sPageName + "." + _sPageExt + "\" class=prev>上一页</a>");
+						console.log(123)
+					} else {
+						document.write("<a href=\"" + _sPageName + "_" + (nCurrIndex - 1) + "." + _sPageExt +
+							"\" class=prev>上一页</a>");
+						console.log(456)
+					}
+				}
+				if (nCurrIndex == 0) {
+					document.write("<a class=prev style='display:none;'>上一页</a>");
+				}
+		
+				if (nCurrIndex == 0)
+					document.write("<a class=act>1</a>");
+				else if (nCurrIndex < 3)
+					document.write("<a href=\"" + _sPageName + "." + _sPageExt + "\" >1</a>");
+		
+				if (_nPageCount > 5 && nCurrIndex >= 3) {
+					endNum = nCurrIndex + 3 > _nPageCount ? _nPageCount : nCurrIndex + 3;
+				}
+				if (nCurrIndex > 2) {
+					startNum = nCurrIndex - 2;
+				}
+				for (var i = startNum; i < endNum; i++) {
+					if (nCurrIndex == i)
+						document.write("<a class=act>" + (i + 1) + "</a>");
+					else
+						document.write("<a href=\"" + _sPageName + "_" + i + "." + _sPageExt + "\" >" + (i + 1) + "</a>");
+				}
+				if (_nPageCount >= 2 && _nCurrIndex != _nPageCount - 1) {
+					document.write("<a href=\"" + _sPageName + "_" + (nCurrIndex + 1) + "." + _sPageExt +
+						"\" class=next>下一页</a>");
+		
+				}
+				if (_nCurrIndex == _nPageCount - 1) {
+					document.write("<a class=prev style='display:none;'>下一页</a>");
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<!-- 顶部S -->
+		<div class="pc">
+			<!-- 顶部S -->
+			<div class="headerbig" id="headerBg">
+				<div class="headSwiper">
+					<div class="swiper-container" id="header_bg">
+						<div class="swiper-wrapper">
+							
+								<div class="swiper-slide">
+									<img src="../../tbdt/W020240708361310587072.jpg" />
+								</div>
+							
+								<div class="swiper-slide">
+									<img src="../../tbdt/W020240708361227379165.jpg" />
+								</div>
+							
+								<div class="swiper-slide">
+									<img src="../../tbdt/W020240708361136084030.jpg" />
+								</div>
+							
+								<div class="swiper-slide">
+									<img src="../../tbdt/W020240708361029812720.jpg" />
+								</div>
+							
+								<div class="swiper-slide">
+									<img src="../../tbdt/W020240708360900590671.jpg" />
+								</div>
+							
+						</div>
+					</div>
+				</div>
+				<div class="header w13 flex">
+					<a href="https://www.gxmu.edu.cn/" class="toYkd" target="_blank"><img src="../../images/yjs2024_toHome.png" alt="" /> 返回学校主页</a>
+					<img class="headLogo" src="../../images/yjs2024_headLogoV1.png" />
+
+
+					<form class="headSearch flex" action="https://www.gxmu.edu.cn/zzfzlm/" method="get" name="form1"
+						onsubmit="return mysubmit3();" id="form1" accept-charset="utf-8" target="_blank">
+						<input id="yjs_sea" name="searchword" class="yjs_sea" placeholder="请输入关键词" type="text" />
+						<input id="searchtype" name="searchtype" type="hidden" value="110006500000" />
+						<button type="submit" class="searchSub" >
+							<img src="../../images/yjs2024_searchBtn.png" alt="" />
+							搜索
+						</button>
+					</form>
+					<script language="javascript" type="text/javascript">
+						function Trim(str) {
+							return str.replace(/(^\s*)|(\s*$)/g, "");
+						}
+
+						function mysubmit3() {
+							var searchword = $("#yjs_sea").val();
+							if (Trim(searchword) == "" || Trim(searchword) == "请输入关键词") {
+								alert("请输入关键词！");
+								$("#yjs_sea").focus();
+								return false;
+							} else {
+								$("#yjs_sea").val(searchword);
+								return true;
+							}
+							var searchtype = $("#searchtype").val();
+							searchtype = searchtype.replace(/\s/g, "");
+							$("#searchtype").val(searchtype);
+						}
+					</script>
+				</div>
+			</div>
+			<!-- 顶部S -->
+
+			<!-- 导航 S -->
+			<div class="nav">
+				<ul class="navBar w13 flex" id="navBar">
+					<li>
+						<a href="https://yjs.gxmu.edu.cn/" >
+							首页
+						</a>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>院况概览</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../ykgl/yyjj/">研院简介</a></li>
+							
+								<li><a href="../../ykgl/zzjg/">组织机构</a></li>
+							
+								<li><a href="../../ykgl/zzzn/">职责职能</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>党建工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../djgz/dwgz/">支部党建</a></li>
+							
+								<li><a href="../../djgz/gsxx/">公示信息</a></li>
+							
+								<li><a href="../../djgz/xxyd/">学习园地</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>招生工作</span>
+						</a>
+<ul class="navList">
+							
+								<li><a href="https://yjs.gxmu.edu.cn/zsgz/zsgg/">招生公告</a></li>
+							
+								<li><a href="https://yjs.gxmu.edu.cn/zsgz/bsyjszs/">博士招生信息</a></li>
+							
+								<li><a href="https://yjs.gxmu.edu.cn/zsgz/ssyjszs/">硕士招生<br/>考试大纲</a></li>
+							
+								<li><a href="https://yjs.gxmu.edu.cn/zsgz/tdxlyjszs/">同等学力<br/>硕士招生</a></li>
+							
+</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>培养工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../pygz/pygz_tzgg/">培养公告</a></li>
+							
+								<li><a href="../../pygz/pygz_gzzd/">规章制度</a></li>
+							
+								<li><a href="../../pygz/pyfa/">培养方案</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>学生工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../xsgz/szjy/">思政教育</a></li>
+							
+								<li><a href="../../xsgz/zzpy/">资助评优</a></li>
+							
+								<li><a href="../../xsgz/xxyd/">学术园地</a></li>
+							
+								<li><a href="../../xsgz/rcsw/">日常事务</a></li>
+							
+								<li><a href="../../xsgz/xywh/">校园文化</a></li>
+							
+								<li><a href="../../xsgz/xlzj/">心理之家</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>就业工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../jygz/zpxx/">招聘信息</a></li>
+							
+								<li><a href="../../jygz/jyzd/">就业指导</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>学位点工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../xwdgz/xwdml/">学位点建设</a></li>
+							
+								<li><a href="../../xwdgz/xwdwj/">学位点文件</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>同等学力工作</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../tdxlgz/ksbm/">考试报名</a></li>
+							
+								<li><a href="../../tdxlgz/xwlwjd/">学位论文阶段</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>导师管理</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../dsgl/xgzc/">相关政策</a></li>
+							
+								<li><a href="../../dsgl/dsgs/">导师名单</a></li>
+							
+						</ul>
+					</li>
+					<li>
+						<a href="javascript:;">
+							<span>下载专区</span>
+						</a>
+						<ul class="navList">
+							
+								<li><a href="../../bgxz/bgxz_3962/">表格下载</a></li>
+							
+								<li><a href="../../bgxz/zcwj/">政策文件</a></li>
+							
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<!-- 导航 E -->
+
+			<!-- 手机端顶部 -->
+		</div>
+		<div class="mobile">
+			<div class="headSearch" id="headSearch">
+				<form action="https://www.gxmu.edu.cn/zzfzlm/" method="get" name="form1" onsubmit="return mysubmit1();"
+					id="form1" accept-charset="utf-8" target="_blank">
+					<input id="kq_sea" name="searchword" class="kq_sea" placeholder="请输入关键词" type="text" />
+					<input id="searchtype" name="searchtype" type="hidden" value="110006500000" />
+					<input type="submit" class="searchSub" value="" id="xwgk_rch" />
+				</form>
+				<script language="javascript" type="text/javascript">
+					function Trim(str) {
+						return str.replace(/(^\s*)|(\s*$)/g, "");
+					}
+
+					function mysubmit1() {
+						var searchword = $("#kq_sea").val();
+						if (Trim(searchword) == "" || Trim(searchword) == "请输入关键词") {
+							alert("请输入关键词！");
+							$("#kq_sea").focus();
+							return false;
+						} else {
+							$("#kq_sea").val(searchword);
+							return true;
+						}
+						var searchtype = $("#searchtype").val();
+						searchtype = searchtype.replace(/\s/g, "");
+						$("#searchtype").val(searchtype);
+					}
+				</script>
+			</div>
+			<!-- 顶部S -->
+			<div class="mobile_header flex">
+				<img class="mobile_slogan" src="../../images/yjs2024_headLogo.png" alt="" />
+				<div class="mobile_topBtn">
+					<a href="#" id="openSearch"><img src="../../images/yjs2024_mobileSearch.png" alt="" /></a>
+					<a href="#" id="closeSearch"><img src="../../images/yjs2024_mobileNavClose.png" alt="" /></a>
+					<a id="showNav"><img src="../../images/yjs2024_mobileNav.png" alt="" /></a>
+					<a id="closeNav" href="#"><img src="../../images/yjs2024_mobileNavClose.png" alt="" /></a>
+				</div>
+			</div>
+			<div class="topBlank"></div>
+			<!-- 顶部S -->
+
+			<!-- 导航 S -->
+			<div class="mobileNav">
+				<div class="mbnav show">
+
+					<div class="subnav"><a href="https://yjs.gxmu.edu.cn/" target="_blank">首页</a></div>
+					<div class="subnav sur"><a>院况概览</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../ykgl/yyjj/">研院简介</a></li>
+						
+							<li><a href="../../ykgl/zzjg/">组织机构</a></li>
+						
+							<li><a href="../../ykgl/zzzn/">职责职能</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>党建工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../djgz/dwgz/">支部党建</a></li>
+						
+							<li><a href="../../djgz/gsxx/">公示信息</a></li>
+						
+							<li><a href="../../djgz/xxyd/">学习园地</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>招生工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="./">招生公告</a></li>
+						
+							<li><a href="../bsyjszs/">博士招生信息</a></li>
+						
+							<li><a href="../ssyjszs/">硕士招生考试大纲</a></li>
+						
+							<li><a href="../tdxlyjszs/">同等学力硕士招生</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>培养工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../pygz/pygz_tzgg/">培养公告</a></li>
+						
+							<li><a href="../../pygz/pygz_gzzd/">规章制度</a></li>
+						
+							<li><a href="../../pygz/pyfa/">培养方案</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>学生工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../xsgz/szjy/">思政教育</a></li>
+						
+							<li><a href="../../xsgz/zzpy/">资助评优</a></li>
+						
+							<li><a href="../../xsgz/xxyd/">学术园地</a></li>
+						
+							<li><a href="../../xsgz/rcsw/">日常事务</a></li>
+						
+							<li><a href="../../xsgz/xywh/">校园文化</a></li>
+						
+							<li><a href="../../xsgz/xlzj/">心理之家</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>就业工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../jygz/zpxx/">招聘信息</a></li>
+						
+							<li><a href="../../jygz/jyzd/">就业指导</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>学位点工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../xwdgz/xwdml/">学位点建设</a></li>
+						
+							<li><a href="../../xwdgz/xwdwj/">学位点文件</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>同等学力工作</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../tdxlgz/ksbm/">考试报名</a></li>
+						
+							<li><a href="../../tdxlgz/xwlwjd/">学位论文阶段</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>导师管理</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../dsgl/xgzc/">相关政策</a></li>
+						
+							<li><a href="../../dsgl/dsgs/">导师名单</a></li>
+						
+					</ul>
+
+					<div class="subnav sur"><a>下载专区</a></div>
+					<ul class="navContent">
+						
+							<li><a href="../../bgxz/bgxz_3962/">表格下载</a></li>
+						
+							<li><a href="../../bgxz/zcwj/">政策文件</a></li>
+						
+					</ul>
+				</div>
+			</div>
+			<!-- 导航 E -->
+		</div>
+		<!-- 手机端顶部E -->
+
+		<!-- 当前位置 -->
+		<div class="crumbs">
+			<div class="main w13">
+				<span>当前位置：</span>
+				<a href="../../" title="首页" class="CurrChnlCls">首页</a>&nbsp;<a href="../" title="招生工作" class="CurrChnlCls">招生工作</a>&nbsp;<a href="./" title="招生公告" class="CurrChnlCls">招生公告</a>
+			</div>
+		</div>
+		<!-- 文章栏目与列表 -->
+		<div class="listBody">
+			<div class="main w13">
+				<div class="left">
+					<dl>
+						<dt>
+							<span>
+								<!-- 招生公告 -->
+                                                                栏目导航
+							</span>
+							<img src="../../images/xww-icon02.png" alt="" />
+						</dt>
+						<dd>
+						
+								<a href="./"><span>
+										招生公告
+									</span> <i class="u-arrow u-arrow-right"></i> </a>
+						
+								<a href="../bsyjszs/"><span>
+										博士招生信息
+									</span> <i class="u-arrow u-arrow-right"></i> </a>
+						
+								<a href="../ssyjszs/"><span>
+										硕士招生考试大纲
+									</span> <i class="u-arrow u-arrow-right"></i> </a>
+						
+								<a href="../tdxlyjszs/"><span>
+										同等学力硕士招生
+									</span> <i class="u-arrow u-arrow-right"></i> </a>
+						
+							<script type="text/javascript">
+								$(function() {
+									var dburl = "./";
+									$(".left dl dd a").each(function() {
+										var cururl = $(this).attr("href");
+										if (cururl == dburl) {
+											$(this).addClass("cur");
+										}
+									})
+								});
+							</script>
+						</dd>
+					</dl>
+					<br>
+				</div>
+				<div class="right">
+					<dl>
+						<dt>
+							<h3>
+								<!-- <img src="../../images/xww-icon03.png" alt="" /> -->
+								<span>
+									招生公告
+								</span>
+							</h3>
+
+						</dt>
+						<dd>
+							<ul class="words">
+								
+									<li>
+										<a href="./t230312.html" target="_blank">
+											<div class="l">
+												<strong>
+													03-21
+												</strong>
+												<span>
+													2026
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2026年硕士研究生招生复试公告（一）：关于公布我校2026年全国硕士研究生招生考试考生进入复试的初试成绩基本要求及参加复试的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t230281.html" target="_blank">
+											<div class="l">
+												<strong>
+													03-20
+												</strong>
+												<span>
+													2026
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2026年“申请－审核”制博士研究生招生报名通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t228960.html" target="_blank">
+											<div class="l">
+												<strong>
+													02-27
+												</strong>
+												<span>
+													2026
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													关于我校2026年全国硕士研究生招生考试初试成绩查询及复查的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t228312.html" target="_blank">
+											<div class="l">
+												<strong>
+													01-27
+												</strong>
+												<span>
+													2026
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													【置顶】广西医科大学2026年全日制博士研究生招生简章
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t220303.html" target="_blank">
+											<div class="l">
+												<strong>
+													10-16
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2026年“退役大学生士兵专项硕士研究生招生计划”招生通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t220300.html" target="_blank">
+											<div class="l">
+												<strong>
+													10-16
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2026年“少数民族高层次骨干人才计划”硕士研究生招生通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t219536.html" target="_blank">
+											<div class="l">
+												<strong>
+													09-30
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2026年推荐免试申请攻读研究生拟录取名单公示（一）
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t217984.html" target="_blank">
+											<div class="l">
+												<strong>
+													09-10
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													关于公布我校2025年在职人员（含规培生）以同等学力申请硕士学位招生报名审核结果的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t213737.html" target="_blank">
+											<div class="l">
+												<strong>
+													06-13
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（八）：广西医科大学2025年全日制博士研究生补录名单公示
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t213491.html" target="_blank">
+											<div class="l">
+												<strong>
+													06-10
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													关于我校2025年拟录取“少数民族高层次骨干人才计划”硕士研究生签订定向就业协议的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t213301.html" target="_blank">
+											<div class="l">
+												<strong>
+													06-05
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（七）：广西医科大学2025年全日制博士补录及在职博士研究生拟录取名单公示
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t212725.html" target="_blank">
+											<div class="l">
+												<strong>
+													05-28
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（六）：广西医科大学2025年全日制及在职博士研究生拟录取名单公示（第二批）
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t212555.html" target="_blank">
+											<div class="l">
+												<strong>
+													05-26
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（五）：广西医科大学2025年全日制及在职博士研究生拟录取名单公示（第一批）
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t211578.html" target="_blank">
+											<div class="l">
+												<strong>
+													05-13
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（四）：关于我校2025年博士研究生招生现场综合考核时间安排的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+									<li>
+										<a href="./t211395.html" target="_blank">
+											<div class="l">
+												<strong>
+													05-09
+												</strong>
+												<span>
+													2025
+												</span>
+											</div>
+											<div class="r">
+												<h3>
+													广西医科大学2025年博士研究生（含在职博士）招生公告（三）：关于我校2025年博士研究生（含在职博士） 招生现场综合考核考生报到的通知
+												</h3>
+											</div>
+										</a>
+									</li>
+								
+							</ul>
+						</dd>
+					</dl>
+					<script src="https://www.gxmu.edu.cn/images/fenye.js"></script>
+				       <div class="pagediv">
+				       <script>createPageHTML(7,1,"index","html");</script> 
+				       </div>
+
+				</div>
+			</div>
+		</div>
+
+		<!-- 底部S -->
+		<!-- 底部内容S -->
+		<div class="pc">
+			<!-- 底部S -->
+			<!-- 底部内容S -->
+			<div class="footerBg">
+				<div class="footer w13 flex">
+					<div class="yqlj">
+						<!-- <span class="yqlj_head">友情链接：</span> -->
+						<p>
+							<b>友情链接：</b>
+							<a href="http://www.moe.gov.cn/" target="_blank">国家教育部</a>
+							<a href="http://www.nhc.gov.cn/" target="_blank">国家卫生健康委</a>
+						</p>
+						<p>
+							<a href="https://www.cdgdc.edu.cn/" target="_blank">教育部学位与研究生教育发展中心</a>
+							<a href="http://www.csadge.edu.cn/" target="_blank">中国学位与研究生教育学会</a>
+						</p>
+						<p>
+							<a href="http://www.medgrad.cn/" target="_blank">医药学研究生教育信息网</a>
+							<a href="https://www.cmgemooc.com/" target="_blank">医药学研究生在线教育平台</a>
+						</p>
+						<p>
+							<a href="https://yz.chsi.com.cn/" target="_blank">中国研究生招生信息网</a>
+							<a href="https://www.chsi.com.cn/" target="_blank">中国高等教育学生信息网</a>
+						</p>
+						<p>
+							<a href="http://jyt.gxzf.gov.cn/" target="_blank">广西教育厅</a>
+							<a href="https://wsjkw.gxzf.gov.cn/" target="_blank">广西卫生健康委</a>
+							<a href="https://www.gxeea.cn/" target="_blank">广西招生考试院</a>
+						</p>
+						<p>
+							<a href="../../gxykdxyjspyjd/" target="_blank">广西医科大学研究生培养基地</a>
+						</p>
+					</div>
+					<div class="footer_erCode">
+						<div>
+							<img src="../../images/yjs2024_QRCode.png" alt="" />
+							<p>扫码访问<br />研究生院、研工部网站手机版</p>
+						</div>
+						<div>
+							<img src="../../images/yjs2024_weixin.png" alt="" />
+							<p>扫码关注<br />研究生院、研工部微信公众号</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<p class="copyright">
+				通讯地址:广西南宁市双拥路22号广西医科大学研究生院、研工部邮编:530021&nbsp;&nbsp;&nbsp;研工部部长、研究生院院长信箱：yjsyyb401@163.com<br />
+				版权所有： 广西医科大学研究生院、研工部<br />
+				技术支持： <a href="http://gx2ai.com/" target="_blank" style="color: #FAF5F1;">和德科技</a></p>
+			<!-- 底部内容E -->
+
+			<!-- 底部E -->
+		</div>
+
+		<div class="mobile">
+
+			<!-- 底部S -->
+			<!-- 底部内容S -->
+			<div class="footerBg">
+				<div class="footer w13 flex">
+					<div class="footer_erCode">
+						<div>
+							<img src="../../images/yjs2024_weixin.png" alt="" />
+							<p>访问研究生院、研工部<br />微信公众号</p>
+						</div>
+					</div>
+					<div class="yqlj">
+						<span class="yqlj_head">通讯地址：</span>
+						<p>
+							广西南宁市双拥路22号广西医科大学研究生院、研工部
+						</p>
+						<p>
+							邮 编：530021
+						</p>
+						<p>
+							研工部部长、研究生院院长信箱：
+						</p>
+						<p>
+							yjsyyb401@163.com
+						</p>
+					</div>
+					<div class="yqlj">
+						<span class="yqlj_head">友情链接：</span>
+						<p>
+							<b>友情链接：</b>
+							<a href="http://www.moe.gov.cn/" target="_blank">国家教育部</a>
+							<a href="http://www.nhc.gov.cn/" target="_blank">国家卫生健康委</a>
+						</p>
+						<p>
+							<a href="https://www.cdgdc.edu.cn/" target="_blank">教育部学位与研究生教育发展中心</a>
+							<a href="http://www.csadge.edu.cn/" target="_blank">中国学位与研究生教育学会</a>
+						</p>
+						<p>
+							<a href="http://www.medgrad.cn/" target="_blank">医药学研究生教育信息网</a>
+							<a href="https://www.cmgemooc.com/" target="_blank">医药学研究生在线教育平台</a>
+						</p>
+						<p>
+							<a href="https://yz.chsi.com.cn/" target="_blank">中国研究生招生信息网</a>
+							<a href="https://www.chsi.com.cn/" target="_blank">中国高等教育学生信息网</a>
+						</p>
+						<p>
+							<a href="http://jyt.gxzf.gov.cn/" target="_blank">广西教育厅</a>
+							<a href="https://wsjkw.gxzf.gov.cn/" target="_blank">广西卫生健康委</a>
+							<a href="https://www.gxeea.cn/" target="_blank">广西招生考试院</a>
+						</p>
+						<p>
+							<a href="../../gxykdxyjspyjd/" target="_blank">广西医科大学研究生培养基地</a>
+						</p>
+					</div>
+				</div>
+			</div>
+			<p class="copyright">
+				版权所有： 广西医科大学研究生院、研工部<br />
+				技术支持： <a href="http://gx2ai.com/" target="_blank" style="color: #FAF5F1;">和德科技</a>
+			</p>
+			
+			<!-- 底部内容E -->
+
+			<!-- 底部E -->
+		</div>
+		<!-- 底部内容E -->
+		<!-- 底部E -->
+
+	</body>
+
+</html>
