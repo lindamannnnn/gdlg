@@ -300,7 +300,13 @@ for cname, zcode, fx in sorted(all_keys):
         if ad > fs:
             problems.append(f'{cname}|{zcode}|{zname}|{fx}: 学院页录取{ad}>复试{fs},不产出')
             continue
-        note = '' if ad == ad_sch else f'(学院页{ad}≠校级{ad_sch},按学院页)'
+        notes = []
+        tot_fs = fushi.get((zcode, fx), 0)
+        if (zcode, fx) not in conflict and tot_fs and fs != tot_fs:
+            notes.append(f'复试{fs}≠校级名单{tot_fs}(疑有放弃复试)')
+        if ad != ad_sch:
+            notes.append(f'录取{ad}≠校级{ad_sch}(含校内调整)')
+        note = '(' + ','.join(notes) + ',按学院页)' if notes else ''
         rows.append((cname, zcode, zname, fx, fs, ad, round(fs / ad, 2), f'学院级{note}'))
         continue
     if (zcode, fx) in conflict:         # 冲突组且无学院页
