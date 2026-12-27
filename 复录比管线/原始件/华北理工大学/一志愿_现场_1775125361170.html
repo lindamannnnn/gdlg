@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta http-equiv="refresh" content="">
+<title>华北理工大学</title>
+</head>
+
+<body>
+
+<p>对不起，您访问的网址不存在。</p>
+<div id="redirectMessage"></div>
+<style>
+p {
+            font-size: 24px;
+            color: red;
+            line-height: 48px;
+            text-align: center;
+}
+ div {
+            text-align: center;
+            margin-top: 20px;
+}
+span.timer {
+            color: red; /* 将timer的字体颜色设置为红色 */
+            font-weight: bold; /* 可选：加粗显示 */
+        }
+</style>
+<script>
+var div = document.getElementById('redirectMessage');
+var timer = 5;
+
+setInterval(function() {
+if (timer == 0) {
+location.href = 'https://www.ncst.edu.cn';
+} else {
+div.innerHTML = '您将在<span class="timer">'+ timer + '</span>秒钟之后跳转到学校官网首页';
+timer--;
+}
+}, 1000);
+</script>
+
+</body>
+</html>

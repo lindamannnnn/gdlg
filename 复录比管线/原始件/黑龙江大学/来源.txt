@@ -1,0 +1,6 @@
+https://yjsy.hlju.edu.cn/info/1009/10084.htm | 一志愿复试成绩公示(附件1+附件2士兵计划)
+https://yjsy.hlju.edu.cn/info/1009/10185.htm | 拟录取公示(交叉校验用)
+[run] 0173 -> 118 rows
+https://yjsy.hlju.edu.cn/info/1009/10084.htm | 一志愿复试成绩公示(附件1+附件2士兵计划)
+https://yjsy.hlju.edu.cn/info/1009/10185.htm | 拟录取公示(交叉校验用)
+[run] 0173 -> 166 rows

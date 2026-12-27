@@ -1,0 +1,12 @@
+{
+ "school": "沈阳师范大学",
+ "code": "10166",
+ "status": "skip",
+ "reason": "复试端有(2026-03-23一志愿进入复试考生名单PDF,已存档);录取端三份拟录取公示(4-02一志愿/4-07补录/4-23调剂批)附件均因公示期结束被撤下,页面仅剩文字;Wayback无快照;第三方(chinakaoyan/educity)仅转述或脱敏节选,考生编号被遮蔽不可用;学院站点无结果公示。",
+ "fushi_source": "https://yjs.synu.edu.cn/2026/0323/c7916a112267/page.htm",
+ "luqu_lost": [
+  "https://yjs.synu.edu.cn/2026/0402/c7916a112558/page.htm",
+  "https://yjs.synu.edu.cn/2026/0407/c7916a112677/page.htm",
+  "https://yjs.synu.edu.cn/2026/0423/c7916a113137/page.htm"
+ ]
+}

@@ -45,23 +45,41 @@ NO_KW = ('否', '不录取', '不予', '未录取', '淘汰', '不通过')
 
 
 def parse_pdf(path, college, fmajor='', fdir=''):
-    tabs = parse_pdf_tables(path)
+    import pymupdf
+    doc = pymupdf.open(path)
+    # 段标记：按 (页, y坐标) 排序，文本块级匹配
+    markers = []  # (page, y0, code, major)
+    for pno, page in enumerate(doc):
+        for b in page.get_text('blocks'):
+            txt = norm(b[4])
+            m = SEC_RE.search(txt)
+            if m:
+                markers.append((pno, b[1], m.group(1), norm(m.group(2))))
+    markers.sort()
+    tabs = []  # (page, y0, table)
+    for pno, page in enumerate(doc):
+        try:
+            found = page.find_tables()
+        except Exception:
+            continue
+        for t in found:
+            data = [[(c or '').strip() for c in row] for row in t.extract()]
+            if data:
+                tabs.append((pno, t.bbox[1], data))
+    tabs.sort(key=lambda x: (x[0], x[1]))
     if not tabs:
         return [], False
-    # 段标记（按页+行序）
-    markers = []
-    for li, (pno, ln) in enumerate(pdf_text_lines(path)):
-        m = SEC_RE.search(ln.strip())
-        if m:
-            markers.append((pno, li, m.group(1), norm(m.group(2))))
-    markers.sort()
+    # 每表配段：同页上方最近标记，否则上一页末尾标记
+    def section_for(tp, ty):
+        cand = [m for m in markers if (m[0] < tp) or (m[0] == tp and m[1] < ty)]
+        return cand[-1] if cand else (markers[0] if markers else None)
     out = []
     cand_rows = 0
     non_yes = 0
     inh = None
     cur_code, cur_major = '', fmajor
-    mi = -1  # 当前段 index
-    for pno, t in tabs:
+    last_sec = None
+    for pno, ty, t in tabs:
         if not t:
             continue
         hi = None
@@ -71,7 +89,7 @@ def parse_pdf(path, college, fmajor='', fdir=''):
                 hi = i
                 break
         if hi is not None:
-            for r0 in t[:hi]:  # 表头前的段首行（如 mks t[0]）
+            for r0 in t[:hi]:
                 m0 = SEC_RE.search(norm(''.join(r0)))
                 if m0:
                     cur_code, cur_major = m0.group(1), norm(m0.group(2))
@@ -92,10 +110,11 @@ def parse_pdf(path, college, fmajor='', fdir=''):
                     col['note'] = k
             inh = col
             data = t[hi + 1:]
-            # 有表头的表：若表内无专业列，前进到下一个段标记
-            if col['major'] is None and col['code'] is None and mi + 1 < len(markers):
-                mi += 1
-                cur_code, cur_major = markers[mi][2], markers[mi][3]
+            if col['major'] is None and col['code'] is None:
+                sec = section_for(pno, ty)
+                if sec and sec is not last_sec:
+                    last_sec = sec
+                    cur_code, cur_major = sec[2], sec[3]
         elif inh and CAND_RE2.search(' '.join(t[0])):
             col = inh
             data = t  # 跨页续页：继承列映射与当前专业段

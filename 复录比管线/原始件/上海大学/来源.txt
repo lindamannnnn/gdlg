@@ -1,0 +1,7 @@
+https://yjszs.shu.edu.cn/__local/1/81/5C/C011E514B8C58DA110E3C7FE972_39C1A91D_112FF7.pdf | 上海大学2026年硕士研究生拟录取名单(不含中科院联培) | 2026-04-28公示
+[fetch] 复试方案/名单页抓取
+FAIL 外国语学院 https://sfs.shu.edu.cn/info/1141/29977.htm HTTP Error 404: Not Found
+FAIL 社会学院 https://sociology.shu.edu.cn/info/1091/40568.htm HTTP Error 404: Not Found
+FAIL 力学与工程科学学院 https://smes.shu.edu.cn/info/1015/10065.htm HTTP Error 404: Not Found
+FAIL 音乐学院 https://music.shu.edu.cn/info/1175/5209.htm HTTP Error 404: Not Found
+[run] 0164 -> 8 rows
