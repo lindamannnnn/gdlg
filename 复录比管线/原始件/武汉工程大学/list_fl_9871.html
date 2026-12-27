@@ -1,0 +1,1023 @@
+﻿<!DOCTYPE html>
+<html lang="en"><head><title>武汉工程大学研究生院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="武汉工程大学研究生院">
+<META Name="keywords" Content="武汉工程大学研究生院" />
+
+
+
+
+
+<meta charset="utf-8">
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="renderer" content="webkit">
+<meta content="IE=edge,chrome=1" http-equiv="X-UA-Compatible">
+<meta name="referrer" content="always"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/media.css"><link rel="stylesheet" href="css/component.css"><link rel="stylesheet" href="css/demo.css">
+
+<!--Announced by Visual SiteBuilder 9-->
+<link rel="stylesheet" type="text/css" href="_sitegray/_sitegray_d.css" />
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f475752535742000300014550 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1213391909)</script>
+</head>
+<body><!--头部-->
+<div class="top">
+<div class="center">
+<div class="logo">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<a href="index.htm" title="研究生院"><img src="img/logo2026.png" width="939" height="92" border="0" alt="研究生院" title="研究生院"></a></div>
+<div class="logo-r">
+<div class="lj"><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script><A title="" href="http://www.wit.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1213391909, 63461)">学校主页</A>|  
+<A title="" href="#" onclick="_addDynClicks(&#34;wburl&#34;, 1213391909, 63462)">回到旧版</A>|  
+<A title="" href="#" onclick="_addDynClicks(&#34;wburl&#34;, 1213391909, 63463)">English</A> 
+</div>
+<div class="ss"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><style>
+    #appu2 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 150px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu2 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 34px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu2"></div>
+<script type="text/html" id="htmlu2">
+    <div id="appu2">
+        <div v-if="!isError">
+            <input type="text" class="qwss" placeholder="全文搜索" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj" name="submit_button" type="button" value="提交" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+     var jq_l = jQuery.noConflict();
+var $ = jq_l;
+    jq_l("#divu2").html(jq_l("#htmlu2").text());
+</script>
+<script>
+    var appOwner = "1213391909";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+   
+    jq_l.support.cors = true;
+    jq_l.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu2",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                jq_l.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+
+<script>
+   var appElementu2 = document.querySelector("#appu2");
+   if (appElementu2 && appElementu2.__vue__) {
+
+   } else {
+      $("#divu2").html($("#htmlu2").text());
+      var appOwner = "1213391909";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou2 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu2(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu2();
+        }
+      };
+
+      function onSubmitu2(e) {
+        queryInfou2.query.keyWord= $("#appu2  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou2.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div></div></div><!-- 手机导航 -->
+<div class="demo-2">
+<div class="main clearfix" style="width: 100%">
+<div>
+<div id="dl-menu" class="dl-menuwrapper"><button>Open Menu</button> 
+<ul class="dl-menu">
+                          
+                            <li>
+                                <a href="index.htm" target="_parent">首页</a>
+
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="bmgk/bmjj.htm" target="_parent">部门概况</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="bmgk/bmjj.htm" target="_parent">部门简介</a>
+                                    
+                                    </li>
+
+                                    <li><a href="bmgk/gwzz.htm" target="_parent">岗位职责</a>
+                                    
+                                    </li>
+
+                                    <li><a href="bmgk/zdhb.htm" target="_parent">制度汇编</a>
+                                    
+                                    </li>
+
+                                    <li><a href="bmgk/lxwm.htm" target="_parent">联系我们</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="xkjs/tzgg.htm" target="_parent">学科建设</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="xkjs/bsxwsqyjxk.htm" target="_parent">博士学位授权一级学科</a>
+                                    
+                                    </li>
+
+                                    <li><a href="xkjs/ssxwsqyjxk.htm" target="_parent">硕士学位授权一级学科</a>
+                                    
+                                    </li>
+
+                                    <li><a href="xkjs/xxswyh.htm" target="_parent">校学术委员会</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="zsgz/tzgg.htm" target="_parent">招生工作</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="zsgz/tzgg.htm" target="_parent">通知公告</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/bszs.htm" target="_parent">博士招生</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/sszs.htm" target="_parent">硕士招生</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/zszc.htm" target="_parent">招生政策</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/zszx.htm" target="_parent">招生咨询</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/dsfc.htm" target="_parent">导师风采</a>
+                                    
+                                    </li>
+
+                                    <li><a href="?urltype=tree.TreeTempUrl&wbtreeid=1125" target="_parent">招聘信息</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/jybf.htm" target="_parent">就业帮扶</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zsgz/cyzd.htm" target="_parent">创业指导</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="pygl/zdwj.htm" target="_parent">培养管理</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="pygl/zdwj.htm" target="_parent">制度文件</a>
+                                    
+                                    </li>
+
+                                    <li><a href="pygl/pyfa.htm" target="_parent">培养方案</a>
+                                    
+                                    </li>
+
+                                    <li><a href="pygl/pyhj.htm" target="_parent">培养环节</a>
+                                    
+                                    </li>
+
+                                    <li><a href="pygl/kcjx.htm" target="_parent">课程教学</a>
+                                    
+                                    </li>
+
+                                    <li><a href="pygl/xshd.htm" target="_parent">学术活动</a>
+                                    
+                                    </li>
+
+                                    <li><a href="pygl/gztz.htm" target="_parent">工作通知</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="xjxw/xjgl/zdwj.htm" target="_parent">学籍学位</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="xjxw/xjgl/zdwj.htm" target="_parent">学籍管理</a>
+                                    
+                                    </li>
+
+                                    <li><a href="xjxw/xwgl/bslc.htm" target="_parent">学位管理</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="dsgl/dszszgsh.htm" target="_parent">导师管理</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="dsgl/dszszgsh.htm" target="_parent">导师招生资格审核</a>
+                                    
+                                    </li>
+
+                                    <li><a href="dsgl/dsdwjs.htm" target="_parent">导师队伍建设</a>
+                                    
+                                    </li>
+
+                                    <li><a href="dsgl/dslx.htm" target="_parent">导师遴选</a>
+                                    
+                                    </li>
+
+                                    <li><a href="https://wityjscfd.yuketang.cn/" target="_parent">导师培训</a>
+                                    
+                                    </li>
+
+                                    <li><a href="dsgl/cyxz.htm" target="_parent">常用下载</a>
+                                    
+                                    </li>
+
+                                    <li><a href="dsgl/tzgg.htm" target="_parent">通知公告</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="szjy/djlh.htm" target="_parent">思政教育</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="szjy/djlh.htm" target="_parent">党建领航</a>
+                                    
+                                    </li>
+
+                                    <li><a href="szjy/szgz.htm" target="_parent">思政工作</a>
+                                    
+                                    </li>
+
+                                    <li><a href="szjy/xljk.htm" target="_parent">心理健康</a>
+                                    
+                                    </li>
+
+                                    <li><a href="szjy/jzgz.htm" target="_parent">奖助工作</a>
+                                    
+                                    </li>
+
+                                    <li><a href="szjy/txgz.htm" target="_parent">团学工作</a>
+                                    
+                                    </li>
+
+                                    <li><a href="szjy/xkjs.htm" target="_parent">学科竞赛</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="zljk/ddgz.htm" target="_parent">质量监控</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="zljk/ddgz.htm" target="_parent">督导工作</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zljk/lwcj.htm" target="_parent">论文抽检</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zljk/jygg.htm" target="_parent">教育改革</a>
+                                    
+                                    </li>
+
+                                    <li><a href="zljk/cxjh.htm" target="_parent">创新计划</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="jycy/syxx.htm" target="_parent">就业创业</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="jycy/zpxx.htm" target="_parent">招聘信息</a>
+                                    
+                                    </li>
+
+                                    <li><a href="jycy/jybf.htm" target="_parent">就业帮扶</a>
+                                    
+                                    </li>
+
+                                    <li><a href="jycy/syxx.htm" target="_parent">生源信息</a>
+                                    
+                                    </li>
+
+                                    <li><a href="jycy/jycyzd.htm" target="_parent">就业创业指导</a>
+                                    
+                                    </li>
+
+                                    <li><a href="jycy/bslc.htm" target="_parent">办事流程</a>
+                                    
+                                    </li>
+
+                                    <li><a href="jycy/zcfg.htm" target="_parent">政策法规</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="rcgl/jzgz.htm" target="_parent">日常管理</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="rcgl/jzgz.htm" target="_parent">奖助工作</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/aqwd.htm" target="_parent">安全稳定</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/xkjs.htm" target="_parent">学科竞赛</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/qjgl.htm" target="_parent">请假管理</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/zsgl.htm" target="_parent">住宿管理</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/fwzn.htm" target="_parent">服务指南</a>
+                                    
+                                    </li>
+
+                                    <li><a href="rcgl/cyxz.htm" target="_parent">常用下载</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+
+                          
+                            <li>
+                                <a href="gzzd/zdhb.htm" target="_parent">规章制度</a>
+
+                                <ul class="dl-submenu">
+                                    <li class="dl-back"><a href="#" target="_blank">返回</a></li>
+
+                                    <li><a href="gzzd/zdhb.htm" target="_parent">制度汇编</a>
+                                    
+                                    </li>
+
+                                    <li><a href="?urltype=tree.TreeTempUrl&wbtreeid=1119" target="_parent">制度汇编</a>
+                                    
+                                    </li>
+                                </ul>
+                            </li>                           
+                        
+
+</ul></div><!-- /dl-menuwrapper --></div></div></div></div><!-- 导航 -->
+<div id="nav" class="nav">
+<div class="center">
+<ul>
+<LI><A href="index.htm">首页</A> 
+</LI>
+
+
+<LI><A href="bmgk/bmjj.htm">部门概况</A> 
+</LI>
+
+
+<LI><A href="xkjs/tzgg.htm">学科建设</A> 
+</LI>
+
+
+<LI><A href="zsgz/tzgg.htm">招生工作</A> 
+</LI>
+
+
+<LI><A href="pygl/zdwj.htm">培养管理</A> 
+</LI>
+
+
+<LI><A href="xjxw/xjgl/zdwj.htm">学籍学位</A> 
+</LI>
+
+
+<LI><A href="dsgl/dszszgsh.htm">导师管理</A> 
+</LI>
+
+
+<LI><A href="szjy/djlh.htm">思政教育</A> 
+</LI>
+
+
+<LI><A href="zljk/ddgz.htm">质量监控</A> 
+</LI>
+
+
+<LI><A href="jycy/syxx.htm">就业创业</A> 
+</LI>
+
+
+<LI><A href="rcgl/jzgz.htm">日常管理</A> 
+</LI>
+
+
+<LI><A href="gzzd/zdhb.htm">规章制度</A> 
+</LI>
+
+</div><!-- banner --></ul></div>
+<div id="dt" class="wrapper">
+<div>
+<div class="slide_container" style="position: relative">    <UL class="rslides slide slide1" id="slider">
+
+<LI id="slide1_s0" style="POSITION: absolute; FLOAT: none; Z-INDEX: 1; DISPLAY: block; opacity: 0; transition: opacity 500ms ease-in-out"><A href="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 61266)"><IMG alt="" src="211021jy.jpg"></A> </LI>
+
+<LI id="slide1_s0" style="POSITION: absolute; FLOAT: none; Z-INDEX: 1; DISPLAY: block; opacity: 0; transition: opacity 500ms ease-in-out"><A href="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75945)"><IMG alt="" src="images/002tupian1.jpg"></A> </LI>
+
+</UL></div></div></div><!-- main1 -->
+<div class="main1">
+<div class="center">
+<div class="tz">
+<div class="comtop">
+<div class="tit"><img src="img/tz.png"></div><a class="more" href="index/tzgg.htm">更多+</a> </div>
+<div class="clear"></div>
+<ul><script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><LI>
+<DIV class="rq"><SPAN>21</SPAN>2026-12</DIV><A title="2026级硕士 高等概率统计 期末考试通知" href="info/1087/14384.htm">2026级硕士 高等概率统计 期末考试通知</A></LI>
+
+<LI>
+<DIV class="rq"><SPAN>11</SPAN>2026-12</DIV><A title="2026级硕士 矩阵论期末考试通知" href="info/1087/14254.htm">2026级硕士 矩阵论期末考试通知</A></LI>
+
+<LI>
+<DIV class="rq"><SPAN>07</SPAN>2026-12</DIV><A title="2026级硕士计算方法 期末考试通知" href="info/1087/14204.htm">2026级硕士计算方法 期末考试通知</A></LI>
+
+<LI>
+<DIV class="rq"><SPAN>30</SPAN>2026-11</DIV><A title="2026级博士研究生《博士综合英语》期末考试通知" href="info/1087/14144.htm">2026级博士研究生《博士综合英语》期末考试通知</A></LI>
+
+<LI>
+<DIV class="rq"><SPAN>29</SPAN>2026-10</DIV><A title="关于拟申请2027年毕业答辩的博、硕士研究生中期考核的通知" href="info/1087/13944.htm">关于拟申请2027年毕业答辩的博、硕士研究生中期考核的通知</A></LI>
+
+<script>_showDynClickBatch(['dynclicks_u6_14384','dynclicks_u6_14254','dynclicks_u6_14204','dynclicks_u6_14144','dynclicks_u6_13944'],[14384,14254,14204,14144,13944],"wbnews", 1213391909)</script>
+</ul></div>
+<div class="new">
+<div class="comtop">
+<div class="tit"><img src="img/new.png"></div><a class="more" href="index/xwdt.htm">更多+</a> </div>
+<div class="clear"></div>
+<ul class="tylist"><DIV class="ghbotst"><A href="info/1086/13244.htm">
+<DIV class="pic"><IMG src="/__local/9/50/DF/223490ABF7110437D257FF27048_7CE52882_51AF0.png" style="width:180px;"></DIV>
+<DIV class="btzy">
+<DIV class="bt">我校学生赴九峰山实验室开展参观研学活动</DIV>
+<DIV class="zy">我校学生赴九峰山实验室开展参观研学活动 本网讯（通讯员：郭梦樵）为深化研究生产教融合培养模式，助力研究生拓宽学术视野，7月9日，研究生院副院长张俊、研究生院郭梦樵、光能数理学院辅导员胥树森、磷矿及其共...</DIV></DIV></A></DIV>
+
+
+<LI><A href="info/1086/14084.htm">学校召开研究生培养工作例会</A> <SPAN>2026-11-18</SPAN> </LI>
+
+<LI><A href="info/1086/14074.htm">武汉工程大学与湖北九峰山实验室共建人才联合培养基地</A> <SPAN>2026-11-18</SPAN> </LI>
+
+<LI><A href="info/1086/13224.htm">研究生院举办研究生分类评价专题研讨会</A> <SPAN>2026-07-10</SPAN> </LI>
+
+<LI><A href="info/1086/13174.htm">湖北经济学院来校调研研究生教育及学位建设工作</A> <SPAN>2026-07-03</SPAN> </LI>
+
+<LI><A href="info/1086/12614.htm">学校召开研究生培养工作例会暨树立和践行正确政绩...</A> <SPAN>2026-06-04</SPAN> </LI>
+
+<LI><A href="info/1086/12334.htm">武汉工程大学湖北省卓越工程师学院正式揭牌成立</A> <SPAN>2026-05-21</SPAN> </LI>
+<script>_showDynClickBatch(['dynclicks_u7_13244','dynclicks_u7_14084','dynclicks_u7_14074','dynclicks_u7_13224','dynclicks_u7_13174','dynclicks_u7_12614','dynclicks_u7_12334'],[13244,14084,14074,13224,13174,12614,12334],"wbnews", 1213391909)</script>
+</ul></div>
+<div class="kstd">
+<ul class="kuai"><LI class="li1"><A href="http://yjss.wit.edu.cn/gmis5/(S(ncxtktqa3dbuvpwosdnlfqoz))/home/login" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon1.png"> </DIV>
+<P>研究生管理信息系统（教工）</P></A></LI>
+
+<LI class="li1"><A href="http://yjss.wit.edu.cn/gmis5/(S(yxurj1tltmueyqjqb0ydi2o3))/home/stulogin" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon2.png"> </DIV>
+<P>研究生管理信息系统（学生）</P></A></LI>
+
+<LI class="li1"><A href="#" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon3.png"> </DIV>
+<P>硕博考试成绩查询</P></A></LI>
+
+<LI class="li1"><A href="#" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon4.png"> </DIV>
+<P>就业信息系统</P></A></LI>
+
+<LI class="li1"><A href="https://dzpz.wit.edu.cn/Integrated_platform/login" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon5.png"> </DIV>
+<P>可信电子凭证</P></A></LI>
+
+<LI class="li1"><A href="https://dzpz.wit.edu.cn/single_page/verification.html#/home" target="_blank">
+<DIV class="kuai_pic"><IMG src="img/icon6.png"> </DIV>
+<P>可信验证平台</P></A></LI>
+
+</ul></div></div></div><!-- main2 -->
+<div class="main2">
+<div class="center">
+<div class="zbg">
+<div class="zleft1 x1"><div class="zlm">学科建设</div>
+                        <ul>
+<li>
+                                <a href="xkjs/bsxwsqyjxk.htm" title="博士学位授权一级学科">博士学位授权一级学科</a>
+                            </li>
+                            
+<li>
+                                <a href="xkjs/ssxwsqyjxk.htm" title="硕士学位授权一级学科">硕士学位授权一级学科</a>
+                            </li>
+                            
+<li>
+                                <a href="xkjs/xxswyh.htm" title="校学术委员会">校学术委员会</a>
+                            </li>
+                            
+</ul></div>
+<div class="zleft1 x2"><div class="zlm">培养管理</div>
+						<ul>
+							
+<li>
+								<a href="pygl/zdwj.htm" title="制度文件">制度文件</a>
+							</li>
+							
+<li>
+								<a href="pygl/pyfa.htm" title="培养方案">培养方案</a>
+							</li>
+							
+<li>
+								<a href="pygl/pyhj.htm" title="培养环节">培养环节</a>
+							</li>
+							
+<li>
+								<a href="pygl/kcjx.htm" title="课程教学">课程教学</a>
+							</li>
+							
+<li>
+								<a href="pygl/xshd.htm" title="学术活动">学术活动</a>
+							</li>
+							
+<li>
+								<a href="pygl/gztz.htm" title="工作通知">工作通知</a>
+							</li>
+							
+</ul></div>
+<div class="zleft1 x3"><div class="zlm">学位管理</div>
+                        <ul>
+                            
+<li>
+                                <a href="xjxw/xwgl/bslc.htm" title="办事流程">办事流程</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xxwpdwyh.htm" title="校学位评定委员会">校学位评定委员会</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xwlwps.htm" title="学位论文评审">学位论文评审</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xwlwdb.htm" title="学位论文答辩">学位论文答辩</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xwsq.htm" title="学位申请">学位申请</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xwsy.htm" title="学位授予">学位授予</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xwlwzy.htm" title="学位论文摘要">学位论文摘要</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/xylw.htm" title="校优论文">校优论文</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/zdwj.htm" title="制度文件">制度文件</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/tztg.htm" title="通知通告">通知通告</a>
+                            </li>
+                            
+<li>
+                                <a href="xjxw/xwgl/cyxz.htm" title="常用下载">常用下载</a>
+                            </li>
+                            
+</ul></div>
+<div class="zleft1 x4"><div class="zlm">思政教育</div>
+						<ul class="wt">
+							
+<li>
+								<a href="szjy/djlh.htm" title="党建领航">党建领航</a>
+							</li>
+							
+<li>
+								<a href="szjy/szgz.htm" title="思政工作">思政工作</a>
+							</li>
+							
+<li>
+								<a href="szjy/xljk.htm" title="心理健康">心理健康</a>
+							</li>
+							
+<li>
+								<a href="szjy/jzgz.htm" title="奖助工作">奖助工作</a>
+							</li>
+							
+<li>
+								<a href="szjy/txgz.htm" title="团学工作">团学工作</a>
+							</li>
+							
+<li>
+								<a href="szjy/xkjs.htm" title="学科竞赛">学科竞赛</a>
+							</li>
+							
+</ul></div></div>
+<div class="zbg ybg">
+<div class="zleft1 x5"><div class="zlm">招生就业</div>
+						<ul>
+							
+<li>
+								<a href="zsgz/tzgg.htm" title="通知公告">通知公告</a>
+							</li>
+							
+<li>
+								<a href="zsgz/bszs.htm" title="博士招生">博士招生</a>
+							</li>
+							
+<li>
+								<a href="zsgz/sszs.htm" title="硕士招生">硕士招生</a>
+							</li>
+							
+<li>
+								<a href="zsgz/zszc.htm" title="招生政策">招生政策</a>
+							</li>
+							
+<li>
+								<a href="zsgz/zszx.htm" title="招生咨询">招生咨询</a>
+							</li>
+							
+<li>
+								<a href="zsgz/dsfc.htm" title="导师风采">导师风采</a>
+							</li>
+							
+<li>
+								<a href="?urltype=tree.TreeTempUrl&wbtreeid=1125" title="招聘信息">招聘信息</a>
+							</li>
+							
+<li>
+								<a href="zsgz/jybf.htm" title="就业帮扶">就业帮扶</a>
+							</li>
+							
+<li>
+								<a href="zsgz/cyzd.htm" title="创业指导">创业指导</a>
+							</li>
+							
+</ul></div>
+<div class="zleft1 x6"><div class="zlm">学籍管理</div>
+						<ul>
+							
+<li>
+								<a href="xjxw/xjgl/zdwj.htm" title="制度文件">制度文件</a>
+							</li>
+							
+<li>
+								<a href="xjxw/xjgl/xjyd.htm" title="学籍异动">学籍异动</a>
+							</li>
+							
+<li>
+								<a href="xjxw/xjgl/cyxz.htm" title="常用下载">常用下载</a>
+							</li>
+							
+<li>
+								<a href="xjxw/xjgl/tzgg.htm" title="通知公告">通知公告</a>
+							</li>
+							
+</ul></div>
+<div class="zleft1 x7"><div class="zlm">质量监控</div>
+						<ul>
+							
+<li>
+								<a href="zljk/ddgz.htm" title="督导工作">督导工作</a>
+							</li>
+							
+<li>
+								<a href="zljk/lwcj.htm" title="论文抽检">论文抽检</a>
+							</li>
+							
+<li>
+								<a href="zljk/jygg.htm" title="教育改革">教育改革</a>
+							</li>
+							
+<li>
+								<a href="zljk/cxjh.htm" title="创新计划">创新计划</a>
+							</li>
+							
+</ul></div>
+<div class="zleft1 x8"><div class="zlm">日常管理</div>
+						<ul class="wt">
+							
+<li>
+								<a href="rcgl/jzgz.htm" title="奖助工作">奖助工作</a>
+							</li>
+							
+<li>
+								<a href="rcgl/aqwd.htm" title="安全稳定">安全稳定</a>
+							</li>
+							
+<li>
+								<a href="rcgl/xkjs.htm" title="学科竞赛">学科竞赛</a>
+							</li>
+							
+<li>
+								<a href="rcgl/qjgl.htm" title="请假管理">请假管理</a>
+							</li>
+							
+<li>
+								<a href="rcgl/zsgl.htm" title="住宿管理">住宿管理</a>
+							</li>
+							
+<li>
+								<a href="rcgl/fwzn.htm" title="服务指南">服务指南</a>
+							</li>
+							
+<li>
+								<a href="rcgl/cyxz.htm" title="常用下载">常用下载</a>
+							</li>
+							
+</ul></div></div></div></div><!-- main3 -->
+<div class="main3">
+<div class="center">
+<div class="tab">
+<ul class="tab-hd clearfix">
+<li class="active">
+<div class="news_title2 clearfix">
+<h2 class="fl">师生风采</h2></div></li>
+<li style="display: none">
+<div class="news_title2 clearfix">
+<h2 class="fl">学术活动</h2></div></li>
+<li style="display: none">
+<div class="news_title2 clearfix">
+<h2 class="fl">文化活动</h2></div></li></ul>
+<ul class="tab-bd">
+<li class="thisclass">
+<div class="more"><a href="index/ssfc.htm">更多+</a></div>
+<div id="e" class="roll-wrap roll_row links ">
+<ul class="roll__list">                           <LI> <a href="images/23/09/24/27wotfjidf/zt2.jpg" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75893)" target="_blank">
+                            <img src="images/23/09/24/27wotfjidf/zt2.jpg" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="images/23/09/24/27wotfjidf/zt6.jpg" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75897)" target="_blank">
+                            <img src="images/23/09/24/27wotfjidf/zt6.jpg" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="images/23/09/24/27wotfjidf/zt7.png" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75898)" target="_blank">
+                            <img src="images/23/09/24/27wotfjidf/zt7.png" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="images/23/09/24/27wotfjidf/zt10.jpg" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75901)" target="_blank">
+                            <img src="images/23/09/24/27wotfjidf/zt10.jpg" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75937)" target="_blank">
+                            <img src="images/zhaopinhui2023qiu.jpg" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75938)" target="_blank">
+                            <img src="images/zhaopinhui1.jpg" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75939)" target="_blank">
+                            <img src="images/wudabeiC.png" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+                       <LI> <a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1213391909, 75946)" target="_blank">
+                            <img src="images/640.png" style="object-fit: contain;width:330px;height:195px;">
+                        </a></LI>
+</ul></div>
+<li>
+<div class="more"><a href="#">更多+</a></div>
+<div id="b" class="roll-wrap roll_row links ">
+<ul class="roll__list">
+</ul></div>
+<li>
+<div class="more"><a href="#">更多+</a></div>
+<div id="c" class="roll-wrap roll_row links ">
+<ul class="roll__list">
+</ul></div></li></ul></div></div></div>
+<div class="footer">
+<div class="center">
+<div class="ywlogo">    <IMG src="img/ywlogo.png"> 
+</div>
+<div class="bqxx"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>版权所有©武汉工程大学研究生院</p><p>地址：中国.湖北.武汉.东湖新技术开发区光谷一路206号</p><p>邮编：430205</p><p><br /></p></div>
+<div class="wx">    <IMG src="img/wx.png"> <SPAN>官方微信</SPAN> 
+</div></div></div><script type="text/javascript" src="js/gxjq.js"></script><script type="text/javascript" src="js/jquery.min.js"></script><!-- lunbo --><script src="js/lunbo1.js"></script><script src="js/lunbo2.js"></script><!-- 手机导航 --><script type="text/javascript" src="js/modernizr.custom.js"></script><script src="js/dlmenu.js"></script><script>
+            $(function() {
+                $('#dl-menu').dlmenu({
+                    animationClasses: { in: 'dl-animate-in-2',
+                        out: 'dl-animate-out-2'
+                    }
+                });
+            });
+        </script><script type="text/javascript" src="js/mt-tabpage.js"></script><script>
+            $(function() {
+                function tabs(tabTit, on, tabCon) {
+                    $(tabTit).children().hover(function() {
+                        $(this).addClass(on).siblings().removeClass(on);
+                        var index = $(tabTit).children().index(this);
+                        $(tabCon).children().eq(index).show().siblings().hide();
+                    });
+                };
+                tabs(".tab-hd", "active", ".tab-bd");
+            });
+        </script><script type="text/javascript" src="js/rollSlide.js"></script><script type="text/javascript">
+            $(document).ready(function() {
+                $('#e').rollNoInterval().left();
+                $('#b').rollNoInterval().left();
+                $('#c').rollNoInterval().left();
+            });
+        </script>
+
+</body></html>

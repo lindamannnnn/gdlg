@@ -20,9 +20,11 @@ CAND_RE = re.compile(r'(1\d{14})')
 CODE6 = re.compile(r'^\d{6}$')
 
 def rows_from_cells(table_rows, college):
-    """从二维表行里按内容提取：cand、6位代码、代码后首个文本=专业、含'全'的单元格=学习方式。"""
+    """从二维表行里按内容提取：cand、6位代码、代码后首个文本=专业、含'全'的单元格=学习方式。
+    单元格内换行会把15位编号拆断，先把各单元格空白全部去掉再匹配。"""
     out, skipped = [], 0
     for r in table_rows:
+        r = [re.sub(r'\s+', '', c or '') for c in r]
         line = ' '.join(c for c in r if c)
         m = CAND_RE.search(line)
         if not m:
@@ -58,10 +60,75 @@ def rows_from_cells(table_rows, college):
                     'kind': '复试', 'note': ''})
     return out, skipped
 
+def parse_xls_rows(path):
+    """老格式 xls → list[list[str]]（xlrd）。"""
+    import xlrd
+    wb = xlrd.open_workbook(path)
+    sh = wb.sheet_by_index(0)
+    rows = []
+    for i in range(sh.nrows):
+        cells = [str(sh.cell_value(i, j)).strip() for j in range(sh.ncols)]
+        cells = [c[:-2] if c.endswith('.0') else c for c in cells]
+        if any(cells):
+            rows.append(cells)
+    return rows
+
+def parse_scanned_pdf(path, college):
+    """扫描PDF(无文本层) → rapidocr 编号锚点行。"""
+    import pymupdf
+    from rapidocr_onnxruntime import RapidOCR
+    ocr = RapidOCR(use_cls=False)
+    doc = pymupdf.open(path)
+    out = []
+    CAND15 = re.compile(r'^\d{15}$')
+    for pno in range(doc.page_count):
+        pix = doc[pno].get_pixmap(dpi=130)
+        tmp = os.path.join(RAW, '_scan_tmp.png')
+        pix.save(tmp)
+        res, _ = ocr(tmp)
+        if not res:
+            continue
+        boxes = [(b[0][0], b[0][1], t) for b, t, _ in res]
+        for ax, ay, t in boxes:
+            tt = re.sub(r'\D', '', t)
+            if not CAND15.match(tt):
+                continue
+            row = sorted([(x, tx) for x, y, tx in boxes if abs(y - ay) <= 6])
+            txt = ' '.join(tx for _, tx in row)
+            code, major, mode = '', '', ''
+            mcode = re.search(r'\b(\d{6})\b', txt.replace(tt, ' '))
+            if mcode:
+                code = mcode.group(1)
+                after = txt[mcode.end():].strip()
+                mm = re.match(r'[\u4e00-\u9fffA-Za-z（(][^\d]{1,25}', after)
+                if mm:
+                    major = mm.group(0).strip()
+            if '非全' in txt:
+                mode = '非全日制'
+            elif '全' in txt:
+                mode = '全日制'
+            out.append({'college': college, 'code': code, 'major': major,
+                        'direction': mode or '全日制', 'cand': tt,
+                        'kind': '复试', 'note': 'ocr'})
+    try:
+        os.remove(os.path.join(RAW, '_scan_tmp.png'))
+    except OSError:
+        pass
+    return out, 0
+
 def parse_att(path, college):
-    if path.lower().endswith('.xlsx'):
+    low = path.lower()
+    if low.endswith('.xlsx'):
         return rows_from_cells(parse_xlsx_rows(path), college)
-    if path.lower().endswith('.pdf'):
+    if low.endswith('.xls'):
+        return rows_from_cells(parse_xls_rows(path), college)
+    if low.endswith('.pdf'):
+        import pymupdf
+        doc = pymupdf.open(path)
+        textlen = sum(len(p.get_text()) for p in doc[:2])
+        doc.close()
+        if textlen < 50:
+            return parse_scanned_pdf(path, college)
         out, sk = [], 0
         for pno, t in parse_pdf_tables(path):
             o, s = rows_from_cells(t, college)
@@ -93,10 +160,6 @@ def main():
         f = v['file']
         college = v.get('college', '')
         p = os.path.join(RAW, f)
-        if f.lower().endswith('.xls'):
-            problems.append(f'老格式xls无法解析(openpyxl不支持): {f}')
-            stats[f] = {'skip': 'xls'}
-            continue
         rows, sk = parse_att(p, college)
         stats[f] = {'rows': len(rows), 'absent_skip': sk, 'college': college}
         all_rows.extend(rows)
