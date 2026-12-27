@@ -13,9 +13,10 @@ SCHOOLS4 = [
     # N 组（迁移 0210-0219）——211/双一流优先
     {'name': '广西大学', 'code': '10593', 'agent': 'N→S1', 'status': 'skip',
      'note': '校级拟录取公示404, chinakaoyan/kybgz/educity镜像全失效'},
-    {'name': '华中师范大学', 'code': '10511', 'agent': 'N→T1', 'status': 'running'},
-    {'name': '安徽大学', 'code': '10357', 'agent': 'N→T1', 'status': 'done', 'rows': 45, 'mig': '0260',
-     'note': '原68行, 0299剔除23行ratio<1(复试端公示不全)'},
+    {'name': '华中师范大学', 'code': '10511', 'agent': 'N→T1', 'status': 'done', 'rows': 88, 'mig': '0262',
+     'note': 'partial：缺006公共管理/017音乐/026法学/037伍伦贡4单位(captcha拦截)'},
+    {'name': '安徽大学', 'code': '10357', 'agent': 'N→T1', 'status': 'done', 'rows': 121, 'mig': '0261',
+     'note': '0260系旧年文件误产已整体替换; 0261=2026届真实双端(复试笔试考场xlsx+成绩总表pdf)'},
     {'name': '太原理工大学', 'code': '10112', 'agent': 'N', 'status': 'done', 'rows': 87, 'mig': '0213'},
     {'name': '东北农业大学', 'code': '10224', 'agent': 'N', 'status': 'done', 'rows': 89, 'mig': '0214'},
     # O 组（迁移 0220-0229）

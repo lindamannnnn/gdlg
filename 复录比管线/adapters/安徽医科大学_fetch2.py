@@ -8,7 +8,7 @@ from pipeline import fetch, save_raw, RAW_DIR
 
 SCHOOL = '安徽医科大学'
 RAW = os.path.join(RAW_DIR, SCHOOL)
-d = json.load(open(os.path.join(os.path.dirname(RAW), '输出', SCHOOL, 'fetch_manifest.json'), encoding='utf-8'))
+d = json.load(open(os.path.join(os.path.dirname(os.path.dirname(RAW)), '输出', SCHOOL, 'fetch_manifest.json'), encoding='utf-8'))
 
 BAD = re.compile(r'博士|推免|2027|调剂|递补|放弃')
 PICK = []
