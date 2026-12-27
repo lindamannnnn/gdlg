@@ -1,0 +1,47 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""E5 第五批扩展 25 校清单（2026-12-27 立项）。
+选取原则：fenshu.lines 2025 年有线、前四批+官方报录比（126 校）未覆盖，
+按专业数排序，211/双一流优先混入（河海/西藏大学/川农/华理/中央民大/南林）。
+剔除：陆军军医大学（军校编号规则不同）、滨州医学院（schools 表无 id_code 待补）。
+迁移号段（每 agent 一个 10 号段）：
+  U: 0300-0309  V: 0310-0319  W: 0320-0329  X: 0330-0339  Y: 0340-0349
+"""
+
+SCHOOLS5 = [
+    # U 组（迁移 0300-0309）——医科重镇
+    {'name': '徐州医科大学', 'code': '10313', 'agent': 'U', 'status': 'pending'},
+    {'name': '内蒙古医科大学', 'code': '10132', 'agent': 'U', 'status': 'pending'},
+    {'name': '锦州医科大学', 'code': '10160', 'agent': 'U', 'status': 'pending'},
+    {'name': '大连医科大学', 'code': '10161', 'agent': 'U', 'status': 'pending'},
+    {'name': '贵州医科大学', 'code': '10660', 'agent': 'U', 'status': 'pending'},
+    # V 组（迁移 0310-0319）——211/双一流
+    {'name': '河海大学', 'code': '10294', 'agent': 'V', 'status': 'pending'},
+    {'name': '西藏大学', 'code': '10694', 'agent': 'V', 'status': 'pending'},
+    {'name': '四川农业大学', 'code': '10626', 'agent': 'V', 'status': 'pending'},
+    {'name': '华东理工大学', 'code': '10251', 'agent': 'V', 'status': 'pending'},
+    {'name': '中央民族大学', 'code': '10052', 'agent': 'V', 'status': 'pending'},
+    # W 组（迁移 0320-0329）——师范/民族
+    {'name': '南宁师范大学', 'code': '10603', 'agent': 'W', 'status': 'pending'},
+    {'name': '闽南师范大学', 'code': '10402', 'agent': 'W', 'status': 'pending'},
+    {'name': '曲阜师范大学', 'code': '10446', 'agent': 'W', 'status': 'pending'},
+    {'name': '湖北师范大学', 'code': '10513', 'agent': 'W', 'status': 'pending'},
+    {'name': '哈尔滨师范大学', 'code': '10231', 'agent': 'W', 'status': 'pending'},
+    # X 组（迁移 0330-0339）
+    {'name': '南京林业大学', 'code': '10298', 'agent': 'X', 'status': 'pending'},
+    {'name': '兰州交通大学', 'code': '10732', 'agent': 'X', 'status': 'pending'},
+    {'name': '中南民族大学', 'code': '10524', 'agent': 'X', 'status': 'pending'},
+    {'name': '山东科技大学', 'code': '10424', 'agent': 'X', 'status': 'pending'},
+    {'name': '西北民族大学', 'code': '10742', 'agent': 'X', 'status': 'pending'},
+    # Y 组（迁移 0340-0349）
+    {'name': '渤海大学', 'code': '10167', 'agent': 'Y', 'status': 'pending'},
+    {'name': '沈阳农业大学', 'code': '10157', 'agent': 'Y', 'status': 'pending'},
+    {'name': '浙江中医药大学', 'code': '10344', 'agent': 'Y', 'status': 'pending'},
+    {'name': '河北医科大学', 'code': '10089', 'agent': 'Y', 'status': 'pending'},
+    {'name': '川北医学院', 'code': '10634', 'agent': 'Y', 'status': 'pending'},
+]
+
+if __name__ == '__main__':
+    from collections import Counter
+    print('第五批校数:', len(SCHOOLS5))
+    print(Counter(s['status'] for s in SCHOOLS5))
