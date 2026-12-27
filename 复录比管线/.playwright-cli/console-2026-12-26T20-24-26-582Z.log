@@ -1,0 +1,3 @@
+[     495ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://tsxy.zuel.edu.cn/favicon.ico:1
+[    1026ms] TypeError: jQuery(...).slide is not a function
+    at https://tsxy.zuel.edu.cn/2026/0331/c4801a426041/page.htm:2:20

@@ -1,0 +1,98 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e4]:
+    - list [ref=f3e7]:
+      - listitem [ref=f3e8]:
+        - link "学校首页" [ref=f3e9] [cursor=pointer]:
+          - /url: http://www.zuel.edu.cn/
+      - listitem [ref=f3e10]:
+        - link "国际认证系统" [ref=f3e11] [cursor=pointer]:
+          - /url: https://accreditation-gsxy.zuel.edu.cn/
+      - listitem [ref=f3e12]:
+        - link "ENGLISH" [ref=f3e13] [cursor=pointer]:
+          - /url: http://gsxy.zuel.edu.cn/en/
+    - generic [ref=f3e18]:
+      - textbox "请输入关键字" [ref=f3e20]
+      - button "Submit" [ref=f3e22] [cursor=pointer]
+  - link "返回工商管理学院首页" [ref=f3e28] [cursor=pointer]:
+    - /url: /main.htm
+  - list [ref=f3e40]:
+    - listitem [ref=f3e41]:
+      - link "首页" [ref=f3e42] [cursor=pointer]:
+        - /url: http://gsxy.zuel.edu.cn/main.htm
+    - listitem [ref=f3e43]:
+      - link "学院概况" [ref=f3e44] [cursor=pointer]:
+        - /url: /4098/list.htm
+    - listitem [ref=f3e45]:
+      - link "党建工作" [ref=f3e46] [cursor=pointer]:
+        - /url: /8383/list.htm
+    - listitem [ref=f3e47]:
+      - link "学科建设" [ref=f3e48] [cursor=pointer]:
+        - /url: /4099/list.htm
+    - listitem [ref=f3e49]:
+      - link "师资队伍" [ref=f3e50] [cursor=pointer]:
+        - /url: /4100/list.htm
+    - listitem [ref=f3e51]:
+      - link "本科教学" [ref=f3e52] [cursor=pointer]:
+        - /url: /4101/list.htm
+    - listitem [ref=f3e53]:
+      - link "研博培养" [ref=f3e54] [cursor=pointer]:
+        - /url: /4102/list.htm
+    - listitem [ref=f3e55]:
+      - link "科研外事" [ref=f3e56] [cursor=pointer]:
+        - /url: http://gsxy.zuel.edu.cn/kycg/list.htm
+    - listitem [ref=f3e57]:
+      - link "学生工作" [ref=f3e58] [cursor=pointer]:
+        - /url: /4104/list.htm
+    - listitem [ref=f3e59]:
+      - link "校友工作" [ref=f3e60] [cursor=pointer]:
+        - /url: https://gsxy.zuel.edu.cn/4149/list.htm
+    - listitem [ref=f3e61]:
+      - link "国际教育" [ref=f3e62] [cursor=pointer]:
+        - /url: /4106/list.htm
+    - listitem [ref=f3e63]:
+      - link "高端培训" [ref=f3e64] [cursor=pointer]:
+        - /url: http://gsxy.zuel.edu.cn/4159/list.htm
+    - listitem [ref=f3e65]:
+      - link "书记、院长信箱" [ref=f3e66] [cursor=pointer]:
+        - /url: /4198/list.htm
+  - generic [ref=f3e70]:
+    - heading "中南财经政法大学工商管理学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f3e71]
+    - heading [level=2]
+    - paragraph [ref=f3e72]:
+      - text: 发布者：赵元元发布时间：2026-04-01
+      - generic [ref=f3e73]: 浏览次数：9329
+    - generic [ref=f3e76]:
+      - paragraph [ref=f3e77]: 各位考生：
+      - paragraph [ref=f3e78]
+      - paragraph [ref=f3e79]:
+        - generic [ref=f3e80]: 按照教育部及学校2026年硕士研究生招生复试工作相关要求，经学院组织复试，报学院招生委员会审议并通过，现将我院2026年硕士研究生招生拟录取名单（不含推免生）进行公示，详见附件。若有拟录取考生放弃录取资格，复试成绩合格的考生可按总成绩从高到低依次递补录取。具体录取规则依据《中南财经政法大学工商管理学院2026年硕士研究生招生复试工作实施细则》。复试结果详见附件。
+      - paragraph [ref=f3e81]
+      - paragraph [ref=f3e82]: 如有异议，请以书面形式向我院反映。
+      - paragraph [ref=f3e83]:
+        - generic [ref=f3e84]: 公示时间：2026年4月1日-4月8日。
+      - paragraph [ref=f3e85]: 联系人：赵老师
+      - paragraph [ref=f3e86]:
+        - generic [ref=f3e87]: 联系电话：027-88387713
+      - paragraph [ref=f3e88]:
+        - generic [ref=f3e89]: 监督电话：027-88387076
+      - paragraph [ref=f3e90]:
+        - text: 电子邮箱：
+        - link:
+          - /url: ""
+      - paragraph [ref=f3e91]
+      - paragraph [ref=f3e92]:
+        - link "中南财经政法大学工商管理学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f3e94] [cursor=pointer]:
+          - /url: /_upload/article/files/ea/78/e63d1a094a699a46ef5778e24768/fde7f95e-6adf-438e-ab4a-af07c34e2742.pdf
+      - paragraph [ref=f3e95]
+      - paragraph [ref=f3e96]
+      - paragraph [ref=f3e97]: 工商管理学院
+      - paragraph [ref=f3e98]:
+        - generic [ref=f3e99]: 2026年4月1日
+      - paragraph [ref=f3e100]
+  - generic [ref=f3e103]:
+    - link [ref=f3e106] [cursor=pointer]:
+      - /url: http://gsxy.zuel.edu.cn/main.htm
+    - generic [ref=f3e116]:
+      - paragraph [ref=f3e117]: 版权所有： 中南财经政法大学工商管理学院 2020
+      - paragraph [ref=f3e118]: 电话：027-88386757邮箱：gsglxy@zuel.edu.cn
+      - paragraph [ref=f3e119]: 地址：湖北省武汉市东湖高新技术开发区南湖大道182号邮政编码：430073

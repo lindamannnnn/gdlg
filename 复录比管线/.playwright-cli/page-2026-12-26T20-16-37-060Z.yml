@@ -1,0 +1,183 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e4]:
+    - list [ref=f5e8]:
+      - listitem [ref=f5e9]:
+        - link "书记、院长信箱" [ref=f5e10] [cursor=pointer]:
+          - /url: /yzxx/list.htm
+      - listitem [ref=f5e13]:
+        - link "学校首页" [ref=f5e14] [cursor=pointer]:
+          - /url: http://www.zuel.edu.cn/
+      - listitem [ref=f5e17]:
+        - link "ENGLISH" [ref=f5e18] [cursor=pointer]:
+          - /url: http://zxy.zuel.edu.cn/2016/0920/c2711a79149/page.htm
+    - table [ref=f5e24]:
+      - rowgroup [ref=f5e25]:
+        - row [ref=f5e26]:
+          - cell [ref=f5e27]:
+            - textbox [ref=f5e28]: 站内搜索
+          - cell [ref=f5e29]:
+            - button "Submit" [ref=f5e30] [cursor=pointer]
+  - list [ref=f5e36]:
+    - listitem [ref=f5e37]:
+      - link "首页" [ref=f5e38] [cursor=pointer]:
+        - /url: http://zxy.zuel.edu.cn/main.htm
+    - listitem [ref=f5e41]:
+      - link "学院概况" [ref=f5e42] [cursor=pointer]:
+        - /url: /2617/list.htm
+    - listitem [ref=f5e45]:
+      - link "学院新闻" [ref=f5e46] [cursor=pointer]:
+        - /url: /2701/list.htm
+    - listitem [ref=f5e49]:
+      - link "师资队伍" [ref=f5e50] [cursor=pointer]:
+        - /url: /3253/list.htm
+    - listitem [ref=f5e53]:
+      - link "科学研究" [ref=f5e54] [cursor=pointer]:
+        - /url: /2703/list.htm
+    - listitem [ref=f5e57]:
+      - link "人才培养" [ref=f5e58] [cursor=pointer]:
+        - /url: /xspy/list.htm
+    - listitem [ref=f5e61]:
+      - link "学生工作" [ref=f5e62] [cursor=pointer]:
+        - /url: /2704/list.htm
+    - listitem [ref=f5e65]:
+      - link "校友工作" [ref=f5e66] [cursor=pointer]:
+        - /url: /2705/list.htm
+    - listitem [ref=f5e69]:
+      - link "党建工作" [ref=f5e70] [cursor=pointer]:
+        - /url: /2706/list.htm
+    - listitem [ref=f5e73]:
+      - link "MSW中心" [ref=f5e74] [cursor=pointer]:
+        - /url: http://zxy.zuel.edu.cn/msw/
+    - listitem [ref=f5e77]:
+      - link "联系我们" [ref=f5e78] [cursor=pointer]:
+        - /url: /lxwm_17516/list.htm
+  - generic [ref=f5e82]:
+    - generic [ref=f5e84]:
+      - heading "哲学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f5e85]
+      - paragraph [ref=f5e86]: 发布者：王路芳发布时间：2026-04-01
+      - generic [ref=f5e89]:
+        - paragraph [ref=f5e90]: 各位考生：
+        - paragraph [ref=f5e91]: 按照教育部和学校2026年硕士研究生招生复试工作相关要求，经过学院组织复试，并报学院研究生招生委员会审核通过，现将我院2026年硕士研究生复试成绩及拟录取名单（不含推免生）进行公示（具体见附件）。
+        - paragraph [ref=f5e92]: 公示期为2026年4月1日-2026年4月8日。
+        - paragraph [ref=f5e93]: 如有异议，请以书面形式向文沛楼311办公室反映。
+        - paragraph [ref=f5e94]: 联系电话：027-88386090
+        - paragraph [ref=f5e95]:
+          - text: 联系邮箱：
+          - link "439506167@qq.com" [ref=f5e96] [cursor=pointer]:
+            - /url: mailto:439506167@qq.com
+        - paragraph [ref=f5e97]
+        - paragraph [ref=f5e98]
+        - paragraph [ref=f5e99]:
+          - link "哲学院：2026年拟录取名单.pdf" [ref=f5e101] [cursor=pointer]:
+            - /url: /_upload/article/files/25/4d/cc829bb643ff9e12a3f70907f9be/906bd611-85e7-4d50-8f27-548a5205eb9a.pdf
+    - generic [ref=f5e102]:
+      - heading "学院新闻" [level=3] [ref=f5e104]
+      - list [ref=f5e109]:
+        - listitem [ref=f5e110]:
+          - link "学院新闻" [ref=f5e111] [cursor=pointer]:
+            - /url: /3582/list.htm
+        - listitem [ref=f5e113]:
+          - link "信息公告" [ref=f5e114] [cursor=pointer]:
+            - /url: /xxgg/list.htm
+        - listitem [ref=f5e116]:
+          - link "学生园地" [ref=f5e117] [cursor=pointer]:
+            - /url: /xsyd/list.htm
+        - listitem [ref=f5e119]:
+          - link "媒体报道" [ref=f5e120] [cursor=pointer]:
+            - /url: /mtbd/list.htm
+        - listitem [ref=f5e122]:
+          - link "哲院映像" [ref=f5e123] [cursor=pointer]:
+            - /url: http://zxy.zuel.edu.cn/12772/list.htm
+      - list [ref=f5e126]:
+        - generic [ref=f5e127]: 最新更新
+      - iframe [ref=f5e131]:
+        - list [ref=f6e2]:
+          - listitem [ref=f6e3]:
+            - link "关于2027年大学生创新创业训练计..." [ref=f6e5] [cursor=pointer]:
+              - /url: /2026/1221/c4567a450927/page.htm
+          - listitem [ref=f6e6]:
+            - link "关于组织师生参加第九届全国大学..." [ref=f6e8] [cursor=pointer]:
+              - /url: /2026/1221/c4567a450954/page.htm
+          - listitem [ref=f6e9]:
+            - link "哲学院研究生第三党支部开展12月..." [ref=f6e11] [cursor=pointer]:
+              - /url: /2026/1217/c3286a450711/page.htm
+          - listitem [ref=f6e12]:
+            - link "哲学院2027年博士研究生招生资格..." [ref=f6e14] [cursor=pointer]:
+              - /url: /2026/1217/c4567a450709/page.htm
+          - listitem [ref=f6e15]:
+            - link "“逻辑、法律与人工智能的交叉研..." [ref=f6e17] [cursor=pointer]:
+              - /url: /2026/1215/c2726a450323/page.htm
+          - listitem [ref=f6e18]:
+            - link "哲学院举办数字人文学术工作坊" [ref=f6e20] [cursor=pointer]:
+              - /url: /2026/1214/c2726a450168/page.htm
+          - listitem [ref=f6e21]:
+            - link "【希贤大讲堂讲座预告】周旅军：..." [ref=f6e23] [cursor=pointer]:
+              - /url: /2026/1214/c4567a450143/page.htm
+      - list [ref=f5e133]:
+        - generic [ref=f5e134]: 最热文章
+      - iframe [ref=f5e138]:
+        - list [ref=f7e2]:
+          - listitem [ref=f7e3]:
+            - link "哲学院2022年硕士研究生入学考试..." [ref=f7e5] [cursor=pointer]:
+              - /url: /2022/0330/c4567a294907/page.htm
+          - listitem [ref=f7e6]:
+            - link "哲学院2023年硕士研究生入学考试..." [ref=f7e8] [cursor=pointer]:
+              - /url: /2023/0329/c4567a329082/page.htm
+          - listitem [ref=f7e9]:
+            - link "哲学院2024年硕士研究生入学考试..." [ref=f7e11] [cursor=pointer]:
+              - /url: /2024/0402/c4567a360286/page.htm
+          - listitem [ref=f7e12]:
+            - link "哲学院2025年硕士研究生入学考试..." [ref=f7e14] [cursor=pointer]:
+              - /url: /2025/0401/c4567a387915/page.htm
+          - listitem [ref=f7e15]:
+            - link "2021年哲学院硕士研究生招生拟录..." [ref=f7e17] [cursor=pointer]:
+              - /url: /2021/0331/c4567a267186/page.htm
+          - listitem [ref=f7e18]:
+            - link "哲学院2025年博士研究生招生资格..." [ref=f7e20] [cursor=pointer]:
+              - /url: /2025/0318/c4567a386236/page.htm
+          - listitem [ref=f7e21]:
+            - link "中南财经政法大学哲学院 2026年..." [ref=f7e23] [cursor=pointer]:
+              - /url: /2026/0323/c4567a425277/page.htm
+  - generic [ref=f5e140]:
+    - generic [ref=f5e141]:
+      - list [ref=f5e144]:
+        - listitem [ref=f5e145]:
+          - link "学院主页" [ref=f5e146] [cursor=pointer]:
+            - /url: http://webplus.znufe.edu.cn/main.htm
+        - listitem [ref=f5e149]:
+          - link "学院概况" [ref=f5e150] [cursor=pointer]:
+            - /url: /2617/list.htm
+        - listitem [ref=f5e153]:
+          - link "学院新闻" [ref=f5e154] [cursor=pointer]:
+            - /url: /2701/list.htm
+        - listitem [ref=f5e157]:
+          - link "师资队伍" [ref=f5e158] [cursor=pointer]:
+            - /url: /3253/list.htm
+        - listitem [ref=f5e161]:
+          - link "科学研究" [ref=f5e162] [cursor=pointer]:
+            - /url: /2703/list.htm
+        - listitem [ref=f5e165]:
+          - link "人才培养" [ref=f5e166] [cursor=pointer]:
+            - /url: /2622/list.htm
+        - listitem [ref=f5e169]:
+          - link "学生工作" [ref=f5e170] [cursor=pointer]:
+            - /url: /2704/list.htm
+        - listitem [ref=f5e173]:
+          - link "校友工作" [ref=f5e174] [cursor=pointer]:
+            - /url: /2705/list.htm
+        - listitem [ref=f5e177]:
+          - link "党建工作" [ref=f5e178] [cursor=pointer]:
+            - /url: /2706/list.htm
+      - list [ref=f5e183]:
+        - listitem [ref=f5e184]:
+          - link "学院主页" [ref=f5e185] [cursor=pointer]:
+            - /url: http://webplus.znufe.edu.cn/main.htm
+        - listitem [ref=f5e188]:
+          - link "文澜新闻" [ref=f5e189] [cursor=pointer]:
+            - /url: http://webplus.znufe.edu.cn/2726/list.psp
+    - generic [ref=f5e192]:
+      - paragraph
+      - paragraph [ref=f5e193]: "Tel: 88386090 Fax：88386090"
+      - paragraph [ref=f5e194]: 中国 武汉 武汉市东湖高新技术开发区南湖大道182号
+      - paragraph [ref=f5e195]: ZIP：430073
+      - paragraph [ref=f5e196]: 版权所有·中南财经政法大学哲学院

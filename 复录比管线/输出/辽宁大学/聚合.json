@@ -1,0 +1,1327 @@
+{
+ "stats": {
+  "fushi": 1970,
+  "tongkao": 1713
+ },
+ "groups": 130,
+ "rows": [
+  {
+   "college": "信息学部",
+   "code": "081201",
+   "major": "计算机系统结构",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "081202",
+   "major": "计算机软件与理论",
+   "direction": "全日制",
+   "fushi": 11,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "081203",
+   "major": "计算机应用技术",
+   "direction": "全日制",
+   "fushi": 23,
+   "luqu": 19,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "0812Z1",
+   "major": "低空技术与工程",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "083500+085405",
+   "major": "软件工程",
+   "direction": "全日制",
+   "fushi": 40,
+   "luqu": 32,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "085410",
+   "major": "人工智能",
+   "direction": "全日制",
+   "fushi": 18,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "信息学部",
+   "code": "085412",
+   "major": "网络与信息安全",
+   "direction": "全日制",
+   "fushi": 18,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "公共管理学院",
+   "code": "125200",
+   "major": "公共管理",
+   "direction": "非全日制",
+   "fushi": 153,
+   "luqu": 145,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "070301",
+   "major": "无机化学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "070302",
+   "major": "分析化学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "070303",
+   "major": "有机化学",
+   "direction": "全日制",
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "070304",
+   "major": "物理化学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "081704",
+   "major": "应用化学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "化学院",
+   "code": "085602",
+   "major": "化学工程",
+   "direction": "全日制",
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "060100",
+   "major": "考古学",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "060200",
+   "major": "中国史",
+   "direction": "全日制",
+   "fushi": 28,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "060300",
+   "major": "世界史",
+   "direction": "全日制",
+   "fushi": 27,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "065100",
+   "major": "博物馆",
+   "direction": "全日制",
+   "fushi": 15,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "120503",
+   "major": "档案学",
+   "direction": "全日制",
+   "fushi": 16,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "125500",
+   "major": "图书情报",
+   "direction": "全日制",
+   "fushi": 15,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "历史学部",
+   "code": "145100",
+   "major": "文物",
+   "direction": "全日制",
+   "fushi": 11,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "哲学院",
+   "code": "010101",
+   "major": "马克思主义哲学",
+   "direction": "全日制",
+   "fushi": 30,
+   "luqu": 25,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "哲学院",
+   "code": "010102",
+   "major": "中国哲学",
+   "direction": "全日制",
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "哲学院",
+   "code": "010103",
+   "major": "外国哲学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "哲学院",
+   "code": "010105",
+   "major": "伦理学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "哲学院",
+   "code": "010106",
+   "major": "美学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "025600",
+   "major": "资产评估",
+   "direction": "全日制",
+   "fushi": 15,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "120100",
+   "major": "管理科学与工程",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "120201",
+   "major": "会计学",
+   "direction": "全日制",
+   "fushi": 18,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "120202",
+   "major": "企业管理",
+   "direction": "全日制",
+   "fushi": 20,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "125100",
+   "major": "工商管理",
+   "direction": "非全日制",
+   "fushi": 187,
+   "luqu": 180,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "125300",
+   "major": "会计",
+   "direction": "全日制+非全日制",
+   "fushi": 62,
+   "luqu": 52,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "125400",
+   "major": "旅游管理",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "商学院",
+   "code": "125700",
+   "major": "审计",
+   "direction": "全日制",
+   "fushi": 25,
+   "luqu": 21,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际教育学院",
+   "code": "045300",
+   "major": "国际中文教育",
+   "direction": "全日制",
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "020105",
+   "major": "世界经济",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "025100",
+   "major": "金融",
+   "direction": "全日制",
+   "fushi": 53,
+   "luqu": 44,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "025400",
+   "major": "国际商务",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "025800",
+   "major": "数字经济",
+   "direction": "全日制",
+   "fushi": 24,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "030201",
+   "major": "政治学理论",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "030206",
+   "major": "国际政治",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "030207",
+   "major": "国际关系",
+   "direction": "全日制",
+   "fushi": 23,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "030208",
+   "major": "外交学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "035500",
+   "major": "国际事务",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "国际经济政治学院",
+   "code": "140700",
+   "major": "区域国别学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "广播影视学院",
+   "code": "130100",
+   "major": "艺术学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "广播影视学院",
+   "code": "135400",
+   "major": "戏剧与影视",
+   "direction": "全日制",
+   "fushi": 9,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "025200",
+   "major": "应用统计",
+   "direction": "全日制",
+   "fushi": 48,
+   "luqu": 37,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "070101",
+   "major": "基础数学",
+   "direction": "全日制",
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "070103",
+   "major": "概率论与数理统计",
+   "direction": "全日制",
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "070104",
+   "major": "应用数学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "070105",
+   "major": "运筹学与控制论",
+   "direction": "全日制",
+   "fushi": 12,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "数学与统计学院",
+   "code": "071400",
+   "major": "统计学",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "030304",
+   "major": "民俗学",
+   "direction": "全日制",
+   "fushi": 12,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050101",
+   "major": "文艺学",
+   "direction": "全日制",
+   "fushi": 24,
+   "luqu": 20,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050102",
+   "major": "语言学及应用语言学",
+   "direction": "全日制",
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050103",
+   "major": "汉语言文字学",
+   "direction": "全日制",
+   "fushi": 6,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050104",
+   "major": "中国古典文献学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050105",
+   "major": "中国古代文学",
+   "direction": "全日制",
+   "fushi": 16,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050106",
+   "major": "中国现当代文学",
+   "direction": "全日制",
+   "fushi": 18,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050107",
+   "major": "中国少数民族语言文学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "050108",
+   "major": "比较文学与世界文学",
+   "direction": "全日制",
+   "fushi": 21,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "文学院",
+   "code": "135700",
+   "major": "设计",
+   "direction": "全日制",
+   "fushi": 9,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "新闻与传播学院",
+   "code": "050301",
+   "major": "新闻学",
+   "direction": "全日制",
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "新闻与传播学院",
+   "code": "050302",
+   "major": "传播学",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "新闻与传播学院",
+   "code": "055200",
+   "major": "新闻与传播",
+   "direction": "全日制",
+   "fushi": 36,
+   "luqu": 29,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "新闻与传播学院",
+   "code": "055300",
+   "major": "出版",
+   "direction": "全日制",
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030101",
+   "major": "法学理论",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030103",
+   "major": "宪法学与行政法学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030104",
+   "major": "刑法学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030105",
+   "major": "民商法学",
+   "direction": "全日制",
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030106",
+   "major": "诉讼法学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030107",
+   "major": "经济法学",
+   "direction": "全日制",
+   "fushi": 6,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "030109",
+   "major": "国际法学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "0301Z3",
+   "major": "知识产权与人工智能法学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "035101",
+   "major": "法律（非法学）",
+   "direction": "全日制+非全日制",
+   "fushi": 91,
+   "luqu": 77,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "法学院",
+   "code": "035102",
+   "major": "法律（法学）",
+   "direction": "全日制+非全日制",
+   "fushi": 123,
+   "luqu": 106,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "070201",
+   "major": "理论物理",
+   "direction": "全日制",
+   "fushi": 6,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "070202",
+   "major": "粒子物理与原子核物理",
+   "direction": "全日制",
+   "fushi": 9,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "070203",
+   "major": "原子与分子物理",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "070205",
+   "major": "凝聚态物理",
+   "direction": "全日制",
+   "fushi": 12,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "070207",
+   "major": "光学",
+   "direction": "全日制",
+   "fushi": 14,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "080402",
+   "major": "测试计量技术及仪器",
+   "direction": "全日制",
+   "fushi": 9,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "0804Z1",
+   "major": "光电检测与微电子学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "物理学院",
+   "code": "140100",
+   "major": "集成电路科学与工程",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "环境学院",
+   "code": "083002",
+   "major": "环境工程",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "环境学院",
+   "code": "085701",
+   "major": "环境工程",
+   "direction": "全日制",
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "环境学院",
+   "code": "085705",
+   "major": "矿业工程",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "071001",
+   "major": "植物学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "071002",
+   "major": "动物学",
+   "direction": "全日制",
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "071005",
+   "major": "微生物学",
+   "direction": "全日制",
+   "fushi": 7,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "071010",
+   "major": "生物化学与分子生物学",
+   "direction": "全日制",
+   "fushi": 13,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "086001",
+   "major": "生物技术与工程",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "生命科学院",
+   "code": "097201",
+   "major": "食品科学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020103",
+   "major": "经济史",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020104",
+   "major": "西方经济学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "0201Z3",
+   "major": "规制经济学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020201",
+   "major": "国民经济学",
+   "direction": "全日制",
+   "fushi": 13,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020202",
+   "major": "区域经济学",
+   "direction": "全日制",
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020203",
+   "major": "财政学",
+   "direction": "全日制",
+   "fushi": 4,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020205",
+   "major": "产业经济学",
+   "direction": "全日制",
+   "fushi": 5,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020207",
+   "major": "劳动经济学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020208",
+   "major": "统计学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "020209",
+   "major": "数量经济学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "0202Z4",
+   "major": "技术经济学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "0202Z5",
+   "major": "投资经济学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "025200",
+   "major": "应用统计",
+   "direction": "全日制",
+   "fushi": 33,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "025300",
+   "major": "税务",
+   "direction": "全日制",
+   "fushi": 29,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "经济学院",
+   "code": "095137",
+   "major": "农业管理",
+   "direction": "全日制",
+   "fushi": 18,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "艺术学院",
+   "code": "135200",
+   "major": "音乐",
+   "direction": "全日制",
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "艺术学院",
+   "code": "135400",
+   "major": "戏剧与影视",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "药学院",
+   "code": "086002",
+   "major": "制药工程",
+   "direction": "全日制",
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "药学院",
+   "code": "100701",
+   "major": "药物化学",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "药学院",
+   "code": "100704",
+   "major": "药物分析学",
+   "direction": "全日制",
+   "fushi": 7,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "药学院",
+   "code": "100706",
+   "major": "药理学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "020204",
+   "major": "金融学",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "020206",
+   "major": "国际贸易学",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "0202Z2",
+   "major": "金融工程",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "025100",
+   "major": "金融",
+   "direction": "全日制",
+   "fushi": 65,
+   "luqu": 55,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "025400",
+   "major": "国际商务",
+   "direction": "全日制",
+   "fushi": 24,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "金融与贸易学院",
+   "code": "025500",
+   "major": "保险",
+   "direction": "全日制",
+   "fushi": 32,
+   "luqu": 27,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030203",
+   "major": "科学社会主义与国际共产主义运动",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030204",
+   "major": "中共党史",
+   "direction": "全日制",
+   "fushi": 11,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030501",
+   "major": "马克思主义基本原理",
+   "direction": "全日制",
+   "fushi": 21,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030502",
+   "major": "马克思主义发展史",
+   "direction": "全日制",
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030503",
+   "major": "马克思主义中国化研究",
+   "direction": "全日制",
+   "fushi": 22,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030504",
+   "major": "国外马克思主义研究",
+   "direction": "全日制",
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030505",
+   "major": "思想政治教育",
+   "direction": "全日制",
+   "fushi": 31,
+   "luqu": 26,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "030506",
+   "major": "中国近现代史基本问题研究",
+   "direction": "全日制",
+   "fushi": 8,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  {
+   "college": "马克思主义学院",
+   "code": "0305Z1",
+   "major": "党的建设",
+   "direction": "全日制",
+   "fushi": 13,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ ],
+ "problems": [
+  "未知附件类型(xls旧格式?) https://coba.lnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=763449735&wbfileid=7FD0980510260450E270F0E05D503512",
+  "复试端缺失 亚澳商学院 0202J1 国际商务与管理 全日制 录取1",
+  "复试端缺失 公共管理学院 035200 社会工作 全日制 录取34",
+  "复试端缺失 公共管理学院 120401 行政管理 全日制 录取25",
+  "复试端缺失 公共管理学院 120404 社会保障 全日制 录取1",
+  "复试端缺失 外国语学院 050201 英语语言文学 全日制 录取3",
+  "复试端缺失 外国语学院 050202 俄语语言文学 全日制 录取13",
+  "复试端缺失 外国语学院 050205 日语语言文学 全日制 录取3",
+  "复试端缺失 外国语学院 050211 外国语言学及应用语言学 全日制 录取3",
+  "复试端缺失 外国语学院 055101 英语笔译 全日制 录取28",
+  "复试端缺失 外国语学院 055102 英语口译 全日制 录取6",
+  "复试端缺失 外国语学院 055103 俄语笔译 全日制 录取10",
+  "复试端缺失 新华国际商学院 125300 会计 全日制 录取30",
+  "复试端缺失 纪检监察学院 030800 纪检监察学 全日制 录取6",
+  "复试端缺失 轻型产业学院 085601 材料工程 全日制 录取1",
+  "复试端缺失 轻型产业学院 086003 食品工程 全日制 录取9"
+ ]
+}

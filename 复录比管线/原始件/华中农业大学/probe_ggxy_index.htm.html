@@ -1,0 +1,711 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="Description" content="">
+    <title>公共管理学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="公共管理学院">
+<META Name="keywords" Content="公共管理学院" />
+
+    <meta name="renderer" content="webkit">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=2.0, user-scalable=no" />
+    <link rel="shortcut icon" href="images/logo.ico" />
+    <link rel="bookmark" href="images/logo.ico" />
+    <link href="css/common.css" rel="stylesheet" />
+    <link rel="stylesheet" href="css/swiper.css">
+    <link rel="stylesheet" href="css/jquery.mmenu.all.css" />
+    <!--[if lte IE 9]>
+    <script src="js/html5.js" type="text/javascript"></script>
+    <![endif]-->
+   
+    <base target="_blank" />
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f465553525742000400034351 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1650511704)</script>
+</head>
+<body>
+    <div id="page">
+        <div class="header ">
+            <div class="w_1200 clearfix">
+                <div class="fl"><a href="index.htm"><img src="images/logo.png" alt=""></a></div>
+                <div class="fr search"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+        
+        <input type="text" name="" id="" placeholder="请输入搜索内容" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+                    <input type="submit" value="" v-on:click="onSubmit()">
+        
+            
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1650511704";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu0 = document.querySelector("#appu0");
+   if (appElementu0 && appElementu0.__vue__) {
+
+   } else {
+      $("#divu0").html($("#htmlu0").text());
+      var appOwner = "1650511704";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou0 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu0(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu0();
+        }
+      };
+
+      function onSubmitu0(e) {
+        queryInfou0.query.keyWord= $("#appu0  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou0.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+                <a href="#menu" class="menua"><img src="images/b_nav_icon.png" alt=""></a>
+            </div>
+        </div>
+        <nav id="menu" style="display: none;">
+
+          <ul>  
+           
+                       <li><a href="index.htm">首页</a>
+            <li><a href="xygk/xyjj.htm">学院概况</a>
+                <ul>
+                  <li><a href="xygk/xyjj.htm">学院简介</a></li>
+                 
+                  <li><a href="xygk/xrld.htm">现任领导</a></li>
+                 
+                  <li><a href="xygk/jgsz.htm">机构设置</a></li>
+                 
+                  <li><a href="xygk/lsyg.htm">历史沿革</a></li>
+                 
+                  <li><a href="xygk/lxwm.htm">联系我们</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="szdw/tdglx.htm">师资队伍</a>
+                <ul>
+                  <li><a href="szdw/tdglx.htm">土地管理系</a></li>
+                 
+                  <li><a href="szdw/xxglx.htm">信息管理系</a></li>
+                 
+                  <li><a href="szdw/xzglx.htm">行政管理系</a></li>
+                 
+                  <li><a href="szdw/gcglx.htm">工程管理系</a></li>
+                 
+                  <li><a href="szdw/ggzcx.htm">公共政策系</a></li>
+                 
+                  <li><a href="szdw/txjs.htm">退休教师</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="kxyj.htm">科学研究</a>
+                <ul>
+                  <li><a href="kxyj/kyxm.htm">科研项目</a></li>
+                 
+                  <li><a href="kxyj/kycg.htm">科研成果</a></li>
+                 
+                  <li><a href="kxyj/xsjl.htm">学术交流</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="dqgz/djdt.htm">党群工作</a>
+                <ul>
+                  <li><a href="dqgz/djdt.htm">党建动态</a></li>
+                 
+                  <li><a href="dqgz/ghgz.htm">工会工作</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="rcpy.htm">人才培养</a>
+            <li><a href="xsgz/bksyd.htm">学生工作</a>
+                <ul>
+                  <li><a href="xsgz/bksyd.htm">本科生园地</a></li>
+                 
+                  <li><a href="xsgz/yjsyd.htm">研究生园地</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="http://mpa.hzau.edu.cn/">MPA教育</a>
+            <li><a href="yy/yyjxj.htm">院友</a>
+                <ul>
+                  <li><a href="yy/yyjxj.htm">院友奖学金</a></li>
+                 
+                  <li><a href="yy/yydt.htm">院友动态</a></li>
+                 
+                </ul>
+          </li>
+            <li><a href="https://ggxy.hzau.edu.cn/info/1051/9407.htm">院长信箱</a>
+
+          </ul>
+        </nav>
+        <!-- 手机展开导航end -->      
+        <div class="pc_nav"><ul class="nav w_1200 clearfix">
+<li class="nLi on">
+              <h3><a href="index.htm">首页</a></h3>
+            </li>
+<li class="nLi ">
+              <h3><a href="xygk/xyjj.htm">学院概况</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="xygk/xyjj.htm">学院简介</a></li>
+       
+                   <li><a href="xygk/xrld.htm">现任领导</a></li>
+       
+                   <li><a href="xygk/jgsz.htm">机构设置</a></li>
+       
+                   <li><a href="xygk/lsyg.htm">历史沿革</a></li>
+       
+                   <li><a href="xygk/lxwm.htm">联系我们</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="szdw/tdglx.htm">师资队伍</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="szdw/tdglx.htm">土地管理系</a></li>
+       
+                   <li><a href="szdw/xxglx.htm">信息管理系</a></li>
+       
+                   <li><a href="szdw/xzglx.htm">行政管理系</a></li>
+       
+                   <li><a href="szdw/gcglx.htm">工程管理系</a></li>
+       
+                   <li><a href="szdw/ggzcx.htm">公共政策系</a></li>
+       
+                   <li><a href="szdw/txjs.htm">退休教师</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="kxyj.htm">科学研究</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="kxyj/kyxm.htm">科研项目</a></li>
+       
+                   <li><a href="kxyj/kycg.htm">科研成果</a></li>
+       
+                   <li><a href="kxyj/xsjl.htm">学术交流</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="dqgz/djdt.htm">党群工作</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="dqgz/djdt.htm">党建动态</a></li>
+       
+                   <li><a href="dqgz/ghgz.htm">工会工作</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="rcpy.htm">人才培养</a></h3>
+            </li>
+<li class="nLi ">
+              <h3><a href="xsgz/bksyd.htm">学生工作</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="xsgz/bksyd.htm">本科生园地</a></li>
+       
+                   <li><a href="xsgz/yjsyd.htm">研究生园地</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="http://mpa.hzau.edu.cn/">MPA教育</a></h3>
+            </li>
+<li class="nLi ">
+              <h3><a href="yy/yyjxj.htm">院友</a></h3>
+              <div class="navSub">
+                <ul>
+                   <li><a href="yy/yyjxj.htm">院友奖学金</a></li>
+       
+                   <li><a href="yy/yydt.htm">院友动态</a></li>
+       
+                </ul>
+              </div>
+            </li>
+<li class="nLi ">
+              <h3><a href="https://ggxy.hzau.edu.cn/info/1051/9407.htm">院长信箱</a></h3>
+            </li>
+</ul></div>
+        <!-- pc end -->
+        <div class="banner w_1200">
+            <div class="swiper-wrapper">
+                   <script language="javascript" src="/system/resource/js/dynclicks.js"></script><div class="swiper-slide"><a href="https://news.hzau.edu.cn/info/1004/90268.htm" title="中共中央关于持之以恒推进全面从严治党若干重大问题的决定" style="background-image: url(images/2005.jpg);"></a></div>
+<div class="swiper-slide"><a href="https://news.hzau.edu.cn/ztw/djsx/ztsy.htm" title="" style="background-image: url(images/20260710.jpg);"></a></div>
+<div class="swiper-slide"><a href="https://news.hzau.edu.cn/info/1004/75208.htm" title="" style="background-image: url(images/weixintupian_20260616085644.jpg);"></a></div>
+<div class="swiper-slide"><a href="" title="" style="background-image: url(images/xf2026.jpg);"></a></div>
+<div class="swiper-slide"><a href="https://news.hzau.edu.cn/ztzl/zl/slhjxzqzjg.htm" title="" style="background-image: url(images/2026zjgxxjy.jpg);"></a></div>
+
+                
+            </div>
+            <div class="ban_pag"></div>
+            <a href="" class="ban_btn ban_next"></a>
+            <a href="" class="ban_btn ban_prev"></a>
+        </div>
+        <!-- banner end -->
+        <div class="index_one w_1200 clearfix">
+            <div class="one_lft fl">
+                <div class="index_tite">
+                    <span class="fz20">学院新闻</span>
+                    <a href="xyxw.htm" class="fz14">more ></a>
+                </div>
+                <div class="one_l_box">
+                    <div class="one_swiper fl">
+                        <div class="swiper-wrapper">
+                            
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><div class="swiper-slide">
+                                <a href="info/1038/12127.htm">
+                                    <span class="img" style="background-image: url(/__local/6/43/21/286592D088A711A70220B37E39B_2AC2F282_1D592.png);"></span>
+                                    <span class="txt fz16 TXTovehid">为打破课堂边界、拓宽专业视野，推动公共管理理论知识与基层治理、产业运营实践深度融合，12月4日下午，行管2502班全体同学在林顺浩老师的带队下统一集合出发，前往武昌区徐家棚街道商务社区、阿里生态链企业园区开展校外参访研学活动。本次研学以观察楼宇经济与基层治理创新、科技企业发展与职场规划需求为主线，串联街道、园区、企业三类场景，让同学们在行走与对话中完成了一次从课本到现场的转换。 图 1校内集合准备前往研学地点政府服务搬进写字楼：...</span>
+                                </a>
+                            </div>
+
+
+<div class="swiper-slide">
+                                <a href="info/1038/12107.htm">
+                                    <span class="img" style="background-image: url(/__local/5/1C/44/55EFB8A1717E44C297A8C118B09_395CDFAE_471FF.jpg);"></span>
+                                    <span class="txt fz16 TXTovehid">（通讯员 阿布都沙拉木·阿布都克热木）为深化校企协同育人机制，精准对接科技企业人才需求，11月23日下午，公共管理学院党委副书记罗晓峰带队赴武汉小米科技园开展访企拓岗活动，实地了解企业发展态势与用人需求，为毕业生搭建就业实践与求职交流平台。小米武汉科技园是以研发、产业园区和智能制造为主的超大研发中心，涵盖行政办公、实验、数据中心、汽车交付中心等业态。在企业工作人员引导下，师生一行走进产品体验展区，近距离了解小米在智能家居、...</span>
+                                </a>
+                            </div>
+
+
+<div class="swiper-slide">
+                                <a href="https://news.hzau.edu.cn/info/1014/90748.htm">
+                                    <span class="img" style="background-image: url(/__local/8/6C/81/0B99CB7CEFC09E941383253BBB0_732CC745_4D8F7.png);"></span>
+                                    <span class="txt fz16 TXTovehid"></span>
+                                </a>
+                            </div>
+
+
+<script>_showDynClickBatch(['dynclicks_u4_12127','dynclicks_u4_12107','dynclicks_u4_11987'],[12127,12107,11987],"wbnews", 1650511704)</script>
+
+                               
+                        </div>
+                        <div class="one_pag"></div>
+                        <a href="" class="one_btn one_next"></a>
+                        <a href="" class="one_btn one_prev"></a>
+                    </div>
+                    <ul class="one_news fr">
+
+<li><a href="info/1038/12197.htm"><i></i><span class="TXTovehid fz16">公共管理学院师生漫谈“如何提升自我形象力”</span><em class="fz14">12-26</em></a></li>
+<li><a href="https://news.hzau.edu.cn/info/1014/96218.htm"><i></i><span class="TXTovehid fz16">纪检监察巡察党支部、公共管理学院行政管理本科生党支部、行政实验教工党支部开展联学共建活动</span><em class="fz14">12-21</em></a></li>
+<li><a href="http://m.cnhubei.com/content/2026-12/16/content_20341055.html"><i></i><span class="TXTovehid fz16">深学细悟全会精神 “荆楚社科讲坛”走进华中农业大学开展专题宣讲</span><em class="fz14">12-17</em></a></li>
+<li><a href="https://news.hzau.edu.cn/info/1011/95378.htm"><i></i><span class="TXTovehid fz16">“一站两中心”2026年度工作总结会暨全域土地综合整治推进国土空间治理学术论坛在我校举行</span><em class="fz14">12-14</em></a></li>
+<li><a href="info/1038/12127.htm"><i></i><span class="TXTovehid fz16">公共管理学院行政管理2502班师生前往武汉首个商务社区展开专业实践学习</span><em class="fz14">12-07</em></a></li>
+<li><a href="info/1038/12077.htm"><i></i><span class="TXTovehid fz16">学院代表团赴港参加学术会议并开展院系交流</span><em class="fz14">12-01</em></a></li>
+<script>_showDynClickBatch(['dynclicks_u5_12197','dynclicks_u5_12187','dynclicks_u5_12177','dynclicks_u5_12157','dynclicks_u5_12127','dynclicks_u5_12077'],[12197,12187,12177,12157,12127,12077],"wbnews", 1650511704)</script>
+</ul>
+                </div>
+            </div>
+            <!-- one_lft -->
+            <div class="one_right fr">
+
+<div class="tabs">
+                    <ul>
+                        <li><a href="tzgg.htm" class="fz20">院务公开/通知公告</a></li>
+                    </ul>
+                    <a href="tzgg.htm">MORE &gt;</a>
+                </div>
+                <div class="one_tabswiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            
+<dl>
+                                <dt><a href="info/1045/11627.htm"><span>08</span><em>2026-05</em></a></dt>
+                                <dd>
+                                    <a href="info/1045/11627.htm" class="fz16 TXTovehid-two">
+                                        华中农业大学公共管理学院面向海内外诚聘英才！
+                                    </a>
+                                </dd>
+                            </dl>
+                            
+<dl>
+                                <dt><a href="https://jxjy.hzau.edu.cn/info/1082/8965.htm"><span>10</span><em>2026-12</em></a></dt>
+                                <dd>
+                                    <a href="https://jxjy.hzau.edu.cn/info/1082/8965.htm" class="fz16 TXTovehid-two">
+                                        华中农业大学2027年同等学力人员申请硕士学位招生简章
+                                    </a>
+                                </dd>
+                            </dl>
+                            
+<dl>
+                                <dt><a href="info/1045/12117.htm"><span>07</span><em>2026-12</em></a></dt>
+                                <dd>
+                                    <a href="info/1045/12117.htm" class="fz16 TXTovehid-two">
+                                        2026年公共管理学院班主任考核结果公示
+                                    </a>
+                                </dd>
+                            </dl>
+                            
+<dl>
+                                <dt><a href="info/1045/12087.htm"><span>03</span><em>2026-12</em></a></dt>
+                                <dd>
+                                    <a href="info/1045/12087.htm" class="fz16 TXTovehid-two">
+                                        公共管理学院2026年周光奖学金获奖名单公示
+                                    </a>
+                                </dd>
+                            </dl>
+                            
+</div>
+                    </div>
+                </div><script>_showDynClickBatch(['dynclicks_u6_11627','dynclicks_u6_12137','dynclicks_u6_12117','dynclicks_u6_12087'],[11627,12137,12117,12087],"wbnews", 1650511704)</script>
+</div>
+        </div>
+        <!-- index_one end -->
+        <div class="index_two w_1200 clearfix">
+            <div class="two_left fl">
+                <div class="index_tite">
+                    <span class="fz20">活动预告</span>
+                    <a href="hdyg.htm" class="fz14">more ></a>
+                </div>
+                <div class="two_L_box">
+                   
+
+<dl>
+                        <dt>
+                            <a href="info/1040/12097.htm">
+                                <span>12-04</span>
+                                <em>2026</em>
+                            </a>
+                        </dt>
+                        <dd>
+                            <a href="info/1040/12097.htm">
+                                <span class="TXTovehid fz16">第265期公共管理论坛</span>
+                                <em class="fz14 TXTovehid">时间：2026年12月5日16：30</em>
+                                <em class="fz14 TXTovehid">地点：人文社科楼369会议室</em>
+                            </a>
+                        </dd>
+                    </dl>                                       
+<dl>
+                        <dt>
+                            <a href="info/1040/12037.htm">
+                                <span>11-13</span>
+                                <em>2026</em>
+                            </a>
+                        </dt>
+                        <dd>
+                            <a href="info/1040/12037.htm">
+                                <span class="TXTovehid fz16">第264期公共管理论坛</span>
+                                <em class="fz14 TXTovehid">时间：2026年11月16日上午9点</em>
+                                <em class="fz14 TXTovehid">地点：人文社科楼354会议室</em>
+                            </a>
+                        </dd>
+                    </dl>                                       
+<dl>
+                        <dt>
+                            <a href="info/1040/12027.htm">
+                                <span>11-10</span>
+                                <em>2026</em>
+                            </a>
+                        </dt>
+                        <dd>
+                            <a href="info/1040/12027.htm">
+                                <span class="TXTovehid fz16">第263期公共管理论坛</span>
+                                <em class="fz14 TXTovehid">时间：2026年11月12日16：00</em>
+                                <em class="fz14 TXTovehid">地点：人文社科楼354会议室</em>
+                            </a>
+                        </dd>
+                    </dl>                                       
+<script>_showDynClickBatch(['dynclicks_u7_12097','dynclicks_u7_12037','dynclicks_u7_12027'],[12097,12037,12027],"wbnews", 1650511704)</script>
+
+                   
+                </div>
+            </div>
+            <!-- two_left end -->
+            <div class="two_center fl">
+
+<div class="index_tite">
+                    <span class="fz20">学术动态</span>
+                    <a href="xsdt.htm" class="fz14">more &gt;</a>
+                </div>
+                <ul class="one_news fr">
+                    
+<li><a href="info/1041/9837.htm"><i></i><span class="TXTovehid fz16">“X空间”第二十六期：基于投资组合理论的粮食生产布局优化</span><em class="fz14">11-10</em></a></li>
+                    
+<li><a href="info/1041/9327.htm"><i></i><span class="TXTovehid fz16">“X空间”第二十五期：耕地管控与粮食安全：理论与实证</span><em class="fz14">10-20</em></a></li>
+                    
+<li><a href="info/1041/9187.htm"><i></i><span class="TXTovehid fz16">“X空间”第二十四期：田野的叩问  ——聆听中国土地上的实践与探索</span><em class="fz14">09-22</em></a></li>
+                    
+<li><a href="info/1041/7347.htm"><i></i><span class="TXTovehid fz16">“X空间”第二十三期：宅基地制度改革助推和美乡村建设</span><em class="fz14">12-02</em></a></li>
+                    
+<li><a href="info/1041/7153.htm"><i></i><span class="TXTovehid fz16">“X空间”第二十二期：农村土地利用与乡村振兴</span><em class="fz14">11-13</em></a></li>
+                    
+<li><a href="info/1041/6811.htm"><i></i><span class="TXTovehid fz16">“X空间”第十九期：高维机器学习</span><em class="fz14">05-17</em></a></li>
+                    
+</ul><script>_showDynClickBatch(['dynclicks_u8_9837','dynclicks_u8_9327','dynclicks_u8_9187','dynclicks_u8_7347','dynclicks_u8_7153','dynclicks_u8_6811'],[9837,9327,9187,7347,7153,6811],"wbnews", 1650511704)</script>
+</div>
+            <!-- two_center end -->
+            <div class="two_right fr">
+                <div class="tabs">
+                    <ul>
+                        <li><a href="jyjx.htm" class="fz20">教育教学</a></li>
+                        <li><a href="rcpy.htm" class="fz20">人才培养</a></li>
+                    </ul>
+                    <a href="jyjx.htm">MORE ></a>
+                </div>
+                <div class="two_r_swiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <ul class="one_news">
+                                
+
+<li><a href="info/1042/11927.htm"><i></i><span class="TXTovehid fz16">【运动会】赛场内外，同心同行——公共管理学院师生参加校第六十五届运动会</span><em class="fz14">10-24</em></a></li>         
+<li><a href="info/1042/11917.htm"><i></i><span class="TXTovehid fz16">【运动会】跃动赛场 以行育人——专访教师组女子跳高亚军王晓诺</span><em class="fz14">10-24</em></a></li>         
+<li><a href="info/1042/11897.htm"><i></i><span class="TXTovehid fz16">【运动会】幸福公管，燃动赛场！</span><em class="fz14">10-24</em></a></li>         
+<li><a href="info/1042/11317.htm"><i></i><span class="TXTovehid fz16">公共管理学院第二期“公管青年说”主题分享会顺利举办</span><em class="fz14">06-22</em></a></li>         
+<li><a href="info/1042/11137.htm"><i></i><span class="TXTovehid fz16">公共管理学院召开本科生寝室长专题培训：筑牢校园交通与宿舍安全双重防线 共建文明和谐寝室环境</span><em class="fz14">06-02</em></a></li>         
+<li><a href="info/1042/10687.htm"><i></i><span class="TXTovehid fz16">学院举办廉洁主题演讲比赛</span><em class="fz14">04-01</em></a></li>         
+<script>_showDynClickBatch(['dynclicks_u9_11927','dynclicks_u9_11917','dynclicks_u9_11897','dynclicks_u9_11317','dynclicks_u9_11137','dynclicks_u9_10687'],[11927,11917,11897,11317,11137,10687],"wbnews", 1650511704)</script>
+
+                            </ul>
+                            
+                        </div>
+                        <div class="swiper-slide">
+                            <ul class="one_news">
+                                
+
+<li><a href="info/1043/11507.htm"><i></i><span class="TXTovehid fz16">学院召开2026级新生班主任及学生班主任助理座谈会</span><em class="fz14">09-01</em></a></li>        
+<li><a href="info/1043/11307.htm"><i></i><span class="TXTovehid fz16">学院召开2023级本科生年级大会</span><em class="fz14">06-21</em></a></li>        
+<li><a href="info/1043/10777.htm"><i></i><span class="TXTovehid fz16">公共管理学院召开国际幸福日志愿者培训大会</span><em class="fz14">03-19</em></a></li>        
+<li><a href="info/1043/10547.htm"><i></i><span class="TXTovehid fz16">公共管理学院开展寒假家访活动</span><em class="fz14">02-03</em></a></li>        
+<li><a href="info/1043/10537.htm"><i></i><span class="TXTovehid fz16">青瓦藏红史，研学践初心—公共管理学院师生赴贵州省遵义市开展红色研学活动</span><em class="fz14">02-02</em></a></li>        
+<li><a href="info/1043/10527.htm"><i></i><span class="TXTovehid fz16">深化校企合作 共育行业英才——公共管理学院走访贵州千景土地科技有限公司</span><em class="fz14">02-02</em></a></li>        
+<script>_showDynClickBatch(['dynclicks_u10_11507','dynclicks_u10_11307','dynclicks_u10_10777','dynclicks_u10_10547','dynclicks_u10_10537','dynclicks_u10_10527'],[11507,11307,10777,10547,10537,10527],"wbnews", 1650511704)</script>
+
+                            </ul>
+                            
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- index_two end -->
+        <div class="linke clearfix w_1200">
+            <div class="index_tite">
+                <span class="fz20">友情链接</span>
+            </div>
+            <ul>
+                <script language="javascript" src="/system/resource/js/openlink.js"></script><li><a href="http://mpa.hzau.edu.cn/" target="_blank">MPA教育中心</a></li>            
+<li><a href="http://www.hzau.edu.cn" target="_blank">华中农业大学</a></li>            
+<li><a href="http://www.npopss-cn.gov.cn/" target="_blank">全国哲学社会规划办公室</a></li>            
+<li><a href="https://www.nsfc.gov.cn" target="_blank">国家自然科学基金委员会</a></li>            
+<li><a href="http://www.mnr.gov.cn/" target="_blank">中华人民共和国自然资源部</a></li>            
+<li><a href="http://www.mpa.org.cn/" target="_blank">全国MPA教育指导委员会</a></li>            
+<li><a href="http://ggglsyzx.hzau.edu.cn" target="_blank">公共管理实验教学中心</a></li>            
+<li><a href="https://tx.tulinsoft.com/index/hzauggxy" target="_blank">学院智慧空间预约日历</a></li>            
+
+            </ul>
+        </div>
+        <!-- linke ends -->
+        <div class="footer clearfix">
+            <div class="w_1200">
+             <div class="fl fz14"><a href="https://ggxy.hzau.edu.cn/info/1051/8277.htm" target="_blank"><img src="images/link7.jpg" width="143" height="64"></a></div>
+                <ul class="fr fz14">    <li><img src="images/ewm2.jpg" alt=""><p>狮山公管</p></li>          
+</ul>
+                <div class="fl fz14">
+                    <div class="foot_nav"><a href="index.htm">首页</a>              
+<a href="xygk/xyjj.htm">学院概况</a>              
+<a href="szdw/tdglx.htm">师资队伍</a>              
+<a href="kxyj.htm">科学研究</a>              
+<a href="dqgz/djdt.htm">党群工作</a>              
+<a href="rcpy.htm">人才培养</a>              
+<a href="xsgz/bksyd.htm">学生工作</a>              
+<a href="http://mpa.hzau.edu.cn/">MPA教育</a>              
+<a href="yy/yyjxj.htm">院友</a>              
+<a href="https://ggxy.hzau.edu.cn/info/1051/9407.htm">院长信箱</a>              
+</div>
+                    
+                   <!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>电话：027-87284349邮箱：ggxy@mail.hzau.edu.cn地址：湖北省武汉市洪山区狮子山街1号华中农业大学人文社科楼</p><p>华中农业大学公共管理学院版权所有邮编：430070</p>
+                </div>
+            </div>
+        </div>
+    </div>
+     <script src="js/jquery.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/jquery.mmenu.min.all.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/swiper_tab.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script>
+        var banner = new Swiper('.banner', {
+            slidesPerView: 1,
+            pagination: {
+                el: '.ban_pag',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.ban_next',
+                prevEl: '.ban_prev',
+            }
+        }); 
+        var one_swiper = new Swiper('.one_swiper', {
+            slidesPerView: 1,
+           // autoHeight: true,  
+            pagination: {
+                el: '.one_pag',
+                clickable: true,
+            },
+            navigation: {
+                nextEl: '.one_next',
+                prevEl: '.one_prev',
+            }
+        });
+        //新闻图片切换end
+        $('.one_right .tabs ul li').eq(0).addClass('active');
+        tabs('.one_right .tabs ul li','.one_tabswiper','active');
+        // 通知公告end
+        $('.two_right .tabs ul li').eq(0).addClass('active');
+        tabs('.two_right .tabs ul li','.two_r_swiper','active');
+        // 教育教学end
+        $('.tabs ul li a').on('mousemove touchstart', function () {
+            var href = $(this).data('href');
+            $(this).parent().parent().next('a').attr('href', href);
+        });
+        function setAhref() {
+            $('.tabs').each(function (k, v) {
+                var href = $(v).find('.active a').data('href');
+                $(v).find('a.more').attr('href', href);
+            });
+        }
+
+        setAhref();
+        //  切换时更改more的地址    
+
+    </script>
+</body>
+</html>

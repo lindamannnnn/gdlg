@@ -1,0 +1,590 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e2]:
+    - generic [ref=f12e5]:
+      - link "返回金融学院首页" [ref=f12e8] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f12e9]:
+        - paragraph [ref=f12e10]: 贡献金融新知 培养业界精英
+        - paragraph [ref=f12e11]: 引领金融实践 推动社会发展
+      - generic [ref=f12e12]:
+        - generic [ref=f12e14]:
+          - link "书记、院长信..." [ref=f12e15] [cursor=pointer]:
+            - /url: /sjwyzxx/list.htm
+          - link "English" [ref=f12e16] [cursor=pointer]:
+            - /url: https://finance.zuel.edu.cn/finance_english/
+        - generic [ref=f12e17] [cursor=pointer]
+    - list [ref=f12e30]:
+      - listitem [ref=f12e31]:
+        - link "首页" [ref=f12e32] [cursor=pointer]:
+          - /url: http://finance.zuel.edu.cn/main.htm
+      - listitem [ref=f12e33]:
+        - link "学院概况" [ref=f12e34] [cursor=pointer]:
+          - /url: /1089/list.htm
+      - listitem [ref=f12e35]:
+        - link "师资团队" [ref=f12e36] [cursor=pointer]:
+          - /url: http://finance.zuel.edu.cn/zrjs/list.htm
+      - listitem [ref=f12e37]:
+        - link "人才培养" [ref=f12e38] [cursor=pointer]:
+          - /url: /rcpy/list.htm
+      - listitem [ref=f12e39]:
+        - link "科学研究" [ref=f12e40] [cursor=pointer]:
+          - /url: /1093/list.htm
+      - listitem [ref=f12e41]:
+        - link "国际交流" [ref=f12e42] [cursor=pointer]:
+          - /url: /1094/list.htm
+      - listitem [ref=f12e43]:
+        - link "学生天地" [ref=f12e44] [cursor=pointer]:
+          - /url: /1095/list.htm
+      - listitem [ref=f12e45]:
+        - link "党建工团" [ref=f12e46] [cursor=pointer]:
+          - /url: /1096/list.htm
+      - listitem [ref=f12e47]:
+        - link "校友之窗" [ref=f12e48] [cursor=pointer]:
+          - /url: /1098/list.htm
+  - generic [ref=f12e55]:
+    - heading "中南财经政法大学金融学院2026年非全日制金融硕士（MF）专业学位研究生调剂公告" [level=1] [ref=f12e56]
+    - heading [level=2]
+    - paragraph [ref=f12e57]:
+      - text: 发布者：王秀景发布时间：2026-04-02
+      - generic [ref=f12e58]: 浏览次数：1598
+    - generic [ref=f12e61]:
+      - paragraph [ref=f12e62]:
+        - generic [ref=f12e63]: 根据中南财经政法大学金融学院
+        - generic [ref=f12e67]: "2026"
+        - generic [ref=f12e69]: 年招生指标和复试划线情况，我院非全日制金融硕士（
+        - generic [ref=f12e73]: MF
+        - generic [ref=f12e75]: ）专业学位研究生（在职双证）面向全国考生接受调剂申请，现公告如下。
+      - paragraph [ref=f12e79]:
+        - strong [ref=f12e85]: 一、调剂名额
+      - paragraph [ref=f12e86]:
+        - generic [ref=f12e87]: 根据学校下达的招生计划，我院非全日制金融硕士（
+        - generic [ref=f12e91]: MF
+        - generic [ref=f12e93]: ）面向全国考生接收的拟调剂人数为
+        - generic [ref=f12e97]: "9"
+        - generic [ref=f12e99]: 人，均为普通计划。
+      - paragraph [ref=f12e103]:
+        - strong [ref=f12e109]: 二、调剂申请条件
+      - table [ref=f12e111]:
+        - rowgroup [ref=f12e118]:
+          - row [ref=f12e119]:
+            - cell [ref=f12e120]:
+              - paragraph [ref=f12e121]:
+                - strong [ref=f12e130]: 专业代码
+            - cell [ref=f12e131]:
+              - paragraph [ref=f12e132]:
+                - strong [ref=f12e141]: 专业
+            - cell [ref=f12e142]:
+              - paragraph [ref=f12e143]:
+                - strong [ref=f12e152]: 方向
+            - cell [ref=f12e153]:
+              - paragraph [ref=f12e154]:
+                - strong [ref=f12e163]: 缺额
+            - cell [ref=f12e164]:
+              - paragraph [ref=f12e165]:
+                - strong [ref=f12e174]: 调剂条件
+          - row [ref=f12e175]:
+            - cell "025100" [ref=f12e176]:
+              - paragraph [ref=f12e177]:
+                - generic [ref=f12e178]: "025100"
+            - cell "非全日制金融硕士（MF） 注：金融(非全日制)专业学位总学费为:70000元" [ref=f12e183]:
+              - paragraph [ref=f12e184]:
+                - generic [ref=f12e185]: 非全日制金融硕士（
+                - generic [ref=f12e192]:
+                  - generic [ref=f12e193]: MF
+                  - generic [ref=f12e197]: ）
+                - generic [ref=f12e203]: 注：金融
+                - generic [ref=f12e210]:
+                  - generic [ref=f12e211]: (
+                  - generic [ref=f12e215]: 非全日制
+                - generic [ref=f12e221]:
+                  - generic [ref=f12e222]: )
+                  - generic [ref=f12e226]: 专业学位总学费为
+                - generic [ref=f12e232]:
+                  - generic [ref=f12e233]: :70000
+                  - generic [ref=f12e237]: 元
+            - cell "不区分方向" [ref=f12e243]:
+              - paragraph [ref=f12e244]:
+                - generic [ref=f12e245]: 不区分方向
+            - cell "9" [ref=f12e252]:
+              - paragraph [ref=f12e253]:
+                - generic [ref=f12e254]: "9"
+            - cell "1.申请调剂考生须符合我校招生简章和调剂公告中规定的调入专业的报考条件，报考人员限2026年9月1日前取得大学本科学历（应届生需提供能如期毕业证明）； 2.第一志愿报考经济学门类各专业（专业代码前两位为“02”）； 3.初试科目中业务课一为经济类综合能力（科目代码为396）或数学； 4.申请调剂考生须符合第一志愿报考专业“A类考生”，并同时达到第一志愿报考专业国家分数线和我校金融硕士复试分数线（341分），单科线为国家线； 5.报考全日制的考生可以申请调剂到非全日制。" [ref=f12e259]:
+              - paragraph [ref=f12e260]:
+                - generic [ref=f12e261]:
+                  - generic [ref=f12e262]: "1."
+                  - generic [ref=f12e266]: 申请调剂考生须符合我校招生简章和调剂公告中规定的调入专业的报考条件，报考人员限
+                - generic [ref=f12e272]:
+                  - generic [ref=f12e273]: "2026"
+                  - generic [ref=f12e277]: 年
+                - generic [ref=f12e283]:
+                  - generic [ref=f12e284]: "9"
+                  - generic [ref=f12e288]: 月
+                - generic [ref=f12e294]:
+                  - generic [ref=f12e295]: "1"
+                  - generic [ref=f12e299]: 日前取得大学本科学历（应届生需提供能如期毕业证明）；
+                - generic [ref=f12e305]:
+                  - generic [ref=f12e306]: "2."
+                  - generic [ref=f12e311]: 第一志愿报考经济学门类各专业（专业代码前两位为“
+                - generic [ref=f12e317]:
+                  - generic [ref=f12e318]: 02”
+                  - generic [ref=f12e322]: ）；
+              - paragraph [ref=f12e328]:
+                - generic [ref=f12e329]:
+                  - generic [ref=f12e330]: "3."
+                  - generic [ref=f12e334]: 初试科目中业务课一为经济类综合能力（科目代码为
+                - generic [ref=f12e340]:
+                  - generic [ref=f12e341]: "396"
+                  - generic [ref=f12e345]: ）或数学；
+                - generic [ref=f12e351]:
+                  - generic [ref=f12e352]: "4."
+                  - generic [ref=f12e357]: 申请调剂考生须符合第一志愿报考专业“
+                - generic [ref=f12e363]:
+                  - generic [ref=f12e364]: A
+                  - generic [ref=f12e368]: 类考生”，并同时达到第一志愿报考专业国家分数线和我校金融硕士复试分数线（
+                - generic [ref=f12e374]:
+                  - generic [ref=f12e375]: "341"
+                  - generic [ref=f12e379]: 分），单科线为国家线；
+              - paragraph [ref=f12e385]:
+                - generic [ref=f12e386]:
+                  - generic [ref=f12e387]: "5."
+                  - generic [ref=f12e391]: 报考全日制的考生可以申请调剂到非全日制。
+      - paragraph [ref=f12e397]:
+        - strong [ref=f12e403]: 三、调剂申请流程
+      - paragraph [ref=f12e404]:
+        - generic [ref=f12e405]: 重要声明：我校所有调剂招生都只通过中国研究生招生信息网调剂系统进行，调剂意愿征集，只是便于我们有足够时间充分熟悉申请考生材料。
+      - paragraph [ref=f12e409]:
+        - strong [ref=f12e415]: （一）进群咨询
+      - paragraph [ref=f12e416]:
+        - generic [ref=f12e417]: 有意调剂的同学，请加入“
+        - generic [ref=f12e421]: ZUEL-
+        - generic [ref=f12e423]: 金融（非全日制）
+        - generic [ref=f12e427]: "2026"
+        - generic [ref=f12e429]: 年咨询”
+        - generic [ref=f12e433]: QQ
+        - generic [ref=f12e435]: 群：
+        - generic [ref=f12e439]: "1091537150"
+        - generic [ref=f12e441]: 。
+      - paragraph [ref=f12e445]:
+        - strong [ref=f12e451]: （二）正式调剂
+      - paragraph [ref=f12e452]:
+        - generic [ref=f12e453]: "1."
+        - generic [ref=f12e455]: 申请调剂考生必须在“全国硕士研究生招生考试复试调剂服务系统”（网址：
+        - generic [ref=f12e459]: https://yz.chsi.com.cn/yztj/
+        - generic [ref=f12e461]: ）进行申请。
+      - paragraph [ref=f12e465]:
+        - generic [ref=f12e466]: 调剂志愿信息如下：
+      - paragraph [ref=f12e470]:
+        - generic [ref=f12e471]: 单位名称：中南财经政法大学
+      - paragraph [ref=f12e475]:
+        - generic [ref=f12e476]: 院系名称：
+        - generic [ref=f12e480]: "105"
+        - generic [ref=f12e482]: 【金融学院】
+      - paragraph [ref=f12e486]:
+        - generic [ref=f12e487]: 专业名称：
+        - generic [ref=f12e491]: "025100"
+        - generic [ref=f12e493]: 【（专业学位）金融硕士】
+      - paragraph [ref=f12e497]:
+        - generic [ref=f12e498]: 说明：填写调剂申请后请您保持手机
+        - generic [ref=f12e502]: "24"
+        - generic [ref=f12e504]: 小时畅通！招生办老师将及时与您取得联系。具体调剂和复试安排请密切关注金融学院官网通知。
+      - paragraph [ref=f12e508]:
+        - generic [ref=f12e509]: 我院的调剂意向采集系统开放时间为
+        - generic [ref=f12e513]: "2026"
+        - generic [ref=f12e515]: 年
+        - generic [ref=f12e519]: "3"
+        - generic [ref=f12e521]: 月
+        - generic [ref=f12e525]: "27"
+        - generic [ref=f12e527]: 日。我院的调剂申请窗口开放时间为
+        - generic [ref=f12e531]: "4"
+        - generic [ref=f12e533]: 月
+        - generic [ref=f12e537]: "8"
+        - generic [ref=f12e539]: 日
+        - generic [ref=f12e543]: 00:00-12:00
+        - generic [ref=f12e545]: ，开放时长为
+        - generic [ref=f12e549]: "12"
+        - generic [ref=f12e551]: 小时。所有申请调剂的考生请务必于此时间段内登录该系统填报。
+        - generic [ref=f12e555]: "2026"
+        - generic [ref=f12e557]: 年
+        - generic [ref=f12e561]: "4"
+        - generic [ref=f12e563]: 月
+        - generic [ref=f12e567]: "8"
+        - generic [ref=f12e569]: 日上午
+        - generic [ref=f12e573]: 8:00
+        - generic [ref=f12e575]: 起，我院将通过“全国硕士研究生招生考试复试调剂服务系统”向考生发出复试通知，考生必须在
+        - generic [ref=f12e579]: "4"
+        - generic [ref=f12e581]: 小时内回复确认，否则视同放弃。
+      - paragraph [ref=f12e585]:
+        - generic [ref=f12e586]: 预计于
+        - generic [ref=f12e590]: "4"
+        - generic [ref=f12e592]: 月
+        - generic [ref=f12e596]: "8"
+        - generic [ref=f12e598]: 日陆续开始组织复试、拟录取。考生一旦进入调剂系统确认接受调剂拟录取，等同于接受录取通知书，不能以任何理由申请取消拟录取，否则对外发布不诚信名单。请考生密切关注我院网站通知，保持报名时填写的电话、邮件等通信方式畅通。如联系方式有变更，请及时与学院联系。调剂申请窗口开放时间如果有变化，将另行通知。
+      - paragraph [ref=f12e602]:
+        - generic [ref=f12e603]: "2."
+        - generic [ref=f12e605]: 调剂申请窗口开放时间结束后，我院将根据符合调剂条件考生的初试总分按照从高到低遴选进入复试的考生，并在我院网页进行公告。
+      - paragraph [ref=f12e609]:
+        - generic [ref=f12e610]: "3."
+        - generic [ref=f12e612]: 拟录取人数与复试人数约为
+        - generic [ref=f12e616]: 1:3
+        - generic [ref=f12e618]: 。
+      - paragraph [ref=f12e622]:
+        - generic [ref=f12e623]: 注：以上信息若与国家有关部门及教育部颁布的规定有不同之处，须按国家有关部门及教育部有关文件的规定执行，并以我校研究生处网站公布信息为准。
+      - paragraph [ref=f12e627]:
+        - strong [ref=f12e635]: 四、学制、学习形式和学费相关说明
+      - paragraph [ref=f12e636]:
+        - generic [ref=f12e637]: （一）学制与学习形式
+      - paragraph [ref=f12e641]:
+        - generic [ref=f12e642]: "1."
+        - generic [ref=f12e646]:
+          - generic [ref=f12e647]: 中南财经政法大学非全日制
+          - generic [ref=f12e649]: 金融硕士（
+        - generic [ref=f12e652]: MF
+        - generic [ref=f12e656]:
+          - generic [ref=f12e657]: ）
+          - generic [ref=f12e660]: 实行弹性学制，基本学制为
+        - generic [ref=f12e662]: "2"
+        - generic [ref=f12e664]: 年，学习时间最长可延长至
+        - generic [ref=f12e668]: "4"
+        - generic [ref=f12e670]: 年。
+      - paragraph [ref=f12e674]:
+        - generic [ref=f12e675]: "2."
+        - generic [ref=f12e679]:
+          - generic [ref=f12e680]: 非全日制
+          - generic [ref=f12e683]: 金融硕士
+          - generic [ref=f12e685]: （
+        - generic [ref=f12e688]: MF
+        - generic [ref=f12e692]:
+          - generic [ref=f12e693]: ）
+          - generic [ref=f12e696]: 专业学位教育实行学分制，结合在职学习的特点采取非全日制培养方式，
+          - generic [ref=f12e698]: 采取
+          - generic [ref=f12e701]: 周末授课
+          - generic [ref=f12e703]: 、
+          - generic [ref=f12e706]: 每月集中授课，
+          - generic [ref=f12e709]: 授课地点为武汉，辅以灵活授课形式
+          - generic [ref=f12e711]: 。
+          - generic [ref=f12e714]: 考生被录取后，不转档案、户口、党团组织关系，不参与学校研究生奖助体系的奖助。
+      - paragraph [ref=f12e716]:
+        - generic [ref=f12e717]: "3."
+        - generic [ref=f12e721]:
+          - generic [ref=f12e722]: 学校对非全日制
+          - generic [ref=f12e724]: 金融硕士（
+        - generic [ref=f12e727]: MF
+        - generic [ref=f12e731]:
+          - generic [ref=f12e732]: ）
+          - generic [ref=f12e735]: 研究生不提供住宿。
+      - paragraph [ref=f12e737]:
+        - generic [ref=f12e738]: （二）学费
+      - paragraph [ref=f12e742]:
+        - generic [ref=f12e743]: "2026"
+        - generic [ref=f12e745]: 年非全日制金融硕士（
+        - generic [ref=f12e749]: MF
+        - generic [ref=f12e751]: ）的总学费为
+        - generic [ref=f12e755]: "70000"
+        - generic [ref=f12e758]:
+          - generic [ref=f12e759]: （柒万元）整
+          - generic [ref=f12e761]: 。
+          - generic [ref=f12e764]: 学费分两次缴清，分别在第一、二学年开学时各交纳
+        - generic [ref=f12e766]: 50%
+        - generic [ref=f12e768]: 。实际学费标准以湖北省物价局的当年批复为准。因个人原因未在规定学习年限内完成学业或意外情况退学的，所缴纳的学费一律不退。
+      - paragraph [ref=f12e772]:
+        - strong [ref=f12e778]: 五、资格审核与缴费
+      - paragraph [ref=f12e779]:
+        - generic [ref=f12e781]:
+          - strong [ref=f12e785]: （
+          - strong [ref=f12e789]: 一）
+          - strong [ref=f12e792]: 资格审查
+      - paragraph [ref=f12e793]:
+        - generic [ref=f12e795]:
+          - generic [ref=f12e796]: 资格审查的具体要求及所需材料，详见中南财经政法大学研究生招生网
+          - generic [ref=f12e797]: 《
+          - generic [ref=f12e799]: 关于
+        - generic [ref=f12e800]: "2026"
+        - generic [ref=f12e802]:
+          - generic [ref=f12e803]: 年硕士研究生复试资格审查的通知
+          - generic [ref=f12e804]: 》
+        - generic [ref=f12e806]: https://yzb.zuel.edu.cn/2026/0320/c4639a425008/page.htm
+      - paragraph [ref=f12e807]:
+        - generic [ref=f12e808]: 考生应在复试前提交资格审查材料，请于调剂复试前将电子版材料发送至邮箱：
+        - generic [ref=f12e812]: znjinrong2019@163.com
+        - generic [ref=f12e814]: ，邮件命名“非全日制金融（
+        - generic [ref=f12e818]: MF
+        - generic [ref=f12e820]: ）调剂—姓名”。
+      - paragraph [ref=f12e824]:
+        - strong [ref=f12e830]: （二）复试交费
+      - paragraph [ref=f12e831]:
+        - generic [ref=f12e832]: 已经向我校缴纳复试费的第一志愿考生，参加我校调剂复试不再重复收费。第一志愿报考其他学校的考生，参加我校调剂复试，需缴纳复试费。复试费由各学院统一收取，由学校财务部统一向复试考生出具复试费电子发票。缴费后因各种原因未参加复试者，不予退费。
+      - paragraph [ref=f12e838]:
+        - generic [ref=f12e840]:
+          - strong [ref=f12e844]: 六
+          - strong [ref=f12e847]: 、调剂复试方式与复试内容
+      - paragraph [ref=f12e848]:
+        - generic [ref=f12e850]:
+          - generic [ref=f12e851]: 本次调剂复试采用
+          - generic [ref=f12e852]: 线上
+          - generic [ref=f12e854]: 复试
+          - generic [ref=f12e855]: ，
+          - generic [ref=f12e857]: 腾讯会议双机位，其他复试相关事宜另行通知
+          - generic [ref=f12e859]: 。
+      - paragraph [ref=f12e860]:
+        - generic [ref=f12e862]:
+          - strong [ref=f12e866]: （
+          - strong [ref=f12e870]: 一）
+          - strong [ref=f12e873]: 复试内容
+      - paragraph [ref=f12e874]:
+        - generic [ref=f12e875]: "025100"
+        - generic [ref=f12e877]: 金融【专业学位】
+      - paragraph [ref=f12e881]:
+        - generic [ref=f12e882]: "1."
+        - generic [ref=f12e884]: 复试科目
+      - paragraph [ref=f12e888]:
+        - generic [ref=f12e889]: "1040"
+        - generic [ref=f12e891]: 经济学
+      - paragraph [ref=f12e895]:
+        - generic [ref=f12e896]: "2."
+        - generic [ref=f12e898]: 参考书目
+      - paragraph [ref=f12e902]:
+        - generic [ref=f12e903]: （
+        - generic [ref=f12e907]: "1"
+        - generic [ref=f12e909]: ）《西方经济学》第
+        - generic [ref=f12e913]: "8"
+        - generic [ref=f12e915]: 版（宏观、微观）全两册，高鸿业主编，中国人民大学出版社，
+        - generic [ref=f12e919]: "2021"
+        - generic [ref=f12e921]: 年版。
+      - paragraph [ref=f12e925]:
+        - generic [ref=f12e926]: （
+        - generic [ref=f12e930]: "2"
+        - generic [ref=f12e932]: ）《经济学原理》中文第
+        - generic [ref=f12e936]: "8"
+        - generic [ref=f12e938]: 版：微观经济学分册
+        - generic [ref=f12e942]: +
+        - generic [ref=f12e944]: 宏观经济学分册（套装共
+        - generic [ref=f12e948]: "2"
+        - generic [ref=f12e950]: 册），曼昆著，梁小民、梁砾译，北京大学出版社，
+        - generic [ref=f12e954]: "2020"
+        - generic [ref=f12e956]: 年版。
+      - paragraph [ref=f12e960]:
+        - generic [ref=f12e961]: （
+        - generic [ref=f12e965]: "3"
+        - generic [ref=f12e967]: ）《中国金融发展报告》（
+        - generic [ref=f12e971]: 2021-2023
+        - generic [ref=f12e973]: 各年份），朱新蓉等主编，中国金融出版社，
+        - generic [ref=f12e977]: 2022-2024
+        - generic [ref=f12e979]: 年各年份出版。
+      - paragraph [ref=f12e983]:
+        - generic [ref=f12e985]:
+          - strong [ref=f12e989]: （
+          - strong [ref=f12e993]: 二）
+          - strong [ref=f12e996]: 复试形式：包括笔试和综合面试。
+      - paragraph [ref=f12e997]:
+        - generic [ref=f12e998]: "1."
+        - generic [ref=f12e1000]: 复试笔试和面试总分各
+        - generic [ref=f12e1004]: "100"
+        - generic [ref=f12e1006]: 分，复试成绩
+        - generic [ref=f12e1010]: =
+        - generic [ref=f12e1012]: 笔试成绩
+        - generic [ref=f12e1016]: +
+        - generic [ref=f12e1018]: 面试成绩，满分
+        - generic [ref=f12e1022]: "200"
+        - generic [ref=f12e1024]: 分。
+      - paragraph [ref=f12e1028]:
+        - generic [ref=f12e1029]: 总成绩
+        - generic [ref=f12e1033]: =
+        - generic [ref=f12e1035]: 初试成绩
+        - generic [ref=f12e1039]: ×70%+
+        - generic [ref=f12e1041]: 复试成绩
+        - generic [ref=f12e1045]: ×30%
+        - generic [ref=f12e1047]: 。初试、复试的成绩转化为百分制后，原则上按
+        - generic [ref=f12e1051]: 7:3
+        - generic [ref=f12e1053]: 的比例加权相加，得出总成绩。总成绩按四舍五入规则保留至小数点后
+        - generic [ref=f12e1057]: "2"
+        - generic [ref=f12e1059]: 位。
+      - paragraph [ref=f12e1063]:
+        - generic [ref=f12e1064]: "2."
+        - generic [ref=f12e1066]: 以同等学力身份报考并进入复试的考生，复试时须加试《货币金融学》和《公司金融》两门主干课程。两门课程总分为
+        - generic [ref=f12e1070]: "100"
+        - generic [ref=f12e1072]: 分，其中《货币金融学》
+        - generic [ref=f12e1076]: "50"
+        - generic [ref=f12e1078]: 分，《公司金融》
+        - generic [ref=f12e1082]: "50"
+        - generic [ref=f12e1084]: 分。
+      - paragraph [ref=f12e1088]:
+        - generic [ref=f12e1090]:
+          - strong [ref=f12e1094]: 非全日制
+          - strong [ref=f12e1099]: 金融硕士（
+        - generic [ref=f12e1100]:
+          - strong [ref=f12e1104]: MF
+          - strong [ref=f12e1110]: ）
+          - strong [ref=f12e1114]: 调剂复试细则与非调剂复试一致，请关注我院网页
+          - strong [ref=f12e1119]: 《
+          - strong [ref=f12e1123]: 中南财经政法大学金融学院
+        - generic [ref=f12e1124]:
+          - strong [ref=f12e1127]: "2026"
+          - strong [ref=f12e1132]: 年硕士研究生招生复试工作实施细则
+          - strong [ref=f12e1137]: 》
+        - strong [ref=f12e1141]: https://finance.zuel.edu.cn/2026/0323/c1150a425168/page.htm
+      - paragraph [ref=f12e1142]:
+        - generic [ref=f12e1145]:
+          - strong [ref=f12e1150]: 七
+          - strong [ref=f12e1156]: 、调剂复试时间
+      - paragraph [ref=f12e1157]:
+        - generic [ref=f12e1158]: 我院
+        - generic [ref=f12e1164]: "202"
+        - generic [ref=f12e1167]: "6"
+        - generic [ref=f12e1172]:
+          - generic [ref=f12e1173]: 年硕士研究生招生调剂复试
+          - generic [ref=f12e1177]: 调剂具体安排请加入
+          - generic [ref=f12e1181]: “
+        - generic [ref=f12e1183]: ZUEL-
+        - generic [ref=f12e1185]: 金融（非全日制）
+        - generic [ref=f12e1189]: "2026"
+        - generic [ref=f12e1191]: 年咨询”
+        - generic [ref=f12e1195]: QQ
+        - generic [ref=f12e1197]: 群：
+        - generic [ref=f12e1201]: "1091537150"
+        - generic [ref=f12e1203]: ，具体通知。
+      - paragraph [ref=f12e1207]:
+        - generic [ref=f12e1210]:
+          - strong [ref=f12e1216]: 八、
+          - strong [ref=f12e1222]: 调剂拟录取及公示
+      - paragraph [ref=f12e1223]:
+        - generic [ref=f12e1224]: （一）学校根据招生计划、复试录取办法以及考生初试和复试成绩、思想政治和品德情况、身心健康状况等择优确定拟录取考生名单。按入学考试总成绩从高到低排序进行录取。若入学考试总成绩相等，按初试总成绩从高到低排序进行录取；若初试总成绩相等，按复试成绩从高到低排序进行录取。
+      - paragraph [ref=f12e1231]:
+        - generic [ref=f12e1232]: （二）考生复试成绩低于
+        - generic [ref=f12e1239]: "60"
+        - generic [ref=f12e1243]: 分为不合格。
+      - paragraph [ref=f12e1250]:
+        - generic [ref=f12e1251]: （三）未参加复试的考生视为弃权，不予录取；复试成绩不合格的考生，不予录取；思想政治素质和品德考核作为复试录取参考，不作量化计入复试总成绩，但思想政治素质和品德考核不合格者不予录取；同等学力身份报考的考生加试科目成绩不合格者不予录取。
+      - paragraph [ref=f12e1258]:
+        - generic [ref=f12e1259]: （四）学校不进行破格复试录取。
+      - paragraph [ref=f12e1266]:
+        - strong [ref=f12e1275]: （五）考生一旦进入调剂系统确认接受调剂拟录取，等同于接受录取通知书，不能以任何理由申请取消拟录取，否则对外发布不诚信名单。
+      - paragraph [ref=f12e1276]:
+        - generic [ref=f12e1279]:
+          - generic [ref=f12e1280]: 拟录取结果将在
+          - generic [ref=f12e1284]: 金融
+          - generic [ref=f12e1288]: 学院网站进行公示。
+      - paragraph [ref=f12e1292]:
+        - strong [ref=f12e1298]: 九、联系我们
+      - paragraph [ref=f12e1299]:
+        - text: “
+        - generic [ref=f12e1300]: ZUEL-
+        - generic [ref=f12e1302]: 金融（非全日制）
+        - generic [ref=f12e1306]: "2026"
+        - generic [ref=f12e1308]: 年咨询”
+        - generic [ref=f12e1312]: QQ
+        - generic [ref=f12e1314]: 群：
+        - generic [ref=f12e1318]: "1091537150"
+      - paragraph [ref=f12e1320]:
+        - generic [ref=f12e1321]: 工作电话：
+        - generic [ref=f12e1325]: 027-88386612
+      - paragraph [ref=f12e1327]:
+        - generic [ref=f12e1328]: 监督电话：
+        - generic [ref=f12e1332]: 027-88386770
+      - paragraph [ref=f12e1334]:
+        - generic [ref=f12e1335]: 工作邮箱：
+        - generic [ref=f12e1339]: znjinrong2019@163.com
+      - paragraph [ref=f12e1341]
+      - paragraph [ref=f12e1342]:
+        - generic [ref=f12e1343]: 金融学院
+      - paragraph [ref=f12e1348]:
+        - generic [ref=f12e1349]:
+          - generic [ref=f12e1350]: "2026"
+          - generic [ref=f12e1352]: 年
+        - generic [ref=f12e1356]:
+          - generic [ref=f12e1357]: "4"
+          - generic [ref=f12e1359]: 月
+        - generic [ref=f12e1363]:
+          - generic [ref=f12e1364]: "2"
+          - generic [ref=f12e1366]: 日
+      - paragraph [ref=f12e1370]
+      - paragraph [ref=f12e1371]:
+        - generic [ref=f12e1372]: 参考信息
+      - paragraph [ref=f12e1376]:
+        - generic [ref=f12e1377]: 《中南财经政法大学
+        - generic [ref=f12e1381]: "2026"
+        - generic [ref=f12e1383]: 年非全日制金融硕士（
+        - generic [ref=f12e1387]: MF
+        - generic [ref=f12e1389]: ）专业学位研究生招生简章》
+      - paragraph [ref=f12e1393]:
+        - generic [ref=f12e1394]: https://finance.zuel.edu.cn/2025/1016/c1150a407787/page.htm
+      - paragraph [ref=f12e1396]:
+        - generic [ref=f12e1397]: 《关于
+        - generic [ref=f12e1401]: "2026"
+        - generic [ref=f12e1403]: 年硕士研究生复试资格审查的通知》
+        - generic [ref=f12e1407]: https://yzb.zuel.edu.cn/2026/0320/c4639a425008/page.htm
+      - paragraph [ref=f12e1409]
+      - paragraph [ref=f12e1410]
+      - paragraph [ref=f12e1411]
+  - generic [ref=f12e1412]:
+    - generic [ref=f12e1414]:
+      - generic [ref=f12e1416]:
+        - generic [ref=f12e1417]: 学院简介
+        - paragraph [ref=f12e1419]: 中南财经政法大学金融学院是新中国最早的金融、投资人才培养基地之一。金融学科为国家重点学科，也是中南财经政法大学“双一流”建设的重要支撑学科。2014年，金融学院被授予“全国教育系统先进集体”荣誉称号。2019年，金融学院获批为教育部第二批“三全育人”综合改革试点院（系）。
+      - generic [ref=f12e1420]:
+        - generic [ref=f12e1421]: 站点导航
+        - list [ref=f12e1422]:
+          - listitem [ref=f12e1423]:
+            - link "学院概况 >" [ref=f12e1424] [cursor=pointer]:
+              - /url: /1089/list.htm
+          - listitem [ref=f12e1425]:
+            - link "师资团队 >" [ref=f12e1426] [cursor=pointer]:
+              - /url: " http://finance.zuel.edu.cn/1108/list.htm"
+          - listitem [ref=f12e1427]:
+            - link "人才培养 >" [ref=f12e1428] [cursor=pointer]:
+              - /url: /rcpy/list.htm
+          - listitem [ref=f12e1429]:
+            - link "科学研究 >" [ref=f12e1430] [cursor=pointer]:
+              - /url: /1093/list.htm
+          - listitem [ref=f12e1431]:
+            - link "国际交流 >" [ref=f12e1432] [cursor=pointer]:
+              - /url: /1094/list.htm
+          - listitem [ref=f12e1433]:
+            - link "学生天地 >" [ref=f12e1434] [cursor=pointer]:
+              - /url: /1095/list.htm
+          - listitem [ref=f12e1435]:
+            - link "党建工团 >" [ref=f12e1436] [cursor=pointer]:
+              - /url: /1096/list.htm
+          - listitem [ref=f12e1437]:
+            - link "校友之窗 >" [ref=f12e1438] [cursor=pointer]:
+              - /url: /1098/list.htm
+      - generic [ref=f12e1439]:
+        - generic [ref=f12e1440]: 快速通道
+        - list [ref=f12e1441]:
+          - listitem [ref=f12e1442]:
+            - link "实验中心 >" [ref=f12e1443] [cursor=pointer]:
+              - /url: /1170/list.htm
+          - listitem [ref=f12e1444]:
+            - link "图书资料 >" [ref=f12e1445] [cursor=pointer]:
+              - /url: /1171/list.htm
+          - listitem [ref=f12e1446]:
+            - link "在线课程 >" [ref=f12e1447] [cursor=pointer]:
+              - /url: /1172/list.htm
+          - listitem [ref=f12e1448]:
+            - link "教学团队 >" [ref=f12e1449] [cursor=pointer]:
+              - /url: /1173/list.htm
+          - listitem [ref=f12e1450]:
+            - link "国家级双语示范课程 >" [ref=f12e1451] [cursor=pointer]:
+              - /url: /1175/list.htm
+          - listitem [ref=f12e1452]:
+            - link "国际投资研究所 >" [ref=f12e1453] [cursor=pointer]:
+              - /url: http://finance.zuel.edu.cn/iiri/
+      - generic [ref=f12e1455]:
+        - generic [ref=f12e1456]: 联系我们
+        - list [ref=f12e1457]:
+          - listitem [ref=f12e1458]:
+            - generic [ref=f12e1459]: 
+            - text: 中南财经政法大学金融学院
+          - listitem [ref=f12e1460]:
+            - generic [ref=f12e1461]: 
+            - text: 湖北省武汉市东湖新技术开发区南湖大道182号中南财经政法大学（南湖校区）文泉楼南413室
+          - listitem [ref=f12e1462]:
+            - generic [ref=f12e1463]: 
+            - text: 办公电话（意见反馈）：027-88386770
+          - listitem [ref=f12e1464]:
+            - generic [ref=f12e1465]: 
+            - text: 电子邮箱（意见反馈）：goalzhang@zuel.edu.cn
+          - paragraph [ref=f12e1466]:
+            - button " 微信" [ref=f12e1467] [cursor=pointer]:
+              - generic [ref=f12e1468]: 
+              - text: 微信
+    - paragraph [ref=f12e1470]: Copyright © 2024中南财经政法大学金融学院All Rights Reserved.

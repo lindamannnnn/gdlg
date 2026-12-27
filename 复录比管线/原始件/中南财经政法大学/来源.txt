@@ -1,0 +1,41 @@
+
+# 2026-12-27 E5 A组采集（学院级复试成绩+拟录取汇总表, playwright穿透瑞数取链接）
+https://wls.zuel.edu.cn/_upload/article/files/47/0c/d58dac434d6d8f7a5e25b0f0821b/25a4c0f3-c463-4d12-a940-9f1c8826a27a.pdf  -> 文澜学院.pdf
+https://mba.zuel.edu.cn/_upload/article/files/04/4e/00de0116449d8f0e0713c6e82ec2/7d7f0507-4583-4d8d-9466-bce5f60fa557.pdf  -> MBA非全.pdf
+https://csxy.zuel.edu.cn/_upload/article/files/f6/9a/5e63acf044e2b21af47d9313d934/7546b7db-c1da-4036-827c-c36db6714abc.pdf  -> 财政税务_拟录取.pdf
+https://law.zuel.edu.cn/_upload/article/files/e7/a2/2e325ccb41fe9700a873771e6c87/be813c03-d95a-4f9c-9a6b-aff7c17d7274.pdf  -> 法学院_学硕.pdf
+https://law.zuel.edu.cn/_upload/article/files/e7/a2/2e325ccb41fe9700a873771e6c87/94c48466-7201-42dd-869f-bf3c1e7f6c19.pdf  -> 法学院_专硕.pdf
+https://gsxy.zuel.edu.cn/_upload/article/files/ea/78/e63d1a094a699a46ef5778e24768/fde7f95e-6adf-438e-ab4a-af07c34e2742.pdf  -> 工商管理.pdf
+https://wgyxy.zuel.edu.cn/_upload/article/files/fc/42/b428f3444ed0b0759ca9545aaf74/4f0d857a-7387-435f-9c79-c441871ecdcb.pdf  -> 外国语_调剂.pdf
+https://xagx.zuel.edu.cn/_upload/article/files/52/90/0fdf91de4fe3b2794a5604304ec3/caf8bd02-8c7d-4bb9-8561-2450f1ba1b53.pdf  -> 信息工程.pdf
+https://wgyxy.zuel.edu.cn/_upload/article/files/1c/15/7814b9e546d1a75033ff8b93c98b/d460a735-87c0-4686-a74d-cd4a5b095215.pdf  -> 外国语.pdf
+https://csxy.zuel.edu.cn/_upload/article/files/68/1a/5f47cf8042a4904f31eb11b9d2a4/cc473fde-5fd3-47d7-a95e-7bccf6e5652b.pdf  -> 财政税务_复试名单.pdf
+https://tsxy.zuel.edu.cn/_upload/article/files/2e/cd/3e405d2a470d97a0ea424ffadc9d/e3ac46ca-f168-4bcf-9179-09234ade4a5c.pdf  -> 统数_补录三.pdf
+https://jmxy.zuel.edu.cn/_upload/article/files/70/01/658ae5cb4907bd775240ea62f1a1/817a2550-9b94-44c5-861f-7385222a139c.pdf  -> 经济贸易.pdf
+https://mpa.zuel.edu.cn/_upload/article/files/e4/b4/087e274a464ca1c5f9ffa74a5dd2/f3e22d98-b82a-4d5e-81a3-41fc529faaac.pdf  -> 公管MPA_补录.pdf
+https://jjjcxy.zuel.edu.cn/_upload/article/files/c3/8b/49ba7b564407a9bcb3161a9e4661/2c06653e-4dd5-4a14-8d30-8dd5ed521b9a.pdf  -> 纪检监察.pdf
+https://cjs.zuel.edu.cn/_upload/article/files/83/c0/746d443d446bae96d00964a90991/a219165c-6c40-41fa-86ba-d35ce06be420.pdf  -> 刑事司法.pdf
+https://ggglxy.zuel.edu.cn/_upload/article/files/14/da/bcae898749569fd76e75d6f7cb7a/fc0da4af-b21b-4dab-a6a5-5275c0fe4903.pdf  -> 公管_学硕.pdf
+https://jjxy.zuel.edu.cn/_upload/article/files/97/71/51b93de143b882c908acf8458a62/02217d06-3d36-4a68-a524-62199d984f05.pdf  -> 经济学院.pdf
+https://finance.zuel.edu.cn/_upload/article/files/a2/bd/71613edc4209b21cb331adb51f1f/b19441ed-42a3-4286-9cd4-b59d5a40c878.pdf  -> 金融学院.pdf
+
+# probe2 校级复试信息汇总页补采
+https://mkszyxy.zuel.edu.cn/_upload/article/files/a2/1f/81dffbcd41d1bf9c3c1bb43fa332/9c5b4030-70ba-4492-9c02-ae7beaa57f9b.pdf -> 马克思主义学院.pdf (马克思主义学院)
+https://zxy.zuel.edu.cn/_upload/article/files/25/4d/cc829bb643ff9e12a3f70907f9be/906bd611-85e7-4d50-8f27-548a5205eb9a.pdf -> 哲学院.pdf (哲学院)
+https://jjxy.zuel.edu.cn/_upload/article/files/8b/07/f689952f43fc832e010ce4418d03/bcd9355e-20b7-418f-aae0-cb7fd1d240fd.pdf -> 经济学院_名单2.pdf (经济学院_名单2)
+https://jjxy.zuel.edu.cn/_upload/article/files/ce/8c/26d00b50459ab5012d83e0aee687/98dc0a70-91dc-4a82-91b7-bb91dcc33cb6.pdf -> 经济学院_名单3.pdf (经济学院_名单3)
+https://jjxy.zuel.edu.cn/_upload/article/files/f4/66/439623aa43d4ade95f2f450f89ba/54c46b3c-57cd-4916-b115-c793adfd91ad.pdf -> 经济学院_名单4.pdf (经济学院_名单4)
+https://csxy.zuel.edu.cn/_upload/article/files/2d/db/6518757947bab4539b6b3db0a87d/49510c9d-5cc3-4120-82a7-0febcaa25393.pdf -> 财政税务_名单2.pdf (财政税务_名单2)
+https://jmxy.zuel.edu.cn/_upload/article/files/6d/92/e4f3ba0f4a5b91c5c49d34183450/94dd9618-84ba-44a5-a79f-707769cade6b.pdf -> 经济贸易_名单2.pdf (经济贸易_名单2)
+https://jmxy.zuel.edu.cn/_upload/article/files/fa/76/7032f13841c8a15704738c23238c/4bc7db1b-481d-44ad-94cd-f62523254343.pdf -> 经济贸易_名单3.pdf (经济贸易_名单3)
+https://law.zuel.edu.cn/_upload/article/files/97/d5/50c2910f4631b8a555d4fb5eaad8/75e0f10c-71c6-4eb0-b59b-efe09f66b738.pdf -> 法学院_名单2.pdf (法学院_名单2)
+https://fyjjxy.zuel.edu.cn/_upload/article/files/14/8a/09c8f7a2414dbb8f832639e5b5e9/211da469-ac37-45e4-8365-b47f01c1a796.pdf -> 法与经济.pdf (法与经济)
+https://mba.zuel.edu.cn/_upload/article/files/04/4e/00de0116449d8f0e0713c6e82ec2/7d7f0507-4583-4d8d-9466-bce5f60fa557.pdf -> MBA名单.pdf (MBA名单)
+https://kjxy.zuel.edu.cn/_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/d28cbf5c-adb8-49c1-87f1-5fd19c57dcfe.pdf -> 会计_非全调剂.pdf (会计_非全调剂)
+https://ggglxy.zuel.edu.cn/_upload/article/files/47/b9/b3ad18c94c78af3720110c737c58/fc0da4af-b21b-4dab-a6a5-5275c0fe4903.pdf -> 公管_不含MPA.pdf (公管_不含MPA)
+https://mpa.zuel.edu.cn/_upload/article/files/db/d0/b00ccf794f5fad1a80316be3c7ae/d388a43c-227b-4636-bc42-65f16f15e497.pdf -> MPA名单1.pdf (MPA名单1)
+https://tsxy.zuel.edu.cn/_upload/article/files/2a/8e/cfe57b02413fa0a5af396cb13ead/d8fe81e7-c0c5-403d-95e7-4d407beb6abe.pdf -> 统数_名单1.pdf (统数_名单1)
+https://tsxy.zuel.edu.cn/_upload/article/files/4c/fb/c175284c471f96669794215f3f65/79e21330-2156-49cd-b5d9-ed1fe02467cc.pdf -> 统数_名单2.pdf (统数_名单2)
+https://tsxy.zuel.edu.cn/_upload/article/files/a8/15/d004f56547eb99b97c1af7ac6286/efcf6d10-de50-40a5-b719-3fbddb478068.pdf -> 统数_名单3.pdf (统数_名单3)
+
+# 结论: migration 0110, 91组, 复试2425/录取1950, 缺口:会计学院全日制(附件公示期后撤下)/新闻/国际法/知识产权

@@ -1,0 +1,634 @@
+- generic [active] [ref=f20e1]:
+  - generic [ref=f20e4]:
+    - link "返回会计学院首页" [ref=f20e8] [cursor=pointer]:
+      - /url: /main.htm
+    - generic [ref=f20e9]:
+      - generic [ref=f20e10]:
+        - list [ref=f20e13]:
+          - listitem [ref=f20e14]:
+            - link "旧版网站" [ref=f20e15] [cursor=pointer]:
+              - /url: https://kjxy.zuel.edu.cn/_t718/
+        - generic [ref=f20e18]:
+          - textbox "Search" [ref=f20e20]
+          - button "Submit" [ref=f20e22] [cursor=pointer]
+      - list [ref=f20e26]:
+        - listitem [ref=f20e27]:
+          - link "首页" [ref=f20e28] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/main.htm
+        - listitem [ref=f20e29]:
+          - link "学生发展" [ref=f20e30] [cursor=pointer]:
+            - /url: /15650/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "招生公告":
+                - /url: /15672/list.htm
+            - listitem:
+              - link "学生活动":
+                - /url: /15673/list.htm
+            - listitem:
+              - link "学生风采":
+                - /url: /xsfc/list.htm
+            - listitem:
+              - link "学生就业":
+                - /url: /15675/list.htm
+        - listitem [ref=f20e31]:
+          - link "学士学位" [ref=f20e32] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16198/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16198/list.htm
+            - listitem:
+              - link "教育动态":
+                - /url: /16199/list.htm
+            - listitem:
+              - link "专业介绍":
+                - /url: /16200/list.htm
+            - listitem:
+              - link "辅修双学位":
+                - /url: /16201/list.htm
+        - listitem [ref=f20e33]:
+          - link "专业学位" [ref=f20e34] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16205/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: https://kjxy.zuel.edu.cn/_t718/10165/list.htm
+            - listitem:
+              - link "专业学位硕士":
+                - /url: http://mpacc.zuel.edu.cn/
+            - listitem:
+              - link "专业学位博士":
+                - /url: http://mpacc.zuel.edu.cn/
+        - listitem [ref=f20e35]:
+          - link "学术学位" [ref=f20e36] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16202/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16202/list.htm
+            - listitem:
+              - link "学术学位硕士":
+                - /url: /16203/list.htm
+            - listitem:
+              - link "学术学位博士":
+                - /url: /16204/list.htm
+        - listitem [ref=f20e37]:
+          - link "师资与科研" [ref=f20e38] [cursor=pointer]:
+            - /url: /15651/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "在岗职工":
+                - /url: /zgzg/list.htm
+            - listitem:
+              - link "科研动态":
+                - /url: /16208/list.htm
+            - listitem:
+              - link "学术讲座":
+                - /url: /16209/list.htm
+            - listitem:
+              - link "科研机构":
+                - /url: /16207/list.htm
+            - listitem:
+              - link "《会计论坛》":
+                - /url: /16210/list.htm
+        - listitem [ref=f20e39]:
+          - link "校友与合作" [ref=f20e40] [cursor=pointer]:
+            - /url: /15654/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "校友新闻":
+                - /url: /16213/list.htm
+            - listitem:
+              - link "社会捐赠":
+                - /url: /16214/list.htm
+        - listitem [ref=f20e41]:
+          - link "产教融合" [ref=f20e42] [cursor=pointer]:
+            - /url: /15684/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "项目介绍":
+                - /url: /xmjs/list.htm
+            - listitem:
+              - link "公告通知":
+                - /url: /crgg/list.htm
+            - listitem:
+              - link "融合动态":
+                - /url: /rhdt/list.htm
+        - listitem [ref=f20e43]:
+          - link "党建文化" [ref=f20e44] [cursor=pointer]:
+            - /url: /15655/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "标杆院系":
+                - /url: /16215/list.htm
+            - listitem:
+              - link "支部风采":
+                - /url: /16216/list.htm
+        - listitem [ref=f20e45]:
+          - link "关于学院" [ref=f20e46] [cursor=pointer]:
+            - /url: /15656/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "院长寄语":
+                - /url: /16192/list.htm
+            - listitem:
+              - link "学院简介":
+                - /url: /16193/list.htm
+            - listitem:
+              - link "文化标识":
+                - /url: /16194/list.htm
+            - listitem:
+              - link "组织机构":
+                - /url: /16196/list.htm
+            - listitem:
+              - link "联系我们":
+                - /url: /16197/list.htm
+  - generic [ref=f20e52]:
+    - generic [ref=f20e53]:
+      - heading "通知公告" [level=3] [ref=f20e54]
+      - generic [ref=f20e56]:
+        - link "首页" [ref=f20e57] [cursor=pointer]:
+          - /url: /main.htm
+        - generic [ref=f20e58]: /
+        - link "通知公告" [ref=f20e59] [cursor=pointer]:
+          - /url: /15661/list.htm
+    - generic [ref=f20e62]:
+      - heading "中南财经政法大学会计学院2026年硕士研究生招生补录公告" [level=1] [ref=f20e63]
+      - heading [level=2]
+      - generic [ref=f20e64]:
+        - paragraph [ref=f20e65]:
+          - text: 发布时间：2026-04-09
+          - generic [ref=f20e66]: 浏览次数：4210
+          - text: 文章来源：会计学院
+        - generic [ref=f20e67]:
+          - generic [ref=f20e68]: "分享至:"
+          - link "" [ref=f20e69] [cursor=pointer]:
+            - /url: "javascript:"
+          - link "" [ref=f20e70] [cursor=pointer]:
+            - /url: https://service.weibo.com/share/share.php?url=https%3A%2F%2Fkjxy.zuel.edu.cn%2F2026%2F0409%2Fc15661a426780%2Fpage.htm&title=%E4%B8%AD%E5%8D%97%E8%B4%A2%E7%BB%8F%E6%94%BF%E6%B3%95%E5%A4%A7%E5%AD%A6%E4%BC%9A%E8%AE%A1%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E8%A1%A5%E5%BD%95%E5%85%AC%E5%91%8A&pic=https%3A%2F%2Fkjxy.zuel.edu.cn%2F_upload%2Ftpl%2F03%2F9f%2F927%2Ftemplate927%2Fimages%2Flogo.png&appkey=
+      - generic [ref=f20e71]:
+        - generic [ref=f20e73]:
+          - paragraph [ref=f20e74]
+          - paragraph [ref=f20e75]: 各位考生：
+          - paragraph [ref=f20e76]: 根据学校最新下达的招生计划，我院新增3名全日制审计专硕（非专项）招生指标。经学院研究生招生委员会研究讨论，根据招生考试总成绩由高到低排序依次补录，现将补录拟录取名单予以公示（详见附件）。
+          - paragraph [ref=f20e77]: 公示时间：2026年4月9日-2026年4月15日。如有异议，请以书面形式实名提出申请并发送至邮箱：kjxy-zyxw@zuel.edu.cn
+          - paragraph [ref=f20e78]
+          - paragraph [ref=f20e79]: 会计学院
+          - paragraph [ref=f20e80]: 2026年4月9日
+          - paragraph [ref=f20e81]
+          - paragraph [ref=f20e82]:
+            - iframe [ref=f20e83]:
+              - generic [ref=f21e3]:
+                - generic [ref=f21e6]:
+                  - generic [ref=f21e7]:
+                    - button "切换侧栏" [ref=f21e8]
+                    - button "查找" [ref=f21e10]
+                    - generic [ref=f21e11]:
+                      - button "上一页" [disabled] [ref=f21e12]
+                      - button "下一页" [disabled] [ref=f21e14]
+                    - spinbutton "页面" [ref=f21e15]: "1"
+                    - generic [ref=f21e16]: / 1
+                  - generic [ref=f21e17]:
+                    - button "演示模式" [ref=f21e18]
+                    - button "打开" [ref=f21e19]
+                    - button "打印" [ref=f21e20]
+                    - link "当前在看" [ref=f21e21]:
+                      - /url: "#page=1&zoom=auto,-119,595"
+                    - button "工具" [ref=f21e23]
+                  - generic [ref=f21e24]:
+                    - generic [ref=f21e25]:
+                      - button "缩小" [ref=f21e26]
+                      - button "放大" [ref=f21e28]
+                    - combobox "缩放" [ref=f21e30]:
+                      - option "自动缩放" [selected]
+                      - option "实际大小"
+                      - option "适合页面"
+                      - option "适合页宽"
+                      - option "50%"
+                      - option "75%"
+                      - option "100%"
+                      - option "125%"
+                      - option "150%"
+                      - option "200%"
+                      - option "300%"
+                      - option "400%"
+                - list:
+                  - generic "转到第一页"
+                  - generic "转到最后一页"
+                  - generic "顺时针旋转"
+                  - generic "逆时针旋转"
+                - generic [ref=f21e36]:
+                  - generic [ref=f21e37]: 中
+                  - generic [ref=f21e38]: 南
+                  - generic [ref=f21e39]: 财
+                  - generic [ref=f21e40]: 经
+                  - generic [ref=f21e41]: 政
+                  - generic [ref=f21e42]: 法
+                  - generic [ref=f21e43]: 大
+                  - generic [ref=f21e44]: 学
+                  - generic [ref=f21e45]: 会
+                  - generic [ref=f21e46]: 计
+                  - generic [ref=f21e47]: 学
+                  - generic [ref=f21e48]: 院
+                  - generic [ref=f21e49]: "2"
+                  - generic [ref=f21e50]: "0"
+                  - generic [ref=f21e51]: "2"
+                  - generic [ref=f21e52]: "6"
+                  - generic [ref=f21e53]: 年
+                  - generic [ref=f21e54]: 硕
+                  - generic [ref=f21e55]: 士
+                  - generic [ref=f21e56]: 研
+                  - generic [ref=f21e57]: 究
+                  - generic [ref=f21e58]: 生
+                  - generic [ref=f21e59]: 入
+                  - generic [ref=f21e60]: 学
+                  - generic [ref=f21e61]: 考
+                  - generic [ref=f21e62]: 试
+                  - generic [ref=f21e63]: 拟
+                  - generic [ref=f21e64]: 录
+                  - generic [ref=f21e65]: 取
+                  - generic [ref=f21e66]: 信
+                  - generic [ref=f21e67]: 息
+                  - generic [ref=f21e68]: 汇
+                  - generic [ref=f21e69]: 总
+                  - generic [ref=f21e70]: 表
+                  - generic [ref=f21e71]: （
+                  - generic [ref=f21e72]: 补
+                  - generic [ref=f21e73]: 录
+                  - generic [ref=f21e74]: 名
+                  - generic [ref=f21e75]: 单
+                  - generic [ref=f21e76]: ）
+                  - generic [ref=f21e77]: 序
+                  - generic [ref=f21e78]: 号
+                  - generic [ref=f21e79]: 学
+                  - generic [ref=f21e80]: 院
+                  - generic [ref=f21e81]: 代
+                  - generic [ref=f21e82]: 码
+                  - generic [ref=f21e83]: 拟
+                  - generic [ref=f21e84]: 录
+                  - generic [ref=f21e85]: 取
+                  - generic [ref=f21e86]: 学
+                  - generic [ref=f21e87]: 院
+                  - generic [ref=f21e88]: 专
+                  - generic [ref=f21e89]: 业
+                  - generic [ref=f21e90]: 代
+                  - generic [ref=f21e91]: 码
+                  - generic [ref=f21e92]: 拟
+                  - generic [ref=f21e93]: 录
+                  - generic [ref=f21e94]: 取
+                  - generic [ref=f21e95]: 专
+                  - generic [ref=f21e96]: 业
+                  - generic [ref=f21e97]: 研
+                  - generic [ref=f21e98]: 究
+                  - generic [ref=f21e99]: 方
+                  - generic [ref=f21e100]: 向
+                  - generic [ref=f21e101]: 考
+                  - generic [ref=f21e102]: 生
+                  - generic [ref=f21e103]: 编
+                  - generic [ref=f21e104]: 号
+                  - generic [ref=f21e105]: 姓
+                  - generic [ref=f21e106]: 名
+                  - generic [ref=f21e107]: 专
+                  - generic [ref=f21e108]: 项
+                  - generic [ref=f21e109]: 计
+                  - generic [ref=f21e110]: 划
+                  - generic [ref=f21e111]: 拟
+                  - generic [ref=f21e112]: 录
+                  - generic [ref=f21e113]: 取
+                  - generic [ref=f21e114]: 类
+                  - generic [ref=f21e115]: 别
+                  - generic [ref=f21e116]: 学
+                  - generic [ref=f21e117]: 习
+                  - generic [ref=f21e118]: 方
+                  - generic [ref=f21e119]: 式
+                  - generic [ref=f21e120]: 政
+                  - generic [ref=f21e121]: 治
+                  - generic [ref=f21e122]: 外
+                  - generic [ref=f21e123]: 国
+                  - generic [ref=f21e124]: 语
+                  - generic [ref=f21e125]: 业
+                  - generic [ref=f21e126]: 务
+                  - generic [ref=f21e127]: 课
+                  - generic [ref=f21e128]: 一
+                  - generic [ref=f21e129]: 业
+                  - generic [ref=f21e130]: 务
+                  - generic [ref=f21e131]: 课
+                  - generic [ref=f21e132]: 二
+                  - generic [ref=f21e133]: 初
+                  - generic [ref=f21e134]: 试
+                  - generic [ref=f21e135]: 成
+                  - generic [ref=f21e136]: 绩
+                  - generic [ref=f21e137]: 复
+                  - generic [ref=f21e138]: 试
+                  - generic [ref=f21e139]: 成
+                  - generic [ref=f21e140]: 绩
+                  - generic [ref=f21e141]: 总
+                  - generic [ref=f21e142]: 成
+                  - generic [ref=f21e143]: 绩
+                  - generic [ref=f21e144]: 是
+                  - generic [ref=f21e145]: 否
+                  - generic [ref=f21e146]: 拟
+                  - generic [ref=f21e147]: 录
+                  - generic [ref=f21e148]: 取
+                  - generic [ref=f21e149]: 备
+                  - generic [ref=f21e150]: 注
+                  - generic [ref=f21e151]: "1"
+                  - generic [ref=f21e152]: "1"
+                  - generic [ref=f21e153]: "1"
+                  - generic [ref=f21e154]: "3"
+                  - generic [ref=f21e155]: 会
+                  - generic [ref=f21e156]: 计
+                  - generic [ref=f21e157]: 学
+                  - generic [ref=f21e158]: 院
+                  - generic [ref=f21e159]: "1"
+                  - generic [ref=f21e160]: "2"
+                  - generic [ref=f21e161]: "5"
+                  - generic [ref=f21e162]: "7"
+                  - generic [ref=f21e163]: "0"
+                  - generic [ref=f21e164]: "0"
+                  - generic [ref=f21e165]: 审
+                  - generic [ref=f21e166]: 计
+                  - generic [ref=f21e167]: 不
+                  - generic [ref=f21e168]: 区
+                  - generic [ref=f21e169]: 分
+                  - generic [ref=f21e170]: 研
+                  - generic [ref=f21e171]: 究
+                  - generic [ref=f21e172]: 方
+                  - generic [ref=f21e173]: 向
+                  - generic [ref=f21e174]: "1"
+                  - generic [ref=f21e175]: "0"
+                  - generic [ref=f21e176]: "5"
+                  - generic [ref=f21e177]: "2"
+                  - generic [ref=f21e178]: "0"
+                  - generic [ref=f21e179]: "6"
+                  - generic [ref=f21e180]: "6"
+                  - generic [ref=f21e181]: "6"
+                  - generic [ref=f21e182]: "6"
+                  - generic [ref=f21e183]: "6"
+                  - generic [ref=f21e184]: "0"
+                  - generic [ref=f21e185]: "3"
+                  - generic [ref=f21e186]: "7"
+                  - generic [ref=f21e187]: "2"
+                  - generic [ref=f21e188]: "2"
+                  - generic [ref=f21e189]: 郑
+                  - generic [ref=f21e190]: 婉
+                  - generic [ref=f21e191]: 童
+                  - generic [ref=f21e192]: 非
+                  - generic [ref=f21e193]: 专
+                  - generic [ref=f21e194]: 项
+                  - generic [ref=f21e195]: 计
+                  - generic [ref=f21e196]: 划
+                  - generic [ref=f21e197]: 非
+                  - generic [ref=f21e198]: 定
+                  - generic [ref=f21e199]: 向
+                  - generic [ref=f21e200]: 全
+                  - generic [ref=f21e201]: 日
+                  - generic [ref=f21e202]: 制
+                  - generic [ref=f21e203]: "1"
+                  - generic [ref=f21e204]: "6"
+                  - generic [ref=f21e205]: "3"
+                  - generic [ref=f21e206]: "7"
+                  - generic [ref=f21e207]: "8"
+                  - generic [ref=f21e208]: "0"
+                  - generic [ref=f21e209]: "0"
+                  - generic [ref=f21e210]: "2"
+                  - generic [ref=f21e211]: "4"
+                  - generic [ref=f21e212]: "1"
+                  - generic [ref=f21e213]: "1"
+                  - generic [ref=f21e214]: "7"
+                  - generic [ref=f21e215]: "0"
+                  - generic [ref=f21e216]: .
+                  - generic [ref=f21e217]: "6"
+                  - generic [ref=f21e218]: "7"
+                  - generic [ref=f21e219]: "9"
+                  - generic [ref=f21e220]: .
+                  - generic [ref=f21e221]: "5"
+                  - generic [ref=f21e222]: 是
+                  - generic [ref=f21e223]: "2"
+                  - generic [ref=f21e224]: "1"
+                  - generic [ref=f21e225]: "1"
+                  - generic [ref=f21e226]: "3"
+                  - generic [ref=f21e227]: 会
+                  - generic [ref=f21e228]: 计
+                  - generic [ref=f21e229]: 学
+                  - generic [ref=f21e230]: 院
+                  - generic [ref=f21e231]: "1"
+                  - generic [ref=f21e232]: "2"
+                  - generic [ref=f21e233]: "5"
+                  - generic [ref=f21e234]: "7"
+                  - generic [ref=f21e235]: "0"
+                  - generic [ref=f21e236]: "0"
+                  - generic [ref=f21e237]: 审
+                  - generic [ref=f21e238]: 计
+                  - generic [ref=f21e239]: 不
+                  - generic [ref=f21e240]: 区
+                  - generic [ref=f21e241]: 分
+                  - generic [ref=f21e242]: 研
+                  - generic [ref=f21e243]: 究
+                  - generic [ref=f21e244]: 方
+                  - generic [ref=f21e245]: 向
+                  - generic [ref=f21e246]: "1"
+                  - generic [ref=f21e247]: "0"
+                  - generic [ref=f21e248]: "5"
+                  - generic [ref=f21e249]: "2"
+                  - generic [ref=f21e250]: "0"
+                  - generic [ref=f21e251]: "6"
+                  - generic [ref=f21e252]: "6"
+                  - generic [ref=f21e253]: "6"
+                  - generic [ref=f21e254]: "6"
+                  - generic [ref=f21e255]: "6"
+                  - generic [ref=f21e256]: "0"
+                  - generic [ref=f21e257]: "4"
+                  - generic [ref=f21e258]: "1"
+                  - generic [ref=f21e259]: "4"
+                  - generic [ref=f21e260]: "8"
+                  - generic [ref=f21e261]: 张
+                  - generic [ref=f21e262]: 景
+                  - generic [ref=f21e263]: 媛
+                  - generic [ref=f21e264]: 非
+                  - generic [ref=f21e265]: 专
+                  - generic [ref=f21e266]: 项
+                  - generic [ref=f21e267]: 计
+                  - generic [ref=f21e268]: 划
+                  - generic [ref=f21e269]: 非
+                  - generic [ref=f21e270]: 定
+                  - generic [ref=f21e271]: 向
+                  - generic [ref=f21e272]: 全
+                  - generic [ref=f21e273]: 日
+                  - generic [ref=f21e274]: 制
+                  - generic [ref=f21e275]: "1"
+                  - generic [ref=f21e276]: "6"
+                  - generic [ref=f21e277]: "6"
+                  - generic [ref=f21e278]: "7"
+                  - generic [ref=f21e279]: "9"
+                  - generic [ref=f21e280]: "0"
+                  - generic [ref=f21e281]: "0"
+                  - generic [ref=f21e282]: "2"
+                  - generic [ref=f21e283]: "4"
+                  - generic [ref=f21e284]: "5"
+                  - generic [ref=f21e285]: "1"
+                  - generic [ref=f21e286]: "6"
+                  - generic [ref=f21e287]: "2"
+                  - generic [ref=f21e288]: "7"
+                  - generic [ref=f21e289]: "9"
+                  - generic [ref=f21e290]: .
+                  - generic [ref=f21e291]: "2"
+                  - generic [ref=f21e292]: "6"
+                  - generic [ref=f21e293]: 是
+                  - generic [ref=f21e294]: "3"
+                  - generic [ref=f21e295]: "1"
+                  - generic [ref=f21e296]: "1"
+                  - generic [ref=f21e297]: "3"
+                  - generic [ref=f21e298]: 会
+                  - generic [ref=f21e299]: 计
+                  - generic [ref=f21e300]: 学
+                  - generic [ref=f21e301]: 院
+                  - generic [ref=f21e302]: "1"
+                  - generic [ref=f21e303]: "2"
+                  - generic [ref=f21e304]: "5"
+                  - generic [ref=f21e305]: "7"
+                  - generic [ref=f21e306]: "0"
+                  - generic [ref=f21e307]: "0"
+                  - generic [ref=f21e308]: 审
+                  - generic [ref=f21e309]: 计
+                  - generic [ref=f21e310]: 不
+                  - generic [ref=f21e311]: 区
+                  - generic [ref=f21e312]: 分
+                  - generic [ref=f21e313]: 研
+                  - generic [ref=f21e314]: 究
+                  - generic [ref=f21e315]: 方
+                  - generic [ref=f21e316]: 向
+                  - generic [ref=f21e317]: "1"
+                  - generic [ref=f21e318]: "0"
+                  - generic [ref=f21e319]: "5"
+                  - generic [ref=f21e320]: "2"
+                  - generic [ref=f21e321]: "0"
+                  - generic [ref=f21e322]: "6"
+                  - generic [ref=f21e323]: "6"
+                  - generic [ref=f21e324]: "6"
+                  - generic [ref=f21e325]: "6"
+                  - generic [ref=f21e326]: "6"
+                  - generic [ref=f21e327]: "0"
+                  - generic [ref=f21e328]: "3"
+                  - generic [ref=f21e329]: "7"
+                  - generic [ref=f21e330]: "3"
+                  - generic [ref=f21e331]: "4"
+                  - generic [ref=f21e332]: 周
+                  - generic [ref=f21e333]: 奕
+                  - generic [ref=f21e334]: 赫
+                  - generic [ref=f21e335]: 非
+                  - generic [ref=f21e336]: 专
+                  - generic [ref=f21e337]: 项
+                  - generic [ref=f21e338]: 计
+                  - generic [ref=f21e339]: 划
+                  - generic [ref=f21e340]: 非
+                  - generic [ref=f21e341]: 定
+                  - generic [ref=f21e342]: 向
+                  - generic [ref=f21e343]: 全
+                  - generic [ref=f21e344]: 日
+                  - generic [ref=f21e345]: 制
+                  - generic [ref=f21e346]: "1"
+                  - generic [ref=f21e347]: "6"
+                  - generic [ref=f21e348]: "6"
+                  - generic [ref=f21e349]: "7"
+                  - generic [ref=f21e350]: "3"
+                  - generic [ref=f21e351]: "0"
+                  - generic [ref=f21e352]: "0"
+                  - generic [ref=f21e353]: "2"
+                  - generic [ref=f21e354]: "3"
+                  - generic [ref=f21e355]: "9"
+                  - generic [ref=f21e356]: "1"
+                  - generic [ref=f21e357]: "7"
+                  - generic [ref=f21e358]: "2"
+                  - generic [ref=f21e359]: "7"
+                  - generic [ref=f21e360]: "9"
+                  - generic [ref=f21e361]: .
+                  - generic [ref=f21e362]: "2"
+                  - generic [ref=f21e363]: "2"
+                  - generic [ref=f21e364]: 是
+                  - generic [ref=f21e365]: 第
+                  - generic [ref=f21e366]: "1"
+                  - generic [ref=f21e367]: 页
+                  - generic [ref=f21e368]: ，
+                  - generic [ref=f21e369]: 共
+                  - generic [ref=f21e370]: "1"
+                  - generic [ref=f21e371]: 页
+        - generic [ref=f20e86]:
+          - generic: 上一篇：
+          - generic [ref=f20e87]: 无
+          - generic: 下一篇：
+          - generic [ref=f20e88]: 无
+  - generic [ref=f20e91]:
+    - generic [ref=f20e94]:
+      - paragraph [ref=f20e95]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号文瀚楼
+      - paragraph [ref=f20e96]: 邮编：430073
+      - paragraph [ref=f20e97]: 电话：027-88386515
+      - paragraph [ref=f20e98]: 邮箱：kjxy@zuel.edu.cn
+    - generic [ref=f20e99]:
+      - generic [ref=f20e100]:
+        - heading "服务指南" [level=3] [ref=f20e102]
+        - generic:
+          - paragraph [ref=f20e103]:
+            - link "学年论文" [ref=f20e104] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn/
+          - paragraph [ref=f20e105]:
+            - link "毕业实习" [ref=f20e106] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn:8080/
+          - paragraph [ref=f20e107]:
+            - link "教师维护" [ref=f20e108] [cursor=pointer]:
+              - /url: http://webplus.zuel.edu.cn/_web/_platform/_teacherHome/web/login.jsp
+          - paragraph [ref=f20e109]:
+            - link "毕业论文" [ref=f20e110] [cursor=pointer]:
+              - /url: http://zuel.co.cnki.net/
+          - paragraph [ref=f20e111]:
+            - link "下载中心" [ref=f20e112] [cursor=pointer]:
+              - /url: http://kjxy.zuel.edu.cn/cyxz/list.htm
+      - generic [ref=f20e113]:
+        - heading "友情链接" [level=3] [ref=f20e115]
+        - generic:
+          - paragraph [ref=f20e116]:
+            - link "中南财经政法大学" [ref=f20e117] [cursor=pointer]:
+              - /url: https://www.zuel.edu.cn/
+          - paragraph [ref=f20e118]:
+            - link "中国注册会计师协会" [ref=f20e119] [cursor=pointer]:
+              - /url: https://www.cicpa.org.cn/
+          - paragraph [ref=f20e120]:
+            - link "财政部会计准则委员会" [ref=f20e121] [cursor=pointer]:
+              - /url: https://www.casc.org.cn/
+          - paragraph [ref=f20e122]:
+            - link "北京大学光华管理学院" [ref=f20e123] [cursor=pointer]:
+              - /url: https://www.gsm.pku.edu.cn/index.htm
+          - paragraph [ref=f20e124]:
+            - link "厦门大学管理学院" [ref=f20e125] [cursor=pointer]:
+              - /url: https://sm.xmu.edu.cn/
+      - list [ref=f20e127]:
+        - listitem [ref=f20e128]:
+          - generic [ref=f20e131]:
+            - generic [ref=f20e132]: “中南大会计学院”
+            - generic [ref=f20e133]: 微信二维码
+        - listitem [ref=f20e134]:
+          - generic [ref=f20e137]:
+            - generic [ref=f20e138]: “政府会计PLUS”
+            - generic [ref=f20e139]: 微信二维码
+        - listitem [ref=f20e140]:
+          - generic [ref=f20e143]:
+            - generic [ref=f20e144]: “湖北省医疗保障改革发展研究院”
+            - generic [ref=f20e145]: 微信二维码
+        - listitem [ref=f20e146]:
+          - generic [ref=f20e149]:
+            - generic [ref=f20e150]: “中国会计史文博馆”
+            - generic [ref=f20e151]: 微信二维码
+        - listitem [ref=f20e152]:
+          - generic [ref=f20e155]:
+            - generic [ref=f20e156]: “会漾青年”
+            - generic [ref=f20e157]: 微信二维码

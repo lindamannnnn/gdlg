@@ -1,0 +1,136 @@
+{
+ "ai": {
+  "ok_page": "https://ai.jiangnan.edu.cn/info/1037/1109.htm",
+  "articles": {}
+ },
+ "biotech": {
+  "ok_page": "https://biotech.jiangnan.edu.cn/info/1082/13536.htm",
+  "articles": {}
+ },
+ "busi": {
+  "ok_page": "https://busi.jiangnan.edu.cn/info/1172/18758.htm",
+  "articles": {}
+ },
+ "chem": {
+  "ok_page": "https://chem.jiangnan.edu.cn/info/1129/9505.htm",
+  "articles": {}
+ },
+ "ctc": {
+  "ok_page": "https://ctc.jiangnan.edu.cn/info/1073/4668.htm",
+  "articles": {}
+ },
+ "dtid": {
+  "ok_page": "https://dtid.jiangnan.edu.cn/info/1038/1811.htm",
+  "articles": {
+   "https://dtid.jiangnan.edu.cn/info/1038/1823.htm": "2026年江南大学专业学位研究生卓越工程师培养项目（卓工专项）建议录取名单",
+   "https://dtid.jiangnan.edu.cn/info/1038/1822.htm": "数字科技与创意设计学院2026年硕士研究生建议录取名单"
+  }
+ },
+ "feet": {
+  "ok_page": "https://feet.jiangnan.edu.cn/info/1050/1571.htm",
+  "articles": {}
+ },
+ "foodsci": {
+  "ok_page": "https://foodsci.jiangnan.edu.cn/info/1172/18987.htm",
+  "articles": {}
+ },
+ "foreign": {
+  "ok_page": "https://foreign.jiangnan.edu.cn/info/1038/4286.htm",
+  "articles": {
+   "https://foreign.jiangnan.edu.cn/info/1038/4294.htm": "外国语学院2026年硕士研究生建议录取名单",
+   "https://foreign.jiangnan.edu.cn/info/1038/4289.htm": "外国语学院2026年硕士研究生复试名单"
+  }
+ },
+ "ic": {
+  "ok_page": "https://ic.jiangnan.edu.cn/info/1021/1804.htm",
+  "articles": {
+   "https://ic.jiangnan.edu.cn/info/1021/1839.htm": "江南大学集成电路学院2026年硕士研究生建议录取名单（调剂）",
+   "https://ic.jiangnan.edu.cn/info/1021/1835.htm": "江南大学集成电路学院2026年硕士研究生调剂考生复试名单",
+   "https://ic.jiangnan.edu.cn/info/1021/1814.htm": "集成电路学院2026年硕士研究生一志愿建议录取名单",
+   "https://ic.jiangnan.edu.cn/info/1021/1813.htm": "2026年江南大学专业学位研究生卓越工程师培养项目（卓工专项）建议录取名单",
+   "https://ic.jiangnan.edu.cn/info/1021/1805.htm": "江南大学集成电路学院2026年硕士研究生一志愿复试名单"
+  }
+ },
+ "im": {
+  "ok_page": "https://im.jiangnan.edu.cn/info/1044/1945.htm",
+  "articles": {
+   "https://im.jiangnan.edu.cn/info/1044/1987.htm": "智能制造学院2026年硕士研究生建议录取名单（第二轮）",
+   "https://im.jiangnan.edu.cn/info/1044/1983.htm": "智能制造学院2026年硕士研究生调剂复试名单"
+  }
+ },
+ "iot": {
+  "ok_page": "https://iot.jiangnan.edu.cn/info/1126/4659.htm",
+  "articles": {}
+ },
+ "law": {
+  "ok_page": "https://law.jiangnan.edu.cn/info/1205/9493.htm",
+  "articles": {
+   "https://law.jiangnan.edu.cn/info/1205/9531.htm": "法学院2026年硕士研究生建议录取名单（二）",
+   "https://law.jiangnan.edu.cn/info/1205/9530.htm": "法学院2026年硕士研究生调剂复试名单",
+   "https://law.jiangnan.edu.cn/info/1205/9508.htm": "法学院2026年硕士研究生建议录取名单",
+   "https://law.jiangnan.edu.cn/info/1205/9500.htm": "法学院2026年硕士研究生一志愿复试名单"
+  }
+ },
+ "marxism": {
+  "ok_page": "https://marxism.jiangnan.edu.cn/info/1018/2778.htm",
+  "articles": {
+   "https://marxism.jiangnan.edu.cn/info/1018/2775.htm": "马克思主义学院2026年硕士研究生建议录取名单\t\t\t\t\t",
+   "https://marxism.jiangnan.edu.cn/info/1018/2776.htm": "马克思主义学院2026年硕士研究生复试名单\t\t\t\t\t\t\t\t\t"
+  }
+ },
+ "mba": {
+  "ok_page": "https://mba.jiangnan.edu.cn/info/1043/6402.htm",
+  "articles": {
+   "https://mba.jiangnan.edu.cn/info/1043/6404.htm": "江南大学商学院2026年非全日制（MBA/MEM/MPAcc）硕士研究生复试名单"
+  }
+ },
+ "renwen": {
+  "ok_page": "https://renwen.jiangnan.edu.cn/info/1049/4594.htm",
+  "articles": {
+   "https://renwen.jiangnan.edu.cn/info/1049/4726.htm": "人文学院2026年港澳台硕士研究生复试成绩",
+   "https://renwen.jiangnan.edu.cn/info/1049/4692.htm": "人文学院2026年非全日制硕士研究生建议录取名单（调剂）"
+  }
+ },
+ "science": {
+  "ok_page": "https://science.jiangnan.edu.cn/info/1030/10272.htm",
+  "articles": {
+   "https://science.jiangnan.edu.cn/info/1030/10337.htm": "数学与数据科学学院（原理学院）2026年硕士研究生调剂考生建议录取名单",
+   "https://science.jiangnan.edu.cn/info/1030/10336.htm": "光电信息与物理科学学院（原理学院）2026年硕士研究生建议录取名单（第二批）",
+   "https://science.jiangnan.edu.cn/info/1030/10335.htm": "光电信息与物理科学学院（原理学院）2026年硕士研究生调剂考生复试名单",
+   "https://science.jiangnan.edu.cn/info/1030/10333.htm": "数学与数据科学学院（原理学院）2026年硕士研究生调剂考生复试名单",
+   "https://science.jiangnan.edu.cn/info/1030/10306.htm": "2026年江南大学专业学位研究生卓越工程师培养项目（卓工专项）建议录取名单",
+   "https://science.jiangnan.edu.cn/info/1030/10303.htm": "光电信息与物理科学学院（原理学院）2026年硕士研究生建议录取名单",
+   "https://science.jiangnan.edu.cn/info/1030/10299.htm": "数学与数据科学学院(原理学院）2026年硕士研究生建议录取名单",
+   "https://science.jiangnan.edu.cn/info/1030/10277.htm": "江南大学光电信息与物理科学学院（原理学院）2026年硕士研究生复试名单（一志愿）",
+   "https://science.jiangnan.edu.cn/info/1030/10273.htm": "江南大学数学与数据科学学院（原理学院）2026年硕士研究生复试名单"
+  }
+ },
+ "see": {
+  "ok_page": "https://see.jiangnan.edu.cn/info/1096/8261.htm",
+  "articles": {}
+ },
+ "slshe": {
+  "ok_page": "https://slshe.jiangnan.edu.cn/info/1098/7255.htm",
+  "articles": {
+   "https://slshe.jiangnan.edu.cn/info/1039/7262.htm": "2026年江南大学专业学位研究生卓越工程师培养项目（卓工专项）建议录取名单",
+   "https://slshe.jiangnan.edu.cn/info/1039/7261.htm": "生命科学与健康工程学院2026年硕士研究生建议录取名单（4月3日更新）",
+   "https://slshe.jiangnan.edu.cn/info/1098/7256.htm": "生命科学与健康工程学院2026年硕士研究生复试名单"
+  }
+ },
+ "sme": {
+  "ok_page": "https://sme.jiangnan.edu.cn/info/1070/8195.htm",
+  "articles": {
+   "https://sme.jiangnan.edu.cn/info/1070/8230.htm": "江南大学机械工程学院2026年硕士研究生建议录取名单（调剂第二批）",
+   "https://sme.jiangnan.edu.cn/info/1070/8206.htm": "2026年江南大学机械工程学院硕士研究生一志愿建议录取名单"
+  }
+ },
+ "sodcn": {
+  "ok_page": "https://sodcn.jiangnan.edu.cn/info/1021/7470.htm",
+  "articles": {}
+ },
+ "wxms": {
+  "ok_page": null,
+  "articles": {},
+  "error": "no working article page"
+ }
+}

@@ -1,0 +1,587 @@
+{
+ "groups": {
+  "('经济学院', '020101', '政治经济学', '全日制')": {
+   "fushi": 5,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '020102', '经济思想史', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '020103', '经济史', '全日制')": {
+   "fushi": 6,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '020104', '西方经济学', '全日制')": {
+   "fushi": 17,
+   "luqu": 14,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '020105', '世界经济', '全日制')": {
+   "fushi": 11,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '020106', '人口、资源与环境经济学', '全日制')": {
+   "fushi": 5,
+   "luqu": 4,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济学院', '025800', '数字经济', '全日制')": {
+   "fushi": 96,
+   "luqu": 74,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '025500', '保险', '全日制')": {
+   "fushi": 30,
+   "luqu": 23,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '0202Z6', '保险学', '全日制')": {
+   "fushi": 7,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '025100', '金融', '全日制')": {
+   "fushi": 212,
+   "luqu": 152,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '025100', '金融（非全', '非全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '0202Z5', '金融工程', '全日制')": {
+   "fushi": 14,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '020204', '金融学', '全日制')": {
+   "fushi": 21,
+   "luqu": 18,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('金融学院', '0202Z3', '投资学', '全日制')": {
+   "fushi": 26,
+   "luqu": 22,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济贸易学院', '020205', '产业经济学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济贸易学院', '020206', '国际贸易学', '全日制')": {
+   "fushi": 6,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济贸易学院', '020202', '区域经济学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济贸易学院', '020207', '劳动经济学', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('经济贸易学院', '025400', '国际商务', '全日制')": {
+   "fushi": 76,
+   "luqu": 60,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('文澜学院', '025800', '数字经济', '全日制')": {
+   "fushi": 3,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030101', '法学理论', '全日制')": {
+   "fushi": 20,
+   "luqu": 15,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030102', '法律史', '全日制')": {
+   "fushi": 8,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030103', '宪法学与行政法学', '全日制')": {
+   "fushi": 13,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030104', '刑法学', '全日制')": {
+   "fushi": 26,
+   "luqu": 17,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030105', '民商法学', '全日制')": {
+   "fushi": 22,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030106', '诉讼法学', '全日制')": {
+   "fushi": 14,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030107', '经济法学', '全日制')": {
+   "fushi": 22,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '030108', '环境与资源保护法学', '全日制')": {
+   "fushi": 10,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '0301J2', '数字法学', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '035102', '法律（法学', '全日制')": {
+   "fushi": 181,
+   "luqu": 164,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '035102', '法律（法学', '非全日制')": {
+   "fushi": 12,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '035101', '法律（非法学', '全日制')": {
+   "fushi": 153,
+   "luqu": 145,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法学院', '035101', '法律（非法学', '非全日制')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('刑事司法学院', '0301Z2', '侦查学', '全日制')": {
+   "fushi": 16,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('刑事司法学院', '0301Z3', '治安学', '全日制')": {
+   "fushi": 7,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('纪检监察学院', '0301J1', '国家安全学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('纪检监察学院', '0301Z4', '党内法规学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('纪检监察学院', '0301Z5', '社会治理法学', '全日制')": {
+   "fushi": 8,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('纪检监察学院', '0301Z8', '纪检监察学', '全日制')": {
+   "fushi": 15,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '120202', '企业管理', '全日制')": {
+   "fushi": 17,
+   "luqu": 13,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '1202Z1', '营销管理', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '120301', '农业经济管理', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '120203', '旅游管理', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '120204', '技术经济及管理', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '1202Z4', '电子商务', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '095137', '农业管理', '全日制')": {
+   "fushi": 51,
+   "luqu": 40,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '095138', '农村发展', '全日制')": {
+   "fushi": 58,
+   "luqu": 44,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院', '025600', '资产评估', '全日制')": {
+   "fushi": 51,
+   "luqu": 40,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('工商管理学院(MBA)', '125100', '工商管理', '非全日制')": {
+   "fushi": 139,
+   "luqu": 132,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '120401', '行政管理', '全日制')": {
+   "fushi": 11,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '120402', '社会医学与卫生事业管理', '全日制')": {
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '120404', '社会保障', '全日制')": {
+   "fushi": 11,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '120405', '土地资源管理', '全日制')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '1204Z4', '公共组织与人力资源管理', '全日制')": {
+   "fushi": 7,
+   "luqu": 5,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '1204Z5', '应急管理', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院', '1204Z6', '公共政策', '全日制')": {
+   "fushi": 4,
+   "luqu": 3,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '050201', '英语语言文学', '全日制')": {
+   "fushi": 11,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '050211', '外国语言学及应用语言', '全日制')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '0502Z2', '国别与区域研究', '全日制')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '055101', '英语笔译', '全日制')": {
+   "fushi": 43,
+   "luqu": 28,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '055102', '英语口译', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '055103', '俄语笔译', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '055107', '法语笔译', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('外国语学院', '055101', '英语笔译', '非全日制')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 3,
+   "luqu_unknown_id": 0
+  },
+  "('信息工程学院', '081200', '计算机科学与技术', '全日制')": {
+   "fushi": 13,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('信息工程学院', '120100', '管理科学与工程', '全日制')": {
+   "fushi": 43,
+   "luqu": 32,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('统计与数学学院', '025200', '应用统计', '全日制')": {
+   "fushi": 198,
+   "luqu": 157,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院(MPA)', '125200', '公共管理（MPA', '非全日制')": {
+   "fushi": 243,
+   "luqu": 158,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '030501', '马克思主义基本原理', '全日制')": {
+   "fushi": 13,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '030700', '中共党史党建学', '全日制')": {
+   "fushi": 8,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '030503', '马克思主义中国化研究', '全日制')": {
+   "fushi": 9,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '030506', '中国近现代史基本问题研究', '全日制')": {
+   "fushi": 2,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '030505', '思想政治教育', '全日制')": {
+   "fushi": 8,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('马克思主义学院', '0602L5', '中国近现代史', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '010101', '马克思主义哲学', '全日制')": {
+   "fushi": 9,
+   "luqu": 7,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '010104', '逻辑学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '030206', '国际政治', '全日制')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '030301', '社会学', '全日制')": {
+   "fushi": 1,
+   "luqu": 1,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '015100', '应用伦理', '全日制')": {
+   "fushi": 8,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '035200', '社会工作', '全日制')": {
+   "fushi": 19,
+   "luqu": 16,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('哲学院', '035500', '国际事务', '全日制')": {
+   "fushi": 10,
+   "luqu": 10,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法与经济学院', '0201Z3', '数字经济与法治', '全日制')": {
+   "fushi": 12,
+   "luqu": 12,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('法与经济学院', '0301Z6', '法与经济学', '全日制')": {
+   "fushi": 31,
+   "luqu": 24,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('公共管理学院(MPA)', '125200', '公共管理（MPA', '全日制')": {
+   "fushi": 88,
+   "luqu": 80,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('统计与数学学院', '0714Z4', '数理统计', '全日制')": {
+   "fushi": 10,
+   "luqu": 8,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('统计与数学学院', '0714Z1', '经济统计学', '全日制')": {
+   "fushi": 10,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('统计与数学学院', '0714Z2', '金融统计、保险精算与风险管理', '全日制')": {
+   "fushi": 3,
+   "luqu": 2,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('统计与数学学院', '020209', '数量经济学', '全日制')": {
+   "fushi": 15,
+   "luqu": 11,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('财政税务学院', '020203', '财政学', '全日制')": {
+   "fushi": 11,
+   "luqu": 9,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('财政税务学院', '0202Z2', '税收学', '全日制')": {
+   "fushi": 7,
+   "luqu": 6,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  },
+  "('财政税务学院', '025300', '税务', '全日制')": {
+   "fushi": 132,
+   "luqu": 111,
+   "luqu_tiaoji": 0,
+   "luqu_unknown_id": 0
+  }
+ },
+ "problems": [],
+ "report": [
+  "经济学院.pdf: 复试+录取行246 (录取105/未录取36)",
+  "金融学院.pdf: 复试+录取行545 (录取234/未录取77)",
+  "经济贸易.pdf: 复试+录取行153 (录取67/未录取19)",
+  "文澜学院.pdf: 复试+录取行6 (录取3/未录取0)",
+  "法学院_学硕.pdf: 复试+录取行237 (录取100/未录取37)",
+  "法学院_专硕.pdf: 复试+录取行717 (录取325/未录取67)",
+  "刑事司法.pdf: 复试+录取行41 (录取18/未录取6)",
+  "纪检监察.pdf: 复试+录取行47 (录取22/未录取3)",
+  "工商管理.pdf: 复试+录取行328 (录取144/未录取40)",
+  "MBA非全.pdf: 复试+录取行271 (录取132/未录取7)",
+  "公管_学硕.pdf: 复试+录取行72 (录取31/未录取10)",
+  "外国语.pdf: 复试+录取行119 (录取50/未录取23)",
+  "外国语_调剂.pdf: 复试+录取行8 (录取4/未录取0)",
+  "信息工程.pdf: 复试+录取行98 (录取42/未录取14)",
+  "统数_补录三.pdf: 复试+录取行2 (录取1/未录取0)",
+  "公管MPA_补录.pdf: 复试+录取行4 (录取2/未录取0)",
+  "马克思主义学院.pdf: 复试+录取行72 (录取31/未录取10)",
+  "哲学院.pdf: 复试+录取行96 (录取45/未录取6)",
+  "经济学院_名单2.pdf: 复试+录取行4 (录取2/未录取0)",
+  "经济学院_名单3.pdf: 复试+录取行2 (录取1/未录取0)",
+  "经济学院_名单4.pdf: 复试+录取行2 (录取1/未录取0)",
+  "经济贸易_名单2.pdf: 复试+录取行2 (录取1/未录取0)",
+  "经济贸易_名单3.pdf: 复试+录取行2 (录取1/未录取0)",
+  "法学院_名单2.pdf: 复试+录取行8 (录取4/未录取0)",
+  "法与经济.pdf: 复试+录取行79 (录取36/未录取7)",
+  "公管_不含MPA.pdf: 与已处理文件重复, 跳过",
+  "MPA名单1.pdf: 复试+录取行567 (录取236/未录取95)",
+  "统数_名单1.pdf: 复试+录取行419 (录取183/未录取56)",
+  "统数_名单2.pdf: 复试+录取行4 (录取2/未录取0)",
+  "统数_名单3.pdf: 复试+录取行2 (录取1/未录取0)",
+  "财政税务_拟录取.pdf: 仅录取行124",
+  "财政税务_名单2.pdf: 仅录取行2",
+  "财政税务_复试名单.pdf: 复试行150",
+  "财税编号回查补齐: 126"
+ ]
+}

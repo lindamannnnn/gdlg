@@ -1,0 +1,104 @@
+- generic [active] [ref=f4e1]:
+  - link "返回马克思主义学院首页" [ref=f4e7] [cursor=pointer]:
+    - /url: /main.htm
+  - generic [ref=f4e10]:
+    - generic [ref=f4e12]:
+      - list:
+        - listitem [ref=f4e13]:
+          - link "首 页" [ref=f4e14] [cursor=pointer]:
+            - /url: http://mkszyxy.zuel.edu.cn/main.htm
+        - listitem [ref=f4e15]:
+          - link "学院概况" [ref=f4e16] [cursor=pointer]:
+            - /url: /1358/list.htm
+        - listitem [ref=f4e17]:
+          - link "教学工作" [ref=f4e18] [cursor=pointer]:
+            - /url: /1362/list.htm
+        - listitem [ref=f4e19]:
+          - link "科研工作" [ref=f4e20] [cursor=pointer]:
+            - /url: /1363/list.htm
+        - listitem [ref=f4e21]:
+          - link "党群事务" [ref=f4e22] [cursor=pointer]:
+            - /url: /1364/list.htm
+        - listitem [ref=f4e23]:
+          - link "招生就业" [ref=f4e24] [cursor=pointer]:
+            - /url: /1366/list.htm
+        - listitem [ref=f4e25]:
+          - link "校友之家" [ref=f4e26] [cursor=pointer]:
+            - /url: /1367/list.htm
+        - listitem [ref=f4e27]:
+          - link "五亲模式" [ref=f4e28] [cursor=pointer]:
+            - /url: /wqms/list.htm
+        - listitem [ref=f4e29]:
+          - link "常用下载" [ref=f4e30] [cursor=pointer]:
+            - /url: /1371/list.htm
+        - listitem [ref=f4e31]:
+          - link "书记、院长信箱" [ref=f4e32] [cursor=pointer]:
+            - /url: /sjwyzxx/list.htm
+    - generic [ref=f4e35]:
+      - textbox "请输入关键词..." [ref=f4e37]
+      - button "Submit" [ref=f4e39] [cursor=pointer]
+  - generic [ref=f4e43]:
+    - heading "马克思主义学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f4e44]
+    - heading [level=2]
+    - paragraph [ref=f4e45]:
+      - text: 发布者：徐乐发布时间：2026-04-01
+      - generic [ref=f4e46]: 浏览次数：4552
+    - generic [ref=f4e49]:
+      - heading [level=1]
+      - paragraph [ref=f4e50]: 各位考生：
+      - paragraph [ref=f4e51]:
+        - generic [ref=f4e52]: 按教育部及学校相关规定，经过马克思主义学院组织专家复试并报学院研究生招生委员会审核通过，现将我院2026年硕士研究生招生复试成绩及拟录取名单（不含推免生）进行公示，具体见附件。
+      - paragraph [ref=f4e53]: 如有异议，请在公示期内以书面形式向马克思主义学院研究生工作办公室（文沛楼412）反映。
+      - paragraph [ref=f4e54]: 公示时间：2026年4月1日-2026年4月8日
+      - paragraph [ref=f4e55]: 联系电话：027-88387729（非节假日）
+      - paragraph [ref=f4e56]
+      - paragraph [ref=f4e57]:
+        - strong [ref=f4e59]
+        - link [ref=f4e61] [cursor=pointer]:
+          - /url: /_upload/article/files/a2/1f/81dffbcd41d1bf9c3c1bb43fa332/9c5b4030-70ba-4492-9c02-ae7beaa57f9b.pdf
+          - strong [ref=f4e62]: 中南财经政法大学马克思主义学院2026年硕士研究生招生复试成绩及拟录取信息汇总表.pdf
+      - paragraph [ref=f4e63]
+      - paragraph [ref=f4e64]: 中南财经政法大学马克思主义学院
+      - paragraph [ref=f4e65]: 2026年4月1日
+  - generic [ref=f4e68]:
+    - generic [ref=f4e70]:
+      - heading "友情链接" [level=3] [ref=f4e72]
+      - list [ref=f4e75]:
+        - listitem [ref=f4e76]:
+          - link "中华人民共和国教育部" [ref=f4e78] [cursor=pointer]:
+            - /url: http://www.moe.gov.cn/
+        - listitem [ref=f4e79]:
+          - link "中国社会科学网" [ref=f4e81] [cursor=pointer]:
+            - /url: http://www.cssn.cn/
+        - listitem [ref=f4e82]:
+          - link "中国高校人文社会科学信息网" [ref=f4e84] [cursor=pointer]:
+            - /url: https://www.sinoss.net/
+        - listitem [ref=f4e85]:
+          - link "中国社会科学院" [ref=f4e87] [cursor=pointer]:
+            - /url: http://cass.cssn.cn/
+        - listitem [ref=f4e88]:
+          - link "全国哲学社会科学工作办公室" [ref=f4e90] [cursor=pointer]:
+            - /url: http://www.nopss.gov.cn/
+        - listitem [ref=f4e91]:
+          - link "书记、院长信箱" [ref=f4e93] [cursor=pointer]:
+            - /url: /2025/1015/c11086a407737/page.htm
+    - generic [ref=f4e94]:
+      - list [ref=f4e97]:
+        - listitem [ref=f4e98]: 掌上官微
+        - listitem [ref=f4e99]: 长按二维码，关注我们
+      - list [ref=f4e102]:
+        - listitem [ref=f4e103]:
+          - generic [ref=f4e106]: 中南财经政法大学党史党建研究院
+        - listitem [ref=f4e107]:
+          - generic [ref=f4e110]: 马克思主义学院官方微信
+  - generic [ref=f4e114]:
+    - paragraph [ref=f4e115]:
+      - generic [ref=f4e116]:
+        - text: 地址：中国湖北省武汉市东湖新技术开发区南湖大道182号
+        - generic [ref=f4e118]:
+          - text: 邮政编码：430073
+          - generic [ref=f4e120]:
+            - text: 电话：027-88386577
+            - generic [ref=f4e121]: 办公邮箱：mksxy@zuel.edu.cn
+    - paragraph [ref=f4e123]:
+      - generic [ref=f4e124]: Copyright © 2021 中南财经政法大学·马克思主义学院版权所有

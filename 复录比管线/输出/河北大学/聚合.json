@@ -1,0 +1,57 @@
+{
+ "stats": {
+  "复试1批_普通.pdf": {
+   "rows": 573,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "复试1批_士兵.pdf": {
+   "rows": 15,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "复试1批_少干.pdf": {
+   "rows": 14,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "复试2批_普通.pdf": {
+   "rows": 700,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "复试3批_普通.pdf": {
+   "rows": 471,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "复试4批_普通.pdf": {
+   "rows": 2,
+   "no_code": 0,
+   "no_college": 0
+  },
+  "待录取_一志愿.pdf": {
+   "rows": 1561,
+   "no_code": 0
+  },
+  "待录取_一志愿2批.pdf": {
+   "rows": 51,
+   "no_code": 1
+  },
+  "待录取_调剂.pdf": {
+   "rows": 2722,
+   "no_code": 0
+  }
+ },
+ "problems": [
+  "待录取_一志愿2批.pdf: 缺代码1",
+  "全校拟录取(4334) > 复试(1775)，名单可能不全或口径错位"
+ ],
+ "report": [
+  "河北大学: 复试 1775 / 拟录取 4334（其中可识别调剂 2714）→ 全校复录比 1.10"
+ ],
+ "mig": 150,
+ "rows": 134,
+ "fushi_total": 1775,
+ "luqu_total": 4334
+}

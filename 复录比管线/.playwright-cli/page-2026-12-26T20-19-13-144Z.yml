@@ -1,0 +1,73 @@
+- generic [active] [ref=f16e1]:
+  - generic [ref=f16e4]:
+    - generic [ref=f16e5] [cursor=pointer]
+    - generic [ref=f16e8]:
+      - generic:
+        - textbox "Search..."
+      - button "Submit" [ref=f16e10] [cursor=pointer]
+  - link "返回知识产权学院首页" [ref=f16e14] [cursor=pointer]:
+    - /url: /main.htm
+  - navigation [ref=f16e16]:
+    - list [ref=f16e20]:
+      - listitem [ref=f16e21]:
+        - link "首页" [ref=f16e22] [cursor=pointer]:
+          - /url: http://ipschool.zuel.edu.cn/main.htm
+      - listitem [ref=f16e23]:
+        - link "学院概况" [ref=f16e24] [cursor=pointer]:
+          - /url: /17075/list.htm
+        - emphasis
+      - listitem [ref=f16e25]:
+        - link "师资队伍" [ref=f16e26] [cursor=pointer]:
+          - /url: /17076/list.htm
+        - emphasis
+      - listitem [ref=f16e27]:
+        - link "教科动态" [ref=f16e28] [cursor=pointer]:
+          - /url: /17077/list.htm
+        - emphasis
+      - listitem [ref=f16e29]:
+        - link "党建工作" [ref=f16e30] [cursor=pointer]:
+          - /url: /17078/list.htm
+      - listitem [ref=f16e31]:
+        - link "国际交流" [ref=f16e32] [cursor=pointer]:
+          - /url: /17079/list.htm
+        - emphasis
+      - listitem [ref=f16e33]:
+        - link "学子风采" [ref=f16e34] [cursor=pointer]:
+          - /url: /17080/list.htm
+        - emphasis
+      - listitem [ref=f16e35]:
+        - link "研究基地" [ref=f16e36] [cursor=pointer]:
+          - /url: /17081/list.htm
+  - generic [ref=f16e41]:
+    - list [ref=f16e43]:
+      - listitem [ref=f16e44]:
+        - text: 当前位置：
+        - link "首页" [ref=f16e45] [cursor=pointer]:
+          - /url: /main.htm
+        - link "通知公告" [ref=f16e47] [cursor=pointer]:
+          - /url: /17084/list.htm
+    - generic [ref=f16e49]:
+      - heading "知识产权学院2026年硕士研究生入学考试拟录取结果公示" [level=1] [ref=f16e50]
+      - paragraph [ref=f16e51]:
+        - text: 发布者：吉宇发布时间：2026-03-31
+        - generic [ref=f16e52]: 浏览次数：2784
+      - generic [ref=f16e55]:
+        - paragraph [ref=f16e56]: 各位考生：
+        - paragraph [ref=f16e57]: 按教育部及学校2026年硕士研究生招生复试工作相关规定，经知识产权学院专家复试，学院招生工作领导小组会议审议并通过，现将我院2026年硕士研究生入学考试拟录取情况进行公示，拟录取名单详见附件。
+        - paragraph [ref=f16e58]: 公示时间：3月31日-4月7日
+        - paragraph [ref=f16e59]: 如有异议，请以书面形式向知识产权学院党政办公室（文泓楼207室）反映。
+        - paragraph [ref=f16e60]: 联系人：徐老师
+        - paragraph [ref=f16e61]: 联系电话：027-88386364
+        - paragraph [ref=f16e62]
+        - paragraph [ref=f16e63]:
+          - link "知识产权学院2026年拟录取名单公示.png" [ref=f16e65] [cursor=pointer]:
+            - /url: /_upload/article/images/01/2e/dc40062d42f4bb60acbf7819507c/55a79578-b4df-42a6-87c1-2d3ec94eb6f1.png
+        - paragraph [ref=f16e66]
+        - paragraph [ref=f16e67]: 知识产权学院
+        - paragraph [ref=f16e68]: 2026年3月31日
+        - paragraph [ref=f16e69]
+  - contentinfo [ref=f16e70]:
+    - generic [ref=f16e72]:
+      - paragraph [ref=f16e73]: 版权所有 ©中南财经政法大学知识产权学院
+      - paragraph [ref=f16e74]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号 邮编：430073 电话：027-88386114
+      - paragraph [ref=f16e75]: 鄂ICP备09005423号-7 鄂公网安备42018502002264号

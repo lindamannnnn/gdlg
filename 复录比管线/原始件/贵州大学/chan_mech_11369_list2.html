@@ -1,0 +1,1527 @@
+<!doctype html>
+<html lang="zh-CN"  class="webplus-list"  >
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>通知公告</title>
+  
+<link type="text/css" href="/_css/_system/system.css" rel="stylesheet"/>
+<link type="text/css" href="/_js/_portletPlugs/sudyNavi/css/sudyNav.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/datepicker/css/datepicker.css" rel="stylesheet" />
+<link type="text/css" href="/_js/_portletPlugs/simpleNews/css/simplenews.css" rel="stylesheet" />
+
+<script language="javascript" src="/_js/jquery.min.js" sudy-wp-context="" sudy-wp-siteId="292"></script>
+<script language="javascript" src="/_js2/loadStyle.js" sys-path="/_upload/site/1/style/1/1.css"  site-path="/_upload/site/01/24/292/style/245/245.css" ></script>
+<script language="javascript" src="/_js2/grayscale.js"   ></script>
+<script language="javascript" src="/_js/jquery.sudy.wp.visitcount.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/sudyNavi/jquery.sudyNav.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/jquery.datepicker.js"></script>
+<script type="text/javascript" src="/_js/_portletPlugs/datepicker/js/datepicker_lang_HK.js"></script>
+<link rel="stylesheet" href="/_upload/tpl/0d/dd/3549/template3549/dist/style.css">
+  <style>
+    .clip {
+      clip-path: polygon(100px 0,
+          /* 左上角缺口起点 */
+          100% 0,
+          /* 右上角 */
+          100% 100%,
+          /* 右下角 */
+          0 100%,
+          /* 左下角 */
+          0 100px
+          /* 左上角缺口终点 */
+        )
+    }
+
+            /* 隐藏 checkbox */
+        .select-toggle {
+            display: none;
+        }
+
+        /* 选择框容器 */
+        .select-box {
+            position: relative;
+            display: inline-block;
+
+        }
+
+        /* 选择框按钮 */
+        .select-button {
+            display: inline-block;
+            padding: 12px 20px;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            border-radius: 5px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            min-width: 120px;
+            text-align: center;
+            user-select: none;
+        }
+
+        .select-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        /* 箭头指示器 */
+        .select-button::after {
+            content: '';
+            display: inline-block;
+            width: 0;
+            height: 0;
+            border-left: 5px solid transparent;
+            border-right: 5px solid transparent;
+            border-top: 5px solid rgba(255, 255, 255, 0.9);
+            margin-left: 8px;
+            vertical-align: middle;
+            transition: transform 0.3s ease;
+        }
+
+        /* 下拉选项容器 - 默认隐藏，向上展开 */
+        .select-options {
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            background: #ffffff;
+            border-radius: 5px;
+            box-shadow: 0 -10px 40px rgba(0, 0, 0, 0.15);
+            padding: 12px 10px;
+            min-width: 120px;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        /* 选项样式 */
+        .select-option {
+            display: block;
+            padding: 10px 18px;
+            color: #333333;
+            text-decoration: none;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.2s ease;
+            text-align: left;
+            margin: 4px 0;
+            cursor: pointer;
+        }
+
+        .select-option:hover {
+            background: #9B1E23;
+            color: #ffffff;
+            transform: translateX(5px);
+        }
+
+        /* checkbox 选中时显示选项 */
+        .select-toggle:checked~.select-button::after {
+            transform: rotate(180deg);
+        }
+
+        .select-toggle:checked~.select-options {
+            opacity: 1;
+            visibility: visible;
+            margin-bottom: 15px;
+        }
+
+        /* 点击外部关闭 - 使用 label 覆盖整个区域配合 checkbox 状态 */
+        .select-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        /* 使用 label 覆盖整个下拉区域，点击时取消选中 */
+        .close-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 999;
+            display: none;
+        }
+
+        .select-toggle:checked~.close-overlay {
+            display: block;
+        }
+
+        #swiper-container {
+            height: 675px;
+        }
+
+        .swiper-wrapper {
+            height: 675px;
+        }
+
+        .picbase1 {
+            height: 675px !important;
+        }
+
+        .picbase1 img {
+            height: 675px !important;
+        }
+
+
+
+    .btt3 a {
+      float: left;
+      display: block;
+      line-height: 40px;
+      font-size: 16px;
+      color: #000000;
+      text-overflow: ellipsis;
+      overflow: hidden;
+      white-space: nowrap;
+      flex: 1;
+    }
+
+    /* 导航栏子菜单样式 */
+    .menu-item:hover .sub-menu {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .menu-item.has-submenu {
+      position: relative;
+    }
+
+    .menu-switch-arrow {
+      display: inline-block;
+      width: 0;
+      height: 0;
+      border-left: 4px solid transparent;
+      border-right: 4px solid transparent;
+      border-top: 4px solid white;
+      margin-left: 8px;
+      vertical-align: middle;
+    }
+
+    .menu-item:hover .sub-menu {
+      display: block;
+    }
+
+    .sub-menu {
+      padding: 10px 0;
+      display: none;
+    }
+
+    .sub-item {
+      list-style: none;
+    }
+
+    .sub-item:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .sudyfocus_w28 {
+      height: 550px !important;
+    }
+
+
+    .focus-container {
+      height: 550px !important;
+    }
+
+    .focus-item {
+      height: 550px !important;
+    }
+
+    .focus-item {
+      height: 550px !important;
+    }
+
+    .focus-item img {
+      height: 550px !important;
+    }
+
+    .btt3 {
+      flex: 1;
+    }
+
+    .wp_editor_art_table td img {
+      margin: auto;
+    }
+
+    .wp_editor_art_table td p {
+      text-align: center;
+    }
+
+    .search-btn {
+      background: url("/assets/icons/search-r.png");
+    }
+
+    .wp_search .search {
+      width: 20px;
+      height: 22px;
+      background: url("/_upload/tpl/0d/dd/3549/template3549/assets/icons/search-r.png") !important;
+      background-size: 20px 22px !important;
+      background-repeat: no-repeat !important;
+    }
+
+    .keyword {
+
+      height: 36px;
+      border: 0;
+      width: 100% !important;
+      border-bottom: 1px solid #CBCBCB;
+      font-size: 16px;
+      color: #878787;
+      opacity: .5;
+      line-height: 36px;
+    }
+
+
+    .wp_listcolumn .wp_column a {
+      border: none !important;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+  <!-- 头部导航 -->
+  <header>
+    <!-- 移动端导航栏 -->
+    <div class="md:hidden bg-white border-b border-gray-200 px-4 py-3 ">
+      <div frag="窗口33" portletmode="simpleSiteAttri"> <a href="/main.htm"><img
+            src="/_upload/tpl/0d/dd/3549/template3549/images/2/logo.png" alt="贵州大学机械工程学院"
+            style="height: 51px; with: 370px"></a> </div>
+      <div class="flex items-center gap-x-2 py-3">
+        <div id="m-nav-btn" class="flex-shrink-0 flex-1"> <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+            viewBox="0 0 24 24" style="color: #9b1e23">
+            <g fill="none" stroke="currentColor" stroke-width="1.5">
+              <rect width="3" height="3" x="18" y="18" rx="1"></rect>
+              <rect width="3" height="3" x="18" y="10.5" rx="1"></rect>
+              <rect width="3" height="3" x="18" y="3" rx="1"></rect>
+              <rect width="3" height="3" x="10.5" y="18" rx="1"></rect>
+              <rect width="3" height="3" x="10.5" y="10.5" rx="1"></rect>
+              <rect width="3" height="3" x="10.5" y="3" rx="1"></rect>
+              <rect width="3" height="3" x="3" y="18" rx="1"></rect>
+              <rect width="3" height="3" x="3" y="10.5" rx="1"></rect>
+              <rect width="3" height="3" x="3" y="3" rx="1"></rect>
+            </g>
+          </svg>
+        </div>
+        <div class="ssk clearfix" frag="窗口35" portletmode="search">
+    <div class="wp_search">
+        <table>
+            <tr>
+                <td height="25px">
+                    <input id="keyword" name="keyword" style="width: 150px" class="keyword" type="text" value="请输入关键字" onfocus="if (this.value === '请输入关键字') { this.value = ''; }"
+                           onblur="if (this.value === '') { this.value = '请输入关键字'; }" onkeydown="return onKeyEvent(event);"/>
+                </td>
+                <td>
+					<input type="hidden" id="securl" value="/_web/_search/web3/search.html?locale=zh_CN&request_locale=zh_CN&context=&_p=YXM9MjkyJnQ9MzU0OSZkPTExMDA4JnA9MiZmPTExMzU3Jm09U04mfGJubkNvbHVtblZpcnR1YWxOYW1lPTExMzU3Jg__"/>
+                    <input name="btnsearch" class="search" type="submit" value="" onclick="checkValues();"/>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+<script>
+    function onKeyEvent(event){
+        if (event.keyCode != '13') {
+            return;
+        }
+        checkValues();
+    }
+    function checkValues(){
+		var url = $("#securl").val();
+        var keyword = $("input[name='keyword']").val();
+		if (keyword === '请输入关键字') {
+			keyword = ''; 
+		}
+		if (keyword !== '') {
+			keyword = encodeURI(encodeURI(keyword));
+			url = url + "&keyword=" + keyword;
+		}
+        window.open(url);
+    }
+</script></div>
+      </div>
+
+    </div>
+    <!-- 移动端展开菜单 -->
+    <div id="mobile-menu" class="md:hidden bg-white border-b border-gray-200 hidden">
+      <nav id="mobile-nav-container" class="px-4 py-2">
+        <!-- 动态生成导航菜单 -->
+      </nav>
+    </div> 
+<!-- 桌面端导航 -->
+    <div class="w-full hidden md:block h-[190px]">
+<div class=" relative">
+                <!-- Logo 和搜索区域 -->
+                <div class="h-[110px] bg-white flex justify-center items-center px-10 py-3">
+                    <div class="w-[1920px] flex justify-between items-center" style="max-width: 1920px; height: 85px"> <img src="/_upload/tpl/0d/dd/3549/template3549/assets/icons/logo.png" alt="贵州大学机械工程学院" class="w-[712px]" style="width: 490px;">
+                        <div class="relative bg-white z-[2]"> <a href="https://webplus.gzu.edu.cn/_web/_search/api/search/new.rst?locale=zh_CN&amp;request_locale=zh_CN&amp;context=&amp;_p=YXM9MjkyJnQ9MzU0OSZkPTExMDA5JnA9MSZtPU4m">
+                                <input type="text" id="desktop-search-input" placeholder="关键字搜索" class=" h-[55px] bg-[#fff] border border-primary rounded-[60px] px-3 text-sm focus:outline-none focus:ring-1 focus:ring-red-700" style="width:280px; height:40px">
+                                <img src="/_upload/tpl/0d/dd/3549/template3549/assets/icons/search-r.png" alt="搜索" class="w-[29px] h-[36px] ml-2 absolute top-1/2 -translate-y-1/2 right-4"> </a>
+                        </div>
+                    </div>
+                </div>
+                <img src="/_upload/tpl/0d/dd/3549/template3549/assets/img/header-bg.png" class="w-[851px] h-[171px] absolute bottom-0 right-0" alt="" style="width:750px; height:130px;">
+            </div>
+<!-- 导航栏 -->
+      <nav
+        class="h-[80px] bg-primary border-t border-primary-dark border-b border-primary-dark flex items-center justify-center">
+        <div class="w-[1920px] flex justify-center" style="max-width: 1920px;" frag="窗口18" portletmode="simpleSudyNavi"
+          configs="{'c5':'1','c9':'0','c6':'0','c4':'_self','c8':'2','c2':'1','c7':'2','c3':'22','c1':'1'}"
+          contents="{'c2':'0', 'c1':'/首页,/2026栏目/学院概况,/党建工作,/2026栏目/师资队伍,/2026栏目/本科生工作,/2026栏目/研究生工作,/科学研究,/实验平台,/人才招聘,/2026栏目/校友天地,/下载专区,/联系我们'}">
+          
+          <ul class="wp-menu clearfix flex justify-center"
+            data-nav-aside="{&quot;title&quot;:&quot;导航&quot;,&quot;index&quot;:0}">
+            
+            <li class="menu-item relative i1"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="http://mech.gzu.edu.cn/" target="_self">首页</a>
+              
+            </li>
+            
+            <li class="menu-item relative i2"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/xygkwxw/list.htm" target="_self">学院概况</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i2-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xyjj/list.htm" target="_self">学院简介</a>
+                  
+                </li>
+                
+                <li class="sub-item i2-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xrld/list.htm" target="_self">现任领导</a>
+                  
+                </li>
+                
+                <li class="sub-item i2-3"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/zzjg/list.htm" target="_self">组织机构</a>
+                  
+                </li>
+                
+                <li class="sub-item i2-4"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xsjs/list.htm" target="_self">系室介绍</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i3"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/11430/list.htm" target="_self">党建工作</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i3-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17920/list.htm" target="_self">组织机构</a>
+                  
+                </li>
+                
+                <li class="sub-item i3-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17921/list.htm" target="_self">理论学习</a>
+                  
+                </li>
+                
+                <li class="sub-item i3-3"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/djxw/list.htm" target="_self">工作动态</a>
+                  
+                </li>
+                
+                <li class="sub-item i3-4"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/djwscw/list.htm" target="_self">党建“双创”</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i4"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="#" target="_self">师资队伍</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i4-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/jsml/list.htm" target="_self">教师名录</a>
+                  
+                </li>
+                
+                <li class="sub-item i4-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xkdtryxsgg/list.htm" target="_self">学科带头人与学术骨干</a>
+                  
+                </li>
+                
+                <li class="sub-item i4-3"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/sssds/list.htm" target="_self">硕士生导师</a>
+                  
+                </li>
+                
+                <li class="sub-item i4-4"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/bssds/list.htm" target="_self">博士生/博士后导师</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i5"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/bksgz/list.htm" target="_self">本科生工作</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i5-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/jxgl/list.htm" target="_self">教学管理</a>
+                  
+                </li>
+                
+                <li class="sub-item i5-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xsgl/list.htm" target="_self">学生管理</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i6"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/yjsgz/list.htm" target="_self">研究生工作</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i6-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/yjspy/list.htm" target="_self">研究生培养</a>
+                  
+                </li>
+                
+                <li class="sub-item i6-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/yjszs_23682/list.htm" target="_self">研究生招生</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i7"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/11410/list.htm" target="_self">科学研究</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i7-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/11412/list.htm" target="_self">科研动态</a>
+                  
+                </li>
+                
+                <li class="sub-item i7-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/11414/list.htm" target="_self">科研平台</a>
+                  
+                </li>
+                
+                <li class="sub-item i7-3"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/11413/list.htm" target="_self">科研成果</a>
+                  
+                </li>
+                
+                <li class="sub-item i7-4"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/11411/list.htm" target="_self">重点科研方向</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i8"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/11417/list.htm" target="_self">实验平台</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i8-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17922/list.htm" target="_self">实验中心</a>
+                  
+                </li>
+                
+                <li class="sub-item i8-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17923/list.htm" target="_self">实验室</a>
+                  
+                </li>
+                
+                <li class="sub-item i8-3"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17924/list.htm" target="_self">大型仪器</a>
+                  
+                </li>
+                
+                <li class="sub-item i8-4"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/17925/list.htm" target="_self">实习实践</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i9"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/11390/list.htm" target="_self">人才招聘</a>
+              
+            </li>
+            
+            <li class="menu-item relative i10"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/xyfc/list.htm" target="_self">校友天地</a>
+               <em
+                class="menu-switch-arrow absolute right-1 top-1/2 -translate-y-1/2 w-0 h-0 border-l-4 border-l-white border-t-4 border-t-transparent border-b-4 border-b-transparent ml-1"></em>
+              <ul
+                class="sub-menu absolute top-full left-0 bg-primary shadow-lg opacity-0 invisible transition-all duration-300 z-50 min-w-[180px]">
+                
+                <li class="sub-item i10-1"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xyxw/list.htm" target="_self">校友活动</a>
+                  
+                </li>
+                
+                <li class="sub-item i10-2"><a
+                    class="sub-link text-white text-[18px] px-4 py-3 hover:bg-navBarHover block transition-colors"
+                    href="/xyxx/list.htm" target="_self">毕业合影</a>
+                  
+                </li>
+                
+              </ul>
+              
+            </li>
+            
+            <li class="menu-item relative i11"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/19913/list.htm" target="_self">下载专区</a>
+              
+            </li>
+            
+            <li class="menu-item relative i12"> <a
+                class="menu-link text-white font-bold text-[20px] px-5 py-2 hover:bg-navBarHover transition-colors duration-200 block"
+                href="/lxwm/list.htm" target="_self">联系我们</a>
+              
+            </li>
+            
+          </ul>
+          
+        </div>
+      </nav>
+    </div>
+  </header> <!-- 轮播图容器 -->
+<div id="swiper-container" class="relative mx-auto w-full max-w-[1920px]  overflow-hidden" frag="窗口28" style="height: 675px"
+        portletmode="simpleNews">
+        <!-- 轮播图片 -->
+        <div class="swiper-wrapper flex transition-transform duration-500">
+            
+            <div class="swiper-slide w-full flex-shrink-0"> <img src="/_upload/article/images/cc/6f/ed5702ce4e3787836b950ce18154/2ed81755-2c22-424c-851d-bd82fb427151.jpg" alt="轮播图 1"
+                    class="w-full h-full object-cover" style="height:675px;" /> </div>
+            
+            <div class="swiper-slide w-full flex-shrink-0"> <img src="/_upload/article/images/74/6d/f5cf845d4f38b15bd521547bfb69/18b8ef19-d529-4c4e-9994-81293c420b28.jpg" alt="轮播图 1"
+                    class="w-full h-full object-cover" style="height:675px;" /> </div>
+            
+            <div class="swiper-slide w-full flex-shrink-0"> <img src="/_upload/article/images/69/bf/0befa93a47cb84c062d505b2b308/a1a51299-f8bc-4839-96fb-f661ca2e3f81.png" alt="轮播图 1"
+                    class="w-full h-full object-cover" style="height:675px;" /> </div>
+            
+
+         <!--</div> 上一张按钮  <button id="swiper-prev"
+            class="hidden md:block absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-black/30 hover:bg-black/50 text-white rounded-full flex items-center justify-center transition-colors z-10">
+            <i class="fas fa-chevron-left"></i> </button>  <button id="swiper-next"
+            class="hidden md:block absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 bg-black/30 hover:bg-black/50 text-white rounded-full flex items-center justify-center transition-colors z-10">
+            <i class="fas fa-chevron-right"></i> </button> 
+        <div id="swiper-pagination" class="absolute bottom-4 left-1/2 -translate-x-1/2 flex space-x-2 z-10"> <button
+                class="swiper-dot w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors"
+                data-index="0"></button> <button
+                class="swiper-dot w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors"
+                data-index="1"></button> <button
+                class="swiper-dot w-3 h-3 rounded-full bg-white/70 hover:bg-white transition-colors"
+                data-index="2"></button>--> </div>
+
+<div class="more"><a class="more-link" href="/zst2026/list.htm" title="显示更多"><span class="moretext"><img src="/_js/_portletPlugs/simpleNews/css/icon_more_1.gif" border="0"/></span></a></div></div>
+<!-- 页面主体内容 -->
+  <div class="container mx-auto px-4 md:px-10 py-6">
+    <!-- 移动端侧边栏切换按钮 -->
+    <div class="md:hidden mb-4"> <button id="mobile-sidebar-button"
+        class="w-full py-2 px-4 bg-primary text-white rounded-md flex justify-between items-center"> <span>选择分类</span>
+        <i id="mobile-sidebar-icon" class="fas fa-chevron-down"></i> </button> <!-- 移动端侧边栏切换按钮 -->
+      <div class="md:hidden mb-4">
+        <!-- 移动端侧边栏 -->
+        <div id="mobile-sidebar"
+          class="bg-white rounded-md shadow-sm overflow-hidden mt-2 max-h-[60vh] overflow-y-auto hidden">
+          <div id="mobile-sidebar-menu">
+            <!-- 动态生成移动端菜单 -->
+          </div>
+        </div>
+      </div>
+    </div> <!-- 主要内容区 -->
+    <div class="flex flex-col md:flex-row gap-6">
+      <!-- 左侧边栏 - 仅在桌面端显示 -->
+
+      <div class="hidden md:block w-[376px] relative bg-primary" style="margin-top: 168px">
+             <div
+          class="absolute top-[-168px] left-0 w-full h-[170px] bg-primary clip text-white text-2xl font-bold text-center pt-[36px]"
+          style="z-index: 999"> <span class="text-[32px]"></span> </div>
+        <div class="rounded-md shadow-sm overflow-hidden" frag="面板3">
+          <div class="category-menu" frag="窗口3" portletmode="simpleColumnList">
+            
+              
+              <ul class="wp_listcolumn list-paddingleft-2" style="border-bottom: none;">
+                
+                <li class="wp_column column-1 "> <a title="重大活动" class="col_item_link " href="/11367/list.htm">
+                    <button
+                      class="w-full text-left py-3 px-5 text-[22px] font-bold flex justify-between items-center text-white cursor-pointer bg-primary hover:bg-primary-dark transition-colors">
+                      <span class="column-name">重大活动</span> <i
+                        class="fas fa-chevron-right text-xs transition-transform"></i> </button> </a>
+                  
+                </li>
+                
+                <li class="wp_column column-2 "> <a title="新闻聚焦" class="col_item_link " href="/11368/list.htm">
+                    <button
+                      class="w-full text-left py-3 px-5 text-[22px] font-bold flex justify-between items-center text-white cursor-pointer bg-primary hover:bg-primary-dark transition-colors">
+                      <span class="column-name">新闻聚焦</span> <i
+                        class="fas fa-chevron-right text-xs transition-transform"></i> </button> </a>
+                  
+                </li>
+                
+                <li class="wp_column column-3 selected"> <a title="通知公告" class="col_item_link selected" href="/11369/list.htm">
+                    <button
+                      class="w-full text-left py-3 px-5 text-[22px] font-bold flex justify-between items-center text-white cursor-pointer bg-primary hover:bg-primary-dark transition-colors">
+                      <span class="column-name">通知公告</span> <i
+                        class="fas fa-chevron-right text-xs transition-transform"></i> </button> </a>
+                  
+                </li>
+                
+                <li class="wp_column column-4 "> <a title="飘窗" class="col_item_link " href="/pc/list.htm">
+                    <button
+                      class="w-full text-left py-3 px-5 text-[22px] font-bold flex justify-between items-center text-white cursor-pointer bg-primary hover:bg-primary-dark transition-colors">
+                      <span class="column-name">飘窗</span> <i
+                        class="fas fa-chevron-right text-xs transition-transform"></i> </button> </a>
+                  
+                </li>
+                
+              </ul>
+              
+            
+          </div> <!-- 装饰图形 -->
+          <div class="mt-6 px-5 py-8 flex justify-center"> <img
+              src="/_upload/tpl/0d/dd/3549/template3549/assets/img/machine.png" class="w-[376px]" alt="">
+          </div>
+        </div>
+      </div> <!-- 右侧内容区 -->
+      <div class="w-full md:w-4/5 bg-white rounded-md shadow-sm p-6">
+        <!-- 标题区 -->
+        <div class="mb-8" frag="窗口5" portletmode="simpleColumnAttri">
+          
+            <div class="flex justify-between items-center">
+              <h1 class="text-2xl font-bold text-gray-800">通知公告</h1>
+            </div>
+            <div class="h-1 w-24 bg-primary mt-2"></div>
+          
+        </div> <!-- 内容容器 -->
+        <div class="col_news_list listcon">
+          <div id="content-right" frag="窗口6" portletmode="simpleList"
+            configs="{'c26':'320','c14':'1','c1':'1','c27':'1','c33':'1','c4':'1','c6':'-1','c9':'0','c12':'0','c28':'0','c16':'1','c30':'0','c25':'320','c15':'0','c29':'1','c5':'_blank','c17':'0','c19':'yyyy-MM-dd','c2':'序号,标题,发布时间','c21':'1','c7':'1','c13':'200','c22':'240','c3':'15','c8':'0','c34':'0','c31':'1','c32':'1','c23':'320','c18':'yyyy-MM-dd','c20':'0','c10':'50','c11':'1','c24':'1'}">
+            
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0812/c11369a278273/page.htm' target='_blank' title='贵州大学高层次人才引进面试公告  （机械工程学院-第四批）'>贵州大学机械工程学院2025-2026年高层次人才引进资格初审工作已全部结束。根据《贵州大学2025-2026年高层次...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0812/c11369a278273/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学高层次人才引进面试公告  （机械工程学院-第四批）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-08-12</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0715/c11369a277316/page.htm' target='_blank' title='贵州大学高层次人才引进人员面试成绩公告  （机械工程学院-第三批）'>贵州大学2025-2026年高层次人才引进面试成绩核查工作现已结束。根据《贵州大学2025-2026年高层次人才引进公...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0715/c11369a277316/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学高层次人才引进人员面试成绩公告  （机械工程学院-第三批）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-07-15</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0709/c11369a276966/page.htm' target='_blank' title='贵州大学高层次人才引进面试公告  （机械工程学院-第三批）'>贵州大学机械工程学院2025-2026年高层次人才引进资格初审工作已全部结束。根据《贵州大学2025-2026年高层次...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0709/c11369a276966/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学高层次人才引进面试公告  （机械工程学院-第三批）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-07-09</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/47/f8/f42ba7154f0a9c9944a85c6e104b/87bee3a4-d2d0-463f-a4e5-4259038d97be.png</div>
+                <div class="summary hidden"><a href='/2026/0608/c11369a275529/page.htm' target='_blank' title='【会议通知】第二十八届中国科协年会专题论坛智能机器人关键材料（具身智能、可穿戴、感存算一体等）'>各有关单位、各位专家：为全面贯彻习近平新时代中国特色社会主义思想，深入落实“十五五”规划纲要对科技创...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0608/c11369a275529/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">【会议通知】第二十八届中国科协年会专题论坛智能机器人关键材料（具身智能、可穿戴、感存算一体等）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-06-08</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/fd/58/e2fd1d4746b99a13bfed6411037b/418dd343-2065-47de-adf8-b288b969ba55.png</div>
+                <div class="summary hidden"><a href='/2026/0528/c11369a274902/page.htm' target='_blank' title='【会议通知】第九届机械、电子和工业工程国际会议（MEIE 2026）'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0528/c11369a274902/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">【会议通知】第九届机械、电子和工业工程国际会议（MEIE 2026）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-05-28</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/47/f6/7656e5e04cb4857d51c50c0c25b4/431bf7ba-b417-4ac9-b4c3-d1d9f5f34466.png</div>
+                <div class="summary hidden"><a href='/2026/0522/c11369a273920/page.htm' target='_blank' title='贵州大学机械工程学院2026年度硕士导师岗位资格年审公示'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0522/c11369a273920/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学机械工程学院2026年度硕士导师岗位资格年审公示</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-05-22</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/6b/46/54e0c16f456797214b8e6359b1aa/711fb062-1895-41c0-a47c-c5a0c2f1541b.png</div>
+                <div class="summary hidden"><a href='/2026/0515/c11369a273313/page.htm' target='_blank' title='贵州大学机械工程学院2026年全日制硕士研究生导师年审工作实施办法'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0515/c11369a273313/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学机械工程学院2026年全日制硕士研究生导师年审工作实施办法</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-05-15</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/21/a9/492a120f4fde8f80ad097273d21a/c0ccf857-7168-4ab0-bc60-6c03e6e666cf.png</div>
+                <div class="summary hidden"><a href='/2026/0515/c11369a273312/page.htm' target='_blank' title='贵州大学机械工程学院2026年工程管理硕士（MEM）导师聘任及审核办法'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0515/c11369a273312/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学机械工程学院2026年工程管理硕士（MEM）导师聘任及审核办法</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-05-15</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/36/c8/a097359e4f2b80be9d9f602ce871/52d6629a-95d2-4913-b25d-72959b5cc46e.png</div>
+                <div class="summary hidden"><a href='/2026/0508/c11369a272597/page.htm' target='_blank' title='贵州大学2026年机械工程学院博士研究生考核结果公示'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0508/c11369a272597/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学2026年机械工程学院博士研究生考核结果公示</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-05-08</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden">/_upload/article/images/69/1d/ebbf5bdc4dc999de42a3323b7303/9f51b518-e91f-49fa-940f-6a387ea81fe2.png</div>
+                <div class="summary hidden"><a href='/2026/0430/c11369a272130/page.htm' target='_blank' title='贵州大学机械工程学院2026年博士研究生招生“申请—考核”制综合考核通知（二 ）'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0430/c11369a272130/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学机械工程学院2026年博士研究生招生“申请—考核”制综合考核通知（二 ）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-04-30</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0424/c11369a271725/page.htm' target='_blank' title='贵州大学机械工程学院2026年博士研究生招生“申请-考核”制综合考核通知'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0424/c11369a271725/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学机械工程学院2026年博士研究生招生“申请-考核”制综合考核通知</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-04-24</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0508/c11369a272572/page.htm' target='_blank' title='贵州大学高层次人才引进人员面试成绩公告（机械工程学院-第二批）'>贵州大学2025-2026年高层次人才引进面试成绩核查工作现已结束。根据《贵州大学2025-2026年高层次人才引进公...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0508/c11369a272572/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学高层次人才引进人员面试成绩公告（机械工程学院-第二批）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-04-20</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0414/c11369a268684/page.htm' target='_blank' title='贵州大学高层次人才引进面试公告 （机械工程学院-第二批）'>  贵州大学机械工程学院2025-2026年高层次人才引进资格初审工作已全部结束。根据《贵州大学2025-2026年高层...</a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0414/c11369a268684/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学高层次人才引进面试公告 （机械工程学院-第二批）</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-04-14</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0330/c11369a266724/page.htm' target='_blank' title='贵州大学2026年机械工程学院工程管理硕士研究生复试结果公示'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0330/c11369a266724/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学2026年机械工程学院工程管理硕士研究生复试结果公示</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-03-27</div>
+              </div>
+              
+              <div class="jzlb clearfix border-b border-gray-100 py-4 hover:bg-gray-50 transition-colors flex">
+                <div class="cover hidden"></div>
+                <div class="summary hidden"><a href='/2026/0327/c11369a266652/page.htm' target='_blank' title='贵州大学2026年机械工程学院全日制硕士研究生复试结果公示'></a></div>
+                <div class="btt3 text-gray-800 hover:text-red-700"> <a href="/2026/0327/c11369a266652/page.htm" target="_blank"
+                    class="text-sm hover:text-red-700 flex-1">贵州大学2026年机械工程学院全日制硕士研究生复试结果公示</a> </div>
+                <div class="fbsj4 text-xs text-gray-500 mt-1">2026-03-27</div>
+              </div>
+              
+              
+              <div id="image-content" class="hidden grid-cols-5 gap-6"
+                style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 23px 16px;"></div>
+              <div id="card-content" class="hidden space-y-6"></div>
+            
+ <div id="wp_paging_w6"> 
+<ul class="wp_paging clearfix"> 
+     <li class="pages_count"> 
+         <span class="per_page">每页&nbsp;<em class="per_count">15</em>&nbsp;记录&nbsp;</span> 
+         <span class="all_count">总共&nbsp;<em class="all_count">99</em>&nbsp;记录&nbsp;</span> 
+     </li> 
+     <li class="page_nav"> 
+         <a class="first" href="/11369/list1.htm" target="_self"><span>第一页</span></a> 
+         <a class="prev" href="/11369/list1.htm" target="_self"><span>&lt;&lt;上一页</span></a> 
+         <a class="next" href="/11369/list3.htm" target="_self"><span>下一页&gt;&gt;</span></a> 
+         <a class="last" href="/11369/list7.htm" target="_self"><span>尾页</span></a> 
+     </li> 
+     <li class="page_jump"> 
+         <span class="pages">页码&nbsp;<em class="curr_page">2</em>/<em class="all_pages">7</em></span> 
+         <span><input class="pageNum" type="text" /><input type="hidden" class="currPageURL" value=""></span></span> 
+         <span><a class="pagingJump" href="javascript:void(0);" target="_self">跳转到&nbsp;</a></span> 
+     </li> 
+</ul> 
+</div> 
+<script type="text/javascript"> 
+     $().ready(function() { 
+         $("#wp_paging_w6 .pagingJump").click(function() { 
+             var pageNum = $("#wp_paging_w6 .pageNum").val(); 
+             if (pageNum === "") { alert('请输入页码！'); return; } 
+             if (isNaN(pageNum) || pageNum <= 0 || pageNum > 7) { alert('请输入正确页码！'); return; } 
+             var reg = new RegExp("/list", "g"); 
+             var url = "/11369/list.htm"; 
+             window.location.href = url.replace(reg, "/list" + pageNum); 
+         }); 
+     }); 
+</script> 
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <footer class="bg-primary text-white mt-12 relative pt-[73px]">
+        <div class="max-w-[1393px] mx-auto px-4 pb-[55px] relative border-b border-white" style="max-width: 1393px;">
+            <div class="relative z-10">
+                <div class="flex flex-col md:flex-row justify-between">
+                    <div class="mb-8 md:mb-0 md:w-1/2">
+                        <div class="flex items-center mb-4"> <img
+                                src="/_upload/tpl/0d/dd/3549/template3549/assets/icons/logo-w.png" alt="贵州大学机械工程学院"
+                                class="w-full max-w-[504px] h-auto" /> </div>
+                        <div class="text-[18px] space-y-2 mt-[36px]">
+                            <p>地址：贵州大学校区机械工程学院</p>
+                            <p>电话：0851-83627516</p>
+                            <p>邮箱：me@gzu.edu.cn</p>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 pt-[50px]">
+                        <h3 class="ml-5 text-lg font-bold mb-4">友情链接</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4" style="margin-top: 20px;">
+                            <div class="yqlj" frag="窗口09" portletmode="simpleNews" contents="{'c2':'0', 'c1':'/校外链接'}">
+                                <div class="sudy-links"> <span
+                                        class="links-name font-medium mb-2 text-[18px]">校内链接</span>
+                                    <div class="links-wrap">
+                                        
+                                        <p><a href="/2023/0714/c17739a194312/page.htm" target="_blank"><a href='/2023/0714/c17739a194312/page.htm' target='_blank' title='资助中心'>资助中心</a></a></p>
+                                        
+                                        <p><a href="/2023/0714/c17739a194311/page.htm" target="_blank"><a href='/2023/0714/c17739a194311/page.htm' target='_blank' title='财务处'>财务处</a></a></p>
+                                        
+                                        <p><a href="/2023/0714/c17739a194310/page.htm" target="_blank"><a href='/2023/0714/c17739a194310/page.htm' target='_blank' title='图书馆'>图书馆</a></a></p>
+                                        
+                                        <p><a href="/2023/0714/c17739a194309/page.htm" target="_blank"><a href='/2023/0714/c17739a194309/page.htm' target='_blank' title='教务系统'>教务系统</a></a></p>
+                                        
+                                        <p><a href="https://www.gzu.edu.cn/" target="_blank"><a href='https://www.gzu.edu.cn/' target='_blank' title='贵州大学'>贵州大学</a></a></p>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 纯 CSS 上拉选择框 -->
+                            <div class="select-wrapper" id="select-wrapper-1">
+                                <!-- 隐藏的 checkbox 控制状态 -->
+                                <input type="checkbox" id="select1" class="select-toggle">
+                                <!-- 点击按钮 -->
+                                <label for="select1" class="select-button" id="select-button-1">
+
+                                </label>
+
+                                <!-- 关闭遮罩层 -->
+                                <label for="select1" class="close-overlay"></label>
+
+                                <!-- 下拉选项 -->
+                                <div class="select-options" id="select-options-1">
+                                    <!-- 动态插入选项 -->
+                                </div>
+                            </div>
+
+                            <div class="yqlj2" frag="窗口010" portletmode="simpleNews"
+                                contents="{'c2':'0', 'c1':'/校内链接'}">
+                                <div class="sudy-links"> <span
+                                        class="links-name font-medium mb-2 text-[18px]">校外链接</span>
+                                    <div class="links-wrap">
+                                        
+                                        <p><a href="http://www.moe.gov.cn/index.html" target="_blank"><a href='http://www.moe.gov.cn/index.html' target='_blank' title='中华人民共和国教育部政府门户网站'>中华人民共和国教育部政府门户网...</a></a></p>
+                                        
+                                        <p><a href="https://gxt.guizhou.gov.cn/" target="_blank"><a href='https://gxt.guizhou.gov.cn/' target='_blank' title='贵州省工业和信息化厅'>贵州省工业和信息化厅</a></a></p>
+                                        
+                                        <p><a href="https://kjt.guizhou.gov.cn/" target="_blank"><a href='https://kjt.guizhou.gov.cn/' target='_blank' title='贵州省科学技术厅'>贵州省科学技术厅</a></a></p>
+                                        
+                                        <p><a href="https://jyt.guizhou.gov.cn/" target="_blank"><a href='https://jyt.guizhou.gov.cn/' target='_blank' title='贵州省教育厅'>贵州省教育厅</a></a></p>
+                                        
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="select-wrapper" id="select-wrapper-3">
+                                <!-- 隐藏的 checkbox 控制状态 -->
+                                <input type="checkbox" id="select3" class="select-toggle">
+
+                                <!-- 点击按钮 -->
+                                <label for="select3" class="select-button" id="select-button-3">
+
+                                </label>
+
+                                <!-- 关闭遮罩层 -->
+                                <label for="select3" class="close-overlay"></label>
+
+                                <!-- 下拉选项 -->
+                                <div class="select-options" id="select-options-3">
+                                    <!-- 动态插入选项 -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-red-800 text-center text-[18px]">
+                <p>Copyright © 2026</p> <!--  贵州大学机械工程学院 版权所有 -->
+            </div>
+        </div>
+    </footer>
+
+  <script>
+    // 常用工具数据处理
+    function initTools() {
+      const sourceContainer = document.getElementById('tools-items-source');
+      const randomContainer = document.getElementById('tools-items-random');
+      const sourceWrapper = document.getElementById('tools-wrapper-source');
+
+      if (!sourceContainer || !randomContainer || !sourceWrapper) return;
+
+      // 获取所有工具项
+      const toolItems = sourceContainer.querySelectorAll('#tools-items, .tools-item');
+      if (toolItems.length === 0) return;
+
+      // 提取数据
+      const toolsData = [];
+      toolItems.forEach((item, index) => {
+        const img = item.querySelector('img');
+        const titleEl = item.querySelector('#tools-title a, .title a');
+        const introEl = item.querySelector('#tools-Introduction a');
+
+        const imgSrc = img ? img.getAttribute('src') : '';
+        const title = titleEl ? titleEl.textContent.trim() : '';
+        const intro = introEl ? introEl.textContent.trim() : '';
+        const link = introEl ? introEl.getAttribute('href') : '#';
+        console.dir(intro)
+
+        toolsData.push({
+          imgSrc: imgSrc,
+          title: title,
+          intro: intro,
+          link: link
+        });
+      });
+
+      // 清空目标容器
+      randomContainer.innerHTML = '';
+
+      // 重新插入数据
+      toolsData.forEach((tool, index) => {
+        const toolElement = document.createElement('a');
+        toolElement.href = tool.intro;
+        toolElement.target = '_blank';
+        toolElement.innerHTML = `
+                    <div class="h-[256px] flex flex-col items-center justify-center py-8 px-4 bg-white text-gray-800 hover:bg-primary hover:text-white cursor-pointer transition-colors">
+                        <img src="${tool.imgSrc}" class="w-16 h-16 object-contain mb-3" style="width: 49px; height: 49px" alt="${tool.title}">
+                        <span class="mt-2 text-[18px] text-center font-medium">${tool.title}</span>
+                    </div>
+                `;
+        randomContainer.appendChild(toolElement);
+      });
+
+      // 隐藏源容器
+      sourceWrapper.style.display = 'none';
+    }
+
+    // 处理硕士生导师栏目 - 图片卡片展示
+    function handleMasterSupervisor() {
+      const columnNameElement = document.querySelector('h1.text-2xl');
+      if (!columnNameElement) return;
+
+      const columnName = columnNameElement.textContent.trim();
+      const imageContent = document.getElementById('image-content');
+      // const contentRight = document.getElementById('content-right');
+      
+      const showCardArr = ["机械基础部", "机械设计系","机械制造系","车辆工程系","材料成型系","机电工程系","工业设计系","农业机械系","研究生科","教务科","学生科","学院领导","党政办公室", "学科带头人与学术骨干", "学术学科带头", "学术骨干", "硕士生导师", "博士生导师", "博士后", "现任领导" , "全部教师"]
+      let showCard = false
+      for (const item of showCardArr) {
+        if (item == columnName) {
+          showCard = true
+        }
+      }
+      console.log(showCard, imageContent)
+      if (showCard && imageContent) {
+        const jzlbItems = document.querySelectorAll('.jzlb');
+        if (jzlbItems.length === 0) return;
+
+        const items = [];
+
+        jzlbItems.forEach(jzlb => {
+          const coverSpan = jzlb.querySelector('.cover');
+          const summarySpan = jzlb.querySelector('.summary');
+          const summaryLink = summarySpan ? summarySpan.querySelector('a') : null;
+
+          const imageSrc = coverSpan ? coverSpan.textContent.trim() : '';
+          const href = summaryLink ? summaryLink.getAttribute('href') : '#';
+          const title = summaryLink ? summaryLink.getAttribute('title') : '';
+          const intro = summaryLink ? summaryLink.textContent.trim() : '';
+
+          if (imageSrc) {
+            items.push({
+              image: imageSrc,
+              name: title,
+              title: intro,
+              href: href
+            });
+          }
+        });
+        console.log(items)
+        if (items.length > 0) {
+          imageContent.innerHTML = '';
+
+          items.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'group';
+            card.innerHTML = `
+                                <div class="overflow-hidden" style="height: 260px; width:186px"> 
+                                    <img
+                                        src="${item.image}"
+                                        alt="${item.name}"
+                                        class="person-cover  object-cover transition-transform duration-300 group-hover:scale-105"
+                                        style="object-fit: cover"
+                                    />
+                                </div>
+                                <div class="bg-primary text-white p-3" style="width: 186px">
+                                    <h3 class="font-bold text-center ">${item.name}</h3>
+                                    <div class="mx-auto mt-2 mb-2" style="width:100px; border-bottom: 1px solid #ffffff"></div>
+                                    <p class="text-xs text-center mt-1 line-clamp-1">${item.title}</p>
+                                </div>
+                        `;
+            imageContent.appendChild(card);
+          });
+
+          jzlbItems.forEach(jzlb => {
+            jzlb.style.display = 'none';
+          });
+
+          imageContent.classList.remove('hidden');
+        }
+      }
+    }
+
+
+    //硕士
+    function handleCardList() {
+      const columnNameElement = document.querySelector('h1.text-2xl');
+      if (!columnNameElement) return;
+
+      const columnName = columnNameElement.textContent.trim();
+      const cardContent = document.getElementById('card-content');
+      const contentRight = document.getElementById('content-right');
+      const showCardArr = ["新闻聚焦", "媒体聚焦","校友活动", "毕业合影"]
+      let showCard = false
+      for (const item of showCardArr) {
+        if (item == columnName) {
+          showCard = true
+        }
+      }
+      console.log('ss',showCard, cardContent, contentRight)
+      
+      if (showCard && contentRight && cardContent) {
+        const jzlbItems = contentRight.querySelectorAll('.jzlb');
+        if (jzlbItems.length === 0) return;
+
+        const items = [];
+
+        jzlbItems.forEach(jzlb => {
+          const coverSpan = jzlb.querySelector('.cover');
+          const summarySpan = jzlb.querySelector('.summary');
+          const titleLink = jzlb.querySelector('.btt3 a');
+          const timeSpan = jzlb.querySelector('.fbsj4');
+
+          const imageSrc = coverSpan ? coverSpan.textContent.trim() : '';
+          const title = titleLink ? titleLink.textContent.trim() : '';
+          const href = titleLink ? titleLink.getAttribute('href') : '#';
+          const description = summarySpan ? summarySpan.textContent.trim() : '';
+          const time = timeSpan ? timeSpan.textContent.trim() : '';
+
+          if (title) {
+            items.push({
+              image: imageSrc || 'assets/img/default-news.png',
+              title: title,
+              description: description,
+              href: href,
+              time
+            });
+          }
+        });
+
+        if (items.length > 0) {
+          cardContent.innerHTML = '';
+
+          items.forEach(item => {
+            const card = document.createElement('div');
+            card.innerHTML = `
+            <a href="${item.href}">
+            <div class="flex flex-col md:flex-row gap-6 transition-all duration-300 opacity-100" style="padding-bottom: 32px; margin-bottom: 32px; border-bottom: 2px solid #dbdbdb;">
+                            <div class="w-full md:w-1/3">
+                                <img
+                                    src="${item.image}"
+                                    alt="${item.title}"
+                                    class="w-full h-48 object-cover  shadow-sm"
+                                />
+                            </div>
+                            <div class="w-full md:w-2/3 relative">
+                                <h3 class="text-xl font-bold text-gray-800 mb-3">${item.title}</h3>
+                                <p class="text-gray-700 text-sm leading-relaxed">${item.description}</p>
+                                <span class="list-time absolute" style="color: #686868; bottom: 8px; right: 4px">${item.time}</span>
+                            </div>
+                            </div>
+                        </a>
+                        `;
+            cardContent.appendChild(card);
+          });
+
+          jzlbItems.forEach(jzlb => {
+            jzlb.style.display = 'none';
+          });
+
+          cardContent.classList.remove('hidden');
+        }
+      }
+    }
+
+    // STAR 风采鼠标悬停动效（支持动态配置）
+    document.addEventListener('DOMContentLoaded', function () {
+      // 处理硕士生导师栏目 - 图片卡片展示
+      handleMasterSupervisor()
+      handleCardList()
+      // 初始化常用工具
+      initTools();
+
+      const starShowcase = document.getElementById('star-showcase-dynamic');
+      if (!starShowcase) return;
+      const EXPANDED_WIDTH = 845;
+      const COLLAPSED_WIDTH = 285;
+      let activeIndex = 0;
+      // 获取所有 star-img-item 元素
+      const starImages = starShowcase.querySelectorAll('.star-img-item');
+      if (starImages.length === 0) return;
+      // 初始化序号和状态
+      starImages.forEach((img, index) => {
+        const numberEl = img.querySelector('.star-number');
+        if (numberEl) {
+          numberEl.textContent = String(index + 1).padStart(2, '0');
+        }
+        // 设置初始状态
+        if (index === 0) {
+          img.style.width = EXPANDED_WIDTH + 'px';
+          const overlay = img.querySelector('div');
+          if (overlay) {
+            overlay.style.backgroundColor = 'rgba(0, 0, 0, 0)';
+          }
+        } else {
+          img.style.width = COLLAPSED_WIDTH + 'px';
+          const overlay = img.querySelector('div');
+          if (overlay) {
+            overlay.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+          }
+        }
+        // 添加鼠标悬停事件
+        img.addEventListener('mouseenter', function () {
+          setActiveImage(index);
+        });
+        // 添加鼠标离开事件，恢复到第一个图片
+        img.addEventListener('mouseleave', function () {
+          setActiveImage(0);
+        });
+      });
+      // 设置活动图片
+      function setActiveImage(index) {
+        if (index < 0 || index >= starImages.length) return;
+        starImages.forEach((img, i) => {
+          const overlay = img.querySelector('div');
+          if (i === index) {
+            img.style.width = EXPANDED_WIDTH + 'px';
+            if (overlay) {
+              overlay.style.backgroundColor = 'rgba(0, 0, 0, 0)';
+            }
+          } else {
+            img.style.width = COLLAPSED_WIDTH + 'px';
+            if (overlay) {
+              overlay.style.backgroundColor = 'rgba(0, 0, 0, 0.5)';
+            }
+          }
+        });
+        activeIndex = index;
+      }
+    });
+  </script>
+  <script>
+    function updateLayout() {
+      // 使用更可靠的移动端检测方式
+      const isMobile = window.innerWidth <= 768 ||
+        (window.screen && window.screen.width <= 768) ||
+        /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
+      console.log('当前宽度:', window.innerWidth, '是否移动端:', isMobile);
+      // 容器宽度
+      if (isMobile) {
+        console.log('移动端...')
+        document.getElementById('swiper').style.display = "none"
+      } else { }
+    }
+    // 从桌面端导航栏提取数据并生成移动端导航菜单
+    function initMobileNavFromDesktop() {
+      const desktopNav = document.querySelector('nav .wp-menu');
+      const mobileNavContainer = document.getElementById('mobile-nav-container');
+      if (!desktopNav || !mobileNavContainer) return;
+      const menuItems = desktopNav.querySelectorAll(':scope > li');
+      if (menuItems.length === 0) return;
+      let mobileNavHTML = '<ul class="space-y-1">';
+      menuItems.forEach((item) => {
+        const link = item.querySelector(':scope > a');
+        const subMenu = item.querySelector(':scope > ul.sub-menu');
+        const menuText = link ? link.textContent.trim() : '';
+        const menuHref = link ? link.getAttribute('href') : 'javascript:void(0)';
+        const menuTarget = link ? link.getAttribute('target') || '_self' : '_self';
+        if (subMenu && subMenu.querySelectorAll('li').length > 0) {
+          mobileNavHTML += `
+                        <li class="mobile-menu-item">
+                            <button class="mobile-menu-toggle w-full text-left flex justify-between items-center px-3 py-2 text-gray-800 hover:bg-gray-100 rounded-md text-sm font-medium transition-colors">
+                                <span>${menuText}</span>
+                                <img src="/_upload/tpl/0d/dd/3549/template3549/assets/icons/arrow.png" class="fas fa-chevron-down text-xs transition-transform" />
+                            </button>
+                            <ul class="mobile-sub-menu hidden pl-4 mt-1 space-y-1">
+                    `;
+          const subItems = subMenu.querySelectorAll('li');
+          subItems.forEach((subItem) => {
+            const subLink = subItem.querySelector('a');
+            const subText = subLink ? subLink.textContent.trim() : '';
+            const subHref = subLink ? subLink.getAttribute('href') : 'javascript:void(0)';
+            const subTarget = subLink ? subLink.getAttribute('target') || '_self' : '_self';
+            mobileNavHTML += `
+                            <li>
+                                <a href="${subHref}" target="${subTarget}" class="block  py-2 text-gray-600 hover:bg-gray-50 rounded-md text-sm transition-colors" style="padding-left: 24px">${subText}</a>
+                            </li>
+                        `;
+          });
+          mobileNavHTML += `
+                            </ul>
+                        </li>
+                    `;
+        } else {
+          mobileNavHTML += `
+                        <li>
+                            <a href="${menuHref}" target="${menuTarget}" class="block text-gray-800 hover:bg-gray-100 px-3 py-2 rounded-md text-sm font-medium transition-colors">${menuText}</a>
+                        </li>
+                    `;
+        }
+      });
+      mobileNavHTML += '</ul>';
+      mobileNavContainer.innerHTML = mobileNavHTML;
+      // 绑定移动端菜单折叠事件
+      const toggleButtons = mobileNavContainer.querySelectorAll('.mobile-menu-toggle');
+      toggleButtons.forEach((button) => {
+        button.addEventListener('click', function () {
+          const subMenu = this.nextElementSibling;
+          const icon = this.querySelector('i');
+          if (subMenu && subMenu.classList.contains('mobile-sub-menu')) {
+            subMenu.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+          }
+        });
+      });
+    }
+    const mobileSidebarMenu = document.getElementById('mobile-sidebar-menu');
+    const mobileSidebar = document.getElementById('mobile-sidebar')
+    const mobileSidebarButton = document.getElementById('mobile-sidebar-button');
+    mobileSidebarButton.addEventListener('click', () => {
+      if (mobileSidebar.style.display == "block") {
+        mobileSidebar.style.display = "none"
+      } else {
+        mobileSidebar.style.display = "block"
+      }
+    })
+    // 从桌面端菜单提取数据生成移动端菜单
+    function renderMobileMenuFromDesktop() {
+      const sidebarMenu = document.getElementById('sidebar-menu');
+      const mobileSidebarMenu = document.getElementById('mobile-sidebar-menu');
+      const desktopMenu = document.querySelector('.category-menu');
+
+      if (!desktopMenu || !mobileSidebarMenu) return;
+
+      const menuItems = desktopMenu.querySelectorAll('ul.wp_listcolumn > li.wp_column');
+
+      if (menuItems.length === 0) return;
+
+      let mobileMenuHTML = '';
+
+      menuItems.forEach((item) => {
+        const link = item.querySelector('a.col_item_link');
+        const subMenu = item.querySelector('ul.sub_list');
+
+        const menuText = link ? link.querySelector('.column-name')?.textContent.trim() || '' : '';
+        const menuHref = link ? link.getAttribute('href') || 'javascript:void(0)' : 'javascript:void(0)';
+
+        if (subMenu && subMenu.querySelectorAll('li').length > 0) {
+          mobileMenuHTML += `
+              <div class="border-b border-gray-100">
+                <button
+                  class="w-full text-left py-3 px-5 text-sm font-medium flex justify-between items-center cursor-pointer hover:bg-gray-50 transition-colors"
+                  onclick="toggleMobileSubcategories(this)"
+                >
+                  <span class="text-gray-800">${menuText}</span>
+                  <i class="fas fa-chevron-right text-xs transition-transform text-gray-400"></i>
+                </button>
+                <div class="pl-8 hidden">
+          `;
+
+          const subItems = subMenu.querySelectorAll('li.sub-item');
+          subItems.forEach((subItem) => {
+            const subLink = subItem.querySelector('a');
+            const subText = subLink ? subLink.querySelector('.column-name')?.textContent.trim() || '' : '';
+            const subHref = subLink ? subLink.getAttribute('href') || 'javascript:void(0)' : 'javascript:void(0)';
+            const subTarget = subLink ? subLink.getAttribute('target') || '_self' : '_self';
+
+            mobileMenuHTML += `
+                  <a href="${subHref}" target="${subTarget}">
+                    <button
+                      class="w-full text-left py-2 px-5 text-sm text-gray-600 hover:bg-gray-50 transition-colors"
+                    >
+                      ${subText}
+                    </button>
+                  </a>
+                `;
+          });
+
+          mobileMenuHTML += `
+                </div>
+              </div>
+            `;
+        } else {
+          mobileMenuHTML += `
+              <div class="border-b border-gray-100">
+                <a href="${menuHref}">
+                  <button
+                    class="w-full text-left py-3 px-5 text-sm font-medium text-gray-700 hover:bg-gray-50 cursor-pointer transition-colors"
+                  >
+                    ${menuText}
+                  </button>
+                </a>
+              </div>
+            `;
+        }
+      });
+
+      mobileSidebarMenu.innerHTML = mobileMenuHTML;
+    }
+    const navBtn = document.querySelector("#m-nav-btn")
+    const mobileMenu = document.querySelector('#mobile-menu');
+    navBtn.addEventListener('click', () => {
+      if (mobileMenu.style.display == "block") {
+        mobileMenu.style.display = "none"
+      } else {
+        mobileMenu.style.display = "block"
+      }
+    })
+
+
+    function processSelectBox(yqljSelector, wrapperId, optionsId, buttonId) {
+            const yqljContainer = document.querySelector(yqljSelector);
+            const selectWrapper = document.getElementById(wrapperId);
+            const selectOptions = document.getElementById(optionsId);
+            const selectButton = document.getElementById(buttonId);
+
+            // if (!yqljContainer || !selectWrapper || !selectOptions || !selectButton) return;
+
+            // 获取标题
+            const selectTitle = yqljContainer.querySelector(".links-name")?.textContent.trim() || '';
+            selectButton.textContent = selectTitle;
+            // 获取所有链接项 - 修正选择器
+            const linkItems = yqljContainer.querySelectorAll('.links-wrap p');
+            
+            linkItems.forEach(function (item) {
+                // 获取带有 title 属性的链接（实际显示的链接）
+                const link = item.querySelector('a[title]');
+                if (link) {
+                    const optionText = link.textContent.trim() || link.getAttribute('title') || '';
+                    const optionHref = link.getAttribute('href') || '#';
+                    const optionA = document.createElement('a');
+                    optionA.href = optionHref;
+                    optionA.target = link.getAttribute('target') || '_blank';
+                    optionA.className = 'select-option';
+                    optionA.textContent = optionText;
+                    selectOptions.appendChild(optionA);
+                }
+            });
+
+            yqljContainer.style.display = 'none';
+        }
+    // 页面加载完成后执行
+    document.addEventListener('DOMContentLoaded', function () {
+      initMobileNavFromDesktop()
+      renderMobileMenuFromDesktop()
+      updateLayout()
+      processSelectBox('.yqlj', 'select-wrapper-1', 'select-options-1', 'select-button-1');
+      processSelectBox('.yqlj2', 'select-wrapper-3', 'select-options-3', 'select-button-3');
+    });
+  </script>
+</body>
+
+</html>
+ <img src="/_visitcount?siteId=292&type=2&columnId=11369" style="display:none" width="0" height="0"/>

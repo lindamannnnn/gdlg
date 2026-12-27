@@ -1,0 +1,134 @@
+- generic [ref=f21e2]:
+  - table [ref=f21e4]:
+    - rowgroup [ref=f21e5]:
+      - row [ref=f21e6]:
+        - cell [ref=f21e7]
+        - cell [ref=f21e11]:
+          - list [ref=f21e15]:
+            - listitem [ref=f21e16]:
+              - link "English" [ref=f21e17] [cursor=pointer]:
+                - /url: http://infoschool.znufe.edu.cn/English/index.asp
+            - listitem [ref=f21e20]:
+              - link "简体中文" [ref=f21e21] [cursor=pointer]:
+                - /url: http://tsxy.zuel.edu.cn
+  - generic [ref=f21e24]:
+    - table [ref=f21e25]:
+      - rowgroup [ref=f21e26]:
+        - row [ref=f21e27]:
+          - cell [ref=f21e28]
+          - cell [ref=f21e30]:
+            - list [ref=f21e34]:
+              - listitem [ref=f21e35]:
+                - link "首页" [ref=f21e36] [cursor=pointer]:
+                  - /url: http://tsxy.zuel.edu.cn/main.htm
+              - listitem [ref=f21e39]:
+                - link "学院概况" [ref=f21e40] [cursor=pointer]:
+                  - /url: /_t409/4791/list.htm
+              - listitem [ref=f21e43]:
+                - link "师资队伍" [ref=f21e44] [cursor=pointer]:
+                  - /url: /_t409/4792/list.htm
+              - listitem [ref=f21e47]:
+                - link "本科生培养" [ref=f21e48] [cursor=pointer]:
+                  - /url: /_t409/4793/list.htm
+              - listitem [ref=f21e51]:
+                - link "研究生教育" [ref=f21e52] [cursor=pointer]:
+                  - /url: /_t409/4794/list.htm
+              - listitem [ref=f21e55]:
+                - link "科学研究" [ref=f21e56] [cursor=pointer]:
+                  - /url: /_t409/4795/list.htm
+              - listitem [ref=f21e59]:
+                - link "党群工作" [ref=f21e60] [cursor=pointer]:
+                  - /url: /_t409/4796/list.htm
+              - listitem [ref=f21e63]:
+                - link "学生工作" [ref=f21e64] [cursor=pointer]:
+                  - /url: /_t409/4797/list.htm
+              - listitem [ref=f21e67]:
+                - link "招生就业" [ref=f21e68] [cursor=pointer]:
+                  - /url: /_t409/4798/list.htm
+              - listitem [ref=f21e71]:
+                - link "国际合作" [ref=f21e72] [cursor=pointer]:
+                  - /url: /_t409/4799/list.htm
+              - listitem [ref=f21e75]:
+                - link "预科教育中心" [ref=f21e76] [cursor=pointer]:
+                  - /url: /_t409/cyxz/list.htm
+          - cell [ref=f21e79]
+    - table:
+      - rowgroup:
+        - row
+  - table [ref=f21e82]:
+    - rowgroup [ref=f21e83]:
+      - row [ref=f21e84]:
+        - cell [ref=f21e85]
+        - cell [ref=f21e86]:
+          - generic [ref=f21e88]:
+            - table [ref=f21e89]:
+              - rowgroup [ref=f21e90]:
+                - row [ref=f21e91]:
+                  - cell "中南财经政法大学统计与数学学院2026年硕士研究生招生补录名单公示（三）" [ref=f21e92]
+                - row [ref=f21e93]:
+                  - cell [ref=f21e94]
+            - table:
+              - rowgroup:
+                - row:
+                  - cell
+            - table [ref=f21e95]:
+              - rowgroup [ref=f21e96]:
+                - row [ref=f21e97]:
+                  - cell "通讯员： 发布人：吴志伟 发布时间：2026-04-20 浏览次数:2278" [ref=f21e98]
+            - table [ref=f21e99]:
+              - rowgroup [ref=f21e100]:
+                - row [ref=f21e101]:
+                  - cell "各位考生： 根据学校最新下达的招生计划，我院新增1个全日制专硕（非专项）招生指标。 经学院研究生招生委员会研究讨论，根据招生考试总成绩由高到低排序进行录取，若总成绩相等，按初试成绩从高到低排序依次录取。因第一顺位考生自愿放弃追加录取资格，顺次补录第二顺位考生，现将追加拟录取名单予以公示（详见附件）。 公示时间：2026年4月20日-2026年4月24日 如有异议，请在公示期内以书面形式实名向统计与数学学院研究生工作办公室（创新创业大楼A座635室）反映。 联系电话：027-88385259 电子邮箱：zueltsyb@163.com 统计与数学学院2026年硕士研究生入学考试拟录取（补录）信息汇总表（三）.pdf 统计与数学学院 2026年4月20日" [ref=f21e102]:
+                    - generic [ref=f21e103]:
+                      - paragraph [ref=f21e104]: 各位考生：
+                      - paragraph [ref=f21e105]:
+                        - text: 根据学校最新下达的招生计划，我院
+                        - generic [ref=f21e106]: 新增1
+                        - text: 个全日制专硕（非专项）招生指标。
+                      - paragraph [ref=f21e107]: 经学院研究生招生委员会研究讨论，根据招生考试总成绩由高到低排序进行录取，若总成绩相等，按初试成绩从高到低排序依次录取。因第一顺位考生自愿放弃追加录取资格，顺次补录第二顺位考生，现将追加拟录取名单予以公示（详见附件）。
+                      - paragraph [ref=f21e108]:
+                        - generic [ref=f21e109]: 公示时间：202
+                        - text: "6"
+                        - generic [ref=f21e110]: 年4月
+                        - text: "20"
+                        - generic [ref=f21e111]: 日-202
+                        - text: "6"
+                        - generic [ref=f21e112]: 年4月
+                        - text: 24日
+                      - paragraph [ref=f21e113]:
+                        - text: 如有异议，请在公示期内以书面形式实名向统计与数学学院研究生工作办公室（
+                        - generic [ref=f21e114]: 创新创业大楼A座635
+                        - text: 室）反映。
+                      - paragraph [ref=f21e115]:
+                        - generic [ref=f21e116]: 联系电话：027-88385259
+                      - paragraph [ref=f21e117]:
+                        - generic [ref=f21e118]: 电子邮箱：zueltsyb@163.com
+                      - paragraph [ref=f21e119]:
+                        - link "统计与数学学院2026年硕士研究生入学考试拟录取（补录）信息汇总表（三）.pdf" [ref=f21e123] [cursor=pointer]:
+                          - /url: /_upload/article/files/2e/cd/3e405d2a470d97a0ea424ffadc9d/e3ac46ca-f168-4bcf-9179-09234ade4a5c.pdf
+                      - paragraph [ref=f21e124]
+                      - paragraph [ref=f21e125]
+                      - paragraph [ref=f21e126]: 统计与数学学院
+                      - paragraph [ref=f21e127]:
+                        - text: "2026"
+                        - generic [ref=f21e128]: 年4月
+                        - text: 20日
+                      - paragraph [ref=f21e129]
+        - cell [ref=f21e130]
+  - generic [ref=f21e131]:
+    - table [ref=f21e132]:
+      - rowgroup [ref=f21e133]:
+        - row [ref=f21e134]:
+          - cell [ref=f21e135]
+          - cell [ref=f21e137]
+          - cell [ref=f21e139]
+    - table [ref=f21e141]:
+      - rowgroup [ref=f21e142]:
+        - row [ref=f21e143]:
+          - cell [ref=f21e144]:
+            - generic [ref=f21e145]:
+              - paragraph [ref=f21e146]: 院办公室：027-88385285 地址：湖北省武汉市东湖高新技术开发区南湖大道182号
+              - paragraph [ref=f21e147]:
+                - text: Copyright© 中南财经政法大学统计与数学学院 All rights reserved
+                - link "后台管理" [ref=f21e148] [cursor=pointer]:
+                  - /url: http://webplus.zuel.edu.cn/index.jsp?_p=YXM9Ng__

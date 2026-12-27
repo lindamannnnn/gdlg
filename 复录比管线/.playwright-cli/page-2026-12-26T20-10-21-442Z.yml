@@ -1,0 +1,195 @@
+- generic [active] [ref=f16e1]:
+  - generic [ref=f16e4]:
+    - generic [ref=f16e5]:
+      - link [ref=f16e6] [cursor=pointer]:
+        - /url: https://www.zuel.edu.cn/
+      - link "返回信息工程学院首页" [ref=f16e8] [cursor=pointer]:
+        - /url: /main.htm
+    - generic [ref=f16e9]:
+      - generic [ref=f16e10]:
+        - list [ref=f16e12]:
+          - listitem [ref=f16e13]:
+            - link "书记信箱/院长信箱" [ref=f16e14] [cursor=pointer]:
+              - /url: http://xagx.zuel.edu.cn/2025/1017/c3402a407832/page.htm
+        - generic [ref=f16e17]:
+          - generic:
+            - textbox "请输入关键词..."
+          - button "Submit" [ref=f16e19] [cursor=pointer]
+      - list [ref=f16e21]:
+        - listitem [ref=f16e22]:
+          - link "首页" [ref=f16e23] [cursor=pointer]:
+            - /url: http://xagx.zuel.edu.cn/main.htm
+        - listitem [ref=f16e24]:
+          - link "学院概况" [ref=f16e25] [cursor=pointer]:
+            - /url: /xygk/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院简况":
+                - /url: /xyjk/list.htm
+            - listitem:
+              - link "领导分工":
+                - /url: /ldfg/list.htm
+            - listitem:
+              - link "组织结构":
+                - /url: http://xagx.zuel.edu.cn/2016/0907/c2098a71740/page.htm
+            - listitem:
+              - link "师资队伍":
+                - /url: /szdw/list.htm
+              - emphasis
+        - listitem [ref=f16e26]:
+          - link "党建工作" [ref=f16e27] [cursor=pointer]:
+            - /url: /djgz_19065/list.htm
+        - listitem [ref=f16e28]:
+          - link "本科生教育" [ref=f16e29] [cursor=pointer]:
+            - /url: /bksjy/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "专业介绍":
+                - /url: /19124/list.htm
+            - listitem:
+              - link "招生工作":
+                - /url: /19125/list.htm
+            - listitem:
+              - link "教务工作":
+                - /url: /jwgz/list.htm
+        - listitem [ref=f16e30]:
+          - link "研究生教育" [ref=f16e31] [cursor=pointer]:
+            - /url: /yjsjy/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "专业介绍":
+                - /url: /19127/list.htm
+              - emphasis
+            - listitem:
+              - link "导师信息":
+                - /url: /19128/list.htm
+            - listitem:
+              - link "招生信息":
+                - /url: /19129/list.htm
+            - listitem:
+              - link "国际交流":
+                - /url: /19132/list.htm
+        - listitem [ref=f16e32]:
+          - link "科学研究" [ref=f16e33] [cursor=pointer]:
+            - /url: /kxyj/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "科研机构":
+                - /url: /19138/list.htm
+              - emphasis
+            - listitem:
+              - link "对外交流":
+                - /url: /19139/list.htm
+            - listitem:
+              - link "科研诚信":
+                - /url: /19140/list.htm
+        - listitem [ref=f16e34]:
+          - link "学生工作" [ref=f16e35] [cursor=pointer]:
+            - /url: /xsgz_19070/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "本科生工作":
+                - /url: /bksgz/list.htm
+              - emphasis
+            - listitem:
+              - link "研究生工作":
+                - /url: /yjsgz/list.htm
+              - emphasis
+        - listitem [ref=f16e36]:
+          - link "社会服务" [ref=f16e37] [cursor=pointer]:
+            - /url: /shfw/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "服务合作类型":
+                - /url: /19148/list.htm
+            - listitem:
+              - link "培训专题":
+                - /url: /19149/list.htm
+            - listitem:
+              - link "同等学力申硕":
+                - /url: /19150/list.htm
+            - listitem:
+              - link "社会服务动态":
+                - /url: /19151/list.htm
+        - listitem [ref=f16e38]:
+          - link "校友之家" [ref=f16e39] [cursor=pointer]:
+            - /url: /xyzj_19072/list.htm
+  - generic [ref=f16e43]:
+    - heading "通知公告" [level=3] [ref=f16e44]
+    - generic [ref=f16e45]:
+      - link "首页" [ref=f16e46] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f16e47]: /
+      - link "旧版栏目" [ref=f16e48] [cursor=pointer]:
+        - /url: /jblm/list.htm
+      - generic [ref=f16e49]: /
+      - link "通知公告" [ref=f16e50] [cursor=pointer]:
+        - /url: /tzgg/list.htm
+  - generic [ref=f16e54]:
+    - heading "【招生信息】信息工程学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f16e55]
+    - heading [level=2]
+    - generic [ref=f16e56]:
+      - text: 发布时间：2026-03-31 来源：
+      - generic [ref=f16e57]: 访问量：4775
+      - generic [ref=f16e58]: 分享至：
+    - generic [ref=f16e63]:
+      - paragraph [ref=f16e64]: 各位考生：
+      - paragraph [ref=f16e65]: 按照教育部及学校2026年硕士研究生招生复试工作相关要求，经我院组织专家复试，报招生委员会审议并通过，现将2026年硕士研究生复试考试成绩及拟录取情况公示如下：
+      - paragraph [ref=f16e66]: 我院2026年拟录取学术型硕士研究生42名（不含推免生），其中包括少数民族骨干计划硕士研究生1名，拟录取名单详见附件。
+      - paragraph [ref=f16e67]: 如有异议，请在公示期内以书面形式向信息工程学院研究生办公室（双创楼1205办公室）反映。
+      - paragraph [ref=f16e68]: 公示时间：2026年3月31日—4月7日
+      - paragraph [ref=f16e69]: 联系人：章老师
+      - paragraph [ref=f16e70]: 联系电话：027-88385053
+      - paragraph [ref=f16e71]
+      - paragraph [ref=f16e72]:
+        - link "附件1：中南财经政法大学信息工程学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f16e74] [cursor=pointer]:
+          - /url: /_upload/article/files/52/90/0fdf91de4fe3b2794a5604304ec3/caf8bd02-8c7d-4bb9-8561-2450f1ba1b53.pdf
+      - paragraph [ref=f16e75]
+      - paragraph [ref=f16e76]: 信息工程学院
+      - paragraph [ref=f16e77]: 2026年3月31日
+      - paragraph [ref=f16e78]
+      - paragraph [ref=f16e79]
+  - generic [ref=f16e80]:
+    - generic [ref=f16e82]:
+      - generic [ref=f16e83]:
+        - generic [ref=f16e84]:
+          - generic [ref=f16e85]:
+            - link [ref=f16e86] [cursor=pointer]:
+              - /url: https://www.zuel.edu.cn/
+            - link "返回信息工程学院首页" [ref=f16e88] [cursor=pointer]:
+              - /url: /main.htm
+          - generic [ref=f16e89]:
+            - paragraph [ref=f16e90]: 地址：湖北省武汉市东湖高新技术开发区南湖大道182号
+            - paragraph [ref=f16e91]: 邮编：430073
+            - paragraph [ref=f16e92]: 党政办公室：027-88385413 学生工作办公室：027-88385156/88385161
+            - paragraph [ref=f16e93]: 研究生工作办公室：027-88385053 教学科研办公室：027-88385112
+        - generic [ref=f16e95]:
+          - generic [ref=f16e96]: 友情链接
+          - generic [ref=f16e97]:
+            - paragraph [ref=f16e98]:
+              - link "中南财经政法大学官网" [ref=f16e99] [cursor=pointer]:
+                - /url: https://www.zuel.edu.cn/
+            - paragraph [ref=f16e100]:
+              - link "中南财经政法大学党委组织部" [ref=f16e101] [cursor=pointer]:
+                - /url: https://zzb.zuel.edu.cn/
+            - paragraph [ref=f16e102]:
+              - link "中南财经政法大学党委学生工作部" [ref=f16e103] [cursor=pointer]:
+                - /url: https://xgb.zuel.edu.cn/
+            - paragraph [ref=f16e104]:
+              - link "中南财经政法大学团委" [ref=f16e105] [cursor=pointer]:
+                - /url: https://tw.zuel.edu.cn/
+            - paragraph [ref=f16e106]:
+              - link "中南财经政法大学本科生院" [ref=f16e107] [cursor=pointer]:
+                - /url: https://jwc.zuel.edu.cn/
+            - paragraph [ref=f16e108]:
+              - link "中南财经政法大学科学研究部" [ref=f16e109] [cursor=pointer]:
+                - /url: https://science.zuel.edu.cn/
+        - generic [ref=f16e110]: 欢迎关注学院微信公众号
+      - paragraph [ref=f16e116]: 中南财经政法大学信息工程学院
+    - generic [ref=f16e117] [cursor=pointer]

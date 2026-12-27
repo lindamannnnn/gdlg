@@ -1,0 +1,100 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e4]:
+    - list [ref=f8e7]:
+      - listitem [ref=f8e8]:
+        - link "学校首页" [ref=f8e9] [cursor=pointer]:
+          - /url: http://www.zuel.edu.cn/
+      - listitem [ref=f8e10]:
+        - link "旧版回顾" [ref=f8e11] [cursor=pointer]:
+          - /url: http://mba.zuel.edu.cn/_t156/main.htm
+      - listitem [ref=f8e12]:
+        - link "English" [ref=f8e13] [cursor=pointer]:
+          - /url: http://mba.zuel.edu.cn/english/main.htm
+    - generic [ref=f8e14]:
+      - list [ref=f8e16]:
+        - listitem [ref=f8e17]:
+          - link "MBA项目" [ref=f8e18] [cursor=pointer]:
+            - /url: /2488/list.htm
+        - listitem [ref=f8e19]:
+          - link "EMBA项目" [ref=f8e20] [cursor=pointer]:
+            - /url: /2489/list.htm
+        - listitem [ref=f8e21]:
+          - link "EDP项目" [ref=f8e22] [cursor=pointer]:
+            - /url: http://gsxy.zuel.edu.cn/zxjj/list.htm
+      - generic [ref=f8e23]:
+        - generic [ref=f8e24] [cursor=pointer]
+        - generic [ref=f8e27]:
+          - generic:
+            - textbox "Search..."
+          - button "Submit" [ref=f8e29] [cursor=pointer]
+  - link "返回MBA教育中心首页" [ref=f8e36] [cursor=pointer]:
+    - /url: /main.htm
+  - list [ref=f8e44]:
+    - listitem [ref=f8e45]:
+      - link "首页" [ref=f8e46] [cursor=pointer]:
+        - /url: http://mba.zuel.edu.cn/
+    - listitem [ref=f8e47]:
+      - link "中心概况" [ref=f8e48] [cursor=pointer]:
+        - /url: http://mba.zuel.edu.cn/2487/list.htm
+    - listitem [ref=f8e49]:
+      - link "项目简介" [ref=f8e50] [cursor=pointer]:
+        - /url: /xmjj/list.htm
+    - listitem [ref=f8e51]:
+      - link "ESG发展" [ref=f8e52] [cursor=pointer]:
+        - /url: /ESGfz/list.htm
+    - listitem [ref=f8e53]:
+      - link "师资团队" [ref=f8e54] [cursor=pointer]:
+        - /url: /jsyj/list.htm
+    - listitem [ref=f8e55]:
+      - link "招生" [ref=f8e56] [cursor=pointer]:
+        - /url: /7964/list.htm
+    - listitem [ref=f8e57]:
+      - link "学生活动" [ref=f8e58] [cursor=pointer]:
+        - /url: /7965/list.htm
+    - listitem [ref=f8e59]:
+      - link "校友" [ref=f8e60] [cursor=pointer]:
+        - /url: /2493/list.htm
+    - listitem [ref=f8e61]:
+      - link "终身学习计划" [ref=f8e62] [cursor=pointer]:
+        - /url: /zsxxjh/list.htm
+  - generic [ref=f8e66]:
+    - heading "工商管理学院2026年非全日制工商管理硕士研究生拟录取名单公示" [level=1] [ref=f8e67]
+    - heading [level=2]
+    - paragraph [ref=f8e68]:
+      - text: 作者：发布时间：2026-03-23
+      - generic [ref=f8e69]: 浏览次数：3635
+    - generic [ref=f8e72]:
+      - heading [level=1] [ref=f8e73]
+      - paragraph [ref=f8e74]: 各位考生：
+      - paragraph [ref=f8e75]:
+        - text: 按教育部及学校相关规定，经
+        - generic [ref=f8e76]: "2026"
+        - text: 年硕士研究生入学考试及学院复试，现将工商管理学院
+        - generic [ref=f8e77]: "2026"
+        - text: 年非全日制工商管理硕士研究生拟录取名单公示如下。
+      - paragraph [ref=f8e78]:
+        - text: 公示时间：3月
+        - generic [ref=f8e79]: "23"
+        - text: 日
+        - generic [ref=f8e80]: "-3"
+        - text: 月
+        - generic [ref=f8e81]: "27"
+        - text: 日。如有异议，请以书面方式向工商管理学院（MBA教育中心）提出申请。
+      - paragraph [ref=f8e82]: 地址：首义校区文汇楼二楼206招生办公室
+      - paragraph [ref=f8e83]: 电话：027-88047866/88050500
+      - paragraph [ref=f8e84]
+      - paragraph [ref=f8e85]: 中南财经政法大学工商管理学院
+      - paragraph [ref=f8e86]:
+        - generic [ref=f8e87]: "2026"
+        - text: 年3月
+        - generic [ref=f8e88]: "23"
+        - text: 日
+      - paragraph [ref=f8e89]
+      - paragraph [ref=f8e90]
+      - paragraph [ref=f8e91]:
+        - link "附件：中南财经政法大学工商管理学院2026年非全日制工商管理硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f8e93] [cursor=pointer]:
+          - /url: /_upload/article/files/04/4e/00de0116449d8f0e0713c6e82ec2/7d7f0507-4583-4d8d-9466-bce5f60fa557.pdf
+  - generic [ref=f8e105]:
+    - paragraph [ref=f8e106]: 地址：湖北省武汉市武昌区武珞路114号，中南财经政法大学首义校区文汇楼 （430060）
+    - paragraph [ref=f8e107]: 电话:（MBA）027-88047866 （EMBA）027-88050500 （EDP）027-88386287
+    - paragraph [ref=f8e108]: 鄂ICP备09005423号-7

@@ -1,0 +1,103 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e4]:
+    - link "返回经济学院首页" [ref=f10e7] [cursor=pointer]:
+      - /url: /main.htm
+    - generic [ref=f10e9]:
+      - generic [ref=f10e10]:
+        - list [ref=f10e12]:
+          - listitem [ref=f10e13]:
+            - link "学校首页" [ref=f10e14] [cursor=pointer]:
+              - /url: http://www.zuel.edu.cn
+          - listitem [ref=f10e15]:
+            - link "English" [ref=f10e16] [cursor=pointer]:
+              - /url: /wnglish/list.htm
+          - listitem [ref=f10e17]:
+            - link "书记信箱/院长信箱" [ref=f10e18] [cursor=pointer]:
+              - /url: https://jjxy.zuel.edu.cn/2026/0921/c2744a439463/page.htm
+        - generic [ref=f10e19] [cursor=pointer]
+      - list [ref=f10e24]:
+        - listitem [ref=f10e25]:
+          - link "首页" [ref=f10e26] [cursor=pointer]:
+            - /url: http://jjxy.zuel.edu.cn/main.htm
+        - listitem [ref=f10e27]:
+          - link "学院概况" [ref=f10e28] [cursor=pointer]:
+            - /url: /2731/list.htm
+        - listitem [ref=f10e29]:
+          - link "学生天地" [ref=f10e30] [cursor=pointer]:
+            - /url: /2739/list.htm
+        - listitem [ref=f10e31]:
+          - link "师资队伍" [ref=f10e32] [cursor=pointer]:
+            - /url: /szdw/list.htm
+        - listitem [ref=f10e33]:
+          - link "教学项目" [ref=f10e34] [cursor=pointer]:
+            - /url: /jxxm/list.htm
+        - listitem [ref=f10e35]:
+          - link "科学研究" [ref=f10e36] [cursor=pointer]:
+            - /url: /2733/list.htm
+        - listitem [ref=f10e37]:
+          - link "交流合作" [ref=f10e38] [cursor=pointer]:
+            - /url: /jlhz/list.htm
+        - listitem [ref=f10e39]:
+          - link "社会服务" [ref=f10e40] [cursor=pointer]:
+            - /url: /2740/list.htm
+        - listitem [ref=f10e41]:
+          - link "校友之窗" [ref=f10e42] [cursor=pointer]:
+            - /url: /xyzc/list.htm
+        - listitem [ref=f10e43]:
+          - link "校企合作" [ref=f10e44] [cursor=pointer]:
+            - /url: /xqhz/list.htm
+        - listitem [ref=f10e45]:
+          - link "规章制度" [ref=f10e46] [cursor=pointer]:
+            - /url: /gzzd/list.htm
+  - generic [ref=f10e52]:
+    - generic [ref=f10e53]:
+      - heading "信息公告" [level=3] [ref=f10e55]
+      - generic [ref=f10e57]:
+        - generic:
+          - list
+    - generic [ref=f10e59]:
+      - generic [ref=f10e60]:
+        - list [ref=f10e61]:
+          - listitem [ref=f10e62]:
+            - text: 当前位置：
+            - link "首页" [ref=f10e63] [cursor=pointer]:
+              - /url: /main.htm
+            - link "信息公告" [ref=f10e65] [cursor=pointer]:
+              - /url: /2744/list.htm
+        - generic [ref=f10e66]: 上一篇：下一篇：
+      - generic [ref=f10e70]:
+        - heading "经济学院2026年西方经济学专业硕士研究生招生拟录取名单补录公示三" [level=1] [ref=f10e71]
+        - heading [level=2]
+        - paragraph [ref=f10e72]:
+          - text: 发布者：徐良生发布时间：2026-04-23
+          - generic [ref=f10e73]: 浏览次数：2082
+        - generic [ref=f10e76]:
+          - paragraph [ref=f10e77]: 各位考生：
+          - paragraph [ref=f10e78]: 因我院政治经济学专业拟录取的1名学术型少数民族骨干硕士研究生考生自愿放弃拟录取资格。根据我校研究生复试录取工作的相关要求，在学术硕士中已参加研究生复试的少数民族骨干考生中依次递补拟录取并予以公示。
+          - paragraph [ref=f10e79]: 如有异议，请以书面形式向经济学院研究生工作办公室（文泉楼南208）反映。
+          - paragraph [ref=f10e80]: 公示时间：2026年4月23日-2026年4月29日
+          - paragraph [ref=f10e81]: 联系电话：027-88386697
+          - paragraph [ref=f10e82]:
+            - link "经济学院2026年硕士研究生入学考试拟录取信息汇总表（补录三）.pdf" [ref=f10e85] [cursor=pointer]:
+              - /url: /_upload/article/files/f4/66/439623aa43d4ade95f2f450f89ba/54c46b3c-57cd-4916-b115-c793adfd91ad.pdf
+          - paragraph [ref=f10e86]
+          - paragraph [ref=f10e87]: 中南财经政法大学经济学院
+          - paragraph [ref=f10e88]
+          - paragraph [ref=f10e89]: 2026年4月23日
+          - paragraph [ref=f10e90]
+  - generic [ref=f10e91]:
+    - generic [ref=f10e94]:
+      - link "返回经济学院首页" [ref=f10e97] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f10e99]:
+        - generic [ref=f10e100]: 联系我们
+        - generic [ref=f10e101]:
+          - paragraph [ref=f10e102]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号
+          - paragraph [ref=f10e103]: 邮编：430073
+          - paragraph [ref=f10e104]: 邮箱：jjxy@zuel.edu.cn
+          - paragraph [ref=f10e105]: 联系电话 | 意见反馈：027-88386239
+      - generic [ref=f10e108]:
+        - generic [ref=f10e109]: 友情链接
+        - generic [ref=f10e111]: 校内链接
+        - generic [ref=f10e113]: 校外链接
+    - paragraph [ref=f10e118]: Copyright © 中南财经政法大学经济学院

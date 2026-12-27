@@ -1,0 +1,100 @@
+- generic [active] [ref=f18e1]:
+  - generic [ref=f18e4]:
+    - list [ref=f18e7]:
+      - listitem [ref=f18e8]:
+        - link "学校首页" [ref=f18e9] [cursor=pointer]:
+          - /url: http://www.zuel.edu.cn/
+      - listitem [ref=f18e10]:
+        - link "旧版回顾" [ref=f18e11] [cursor=pointer]:
+          - /url: http://mba.zuel.edu.cn/_t156/main.htm
+      - listitem [ref=f18e12]:
+        - link "English" [ref=f18e13] [cursor=pointer]:
+          - /url: http://mba.zuel.edu.cn/english/main.htm
+    - generic [ref=f18e14]:
+      - list [ref=f18e16]:
+        - listitem [ref=f18e17]:
+          - link "MBA项目" [ref=f18e18] [cursor=pointer]:
+            - /url: /2488/list.htm
+        - listitem [ref=f18e19]:
+          - link "EMBA项目" [ref=f18e20] [cursor=pointer]:
+            - /url: /2489/list.htm
+        - listitem [ref=f18e21]:
+          - link "EDP项目" [ref=f18e22] [cursor=pointer]:
+            - /url: http://gsxy.zuel.edu.cn/zxjj/list.htm
+      - generic [ref=f18e23]:
+        - generic [ref=f18e24] [cursor=pointer]
+        - generic [ref=f18e27]:
+          - generic:
+            - textbox "Search..."
+          - button "Submit" [ref=f18e29] [cursor=pointer]
+  - link "返回MBA教育中心首页" [ref=f18e36] [cursor=pointer]:
+    - /url: /main.htm
+  - list [ref=f18e44]:
+    - listitem [ref=f18e45]:
+      - link "首页" [ref=f18e46] [cursor=pointer]:
+        - /url: http://mba.zuel.edu.cn/
+    - listitem [ref=f18e47]:
+      - link "中心概况" [ref=f18e48] [cursor=pointer]:
+        - /url: http://mba.zuel.edu.cn/2487/list.htm
+    - listitem [ref=f18e49]:
+      - link "项目简介" [ref=f18e50] [cursor=pointer]:
+        - /url: /xmjj/list.htm
+    - listitem [ref=f18e51]:
+      - link "ESG发展" [ref=f18e52] [cursor=pointer]:
+        - /url: /ESGfz/list.htm
+    - listitem [ref=f18e53]:
+      - link "师资团队" [ref=f18e54] [cursor=pointer]:
+        - /url: /jsyj/list.htm
+    - listitem [ref=f18e55]:
+      - link "招生" [ref=f18e56] [cursor=pointer]:
+        - /url: /7964/list.htm
+    - listitem [ref=f18e57]:
+      - link "学生活动" [ref=f18e58] [cursor=pointer]:
+        - /url: /7965/list.htm
+    - listitem [ref=f18e59]:
+      - link "校友" [ref=f18e60] [cursor=pointer]:
+        - /url: /2493/list.htm
+    - listitem [ref=f18e61]:
+      - link "终身学习计划" [ref=f18e62] [cursor=pointer]:
+        - /url: /zsxxjh/list.htm
+  - generic [ref=f18e66]:
+    - heading "工商管理学院2026年非全日制工商管理硕士研究生拟录取名单公示" [level=1] [ref=f18e67]
+    - heading [level=2]
+    - paragraph [ref=f18e68]:
+      - text: 作者：发布时间：2026-03-23
+      - generic [ref=f18e69]: 浏览次数：3635
+    - generic [ref=f18e72]:
+      - heading [level=1] [ref=f18e73]
+      - paragraph [ref=f18e74]: 各位考生：
+      - paragraph [ref=f18e75]:
+        - text: 按教育部及学校相关规定，经
+        - generic [ref=f18e76]: "2026"
+        - text: 年硕士研究生入学考试及学院复试，现将工商管理学院
+        - generic [ref=f18e77]: "2026"
+        - text: 年非全日制工商管理硕士研究生拟录取名单公示如下。
+      - paragraph [ref=f18e78]:
+        - text: 公示时间：3月
+        - generic [ref=f18e79]: "23"
+        - text: 日
+        - generic [ref=f18e80]: "-3"
+        - text: 月
+        - generic [ref=f18e81]: "27"
+        - text: 日。如有异议，请以书面方式向工商管理学院（MBA教育中心）提出申请。
+      - paragraph [ref=f18e82]: 地址：首义校区文汇楼二楼206招生办公室
+      - paragraph [ref=f18e83]: 电话：027-88047866/88050500
+      - paragraph [ref=f18e84]
+      - paragraph [ref=f18e85]: 中南财经政法大学工商管理学院
+      - paragraph [ref=f18e86]:
+        - generic [ref=f18e87]: "2026"
+        - text: 年3月
+        - generic [ref=f18e88]: "23"
+        - text: 日
+      - paragraph [ref=f18e89]
+      - paragraph [ref=f18e90]
+      - paragraph [ref=f18e91]:
+        - link "附件：中南财经政法大学工商管理学院2026年非全日制工商管理硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f18e93] [cursor=pointer]:
+          - /url: /_upload/article/files/04/4e/00de0116449d8f0e0713c6e82ec2/7d7f0507-4583-4d8d-9466-bce5f60fa557.pdf
+  - generic [ref=f18e105]:
+    - paragraph [ref=f18e106]: 地址：湖北省武汉市武昌区武珞路114号，中南财经政法大学首义校区文汇楼 （430060）
+    - paragraph [ref=f18e107]: 电话:（MBA）027-88047866 （EMBA）027-88050500 （EDP）027-88386287
+    - paragraph [ref=f18e108]: 鄂ICP备09005423号-7

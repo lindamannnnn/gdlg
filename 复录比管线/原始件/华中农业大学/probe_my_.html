@@ -1,0 +1,858 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="renderer" content="webkit|ie-comp|ie-stand" />
+
+        <title>动物科学技术学院、动物医学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="动物科学技术学院、动物医学院">
+<META Name="keywords" Content="动物科学技术学院、动物医学院,首页" />
+
+        <link rel="stylesheet" type="text/css" href="css/base.css" />
+        <link rel="stylesheet" type="text/css" href="css/style.css" />
+        <link rel="stylesheet" type="text/css" href="css/iconfont.css" />   
+        <link rel="stylesheet" type="text/css" href="css/swiper.min.css" />
+    <!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f465553525742000400034351 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1416815194)</script>
+</head>
+    <body>
+        <!--头部-->
+        <div class="tops">
+            <!--logo层-->            
+            <div class="logo">
+                <div class="logos">                                 
+                    <div class="logoleft">
+<!-- 网站logo图片地址请在本组件"内容配置-网站logo"处填写 -->
+<img src="img/logo-1.png" /></div>
+                    <div class="logoright">
+                        <div class="logolj"><script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script><a href="http://my.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40625)">中文版</a>|
+<a href="http://astvet.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40626)" style="margin-right: 0px">English</a>
+</div>
+                        <div class="ssjg"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script><div id="divu2"></div>
+<script type="text/html" id="htmlu2">
+    <div id="appu2">
+        <div v-if="!isError">
+        <input type="text" name="" id="" value="" class="inptext" placeholder="" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit" />
+                            <img src="img/ssjg.png" class="inpimg" v-on:click="onSubmit()"/>
+ 
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu2").html($("#htmlu2").text());
+</script>
+<script>
+    var appOwner = "1416815194";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu2",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu2 = document.querySelector("#appu2");
+   if (appElementu2 && appElementu2.__vue__) {
+
+   } else {
+      $("#divu2").html($("#htmlu2").text());
+      var appOwner = "1416815194";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou2 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu2(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu2();
+        }
+      };
+
+      function onSubmitu2(e) {
+        queryInfou2.query.keyWord= $("#appu2  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou2.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+                    </div>
+                </div>
+                <div id="dhl"></div>
+            </div>          
+            <!--导航层-->
+            <div class="nva nva1"><ul class="navul">                                    
+<li class="mainlevel">
+    <a href="index.htm" class="dhdqa">首      页</a>
+</li>
+                    
+<li class="mainlevel">
+    <a href="xygk/xyjj.htm">学院概况</a>
+    <ul class="dhl">
+        <li><a href="xygk/xyjj.htm">学院简介</a></li>
+        <li><a href="xygk/zzjg.htm">组织机构</a></li>
+        <li><a href="xygk/xyld.htm">学院领导</a></li>
+        <li><a href="xygk/ywgk.htm">院务公开</a></li>
+        <li><a href="xygk/xyzd.htm">学院制度</a></li>
+        <li><a href="xygk/lxwm.htm">联系我们</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="szdw/jsml.htm">师资队伍</a>
+    <ul class="dhl">
+        <li><a href="szdw/jsml.htm">教师名录</a></li>
+        <li><a href="szdw/xxyjzx.htm">学系研究中心</a></li>
+        <li><a href="szdw/ys.htm">院士</a></li>
+        <li><a href="szdw/zyrcjh.htm">重要人才计划</a></li>
+        <li><a href="szdw/kzjs_jzjs.htm">客座教授-兼职教授</a></li>
+        <li><a href="szdw/jkfry.htm">教科辅人员</a></li>
+        <li><a href="szdw/ltxjzg.htm">离退休教职工</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="kxyj/kygk.htm">科学研究</a>
+    <ul class="dhl">
+        <li><a href="kxyj/kygk.htm">科研概况</a></li>
+        <li><a href="kxyj/kyjz.htm">科研进展</a></li>
+        <li><a href="kxyj/cxtd.htm">创新团队</a></li>
+        <li><a href="kxyj/kypt.htm">科研平台</a></li>
+        <li><a href="kxyj/xzzq.htm">下载专区</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="rcpy.htm">人才培养</a>
+    <ul class="dhl">
+        <li><a href="rcpy/bkspy.htm">本科生培养</a></li>
+        <li><a href="rcpy/yjspy.htm">研究生培养</a></li>
+        <li><a href="rcpy/lxspy.htm">留学生培养</a></li>
+        <li><a href="rcpy/bshpy.htm">博士后培养</a></li>
+        <li><a href="rcpy/jxdt.htm">教学动态</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="xshd.htm">学术活动</a>
+    <ul class="dhl">
+        <li><a href="xshd/xsbg.htm">学术报告</a></li>
+        <li><a href="xshd/yth.htm">研讨会</a></li>
+        <li><a href="xshd/yxlw.htm">优秀论文</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="dqjs/ghgz.htm">党群建设</a>
+    <ul class="dhl">
+        <li><a href="dqjs/djgz/djgz.htm">党建工作</a></li>
+        <li><a href="dqjs/ltxgz.htm">离退休工作</a></li>
+        <li><a href="dqjs/ghgz.htm">工会工作</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="xsgz/txyd.htm">学生工作</a>
+    <ul class="dhl">
+        <li><a href="xsgz/txyd.htm">团学园地</a></li>
+        <li><a href="xsgz/ygdt.htm">研工动态</a></li>
+        <li><a href="xsgz/xsfc.htm">学生风采</a></li>
+        <li><a href="xsgz/ydss.htm">跃动狮山</a></li>
+        <li><a href="xsgz/xzzq.htm">下载专区</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="jlhz/dwjlgk.htm">交流合作</a>
+    <ul class="dhl">
+        <li><a href="jlhz/dwjlgk.htm">对外交流概况</a></li>
+        <li><a href="jlhz/dwjlxm.htm">对外交流项目</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="zsjy/zsxx.htm">招生就业</a>
+    <ul class="dhl">
+        <li><a href="zsjy/zsxx.htm">招生信息</a></li>
+        <li><a href="zsjy/jyxx.htm">就业信息</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="rczp/jszp.htm">人才招聘</a>
+    <ul class="dhl">
+        <li><a href="rczp/jszp.htm">教师招聘</a></li>
+        <li><a href="rczp/bshzp.htm">博士后招聘</a></li>
+        <li><a href="rczp/qtzp.htm">其他招聘</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="yzxx.htm">院长信箱</a>
+</li>
+                    
+</ul>
+</div>
+            <div class="nva nva2"><ul class="navul">                                    
+<li class="mainlevel">
+    <a href="index.htm" class="dhdqa">首      页</a>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">学院概况</a>
+    <ul class="dhl">
+        <li><a href="xygk/xyjj.htm">学院简介</a></li>
+        <li><a href="xygk/zzjg.htm">组织机构</a></li>
+        <li><a href="xygk/xyld.htm">学院领导</a></li>
+        <li><a href="xygk/ywgk.htm">院务公开</a></li>
+        <li><a href="xygk/xyzd.htm">学院制度</a></li>
+        <li><a href="xygk/lxwm.htm">联系我们</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">师资队伍</a>
+    <ul class="dhl">
+        <li><a href="szdw/jsml.htm">教师名录</a></li>
+        <li><a href="szdw/xxyjzx.htm">学系研究中心</a></li>
+        <li><a href="szdw/ys.htm">院士</a></li>
+        <li><a href="szdw/zyrcjh.htm">重要人才计划</a></li>
+        <li><a href="szdw/kzjs_jzjs.htm">客座教授-兼职教授</a></li>
+        <li><a href="szdw/jkfry.htm">教科辅人员</a></li>
+        <li><a href="szdw/ltxjzg.htm">离退休教职工</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">科学研究</a>
+    <ul class="dhl">
+        <li><a href="kxyj/kygk.htm">科研概况</a></li>
+        <li><a href="kxyj/kyjz.htm">科研进展</a></li>
+        <li><a href="kxyj/cxtd.htm">创新团队</a></li>
+        <li><a href="kxyj/kypt.htm">科研平台</a></li>
+        <li><a href="kxyj/xzzq.htm">下载专区</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">人才培养</a>
+    <ul class="dhl">
+        <li><a href="rcpy/bkspy.htm">本科生培养</a></li>
+        <li><a href="rcpy/yjspy.htm">研究生培养</a></li>
+        <li><a href="rcpy/lxspy.htm">留学生培养</a></li>
+        <li><a href="rcpy/bshpy.htm">博士后培养</a></li>
+        <li><a href="rcpy/jxdt.htm">教学动态</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">学术活动</a>
+    <ul class="dhl">
+        <li><a href="xshd/xsbg.htm">学术报告</a></li>
+        <li><a href="xshd/yth.htm">研讨会</a></li>
+        <li><a href="xshd/yxlw.htm">优秀论文</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">党群建设</a>
+    <ul class="dhl">
+        <li><a href="dqjs/djgz/djgz.htm">党建工作</a></li>
+        <li><a href="dqjs/ltxgz.htm">离退休工作</a></li>
+        <li><a href="dqjs/ghgz.htm">工会工作</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">学生工作</a>
+    <ul class="dhl">
+        <li><a href="xsgz/txyd.htm">团学园地</a></li>
+        <li><a href="xsgz/ygdt.htm">研工动态</a></li>
+        <li><a href="xsgz/xsfc.htm">学生风采</a></li>
+        <li><a href="xsgz/ydss.htm">跃动狮山</a></li>
+        <li><a href="xsgz/xzzq.htm">下载专区</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">交流合作</a>
+    <ul class="dhl">
+        <li><a href="jlhz/dwjlgk.htm">对外交流概况</a></li>
+        <li><a href="jlhz/dwjlxm.htm">对外交流项目</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">招生就业</a>
+    <ul class="dhl">
+        <li><a href="zsjy/zsxx.htm">招生信息</a></li>
+        <li><a href="zsjy/jyxx.htm">就业信息</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">人才招聘</a>
+    <ul class="dhl">
+        <li><a href="rczp/jszp.htm">教师招聘</a></li>
+        <li><a href="rczp/bshzp.htm">博士后招聘</a></li>
+        <li><a href="rczp/qtzp.htm">其他招聘</a></li>
+    </ul>
+</li>
+                    
+<li class="mainlevel">
+    <a href="javascript:void(0);">院长信箱</a>
+</li>
+                    
+</ul>
+</div>
+        </div>
+        <!--轮播图-->
+            <div class="slider">
+<div class="bd">
+                <ul>
+                    
+<li><a href=""><img src="images/yuanwangdaping.jpg"></a></li>
+                    
+<li><a href=""><img src="images/ABC.png"></a></li>
+                    
+<li><a href=""><img src="images/zhaoyuanshituandui.jpg"></a></li>
+                    
+<li><a href="images/weixintupian_20260629154004_13_119.jpg"><img src="images/weixintupian_20260629154004_13_119.jpg"></a></li>
+                    
+</ul>
+            </div>          
+            <div class="hd">
+            <ul>
+            </ul>
+            </div>         
+            <div class="pnBtn prev"><span class="blackBg"></span><a class="arrow" href="javascript:void(0)"></a></div>
+            <div class="pnBtn next"><span class="blackBg"></span><a class="arrow" href="javascript:void(0)"></a></div>
+</div>
+        <div class="swiper-container">    <div class="swiper-wrapper">
+                
+<div class="swiper-slide"><a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1025758)"><img src="images/yuanwangdaping.jpg"></a></div>
+                
+<div class="swiper-slide"><a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1025743)"><img src="images/ABC.png"></a></div>
+                
+<div class="swiper-slide"><a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1025711)"><img src="images/zhaoyuanshituandui.jpg"></a></div>
+                
+<div class="swiper-slide"><a href="images/weixintupian_20260629154004_13_119.jpg" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1025607)"><img src="images/weixintupian_20260629154004_13_119.jpg"></a></div>
+                
+</div>
+            <!-- Add Pagination -->
+            <div class="swiper-pagination"></div>
+            <!-- Add Arrows -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div></div>
+        <script type="text/javascript" src="js/bdtxk9.js"></script>
+        <script type="text/javascript" src="js/script.js"></script>
+        <!--主体-->
+        <div class="subject">
+            <div class="subject1">
+                <!--学院新闻-->
+                <div class="news">
+                    <div class="ty_title">
+                        <span>学院新闻</span><em>NEWS</em>
+                        <img src="img/jt3.png" /><a href="xyxw.htm" target="">MORE</a>
+                    </div>
+                    <div id="slide-holder">
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><div id="slide-runner">
+                            
+<a href="info/1064/30803.htm" target="_blank" title="赵书红院士团队在《科学》发文揭示基因渐渗塑造家猪表型多样性 破解野猪起源谜题" class="xwastp"><img id="slide-img-1" src="/__local/7/65/A1/08858462AACA3266569E6AE32DD_E873CC39_2438C.jpg?e=.jpg" class="slide" alt=""></a>
+                            
+<a href="info/1064/32653.htm" target="_blank" title="金梅林院士获评第一届民主党派、无党派人士“四新”、“三好”先进个人" class="xwastp"><img id="slide-img-2" src="/__local/1/40/22/23C0469FE2EAF035E63978BBAF1_78D33B9D_4A152.jpg?e=.jpg" class="slide" alt=""></a>
+                            
+<a href="info/1064/32333.htm" target="_blank" title="校党委书记姚江林为动医公卫学子教授形势与政策" class="xwastp"><img id="slide-img-3" src="/__local/0/E0/F2/121C45E9C6F584D4F71F994C841_648324B9_2EB2B.jpg" class="slide" alt=""></a>
+                            
+    <div id="slide-controls">                               
+        <p id="slide-desc" class="text"></p>
+        <p id="slide-nav"></p>
+    </div>
+</div>
+<script type="text/javascript">
+            if(!window.slider) {
+                var slider={};
+            }
+            
+            slider.data= [
+
+                {
+                    "id":"slide-img-1", // 与slide-runner中的img标签id对应
+                    "client":"标题1",
+                    "desc":"赵书红院士团队在《科学…" //这里修改描述
+                },
+               
+
+                {
+                    "id":"slide-img-2", // 与slide-runner中的img标签id对应
+                    "client":"标题1",
+                    "desc":"金梅林院士获评第一届民…" //这里修改描述
+                },
+               
+
+                {
+                    "id":"slide-img-3", // 与slide-runner中的img标签id对应
+                    "client":"标题1",
+                    "desc":"校党委书记姚江林为动医…" //这里修改描述
+                },
+               
+            ];
+        </script>  <script>_showDynClickBatch(['dynclicks_u7_30803','dynclicks_u7_32653','dynclicks_u7_32333'],[30803,32653,32333],"wbnews", 1416815194)</script>
+</div>
+                    <div class="newsdiv">
+
+    
+        <div class="newsjj">
+            <div class="newsbt" title="赵书红院士团队在《科学》发文揭示基因渐渗塑造家猪表型多样性 破解野猪起源谜题">赵书红院士团队在《科学》发文揭示基因渐…</div>
+            <div class="newsxq">2026年9月25日，国际学术期刊《科学》（Science）发表了华中农业大学/崖州湾国家实验室赵书红院士团队联合国内外多家科研机构完成…<a href="info/1064/30803.htm">[详情]</a>
+            </div>
+            <div class="newsrq">
+                <span>25</span><em>09月</em><div>2026</div>
+            </div>
+        </div>
+        
+        <ul class="newsul">   
+        <li><a href="info/1064/32623.htm"><p title="《教育部简报》：华中农业大学依托产教融合创新平台推动新农科特色发展">《教育部简报》：华中农业大学依托产教融…</p><span>2026-12-16</span></a></li>
+        <li><a href="info/1064/32763.htm"><p title="家禽产业技术研究院成立大会暨科技与产业融合创新论坛在校举行">家禽产业技术研究院成立大会暨科技与产业…</p><span>2026-12-22</span></a></li>
+        <li><a href="info/1064/32743.htm"><p title="学院召开2026年第15次党委会会议">学院召开2026年第15次党委会会议</p><span>2026-12-22</span></a></li>
+        <li><a href="info/1064/32823.htm"><p title="学院党委理论学习中心组开展2026年第10次集中学习">学院党委理论学习中心组开展2026年第10次…</p><span>2026-12-22</span></a></li>
+        <li><a href="info/1064/32723.htm"><p title="学院召开2026年第16次党政联席会议">学院召开2026年第16次党政联席会议</p><span>2026-12-22</span></a></li>
+</ul><script>_showDynClickBatch(['dynclicks_u8_30803','dynclicks_u8_32623','dynclicks_u8_32763','dynclicks_u8_32743','dynclicks_u8_32823','dynclicks_u8_32723'],[30803,32623,32763,32743,32823,32723],"wbnews", 1416815194)</script>
+</div>
+                </div>
+                <!--通知公告-->
+                <div class="notice">
+
+<div class="ty_title">
+                        <span>通知公告</span><em>NOTICE</em>
+                        <img src="img/jt3.png"><a href="tzgg.htm">MORE</a>
+                    </div>
+                    <ul class="noticeul">
+                        
+<li>
+    <a href="info/1065/24693.htm">
+        <div class=""><em>26</em><span>2026-05</span></div>
+        <span></span>
+        <p title="动科动医学院诚聘海内外英才">动科动医学院诚聘海内外英才</p>
+    </a>
+</li>
+
+<li>
+    <a href="info/1065/32583.htm" style="font-weight:bold;">
+        <div class=""><em>14</em><span>2026-12</span></div>
+        <span></span>
+        <p title="动科动医学院2026年本科生转专业考核通知" style="font-weight:bold;">动科动医学院2026年本科生转专业考核通…</p>
+    </a>
+</li>
+
+<li>
+    <a href="info/1065/32573.htm">
+        <div class=""><em>14</em><span>2026-12</span></div>
+        <span></span>
+        <p title="华中农业大学实验动物中心科研助理招聘公告">华中农业大学实验动物中心科研助理招聘…</p>
+    </a>
+</li>
+
+<li>
+    <a href="info/1065/32163.htm">
+        <div class=""><em>20</em><span>2026-11</span></div>
+        <span></span>
+        <p title="学院关于开展2026年聘期届满专业学位研究生行业产业导师续聘工作的通知">学院关于开展2026年聘期届满专业学位研…</p>
+    </a>
+</li>
+
+<li>
+    <a href="info/1065/32153.htm">
+        <div class=""><em>20</em><span>2026-11</span></div>
+        <span></span>
+        <p title="学院关于开展2026年专业学位研究生行业产业导师选聘工作的通知">学院关于开展2026年专业学位研究生行业…</p>
+    </a>
+</li>
+
+</ul><script>_showDynClickBatch(['dynclicks_u9_24693','dynclicks_u9_32583','dynclicks_u9_32573','dynclicks_u9_32163','dynclicks_u9_32153'],[24693,32583,32573,32163,32153],"wbnews", 1416815194)</script>
+</div>
+            </div>
+            <div class="subject2">
+                <div class="titles">
+                <!--学术活动--> 
+                    <div class="activity">
+
+<div class="ty_title">
+    <span>学术活动</span><em>ACTIVITY</em>
+    <img src="img/jt3.png"><a href="xshd/xsbg.htm">MORE</a>
+</div>
+<ul class="activity_ul">
+                            
+<li style="margin-top: 0px">
+    <a href="info/1039/32843.htm">
+        <p><em>2026</em><em>12.25</em></p>
+        <div class="activity_div">
+            <p title="家禽组读书报告会（20261226）">家禽组读书报告会（20261226）</p>
+            <span>时间：2026年12月26日</span>
+            <span>地点：四综D209</span>
+        </div>
+    </a>
+</li>
+                            
+<li>
+    <a href="info/1040/32803.htm">
+        <p><em>2026</em><em>12.23</em></p>
+        <div class="activity_div">
+            <p title="Evolutionary co-option of the RAB11-MYO5 interaction module to support intestinal villus architecture in bony vertebrates">Evolutionary co-option of the RAB1…</p>
+            <span>时间：2026年12月25日</span>
+            <span>地点：第四综合楼D209</span>
+        </div>
+    </a>
+</li>
+                            
+<li>
+    <a href="info/1040/32733.htm">
+        <p><em>2026</em><em>12.22</em></p>
+        <div class="activity_div">
+            <p title="Deep Learning of G-Quadruplexes">Deep Learning of G-Quadruplexes</p>
+            <span>时间：2026年12月24日</span>
+            <span>地点：第四综合楼G102</span>
+        </div>
+    </a>
+</li>
+                            
+</ul><script>_showDynClickBatch(['dynclicks_u10_32843','dynclicks_u10_32803','dynclicks_u10_32733'],[32843,32803,32733],"wbnews", 1416815194)</script>
+</div>
+                <!--科研进展--> 
+                    <div class="research">
+
+<div class="ty_title">
+    <span>科研进展</span><em>RESEARCH</em>
+    <img src="img/jt3.png" /><a href="kxyj/kyjz.htm">MORE</a>
+</div>
+        <div class="research_a">
+            <img src="/__local/1/D9/67/AA72F4D62106A8A79612795FF7A_611A5938_12722.png" />
+            <div class="research_div">
+                <p title="我院孙铝辉教授团队揭示乳杆菌提高肉鸡饲料利用效率的新机制">我院孙铝辉教授团队揭示乳杆菌提高肉鸡饲料利…</p>
+                <div>（通讯员 邓章超）近日，我院孙铝辉教授团队以“Duodenal resident Limosilactobacillus improves feed e…<a href="info/1029/28753.htm">[详情]</a></div>
+                <span>发布日期：2026-07-13</span>
+            </div>                          
+        </div>         
+        <ul class="research_ul">
+        <li><a href="info/1029/32813.htm"><p title="我院罗锐教授团队揭示RNF123通过选择性自噬抑制坦布苏病毒复制的新机制">我院罗锐教授团队揭示RNF123通过选择性自噬抑…</p><span>2026-12-25</span></a></li>
+
+        <li><a href="info/1029/32543.htm"><p title="我院许庆彪团队揭示牛奶中乳源三肽缓解肠道炎症的菌群依赖机制">我院许庆彪团队揭示牛奶中乳源三肽缓解肠道炎…</p><span>2026-12-10</span></a></li>
+
+        <li><a href="info/1029/32393.htm"><p title="我院王旭教授团队发现两种肠道共生拟杆菌可限制多重耐药空肠弯曲菌定植">我院王旭教授团队发现两种肠道共生拟杆菌可限…</p><span>2026-12-08</span></a></li>
+
+        <li><a href="info/1029/30353.htm"><p title="我院许庆彪团队揭示双歧杆菌缓解犊牛腹泻的新机制">我院许庆彪团队揭示双歧杆菌缓解犊牛腹泻的新…</p><span>2026-09-09</span></a></li>
+
+</ul><script>_showDynClickBatch(['dynclicks_u11_28753','dynclicks_u11_32813','dynclicks_u11_32543','dynclicks_u11_32393','dynclicks_u11_30353'],[28753,32813,32543,32393,30353],"wbnews", 1416815194)</script>
+</div>
+                <!--每周人物--> 
+                    <div class="people">
+
+<div class="ty_title">
+    <span>每周人物</span><em>PEOPLE</em>
+    <img src="img/jt3.png"><a href="mzrw/zmls.htm">MORE</a>
+</div>
+
+<div class="people_div">
+    <img src="/__local/5/76/D2/DD542B6410F8258D9F3692AE687_2E28133B_13AF7E.png">
+    <p title="卢禧东：十二载深耕守初心，匠心育人绽芳华">卢禧东：十二载深耕守初心，匠…</p>
+    <div>     （通讯员：蒋可亭 黄媛媛 韩畅）近日，学院卢禧东同志获评华中农业大学2026“十大青年岗位能手”。作为国家教学…<a href="info/1081/26303.htm">[详情]</a></div>
+</div>
+
+<script>_showDynClickBatch(['dynclicks_u12_26303'],[26303],"wbnews", 1416815194)</script>
+</div>
+                </div>
+            </div>
+            <div class="subject3">
+                <div class="tab">
+                    <ul class="tab-hd tabul1">
+                        <li class="tabtive"><i class="iconfont icon-pingtai"></i>教科平台</li>
+                        <li><i class="iconfont icon-zhuanti"></i>专题链接</li>                      
+                    </ul>
+                    <ul class="tab-bd tabul2">
+                        <li class="thisclass">
+                            <div class="box">    <ul class="imgs">
+                                    
+<li><a href="https://agbr.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1025521)"><img src="images/7FCA92E8453D56ABB775D498D6840F94.jpg" alt=""></a></li>
+                                    
+<li><a href="https://dkdyyqzx.hzau.edu.cn/index.htm" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 1012148)"><img src="images/DD133CADC0645ED170D59F426AFB0D2E.png" alt=""></a></li>
+                                    
+<li><a href="http://122.205.95.205/DSE/Index" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 74629)"><img src="images/2024032102.jpg" alt=""></a></li>
+                                    
+<li><a href="http://hzauvdl.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 44042)"><img src="images/banner3.png" alt=""></a></li>
+                                    
+<li><a href="http://nbst.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39656)"><img src="images/banner4.png" alt=""></a></li>
+                                    
+<li><a href="http://agbr.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39653)"><img src="images/jpg210.png" alt=""></a></li>
+                                    
+<li><a href="http://dwyxsyzx.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39647)"><img src="images/banner2.png" alt=""></a></li>
+                                    
+<li><a href="http://zhu2011.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39646)"><img src="images/banner5.png" alt=""></a></li>
+                                    
+<li><a href="http://lac.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39248)"><img src="images/banner1.png" alt=""></a></li>
+                                    
+<li><a href="http://vth.hzau.edu.cn/" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 39249)"><img src="images/banner6.png" alt=""></a></li>
+                                    
+</ul></div>
+                        </li>
+                        <li>
+                            <div class="box2">    <ul class="imgs2">
+                                    
+<li><a href="" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 74204)"><img src="images/kaixue.jpg" alt=""></a></li>
+                                    
+<li><a href="http://my.hzau.edu.cn/dqjs/djgz/ztjy.htm" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 74203)"><img src="images/1683681095296.png" alt=""></a></li>
+                                    
+<li><a href="dqjs/djgz/xxxcgcesd.htm" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 74202)"><img src="images/20221016.jpg" alt=""></a></li>
+                                    
+<li><a href="https://news.hzau.edu.cn/ztzl/zl/bxgd.htm" title="" onclick="_addDynClicks(&#34;wbimage&#34;, 1416815194, 74201)"><img src="images/64BAC0F2A6233C8DAFD5D044FDB_54FAF5FB_502B.jpg" alt=""></a></li>
+                                    
+</ul></div>
+                        </li>                       
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <!--底部-->
+        <div class="bottoms">
+            <div class="btm_div">
+                    
+<img src="img/dblg1.png">
+
+
+                <span class="spans1"></span>
+                <span class="spans2"></span>
+                <div class="btm_bq"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>版权所有：Copyright © 华中农业大学 动物科学技术学院动物医学院</p><p>地址：湖北省武汉市洪山区狮子山1号华中农业大学第四综合楼</p><p>邮箱：myoffice@mail.hzau.edu.cn</p><p>电话：027-87282091</p><p>邮政编码：430070</p><p><span class="btm_p" id="spans1"><em class="iconfont icon-weixin"></em>微信公众号<img src="/__local/A/04/4A/90DD932E06AC1FF3DFAB6EF6E7F_8A9EF05A_EC68.png?e=.png" width="200" height="200/" /></span></p></div>
+                <span class="spans1"></span>
+                <span class="spans2"></span>
+                <div class="yqlj">
+                    <p>友情链接 :</p>
+                    <ul class="yqljul">
+                        <li class="mainlevel">                            <a>------　常用网站　------</a>
+                            <ul>
+                                                            <li><a href="http://www.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40628)">华中农业大学</a></li>                                <li><a href="http://news.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40629)">南湖新闻网</a></li>                                <li><a href="http://xwgk.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40630)">校务公开</a></li>                                <li><a href="http://mail.hzau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40631)">华中农业大学电子邮箱系统</a></li>                                <li><a href="https://nyt.hubei.gov.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 40632)">湖北省畜牧兽医局</a></li>                                <li><a href="http://www.agri.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41097)">中国农业信息网</a></li>                                <li><a href="http://www.moe.gov.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41098)">教育部网站</a></li>
+                            </ul>
+                        
+
+</li>
+                        <li class="mainlevel" style="margin-top: 10px"><a>------　合作单位　------</a>
+                            <ul>
+                                
+<li><a href="http://cast1.cau.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41100)">中国农业大学动物科学技术学院</a></li>
+                                
+<li><a href="http://cvm.cau.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41101)">中国农业大学动物医学</a></li>
+                                
+<li><a href="http://dkxy.nwsuaf.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41102)">西北农林科技大学动物科技学院</a></li>
+                                
+<li><a href="http://dky.njau.edu.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41103)">南京农业大学动物科学技术学院</a></li>
+                                
+<li><a href="http://www.yangxiang.com/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41105)">广西扬翔股份有限公司</a></li>
+                                
+<li><a href="http://www.xinnongfeed.com/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1416815194, 41106)">上海新农饲料股份有限公司</a></li>
+                                
+</ul></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+                      
+        <script type="text/javascript" src="js/superslide.js"></script>       
+        <script type="text/javascript" src="js/index.js"></script>
+        <script type="text/javascript" src="js/sy.js"></script>
+        <script type="text/javascript" src="js/swiper.min.js"></script>
+        <script>
+            var swiper = new Swiper('.swiper-container', {
+              spaceBetween: 30,
+              centeredSlides: true,
+              autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+              },
+              pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+              },
+              navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+              },
+            });
+        </script>
+                
+        <script type="text/javascript">
+            $(function(){
+                var le = $(".imgs li").size();
+                $(".imgs").html($(".imgs").html()+$(".imgs").html())
+                var ww = parseInt($(".imgs").css("width"));
+                var lw = parseInt($(".imgs li:first").css("width"));
+                $(".imgs").css("width",2*ww+"px");
+                var timer1;
+                var index=0;
+                timer1 = setInterval(lb,2000)
+                function lb(){
+                    index = index+1;
+                    if(index>5){
+                        $(".imgs").animate({"margin-left":-(lw*index)+"px"})
+                        index=0;                        
+                        $(".imgs").animate({"margin-left":-(lw*index)+"px"},0)
+                    }                   
+                    $(".imgs").animate({"margin-left":-(lw*index)+"px"})
+                }                               
+                $(".box").mouseover(function(){clearInterval(timer1)})
+                $(".box").mouseout(function(){timer1 = setInterval(lb,2000)})               
+            })
+        </script>
+        <script type="text/javascript">
+            $(function(){
+                var le = $(".imgs2 li").size();
+                $(".imgs2").html($(".imgs2").html()+$(".imgs2").html())
+                var ww = parseInt($(".imgs2").css("width"));
+                var lw = parseInt($(".imgs2 li:first").css("width"));
+                $(".imgs2").css("width",2*ww+"px");
+                var timer1;
+                var index=0;
+                timer1 = setInterval(lb,2000)
+                function lb(){
+                    index = index+1;
+                    if(index>2){
+                        $(".imgs2").animate({"margin-left":-(lw*index)+"px"})
+                        index=0;                        
+                        $(".imgs2").animate({"margin-left":-(lw*index)+"px"},0)
+                    }                   
+                    $(".imgs2").animate({"margin-left":-(lw*index)+"px"})
+                }                               
+                $(".box2").mouseover(function(){clearInterval(timer1)})
+                $(".box2").mouseout(function(){timer1 = setInterval(lb,2000)})              
+            })
+        </script>
+        <script type="text/javascript">
+            var spans1=document.getElementById("spans1");
+            var imgs1=document.getElementById("imgs1");
+            spans1.onclick=function(){imgs1.style.display="block"}
+        </script>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

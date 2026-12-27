@@ -1,0 +1,224 @@
+{
+ "ai": {
+  "fushi_url": "https://ai.jiangnan.edu.cn/info/1055/4620.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "biotech": {
+  "fushi_url": "https://biotech.jiangnan.edu.cn/info/1082/13538.htm",
+  "attach": "https://biotech.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1665333630&wbfileid=F5645F3A52425ADA7376C9AAC94D3814",
+  "articles": [],
+  "channels": [
+   "https://biotech.jiangnan.edu.cn/rcpy/yjspy/xwsqd1.htm",
+   "https://biotech.jiangnan.edu.cn/rcpy/yjspy/zsgz.htm"
+  ]
+ },
+ "busi": {
+  "fushi_url": "https://busi.jiangnan.edu.cn/info/1172/18760.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "chem": {
+  "fushi_url": "https://chem.jiangnan.edu.cn/info/1129/9508.htm",
+  "attach": null,
+  "articles": [],
+  "channels": [
+   "https://chem.jiangnan.edu.cn/rcpy/yjspy.htm",
+   "https://chem.jiangnan.edu.cn/xsgz/tzgg.htm",
+   "https://chem.jiangnan.edu.cn/tzgg.htm"
+  ]
+ },
+ "ctc": {
+  "fushi_url": "https://ctc.jiangnan.edu.cn/info/1073/4672.htm",
+  "attach": null,
+  "articles": [],
+  "channels": [
+   "https://ctc.jiangnan.edu.cn/rcpy/yjsjy/xwsqd.htm",
+   "https://ctc.jiangnan.edu.cn/xwzx/tzgg.htm"
+  ]
+ },
+ "dtid": {
+  "fushi_url": "https://dtid.jiangnan.edu.cn/info/1038/1812.htm",
+  "attach": null,
+  "articles": [],
+  "channels": [
+   "https://dtid.jiangnan.edu.cn/zsxx/bkszs.htm",
+   "https://dtid.jiangnan.edu.cn/zsxx/yjszs.htm",
+   "https://dtid.jiangnan.edu.cn/zsxx/gjxszs.htm"
+  ]
+ },
+ "feet": {
+  "fushi_url": "https://feet.jiangnan.edu.cn/info/1050/1572.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "foodsci": {
+  "fushi_url": "https://foodsci.jiangnan.edu.cn/info/1172/18989.htm",
+  "attach": "https://foodsci.jiangnan.edu.cn/virtual_attach_file.vsb?afc=dUmU-8oRW7nmAVoWRL8MmG4U4v8LR-HDL8MVM8MkLl-PnNl0gihFp2hmCIa0UShfUSyaUYyaU8CZMR-YLmUPU8lsM7r2LRUPLmGsoRffMmnFozQ2nNLYnmQFLNL8oR9Jv2nto40XwbBTNZdTKqpXtq-YLR-Dbpt8bE2rbqoKbEklbEtDbbSFbqSMEH3rbQkMbCDrgjfNQmOevsfZ_5AEgDTJQty0Lz7sL1yPoRNZoSbw62g8c&oid=1654174193&tid=1172&nid=18989&e=.pdf",
+  "articles": [],
+  "channels": [
+   "https://foodsci.jiangnan.edu.cn/zsjy/zsxx.htm",
+   "https://foodsci.jiangnan.edu.cn/jyjx/yjsjx1.htm",
+   "https://foodsci.jiangnan.edu.cn/gjjjxcgjsb_yjs_1/gjjjxcgjsb_yjs_/cgsp.htm",
+   "https://foodsci.jiangnan.edu.cn/xstd/tzgg.htm"
+  ]
+ },
+ "foreign": {
+  "fushi_url": "https://foreign.jiangnan.edu.cn/info/1038/4289.htm",
+  "attach": "https://foreign.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962205303&wbfileid=FA25CD343B4FCB44ED697A0CD87EEDC0",
+  "articles": [],
+  "channels": [
+   "https://foreign.jiangnan.edu.cn/jyjx/yjsjx.htm",
+   "https://foreign.jiangnan.edu.cn/zsjy/bkszs.htm",
+   "https://foreign.jiangnan.edu.cn/zsjy/yjszs.htm",
+   "4294.htm"
+  ]
+ },
+ "ic": {
+  "fushi_url": "https://ic.jiangnan.edu.cn/info/1021/1805.htm",
+  "attach": "https://ic.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2048366425&wbfileid=465B6438481F9E06381C54129A6A0748",
+  "articles": [],
+  "channels": [
+   "https://ic.jiangnan.edu.cn/rcpy/yjspy.htm",
+   "https://ic.jiangnan.edu.cn/rcpy/yjszs.htm",
+   "https://ic.jiangnan.edu.cn/zsdt.htm"
+  ]
+ },
+ "im": {
+  "fushi_url": "https://im.jiangnan.edu.cn/info/1044/1946.htm",
+  "attach": "https://im.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2050167629&wbfileid=2837410AFEB14EC4D74BE6FC3FF5DD4A",
+  "articles": [],
+  "channels": [
+   "https://im.jiangnan.edu.cn/rcpy/yjsjy.htm",
+   "https://im.jiangnan.edu.cn/tzgg.htm"
+  ]
+ },
+ "iot": {
+  "fushi_url": "https://iot.jiangnan.edu.cn/info/1022/4664.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "law": {
+  "fushi_url": "https://law.jiangnan.edu.cn/info/1205/9500.htm",
+  "attach": "https://law.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1301003406&wbfileid=DCFDA95923E23F2A579FAFFF116F0C99",
+  "articles": [],
+  "channels": [
+   "https://law.jiangnan.edu.cn/jyjx/bkszs.htm",
+   "https://law.jiangnan.edu.cn/jyjx/yjszs.htm",
+   "https://law.jiangnan.edu.cn/index/yjszsgz.htm",
+   "https://law.jiangnan.edu.cn/jyjx/yjspy.htm"
+  ]
+ },
+ "marxism": {
+  "fushi_url": "https://marxism.jiangnan.edu.cn/info/1027/5801.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "mba": {
+  "fushi_url": "https://mba.jiangnan.edu.cn/info/1043/6404.htm",
+  "attach": "https://mba.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1389304046&wbfileid=333C6A2D6879A1B7D2BE70B66DD32240",
+  "articles": [],
+  "channels": [
+   "https://mba.jiangnan.edu.cn/zs/zsxx.htm",
+   "https://mba.jiangnan.edu.cn/zs/zsjz.htm"
+  ]
+ },
+ "renwen": {
+  "fushi_url": "https://renwen.jiangnan.edu.cn/info/1049/4602.htm",
+  "attach": "https://renwen.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2125676673&wbfileid=C9FE844696963947DD8D6602D862D051",
+  "articles": [],
+  "channels": [
+   "https://renwen.jiangnan.edu.cn/rcpy/yjsjy.htm",
+   "https://renwen.jiangnan.edu.cn/rcpy/yjsjy/zsgz.htm",
+   "https://renwen.jiangnan.edu.cn/xsgz/tzgg.htm",
+   "https://renwen.jiangnan.edu.cn/zsjy/zsjz.htm"
+  ]
+ },
+ "science": {
+  "fushi_url": "https://science.jiangnan.edu.cn/info/1030/10277.htm",
+  "attach": "https://science.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1301026744&wbfileid=F1597298F8F213A43AC36B70791A9315",
+  "articles": [
+   [
+    "",
+    "https://science.jiangnan.edu.cn/yjsjy/info/1030/10299.htm",
+    "数学与数据科学学院(原理学院）2026年硕士研究生建议录取名单"
+   ],
+   [
+    "",
+    "https://science.jiangnan.edu.cn/yjsjy/info/1030/10303.htm",
+    "光电信息与物理科学学院（原理学院）2026年硕士研究生建议录取名单"
+   ],
+   [
+    "",
+    "https://science.jiangnan.edu.cn/yjsjy/info/1030/10306.htm",
+    "2026年江南大学专业学位研究生卓越工程师培养项目（卓工专项）建议录取名单"
+   ],
+   [
+    "",
+    "https://science.jiangnan.edu.cn/yjsjy/info/1030/10336.htm",
+    "光电信息与物理科学学院（原理学院）2026年硕士研究生建议录取名单（第二批）"
+   ],
+   [
+    "",
+    "https://science.jiangnan.edu.cn/yjsjy/info/1030/10337.htm",
+    "数学与数据科学学院（原理学院）2026年硕士研究生调剂考生建议录取名单"
+   ]
+  ],
+  "channels": [
+   "https://science.jiangnan.edu.cn/bksjy/zsgz.htm",
+   "https://science.jiangnan.edu.cn/yjsjy/zsgz.htm"
+  ]
+ },
+ "see": {
+  "fushi_url": "https://see.jiangnan.edu.cn/info/1096/8257.htm",
+  "attach": "https://see.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1773515245&wbfileid=469C90801B0232D93D7AC52612D45223",
+  "articles": [],
+  "channels": [
+   "https://see.jiangnan.edu.cn/rcpy/yjsjy1/tzgg.htm",
+   "https://see.jiangnan.edu.cn/zsjy1/zsxx.htm",
+   "https://see.jiangnan.edu.cn/xsgz1/tzgg1.htm",
+   "https://see.jiangnan.edu.cn/xwdt/tzgg2.htm"
+  ]
+ },
+ "slshe": {
+  "fushi_url": "https://slshe.jiangnan.edu.cn/info/1098/7256.htm",
+  "attach": null,
+  "articles": [],
+  "channels": [
+   "https://slshe.jiangnan.edu.cn/rcpy/yjsjy/tzgg.htm",
+   "https://slshe.jiangnan.edu.cn/tzgg.htm"
+  ]
+ },
+ "sme": {
+  "fushi_url": "https://sme.jiangnan.edu.cn/info/1070/8198.htm",
+  "attach": "https://sme.jiangnan.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645332501&wbfileid=29E582A07565BAC7405C17E725E9D26D",
+  "articles": [],
+  "channels": [
+   "https://sme.jiangnan.edu.cn/rcpy/yjsjy.htm",
+   "https://sme.jiangnan.edu.cn/zsjy/bkzs1.htm",
+   "https://sme.jiangnan.edu.cn/zsjy/qrzsszs.htm",
+   "8197.htm"
+  ]
+ },
+ "sodcn": {
+  "fushi_url": "https://sodcn.jiangnan.edu.cn/info/1074/7474.htm",
+  "attach": null,
+  "articles": [],
+  "channels": [
+   "https://sodcn.jiangnan.edu.cn/jy/yjsjy.htm",
+   "https://sodcn.jiangnan.edu.cn/xw/tzgg.htm",
+   "https://sodcn.jiangnan.edu.cn/jy/yjsjy/zs.htm"
+  ]
+ },
+ "wxms": {
+  "fushi_url": "https://wxms.jiangnan.edu.cn/info/1023/9379.htm",
+  "attach": null,
+  "articles": [],
+  "error": "<HTTPError 404: 'Not Found'>"
+ }
+}

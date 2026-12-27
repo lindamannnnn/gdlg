@@ -1,0 +1,358 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "返回会计学院首页" [ref=e8] [cursor=pointer]:
+      - /url: /main.htm
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - list [ref=e13]:
+          - listitem [ref=e14]:
+            - link "旧版网站" [ref=e15] [cursor=pointer]:
+              - /url: https://kjxy.zuel.edu.cn/_t718/
+        - generic [ref=e18]:
+          - textbox "Search" [ref=e20]
+          - button "Submit" [ref=e22] [cursor=pointer]
+      - list [ref=e26]:
+        - listitem [ref=e27]:
+          - link "首页" [ref=e28] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/main.htm
+        - listitem [ref=e29]:
+          - link "学生发展" [ref=e30] [cursor=pointer]:
+            - /url: /15650/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "招生公告":
+                - /url: /15672/list.htm
+            - listitem:
+              - link "学生活动":
+                - /url: /15673/list.htm
+            - listitem:
+              - link "学生风采":
+                - /url: /xsfc/list.htm
+            - listitem:
+              - link "学生就业":
+                - /url: /15675/list.htm
+        - listitem [ref=e31]:
+          - link "学士学位" [ref=e32] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16198/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16198/list.htm
+            - listitem:
+              - link "教育动态":
+                - /url: /16199/list.htm
+            - listitem:
+              - link "专业介绍":
+                - /url: /16200/list.htm
+            - listitem:
+              - link "辅修双学位":
+                - /url: /16201/list.htm
+        - listitem [ref=e33]:
+          - link "专业学位" [ref=e34] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16205/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: https://kjxy.zuel.edu.cn/_t718/10165/list.htm
+            - listitem:
+              - link "专业学位硕士":
+                - /url: http://mpacc.zuel.edu.cn/
+            - listitem:
+              - link "专业学位博士":
+                - /url: http://mpacc.zuel.edu.cn/
+        - listitem [ref=e35]:
+          - link "学术学位" [ref=e36] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16202/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16202/list.htm
+            - listitem:
+              - link "学术学位硕士":
+                - /url: /16203/list.htm
+            - listitem:
+              - link "学术学位博士":
+                - /url: /16204/list.htm
+        - listitem [ref=e37]:
+          - link "师资与科研" [ref=e38] [cursor=pointer]:
+            - /url: /15651/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "在岗职工":
+                - /url: /zgzg/list.htm
+            - listitem:
+              - link "科研动态":
+                - /url: /16208/list.htm
+            - listitem:
+              - link "学术讲座":
+                - /url: /16209/list.htm
+            - listitem:
+              - link "科研机构":
+                - /url: /16207/list.htm
+            - listitem:
+              - link "《会计论坛》":
+                - /url: /16210/list.htm
+        - listitem [ref=e39]:
+          - link "校友与合作" [ref=e40] [cursor=pointer]:
+            - /url: /15654/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "校友新闻":
+                - /url: /16213/list.htm
+            - listitem:
+              - link "社会捐赠":
+                - /url: /16214/list.htm
+        - listitem [ref=e41]:
+          - link "产教融合" [ref=e42] [cursor=pointer]:
+            - /url: /15684/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "项目介绍":
+                - /url: /xmjs/list.htm
+            - listitem:
+              - link "公告通知":
+                - /url: /crgg/list.htm
+            - listitem:
+              - link "融合动态":
+                - /url: /rhdt/list.htm
+        - listitem [ref=e43]:
+          - link "党建文化" [ref=e44] [cursor=pointer]:
+            - /url: /15655/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "标杆院系":
+                - /url: /16215/list.htm
+            - listitem:
+              - link "支部风采":
+                - /url: /16216/list.htm
+        - listitem [ref=e45]:
+          - link "关于学院" [ref=e46] [cursor=pointer]:
+            - /url: /15656/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "院长寄语":
+                - /url: /16192/list.htm
+            - listitem:
+              - link "学院简介":
+                - /url: /16193/list.htm
+            - listitem:
+              - link "文化标识":
+                - /url: /16194/list.htm
+            - listitem:
+              - link "组织机构":
+                - /url: /16196/list.htm
+            - listitem:
+              - link "联系我们":
+                - /url: /16197/list.htm
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - heading "通知公告" [level=3] [ref=e54]
+      - generic [ref=e56]:
+        - link "首页" [ref=e57] [cursor=pointer]:
+          - /url: /main.htm
+        - generic [ref=e58]: /
+        - link "通知公告" [ref=e59] [cursor=pointer]:
+          - /url: /15661/list.htm
+    - generic [ref=e62]:
+      - heading "会计学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=e63]
+      - heading [level=2]
+      - generic [ref=e64]:
+        - paragraph [ref=e65]:
+          - text: 发布时间：2026-03-31
+          - generic [ref=e66]: 浏览次数：13844
+          - text: 文章来源：会计学院
+        - generic [ref=e67]:
+          - generic [ref=e68]: "分享至:"
+          - link "" [ref=e69] [cursor=pointer]:
+            - /url: "javascript:"
+          - link "" [ref=e70] [cursor=pointer]:
+            - /url: https://service.weibo.com/share/share.php?url=https%3A%2F%2Fkjxy.zuel.edu.cn%2F2026%2F0331%2Fc15661a426061%2Fpage.htm&title=%E4%BC%9A%E8%AE%A1%E5%AD%A6%E9%99%A22026%E5%B9%B4%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E5%A4%8D%E8%AF%95%E6%88%90%E7%BB%A9%E5%8F%8A%E6%8B%9F%E5%BD%95%E5%8F%96%E5%90%8D%E5%8D%95%E5%85%AC%E7%A4%BA&pic=https%3A%2F%2Fkjxy.zuel.edu.cn%2F_upload%2Ftpl%2F03%2F9f%2F927%2Ftemplate927%2Fimages%2Flogo.png&appkey=
+      - generic [ref=e71]:
+        - generic [ref=e73]:
+          - paragraph [ref=e74]: 各位考生：
+          - paragraph [ref=e75]:
+            - generic [ref=e76]: 按照教育部和学校2026年硕士研究生招生复试工作相关要求，经会计学院组织专家复试，学院研究生招生委员会会议审议，并报学校研究生院审核通过，现将我院2026年硕士研究生复试成绩及拟录取名单进行公示（具体复试成绩及拟录取信息见附件）。招生计划若有调整，请关注后续通知。
+          - paragraph [ref=e77]:
+            - generic [ref=e78]:
+              - text: 按照复试细则公布的总成绩计算方法，学术型硕士总成绩
+              - generic [ref=e79]: =初试成绩/5×70%+复试成绩×30%，专业型硕士总成绩=初试成绩/3×70%+复试成绩/2.2×30%。
+          - paragraph [ref=e80]:
+            - generic [ref=e81]:
+              - text: 请非全日制会计硕士考生在本拟录取名单发布后一周内提交定向培养合同（合同文本电子版见附件），个人和单位须签字盖章。定向合同请顺丰快递邮寄至武汉市洪山区南湖大道
+              - generic [ref=e82]: 182号文瀚楼东403，朱老师收，电话027-88387513。
+          - paragraph [ref=e83]:
+            - generic [ref=e84]: 公示时间：2026年3月31日-2026年4月7日
+          - paragraph [ref=e85]: 如有异议，请以书面形式实名提出申请并发送至相关邮箱：
+          - paragraph [ref=e86]:
+            - generic [ref=e87]:
+              - text: （学硕：
+              - generic [ref=e88]: kjxy-xsxw@zuel.edu.cn；专硕：kjxy-zyxw@zuel.edu.cn）
+          - paragraph
+          - paragraph [ref=e89]: 会计学院
+          - paragraph [ref=e90]:
+            - generic [ref=e91]: 2026年3月31日
+          - paragraph [ref=e92]:
+            - link "附件：非全日制硕士学位研究生定向培养协议.docx" [ref=e97] [cursor=pointer]:
+              - /url: /_upload/article/files/b9/74/42982d614a839bf3c00399efa5aa/992888b9-cd2b-494a-bbd6-fb4043e5d826.docx
+          - paragraph [ref=e98]:
+            - iframe [ref=e101]:
+              - generic [ref=f1e3]:
+                - generic [ref=f1e6]:
+                  - generic [ref=f1e7]:
+                    - button "切换侧栏" [ref=f1e8]
+                    - button "查找" [ref=f1e10]
+                    - generic [ref=f1e11]:
+                      - button "上一页" [disabled] [ref=f1e12]
+                      - button "下一页" [disabled] [ref=f1e14]
+                    - spinbutton "页面" [ref=f1e15]: "1"
+                    - generic [ref=f1e16]: / 1
+                  - generic [ref=f1e17]:
+                    - button "演示模式" [ref=f1e18]
+                    - button "打开" [ref=f1e19]
+                    - button "打印" [ref=f1e20]
+                    - link "当前在看" [ref=f1e21]:
+                      - /url: "#page=1&zoom=auto,-119,595"
+                    - button "工具" [ref=f1e23]
+                  - generic [ref=f1e24]:
+                    - generic [ref=f1e25]:
+                      - button "缩小" [ref=f1e26]
+                      - button "放大" [ref=f1e28]
+                    - combobox "缩放" [ref=f1e30]:
+                      - option "自动缩放" [selected]
+                      - option "实际大小"
+                      - option "适合页面"
+                      - option "适合页宽"
+                      - option "50%"
+                      - option "75%"
+                      - option "100%"
+                      - option "125%"
+                      - option "150%"
+                      - option "200%"
+                      - option "300%"
+                      - option "400%"
+                - list:
+                  - generic "转到第一页"
+                  - generic "转到最后一页"
+                  - generic "顺时针旋转"
+                  - generic "逆时针旋转"
+          - paragraph [ref=e102]
+          - paragraph [ref=e103]:
+            - iframe [ref=e104]:
+              - generic [ref=f2e3]:
+                - generic [ref=f2e6]:
+                  - generic [ref=f2e7]:
+                    - button "切换侧栏" [ref=f2e8]
+                    - button "查找" [ref=f2e10]
+                    - generic [ref=f2e11]:
+                      - button "上一页" [disabled] [ref=f2e12]
+                      - button "下一页" [ref=f2e14]
+                    - spinbutton "页面" [ref=f2e15]: "1"
+                    - generic [ref=f2e16]: / 11
+                  - generic [ref=f2e17]:
+                    - button "演示模式" [ref=f2e18]
+                    - button "打开" [ref=f2e19]
+                    - button "打印" [ref=f2e20]
+                    - link "当前在看" [ref=f2e21]:
+                      - /url: "#page=1&zoom=auto,-119,595"
+                    - button "工具" [ref=f2e23]
+                  - generic [ref=f2e24]:
+                    - generic [ref=f2e25]:
+                      - button "缩小" [ref=f2e26]
+                      - button "放大" [ref=f2e28]
+                    - combobox "缩放" [ref=f2e30]:
+                      - option "自动缩放" [selected]
+                      - option "实际大小"
+                      - option "适合页面"
+                      - option "适合页宽"
+                      - option "50%"
+                      - option "75%"
+                      - option "100%"
+                      - option "125%"
+                      - option "150%"
+                      - option "200%"
+                      - option "300%"
+                      - option "400%"
+                - list:
+                  - generic "转到第一页"
+                  - generic "转到最后一页"
+                  - generic "顺时针旋转"
+                  - generic "逆时针旋转"
+          - paragraph [ref=e105]
+        - generic [ref=e108]:
+          - generic: 上一篇：
+          - generic [ref=e109]: 无
+          - generic: 下一篇：
+          - generic [ref=e110]: 无
+  - generic [ref=e113]:
+    - generic [ref=e116]:
+      - paragraph [ref=e117]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号文瀚楼
+      - paragraph [ref=e118]: 邮编：430073
+      - paragraph [ref=e119]: 电话：027-88386515
+      - paragraph [ref=e120]: 邮箱：kjxy@zuel.edu.cn
+    - generic [ref=e121]:
+      - generic [ref=e122]:
+        - heading "服务指南" [level=3] [ref=e124]
+        - generic:
+          - paragraph [ref=e125]:
+            - link "学年论文" [ref=e126] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn/
+          - paragraph [ref=e127]:
+            - link "毕业实习" [ref=e128] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn:8080/
+          - paragraph [ref=e129]:
+            - link "教师维护" [ref=e130] [cursor=pointer]:
+              - /url: http://webplus.zuel.edu.cn/_web/_platform/_teacherHome/web/login.jsp
+          - paragraph [ref=e131]:
+            - link "毕业论文" [ref=e132] [cursor=pointer]:
+              - /url: http://zuel.co.cnki.net/
+          - paragraph [ref=e133]:
+            - link "下载中心" [ref=e134] [cursor=pointer]:
+              - /url: http://kjxy.zuel.edu.cn/cyxz/list.htm
+      - generic [ref=e135]:
+        - heading "友情链接" [level=3] [ref=e137]
+        - generic:
+          - paragraph [ref=e138]:
+            - link "中南财经政法大学" [ref=e139] [cursor=pointer]:
+              - /url: https://www.zuel.edu.cn/
+          - paragraph [ref=e140]:
+            - link "中国注册会计师协会" [ref=e141] [cursor=pointer]:
+              - /url: https://www.cicpa.org.cn/
+          - paragraph [ref=e142]:
+            - link "财政部会计准则委员会" [ref=e143] [cursor=pointer]:
+              - /url: https://www.casc.org.cn/
+          - paragraph [ref=e144]:
+            - link "北京大学光华管理学院" [ref=e145] [cursor=pointer]:
+              - /url: https://www.gsm.pku.edu.cn/index.htm
+          - paragraph [ref=e146]:
+            - link "厦门大学管理学院" [ref=e147] [cursor=pointer]:
+              - /url: https://sm.xmu.edu.cn/
+      - list [ref=e149]:
+        - listitem [ref=e150]:
+          - generic [ref=e153]:
+            - generic [ref=e154]: “中南大会计学院”
+            - generic [ref=e155]: 微信二维码
+        - listitem [ref=e156]:
+          - generic [ref=e159]:
+            - generic [ref=e160]: “政府会计PLUS”
+            - generic [ref=e161]: 微信二维码
+        - listitem [ref=e162]:
+          - generic [ref=e165]:
+            - generic [ref=e166]: “湖北省医疗保障改革发展研究院”
+            - generic [ref=e167]: 微信二维码
+        - listitem [ref=e168]:
+          - generic [ref=e171]:
+            - generic [ref=e172]: “中国会计史文博馆”
+            - generic [ref=e173]: 微信二维码
+        - listitem [ref=e174]:
+          - generic [ref=e177]:
+            - generic [ref=e178]: “会漾青年”
+            - generic [ref=e179]: 微信二维码

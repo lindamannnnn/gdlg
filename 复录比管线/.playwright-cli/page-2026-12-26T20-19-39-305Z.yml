@@ -1,0 +1,77 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e6]:
+    - generic [ref=f17e13]:
+      - textbox [ref=f17e15]
+      - button "Submit" [ref=f17e17] [cursor=pointer]
+    - list [ref=f17e27]:
+      - listitem [ref=f17e28]:
+        - link "首页" [ref=f17e29] [cursor=pointer]:
+          - /url: http://fyjjxy.zuel.edu.cn/main.htm
+      - listitem [ref=f17e30]:
+        - link "学院概况" [ref=f17e31] [cursor=pointer]:
+          - /url: /8066/list.htm
+      - listitem [ref=f17e32]:
+        - link "师资队伍" [ref=f17e33] [cursor=pointer]:
+          - /url: /8068/list.htm
+      - listitem [ref=f17e34]:
+        - link "本科生教育" [ref=f17e35] [cursor=pointer]:
+          - /url: /bksjy/list.htm
+      - listitem [ref=f17e36]:
+        - link "研究生教育" [ref=f17e37] [cursor=pointer]:
+          - /url: /12913/list.htm
+      - listitem [ref=f17e38]:
+        - link "科学研究" [ref=f17e39] [cursor=pointer]:
+          - /url: /12914/list.htm
+      - listitem [ref=f17e40]:
+        - link "国际交流" [ref=f17e41] [cursor=pointer]:
+          - /url: /12915/list.htm
+      - listitem [ref=f17e42]:
+        - link "学生天地" [ref=f17e43] [cursor=pointer]:
+          - /url: /8071/list.htm
+      - listitem [ref=f17e44]:
+        - link "招生就业" [ref=f17e45] [cursor=pointer]:
+          - /url: /8072/list.htm
+      - listitem [ref=f17e46]:
+        - link "基层党建" [ref=f17e47] [cursor=pointer]:
+          - /url: /12917/list.htm
+  - generic [ref=f17e51]:
+    - heading "法与经济学院2026年研究生（双硕士学位）招生复试成绩及拟录取名单公示" [level=1] [ref=f17e52]
+    - heading [level=2]
+    - paragraph [ref=f17e53]:
+      - text: 发布者：周紫高发布时间：2026-04-01
+      - generic [ref=f17e54]: 浏览次数：3251
+    - generic [ref=f17e57]:
+      - paragraph [ref=f17e58]: 按照教育部和学校2026硕士研究生招生复试工作要求，经法与经济学院组织专家复试，由学院研究生招生委员会审议通过，并报学校研究生院审核备案，现将我院2026年硕士研究生招生复试成绩及拟录取名单进行公示（详见附件）。
+      - paragraph [ref=f17e59]: 如有异议，可在公示期内以书面形式实名向法与经济学院（文澴楼627室）反映。
+      - paragraph [ref=f17e60]: 公示时间：4月1日-4月8日
+      - paragraph [ref=f17e61]: 监督邮箱：fyjj@zuelsur-les.com
+      - paragraph [ref=f17e62]: 联系电话：027-88385567
+      - paragraph [ref=f17e63]: 监督电话：027-88387279
+      - paragraph [ref=f17e64]
+      - paragraph [ref=f17e65]
+      - paragraph [ref=f17e66]: 中南财经政法大学罗马一大法与经济学院
+      - paragraph [ref=f17e67]: 2026年4月1日
+      - paragraph [ref=f17e68]:
+        - link "附件：中南财经政法大学罗马一大法与经济学院2026年研究生（双硕士学位）招生复试成绩及拟录取信息汇总表.pdf" [ref=f17e71] [cursor=pointer]:
+          - /url: /_upload/article/files/14/8a/09c8f7a2414dbb8f832639e5b5e9/211da469-ac37-45e4-8365-b47f01c1a796.pdf
+      - paragraph [ref=f17e72]
+  - generic [ref=f17e75]:
+    - generic [ref=f17e78]:
+      - paragraph [ref=f17e79]: 联系我们
+      - paragraph [ref=f17e81]: 地址：湖北省武汉市东湖高新技术开发区南湖大道182号
+      - paragraph [ref=f17e82]: 院办公室：027-88385507
+      - paragraph [ref=f17e83]
+    - generic [ref=f17e85]:
+      - generic "校内链接" [ref=f17e87] [cursor=pointer]
+      - generic "校外链接" [ref=f17e89] [cursor=pointer]
+      - generic "学术网站" [ref=f17e91] [cursor=pointer]
+  - generic [ref=f17e93]:
+    - paragraph [ref=f17e96]:
+      - generic [ref=f17e97]: Copyright © 中南财经政法大学罗马一大法与经济学院
+    - list [ref=f17e99]:
+      - listitem [ref=f17e100]:
+        - generic [ref=f17e101] [cursor=pointer]
+      - listitem [ref=f17e102]:
+        - generic [ref=f17e103] [cursor=pointer]
+      - listitem [ref=f17e104]:
+        - generic [ref=f17e105] [cursor=pointer]

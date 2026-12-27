@@ -1,0 +1,239 @@
+[
+ {
+  "sub": "chinese",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "yjsjy/zysz.htm",
+   "wjxz/yjsxz.htm",
+   "info/1111/10391.htm",
+   "info/1111/10401.htm",
+   "info/1111/10421.htm",
+   "info/1111/10431.htm"
+  ]
+ },
+ {
+  "sub": "sohac",
+  "home": true,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "wy",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "info/1029/13886.htm",
+   "tzgg.htm",
+   "index/zsxx.htm",
+   "info/1101/2094.htm",
+   "info/1101/13786.htm",
+   "info/1101/13246.htm"
+  ]
+ },
+ {
+  "sub": "fineart",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "jx/yjs/ssd.htm",
+   "zs/bkzs.htm",
+   "zs/ssyjszs.htm",
+   "zs/bsyjszs.htm",
+   "zs/lxszs.htm",
+   "http://www.nenu.edu.cn/"
+  ]
+ },
+ {
+  "sub": "ist",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "rcpy/yjs.htm",
+   "zsjy/zsxx.htm",
+   "zsjy/zsxx.htm",
+   "rcpy/yjs.htm",
+   "zsjy/zsxx.htm",
+   "zsjy/zsxx.htm"
+  ]
+ },
+ {
+  "sub": "pe",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "jyjx/yjsjy.htm",
+   "szdw/zrjs/yjsds/bssds.htm",
+   "jyjx/yjsjy.htm",
+   "info/3718/28365.htm",
+   "info/3728/26735.htm",
+   "info/3728/26675.htm"
+  ]
+ },
+ {
+  "sub": "hjxy",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "rcpy/yjspy1.htm",
+   "zszp/bkszs/zsdt.htm",
+   "zszp/bkszs/zsdt.htm",
+   "zszp/yjszs/zsdt.htm",
+   "zszp/lxszs/zsdt.htm",
+   "syaq/tzgg.htm"
+  ]
+ },
+ {
+  "sub": "bs",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "zsgz/bkszs/syptbkzyzs1.htm",
+   "zsgz/bkszs/syptbkzyzs1.htm",
+   "zsgz/zyxwzs/MBA.htm",
+   "zsgz/xssszs/sysszszy_tdxl1.htm",
+   "zsgz/bszs/sybszszy1.htm",
+   "jzyg/yjsds.htm"
+  ]
+ },
+ {
+  "sub": "psy",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "zsjy.htm",
+   "rcpy/yjspy.htm",
+   "http://zsb.nenu.edu.cn/",
+   "zsjy/yjszs.htm",
+   "https://iso.nenu.edu.cn/",
+   "gjjl/xwtz.htm"
+  ]
+ },
+ {
+  "sub": "jyxb",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "marxism",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "yjsjy/zysz/ssyjs_1.htm",
+   "info/1079/8004.htm",
+   "info/1079/7894.htm",
+   "info/1079/7744.htm"
+  ]
+ },
+ {
+  "sub": "zf",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "info/1064/10928.htm",
+   "info/1063/10948.htm",
+   "info/1063/10718.htm"
+  ]
+ },
+ {
+  "sub": "math",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "yjsjy/dbgs.htm",
+   "bksjy/zsjy.htm",
+   "yjsjy/zysz.htm",
+   "yjsjy/zsjy.htm",
+   "index/zs.htm",
+   "info/1010/18392.htm"
+  ]
+ },
+ {
+  "sub": "phy",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "chem",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "rcpy/yjs.htm",
+   "xsgz/tzgg.htm",
+   "info/1042/8003.htm",
+   "info/1042/7823.htm",
+   "info/1042/7753.htm",
+   "info/1042/7743.htm"
+  ]
+ },
+ {
+  "sub": "bio",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "geo",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "jyjx1/yjsjy/zysz.htm",
+   "xsgz/xstz.htm",
+   "info/1086/13695.htm",
+   "info/1086/13685.htm",
+   "info/1104/14045.htm",
+   "info/1103/13965.htm"
+  ]
+ },
+ {
+  "sub": "media",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "music",
+  "home": true,
+  "hits": [],
+  "lists": [
+   "bksjy/tzgg.htm",
+   "yjsjy.htm",
+   "yjsjy/yjsds.htm",
+   "xsgz/tzgg.htm",
+   "info/1104/8388.htm",
+   "info/1104/8318.htm"
+  ]
+ },
+ {
+  "sub": "guoji",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "gjhj",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "tiyu",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "lskx",
+  "home": false,
+  "hits": [],
+  "lists": []
+ },
+ {
+  "sub": "jykx",
+  "home": false,
+  "hits": [],
+  "lists": []
+ }
+]

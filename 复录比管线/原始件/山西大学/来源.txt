@@ -1,0 +1,5 @@
+https://yjszsw.sxu.edu.cn/sszs/7ed30a2f81b342e1900baa535ec78236.htm | 拟录取名单公示页 | 2026-04-04
+https://yjszsw.sxu.edu.cn/docs/2026-03/afcfd9c817c3407fa48a45d8929ca9fb.pdf | 一志愿复试名单.pdf | 3045行
+https://yjszsw.sxu.edu.cn/docs/2026-04/57b6d19bd33948d5a5ca392067e22f55.pdf | 拟录取名单.pdf(一志愿)
+https://yjszsw.sxu.edu.cn/docs/2026-04/2c581d67d8834fae96dab21b40227981.pdf | 拟录取名单(二).pdf | 含一志愿递补+调剂一二批次
+[runner] mig 0140 rows=142

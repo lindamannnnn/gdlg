@@ -1,0 +1,112 @@
+- generic [active] [ref=f28e1]:
+  - generic [ref=f28e2]:
+    - generic [ref=f28e5]:
+      - link "返回统计与数学学院首页" [ref=f28e8] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f28e10]:
+        - list [ref=f28e12]:
+          - listitem [ref=f28e13]:
+            - link "中文网" [ref=f28e14] [cursor=pointer]:
+              - /url: http://tsxy.zuel.edu.cn
+          - listitem [ref=f28e15]:
+            - link "英文网" [ref=f28e16] [cursor=pointer]:
+              - /url: http://infoschool.znufe.edu.cn/English/index.asp
+          - listitem [ref=f28e17]:
+            - link "旧版" [ref=f28e18] [cursor=pointer]:
+              - /url: http://tsxy.zuel.edu.cn/_t409
+          - listitem [ref=f28e19]:
+            - link "书记、院长信箱" [ref=f28e20] [cursor=pointer]:
+              - /url: /19167/list.htm
+        - generic [ref=f28e23]:
+          - textbox "请输入关键字" [ref=f28e25]
+          - button "Submit" [ref=f28e27] [cursor=pointer]
+    - list [ref=f28e32]:
+      - listitem [ref=f28e33]:
+        - link "首页" [ref=f28e34] [cursor=pointer]:
+          - /url: http://tsxy.zuel.edu.cn/main.htm
+      - listitem [ref=f28e35]:
+        - link "学院概况" [ref=f28e36] [cursor=pointer]:
+          - /url: /4791/list.htm
+      - listitem [ref=f28e37]:
+        - link "师资队伍" [ref=f28e38] [cursor=pointer]:
+          - /url: /szll/list.htm
+      - listitem [ref=f28e39]:
+        - link "本科生培养" [ref=f28e40] [cursor=pointer]:
+          - /url: /4793/list.htm
+      - listitem [ref=f28e41]:
+        - link "研究生教育" [ref=f28e42] [cursor=pointer]:
+          - /url: /4794/list.htm
+      - listitem [ref=f28e43]:
+        - link "科学研究" [ref=f28e44] [cursor=pointer]:
+          - /url: /4795/list.htm
+      - listitem [ref=f28e45]:
+        - link "校友工作" [ref=f28e46] [cursor=pointer]:
+          - /url: /16112/list.htm
+      - listitem [ref=f28e47]:
+        - link "预科教育中心" [ref=f28e48] [cursor=pointer]:
+          - /url: /cyxz/list.htm
+      - listitem [ref=f28e49]:
+        - link "社会服务" [ref=f28e50] [cursor=pointer]:
+          - /url: /shfw/list.htm
+  - generic [ref=f28e55]:
+    - generic [ref=f28e56]:
+      - heading "通知公告" [level=3] [ref=f28e58]
+      - generic [ref=f28e60]:
+        - generic:
+          - list
+    - generic [ref=f28e61]:
+      - list [ref=f28e63]:
+        - listitem [ref=f28e64]:
+          - text: 当前位置：
+          - link "首页" [ref=f28e65] [cursor=pointer]:
+            - /url: /main.htm
+          - link "通知公告" [ref=f28e67] [cursor=pointer]:
+            - /url: /4801/list.htm
+        - listitem [ref=f28e68]:
+          - heading "通知公告" [level=2] [ref=f28e69]
+      - generic [ref=f28e70]:
+        - heading "中南财经政法大学统计与数学学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f28e71]
+        - heading [level=2]
+        - paragraph [ref=f28e72]:
+          - text: 发布者：杜中敏发布时间：2026-03-31
+          - generic [ref=f28e73]: 浏览次数：10318
+        - generic [ref=f28e76]:
+          - paragraph [ref=f28e77]: 各位考生：
+          - paragraph [ref=f28e78]:
+            - generic [ref=f28e79]: 按照教育部和中南财经政法大学202
+            - text: 6年硕士研究生招生复试相关工作要求，经统计与数学学院组织专家复试，学院研究生招生委员会
+            - generic [ref=f28e80]: 审议，并报学校研究生院审核通过，现将我院202
+            - text: 6年硕士研究生复试成绩及拟录取名单进行公示（详见附件）。
+          - paragraph [ref=f28e81]:
+            - generic [ref=f28e82]: 公示时间：202
+            - text: 6年3月31
+            - generic [ref=f28e83]: 日-202
+            - text: "6"
+            - generic [ref=f28e84]: 年4月
+            - text: 7日
+          - paragraph [ref=f28e85]:
+            - text: 如有异议，请在公示期内以书面形式向统计与数学学院研究生工作办公室（
+            - generic [ref=f28e86]: 创新创业大楼A座635
+            - text: 室）反映。
+          - paragraph [ref=f28e87]:
+            - generic [ref=f28e88]: 联系电话：027-88385259
+          - paragraph [ref=f28e89]:
+            - generic [ref=f28e90]: 电子邮箱：zueltsyb@163.com
+          - paragraph [ref=f28e91]:
+            - link "统计与数学学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f28e95] [cursor=pointer]:
+              - /url: /_upload/article/files/2a/8e/cfe57b02413fa0a5af396cb13ead/d8fe81e7-c0c5-403d-95e7-4d407beb6abe.pdf
+          - paragraph [ref=f28e96]
+          - paragraph [ref=f28e97]: 统计与数学学院
+          - paragraph [ref=f28e98]: 2026年3月31日
+          - paragraph [ref=f28e99]
+  - generic [ref=f28e102]:
+    - generic [ref=f28e103]:
+      - paragraph [ref=f28e104]: 地址：湖北省武汉市东湖高新技术开发区南湖大道182号院办公室：027-88385285
+      - paragraph [ref=f28e105]: 电话：（意见反映）027-88385389邮箱：（意见反映）tjysxxy@zuel.edu.cn
+      - paragraph [ref=f28e106]:
+        - text: Copyright© 中南财经政法大学统计与数学学院 All rights reserved
+        - link "后台管理" [ref=f28e108] [cursor=pointer]:
+          - /url: http://webplus.zuel.edu.cn
+    - list [ref=f28e110]:
+      - listitem [ref=f28e111]
+      - listitem [ref=f28e115]

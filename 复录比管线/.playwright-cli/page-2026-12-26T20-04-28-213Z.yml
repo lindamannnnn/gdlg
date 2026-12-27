@@ -1,0 +1,7 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e4]: 提示：无效的文章参数！(02)
+  - generic [ref=f1e5]:
+    - link "首页" [ref=f1e7] [cursor=pointer]:
+      - /url: "#"
+    - link "关闭此页" [ref=f1e9] [cursor=pointer]:
+      - /url: "#"

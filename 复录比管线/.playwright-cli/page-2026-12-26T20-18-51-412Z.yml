@@ -1,0 +1,313 @@
+- generic [active] [ref=f15e1]:
+  - generic [ref=f15e4]:
+    - list [ref=f15e7]:
+      - listitem [ref=f15e8]:
+        - link "网站首页" [ref=f15e9] [cursor=pointer]:
+          - /url: http://law.zuel.edu.cn/main.htm
+      - listitem [ref=f15e10]:
+        - link "学院概况" [ref=f15e11] [cursor=pointer]:
+          - /url: /xygk/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学院简介":
+              - /url: /xyjj/list.htm
+          - listitem:
+            - link "院长致辞":
+              - /url: /yzzc/list.htm
+          - listitem:
+            - link "历任领导":
+              - /url: /lrld/list.htm
+          - listitem:
+            - link "现任领导":
+              - /url: /xrld/list.htm
+          - listitem:
+            - link "学术机构":
+              - /url: /xsjg/list.htm
+            - emphasis
+          - listitem:
+            - link "教研机构":
+              - /url: /jyjg/list.htm
+          - listitem:
+            - link "行政机构":
+              - /url: /xzjg/list.htm
+          - listitem:
+            - link "基地平台":
+              - /url: /jdpt/list.htm
+      - listitem [ref=f15e12]:
+        - link "学院新闻" [ref=f15e13] [cursor=pointer]:
+          - /url: http://law.zuel.edu.cn/zhxw/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "综合新闻":
+              - /url: /zhxw/list.htm
+          - listitem:
+            - link "学院公告":
+              - /url: /xygg_16281/list.htm
+          - listitem:
+            - link "讲座预告":
+              - /url: /jzyg_16305/list.htm
+      - listitem [ref=f15e14]:
+        - link "党群动态" [ref=f15e15] [cursor=pointer]:
+          - /url: /dqdt/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学院党建":
+              - /url: /xydj/list.htm
+          - listitem:
+            - link "教工支部":
+              - /url: /jgzb/list.htm
+          - listitem:
+            - link "学生支部":
+              - /url: /xszb/list.htm
+          - listitem:
+            - link "工会活动":
+              - /url: /ghhd/list.htm
+      - listitem [ref=f15e16]:
+        - link "师资队伍" [ref=f15e17] [cursor=pointer]:
+          - /url: /szdw/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学院教师":
+              - /url: /xyjs/list.htm
+            - emphasis
+          - listitem:
+            - link "导师目录":
+              - /url: /dsml/list.htm
+          - listitem:
+            - link "专职博后":
+              - /url: /zzbh/list.htm
+          - listitem:
+            - link "外聘专家":
+              - /url: /wpzj/list.htm
+          - listitem:
+            - link "行业博导":
+              - /url: /xybd/list.htm
+          - listitem:
+            - link "荣休教师":
+              - /url: /17039/list.htm
+          - listitem:
+            - link "永远怀念":
+              - /url: /yydhn/list.htm
+    - link "返回法学院首页" [ref=f15e20] [cursor=pointer]:
+      - /url: /main.htm
+    - list [ref=f15e23]:
+      - listitem [ref=f15e24]:
+        - link "人才培养" [ref=f15e25] [cursor=pointer]:
+          - /url: /rcpy/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "本科生":
+              - /url: /bks/list.htm
+            - emphasis
+          - listitem:
+            - link "研究生":
+              - /url: /yjs/list.htm
+            - emphasis
+      - listitem [ref=f15e26]:
+        - link "学术教科" [ref=f15e27] [cursor=pointer]:
+          - /url: /xsjk/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "科研动态":
+              - /url: /kydt/list.htm
+          - listitem:
+            - link "科研成果":
+              - /url: /kycg/list.htm
+          - listitem:
+            - link "获奖成果":
+              - /url: /hjcg/list.htm
+          - listitem:
+            - link "科研立项":
+              - /url: /kylx/list.htm
+          - listitem:
+            - link "业务流程":
+              - /url: /ywlc/list.htm
+      - listitem [ref=f15e28]:
+        - link "学生工作" [ref=f15e29] [cursor=pointer]:
+          - /url: /xsgz/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学习发展":
+              - /url: /xxfz/list.htm
+          - listitem:
+            - link "团学活动":
+              - /url: /txhd/list.htm
+          - listitem:
+            - link "就业指导":
+              - /url: /jyzd/list.htm
+          - listitem:
+            - link "学习榜样":
+              - /url: /xzby/list.htm
+          - listitem:
+            - link "学工队伍":
+              - /url: /xgdw/list.htm
+          - listitem:
+            - link "研工队伍":
+              - /url: /17038/list.htm
+          - listitem:
+            - link "社会奖助":
+              - /url: /shjz/list.htm
+      - listitem [ref=f15e30]:
+        - link "国际交流" [ref=f15e31] [cursor=pointer]:
+          - /url: /gjjl/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "交流动态":
+              - /url: /jldt_16298/list.htm
+          - listitem:
+            - link "国际合作":
+              - /url: /gjhz/list.htm
+          - listitem:
+            - link "来华留学":
+              - /url: /lhlx/list.htm
+          - listitem:
+            - link "相关文件":
+              - /url: /xgwj/list.htm
+      - listitem [ref=f15e32]:
+        - link "校友工作" [ref=f15e33] [cursor=pointer]:
+          - /url: /xygz_16262/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "校友活动":
+              - /url: /xyhd/list.htm
+          - listitem:
+            - link "校友驿站":
+              - /url: /xyyz/list.htm
+          - listitem:
+            - link "校友映像":
+              - /url: /xyyx/list.htm
+          - listitem:
+            - link "班级风采":
+              - /url: /bjfc/list.htm
+          - listitem:
+            - link "本科班级":
+              - /url: /bkbj/list.htm
+          - listitem:
+            - link "硕士班级":
+              - /url: /ssbj/list.htm
+          - listitem:
+            - link "博士班级":
+              - /url: /bsbj/list.htm
+    - generic [ref=f15e34]:
+      - generic [ref=f15e35]:
+        - link "书记、院长信箱" [ref=f15e36] [cursor=pointer]:
+          - /url: /sjwyzxx/list.htm
+        - link "English" [ref=f15e38] [cursor=pointer]:
+          - /url: http://law.zuel.edu.cn/law_en/
+      - generic [ref=f15e42]:
+        - generic:
+          - textbox "请输入关键词..."
+        - button "Submit" [ref=f15e44] [cursor=pointer]
+      - link "学校主页" [ref=f15e47] [cursor=pointer]:
+        - /url: http://www.zuel.edu.cn/
+  - generic [ref=f15e53]:
+    - generic:
+      - generic:
+        - list [ref=f15e54]:
+          - listitem [ref=f15e55] [cursor=pointer]:
+            - link "分享" [ref=f15e57]:
+              - /url: javascript:void(0)
+        - generic [ref=f15e58]:
+          - generic [ref=f15e59] [cursor=pointer]
+          - generic [ref=f15e60] [cursor=pointer]
+          - generic [ref=f15e61] [cursor=pointer]
+          - generic [ref=f15e62] [cursor=pointer]
+    - generic [ref=f15e63]:
+      - heading "中南财经政法大学法学院（法律专业学位教育中心）2026年硕士研究生入学考试补录公示（二）" [level=1] [ref=f15e64]
+      - heading [level=2]
+      - paragraph [ref=f15e65]: 发布者：胡颜发布时间：2026-04-08
+      - generic [ref=f15e68]:
+        - paragraph
+        - paragraph [ref=f15e69]: 各位考生：
+        - paragraph [ref=f15e70]: 根据学校最新下达的招生计划，我院新增4个全日制专业型硕士（非专项）招生指标。
+        - paragraph [ref=f15e71]: 经学院研究生招生委员会讨论研究，根据招生考试总成绩由高到低排序依次补录，现将追加拟录取名单予以公示（详见附件）。公示期为2026年4月8日-2026年4月14日。如有异议，请在公示期内以书面形式实名向法学院研究生培育办公室（文湛楼315）反映。
+        - paragraph [ref=f15e72]: 联系电话：027-88386959
+        - paragraph [ref=f15e73]:
+          - link "附件：中南财经政法大学法学院（法律专业学位教育中心）2026年专业型硕士研究生入学考试拟录取信息汇总表（补录）.pdf" [ref=f15e75] [cursor=pointer]:
+            - /url: /_upload/article/files/97/d5/50c2910f4631b8a555d4fb5eaad8/75e0f10c-71c6-4eb0-b59b-efe09f66b738.pdf
+        - paragraph [ref=f15e76]
+        - paragraph [ref=f15e77]: 法学院（法律专业学位教育中心）
+        - paragraph [ref=f15e78]: 2026年4月8日
+        - paragraph [ref=f15e79]
+        - paragraph [ref=f15e80]
+        - paragraph [ref=f15e81]
+  - generic [ref=f15e84]:
+    - generic [ref=f15e87]:
+      - generic [ref=f15e88]:
+        - generic [ref=f15e89]: 意见反馈
+        - generic [ref=f15e90]:
+          - paragraph [ref=f15e91]:
+            - generic [ref=f15e92]: 联系电话
+            - text: 027-88386061
+          - paragraph [ref=f15e93]:
+            - generic [ref=f15e94]: 联系邮箱
+            - text: yjfkfxy@zuel.edu.cn
+          - paragraph [ref=f15e95]:
+            - generic [ref=f15e96]: 联系地址
+            - text: 湖北省武汉市东湖新技术开发区南湖大道182号
+      - generic [ref=f15e97]:
+        - generic [ref=f15e98]: 院内科研所
+        - generic [ref=f15e99]:
+          - paragraph [ref=f15e100]:
+            - link "基层法治研究所" [ref=f15e101] [cursor=pointer]:
+              - /url: https://jcfzw.zuel.edu.cn/
+          - paragraph [ref=f15e102]:
+            - link "法律文化研究院" [ref=f15e103] [cursor=pointer]:
+              - /url: https://flwh.zuel.edu.cn/flwhyjy/about-1.html
+          - paragraph [ref=f15e104]:
+            - link "环境资源法研究所" [ref=f15e105] [cursor=pointer]:
+              - /url: https://enlaw.zuel.edu.cn/hjf_gywm/About-652.html
+      - generic [ref=f15e106]:
+        - generic [ref=f15e107]: 快速链接
+        - generic [ref=f15e108]:
+          - paragraph [ref=f15e109]:
+            - link "法律培训学院" [ref=f15e110] [cursor=pointer]:
+              - /url: http://law.zuel.edu.cn/lsygzxy/main.htm
+          - paragraph [ref=f15e111]:
+            - link "法学图书馆" [ref=f15e112] [cursor=pointer]:
+              - /url: http://fxylib.zuel.edu.cn/
+          - paragraph [ref=f15e113]:
+            - link "法学实验教学中心" [ref=f15e114] [cursor=pointer]:
+              - /url: http://fxsyzx.zuel.edu.cn/
+    - generic [ref=f15e115]:
+      - paragraph [ref=f15e117]: 版权所有 © 中南财经政法大学法学院
+      - list [ref=f15e119]:
+        - listitem [ref=f15e120]:
+          - link "网站首页" [ref=f15e121] [cursor=pointer]:
+            - /url: http://law.zuel.edu.cn/main.htm
+        - listitem [ref=f15e122]:
+          - link "学院概况" [ref=f15e123] [cursor=pointer]:
+            - /url: /xygk/list.htm
+        - listitem [ref=f15e124]:
+          - link "师资队伍" [ref=f15e125] [cursor=pointer]:
+            - /url: /szdw/list.htm
+        - listitem [ref=f15e126]:
+          - link "学院新闻" [ref=f15e127] [cursor=pointer]:
+            - /url: http://law.zuel.edu.cn/zhxw/list.htm
+        - listitem [ref=f15e128]:
+          - link "党群动态" [ref=f15e129] [cursor=pointer]:
+            - /url: /dqdt/list.htm
+        - listitem [ref=f15e130]:
+          - link "人才培养" [ref=f15e131] [cursor=pointer]:
+            - /url: /rcpy/list.htm
+        - listitem [ref=f15e132]:
+          - link "学术教科" [ref=f15e133] [cursor=pointer]:
+            - /url: /xsjk/list.htm
+        - listitem [ref=f15e134]:
+          - link "学生工作" [ref=f15e135] [cursor=pointer]:
+            - /url: /xsgz/list.htm
+        - listitem [ref=f15e136]:
+          - link "国际交流" [ref=f15e137] [cursor=pointer]:
+            - /url: /gjjl/list.htm
+        - listitem [ref=f15e138]:
+          - link "校友工作" [ref=f15e139] [cursor=pointer]:
+            - /url: /xygz_16262/list.htm

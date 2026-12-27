@@ -1,0 +1,10 @@
+[     310ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://xwcb.zuel.edu.cn/favicon.ico:1
+[     560ms] [LOG] JQMIGRATE: Migrate is installed with logging active, version 3.4.1 @ https://xwcb.zuel.edu.cn/_js/jquery/3.6.4/jquery-migrate-3.4.1.js:104
+[     624ms] [WARNING] The provided value 'moz-chunked-arraybuffer' is not a valid enum value of type XMLHttpRequestResponseType. @ https://xwcb.zuel.edu.cn/_js/_portletPlugs/swfPlayer/pdfjs/build/pdf.js:6211
+[     730ms] TypeError: Cannot read properties of undefined (reading 'msie')
+    at https://xwcb.zuel.edu.cn/_js/_portletPlugs/swfPlayer/flexpaper2/jquery.extensions.min.js:223:30
+    at https://xwcb.zuel.edu.cn/_js/_portletPlugs/swfPlayer/flexpaper2/jquery.extensions.min.js:240:245
+[     767ms] [WARNING] JQMIGRATE: jQuery.fn.hover() is deprecated @ https://xwcb.zuel.edu.cn/_js/jquery/3.6.4/jquery-migrate-3.4.1.js:136
+[     771ms] [WARNING] JQMIGRATE: jQuery.fn.mouseleave() event shorthand is deprecated @ https://xwcb.zuel.edu.cn/_js/jquery/3.6.4/jquery-migrate-3.4.1.js:136
+[     944ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://www.chromium.org/developers/design-documents/create-amazing-password-forms) %o @ https://xwcb.zuel.edu.cn/_js/_portletPlugs/swfPlayer/pdfjs22228/web/viewer.html?file=/_upload/article/files/80/5c/b28545414580896a11a8237febd4/6985bf5d-7587-4b41-8747-e7dfb0d53a6f.pdf:1
+[    1686ms] [LOG] PDF 79a4ed61445545b48dc373a582a412e8 [1.7 - / WPS 表格] (PDF.js: 2.2.228) @ https://xwcb.zuel.edu.cn/_js/_portletPlugs/swfPlayer/pdfjs22228/web/viewer.js:1435

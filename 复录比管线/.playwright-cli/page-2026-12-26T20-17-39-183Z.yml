@@ -1,0 +1,89 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e4]:
+    - link "返回财政税务学院首页" [ref=f11e7] [cursor=pointer]:
+      - /url: /main.htm
+    - generic [ref=f11e10]:
+      - table [ref=f11e14]:
+        - rowgroup [ref=f11e15]:
+          - row [ref=f11e16]:
+            - cell
+            - cell [ref=f11e17]:
+              - button "Submit" [ref=f11e18] [cursor=pointer]
+      - list [ref=f11e20]:
+        - listitem [ref=f11e21]:
+          - link:
+            - /url: /7094/list.htm
+  - generic [ref=f11e23]:
+    - generic:
+      - generic:
+        - list:
+          - listitem [ref=f11e24]:
+            - link "首页" [ref=f11e25] [cursor=pointer]:
+              - /url: http://csxy.zuel.edu.cn/main.htm
+          - listitem [ref=f11e26]:
+            - link "财税概况" [ref=f11e27] [cursor=pointer]:
+              - /url: /7096/list.htm
+          - listitem [ref=f11e28]:
+            - link "学者研究" [ref=f11e29] [cursor=pointer]:
+              - /url: /7097/list.htm
+          - listitem [ref=f11e30]:
+            - link "教学项目" [ref=f11e31] [cursor=pointer]:
+              - /url: /7098/list.htm
+          - listitem [ref=f11e32]:
+            - link "国际交流" [ref=f11e33] [cursor=pointer]:
+              - /url: /7099/list.htm
+          - listitem [ref=f11e34]:
+            - link "基层党建" [ref=f11e35] [cursor=pointer]:
+              - /url: /7101/list.htm
+          - listitem [ref=f11e36]:
+            - link "高端培训" [ref=f11e37] [cursor=pointer]:
+              - /url: http://csxy.zuel.edu.cn/gdpx/
+          - listitem [ref=f11e38]:
+            - link "校友之家" [ref=f11e39] [cursor=pointer]:
+              - /url: /7102/list.htm
+          - listitem [ref=f11e40]:
+            - link "书记/院长信箱" [ref=f11e41] [cursor=pointer]:
+              - /url: /7100/list.htm
+  - generic [ref=f11e47]:
+    - generic [ref=f11e48]:
+      - heading "通知公告" [level=3] [ref=f11e50]
+      - list [ref=f11e55]:
+        - listitem [ref=f11e56]:
+          - link "通知公告" [ref=f11e57] [cursor=pointer]:
+            - /url: /7103/list.htm
+        - listitem [ref=f11e60]:
+          - link "学院新闻" [ref=f11e61] [cursor=pointer]:
+            - /url: /7104/list.htm
+        - listitem [ref=f11e64]:
+          - link "学者观点" [ref=f11e65] [cursor=pointer]:
+            - /url: /7105/list.htm
+        - listitem [ref=f11e68]:
+          - link "学术讲座" [ref=f11e69] [cursor=pointer]:
+            - /url: /7106/list.htm
+        - listitem [ref=f11e72]:
+          - link "学子风采" [ref=f11e73] [cursor=pointer]:
+            - /url: /7107/list.htm
+    - generic [ref=f11e76]:
+      - heading "关于追加2026年硕士研究生招生指标及拟录取名单的公示" [level=1] [ref=f11e77]
+      - heading [level=2]
+      - paragraph [ref=f11e78]:
+        - text: 发布者：陈三攀发布时间：2026-04-07
+        - generic [ref=f11e79]: 浏览次数：3296
+      - generic [ref=f11e82]:
+        - paragraph [ref=f11e83]: 各位考生：
+        - paragraph [ref=f11e84]: 根据学校最新下达的招生计划，我院新增2个全日制专业型硕士（非专项）招生指标。
+        - paragraph [ref=f11e85]: 经学院研究生招生委员会讨论研究，根据招生考试总成绩由高到低排序依次补录，现将追加拟录取名单予以公示（详见附件）。公示期为2026年4月7日-2026年4月13日。对拟录取名单有异议者，请在公示期内以书面形式实名向财政税务学院人才培养与学科建设办公室（文泉楼北楼404）反映。
+        - paragraph [ref=f11e86]
+        - paragraph [ref=f11e87]: 此公示名单为上报学校研究生院审核的建议录取名单，最终录取结果以学校研究生院正式发布为准。
+        - paragraph [ref=f11e88]: 咨询联系电话：027-88386486（非节假日）
+        - paragraph [ref=f11e89]: 纪委监督电话：027-88386537（非节假日）
+        - paragraph [ref=f11e90]
+        - paragraph [ref=f11e91]:
+          - generic [ref=f11e92]:
+            - text: 附件：
+            - link "财政税务学院2026年硕士研究生招生追加拟录取名单公示.pdf" [ref=f11e94] [cursor=pointer]:
+              - /url: /_upload/article/files/2d/db/6518757947bab4539b6b3db0a87d/49510c9d-5cc3-4120-82a7-0febcaa25393.pdf
+        - paragraph [ref=f11e95]
+        - paragraph [ref=f11e96]: 中南财经政法大学财政税务学院
+        - paragraph [ref=f11e97]: 2026年4月7日
+  - paragraph [ref=f11e102]: 版权所有:中南财经政法大学财政税务学院Add:中南财经政法大学南湖校区文泉楼Tel:027-88386537Fax:027-88386537ZIP:430073

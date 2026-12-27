@@ -1,0 +1,1112 @@
+﻿<!DOCTYPE html>
+<html class="no-js"><head>
+
+
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<title>河南大学文学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="河南大学文学院">
+<META Name="keywords" Content="河南大学文学院" />
+
+<meta name="description" content="">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="skin/css/amazeui.min.css" rel="stylesheet">
+<link href="skin/css/app.css" rel="stylesheet">
+<link href="skin/css/index.css" rel="stylesheet">
+
+<!-- 读书 -->
+<link href="skin/css/assets.css" rel="stylesheet">
+<link href="skin/css/styleds.css" rel="stylesheet">
+<link id="skin_css" href="skin/css/default.css" rel="stylesheet">
+<script type="text/javascript" src="skin/js/assets.min.js"></script>
+<!-- 读书结束 -->
+<link href="skin/css/animate.min.css" rel="stylesheet" type="text/css">
+<link href="skin/css/global.css" rel="stylesheet" type="text/css">
+<link href="skin/css/style.css" rel="stylesheet" type="text/css">
+
+<script type="text/javascript" src="skin/js/wow.js"></script>
+<script type="text/javascript" src="skin/js/main.js"></script> <!-- 文学院介绍-->
+<script src="skin/js/amazeui.min.js"></script>
+<script src="skin/js/jquery.superslide.js"></script>
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e7a475153535742000400014156 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1340482082)</script>
+</head>
+<body>
+<!--[if lte IE 9]>
+<p class="browsehappy">你正在使用<strong>过时</strong>的浏览器，Amaze UI 暂不支持。 请 <a href="" target="_blank">升级浏览器</a>
+    以获得更好的体验！</p>
+<![endif]--> 
+
+<!-- 代码区 --> 
+
+<div class="head">
+  <div class="jz"> 
+  <div class="wow bounceInDown" id="search" style="top: 50px; right: 20px; color: rgb(255, 255, 255); position: absolute;">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu0 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu0 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+        
+      <input placeholder="请输入搜索内容" class="skw" size="12" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit" />
+      <input name="submit" type="submit" class="sub" value="" v-on:click="onSubmit()"/>
+        
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1340482082";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script></div>
+     <div style="right: 20px; color: rgb(255, 255, 255); margin-top: 10px; display: none; position: absolute;"><sapn><a href="#" style="color: rgb(255, 255, 255); margin-right: 15px;">收藏本站</a></sapn>|<sapn><a href="#" style="color: rgb(255, 255, 255); margin-left: 15px;">ENGLISH</a></sapn> 
+     </div>
+    <a class="l p_sj" href="#"><img class="pc" alt="" src="skin/img/logo.png"><img class="m" alt="" src="skin/img/logo_05.png"></a>
+ 
+
+  </div>
+
+        
+
+</div>
+<div class="nav">
+  <div class="jz">
+    <ul class="nav_main">
+      <li class="yiji_li"> <a class="wh_wbd" href="index.htm" title="首页">首页</a> 
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="info/1218/7865.htm" title="学院概况">学院概况</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="info/1219/7866.htm">历史沿革</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xygk/yxld.htm">院系领导</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xygk/zzjg.htm">组织机构</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xygk/gzzd.htm">规章制度</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xygk/zysz.htm">专业设置</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="xbwz/szdwx/jsdw.htm" title="师资队伍">师资队伍</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/szdwx/jsdw.htm">教师队伍</a> </li>
+          <li class="erji_li c"> <a href="xbwz/szdwx/bssds.htm">博士生导师</a> </li>
+          <li class="erji_li c"> <a href="xbwz/szdwx/sssds.htm">硕士生导师</a> </li>
+          <li class="erji_li c"> <a href="xbwz/szdwx/hdnsjstd.htm">黄大年式教师团队</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="xbwz/kygz/xsjl.htm" title="科研工作">科研工作</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/kygz/xsjl.htm">学术交流</a> </li>
+          <li class="erji_li c"> <a href="xbwz/kygz/kypt.htm">科研平台</a> </li>
+          <li class="erji_li c"> <a href="xbwz/kygz/kycg.htm">科研成果</a> </li>
+          <li class="erji_li c"> <a href="xbwz/kygz/xskw.htm">学术刊物</a> </li>
+          <li class="erji_li c"> <a href="xbwz/kygz/xzzq.htm">下载专区</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="xbwz/rcpy/bkspy/pyfa.htm" title="人才培养">人才培养</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/rcpy/bkspy/pyfa.htm">本科生培养</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/yjspy/ssd2.htm">研究生培养</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/jxjy.htm">继续教育</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/tspx.htm">特色培训</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/jktj.htm">金课推介</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/mdjhsyb.htm">明德计划实验班</a> </li>
+          <li class="erji_li c"> <a href="xbwz/rcpy/zy_xs.htm">知言·新声</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="" title="党政工团">党政工团</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/dzgt/djgz.htm">党建工作</a> </li>
+          <li class="erji_li c"> <a href="xbwz/dzgt/txgz.htm">团学工作</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="xbwz/bsh/ldzjj.htm" title="博士后">博士后</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/bsh/ldzjj.htm">流动站简介</a> </li>
+          <li class="erji_li c"> <a href="xbwz/bsh/gzdt.htm">工作动态</a> </li>
+          <li class="erji_li c"> <a href="xbwz/bsh/mlbshdsh.htm">明伦博士后读书会</a> </li>
+          <li class="erji_li c"> <a href="xbwz/bsh/zlxz.htm">资料下载</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="" title="理论学习">理论学习</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/xsdt/ddcxll.htm">党的创新理论</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xsdt/xsdt.htm">学术动态</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="" title="校友风采">校友风采</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/xyfc/xyml.htm">校友名录</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xyfc/xysj.htm">校友事迹</a> </li>
+          <li class="erji_li c"> <a href="xbwz/xyfc/bnyq.htm">百年院庆</a> </li>
+        </ul>
+      </li>
+      
+
+      <li class="yiji_li"> <a class="wh_wbd" href="" title="招生就业">招生就业</a> 
+      <ul class="nav_c">
+          <li class="erji_li c"> <a href="xbwz/zsjy/bkzs.htm">本科招生</a> </li>
+          <li class="erji_li c"> <a href="xbwz/zsjy/yjszs.htm">研究生招生</a> </li>
+          <li class="erji_li c"> <a href="xbwz/zsjy/jy.htm">就业</a> </li>
+        </ul>
+      </li>
+      
+</ul>
+  </div>
+</div>
+<nav class="am-menu  am-menu-dropdown1 am-no-layout" data-am-widget="menu" data-am-menu-collapse=""> <a class="am-menu-toggle" href="javascript: void(0)"> <img alt="Menu Toggle" src="skin/img/ddh.png"> </a>
+  <ul class="am-menu-nav am-avg-sm-1 am-collapse">
+
+    <li class="am-parent"> <a href="index.htm" class="" title="首页" target="_blank">首页</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/sy/wygz.htm">文院关注</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/tzgg.htm">通知公告</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/djxxjy.htm">党纪学习教育</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/dzw.htm">我在河大读中文</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/gyxp.htm">古韵新篇</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/stfc.htm">社团风采</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/xxgcddesdjs.htm">学习贯彻党的二十大精神</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/sy/sm.htm">试墨ONLINE</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="info/1218/7865.htm" class="" title="学院概况" target="_blank">学院概况</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="info/1219/7866.htm">历史沿革</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xygk/yxld.htm">院系领导</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xygk/zzjg.htm">组织机构</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xygk/gzzd.htm">规章制度</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xygk/zysz.htm">专业设置</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="xbwz/szdwx/jsdw.htm" class="" title="师资队伍" target="_blank">师资队伍</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/szdwx/jsdw.htm">教师队伍</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/szdwx/bssds.htm">博士生导师</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/szdwx/sssds.htm">硕士生导师</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/szdwx/hdnsjstd.htm">黄大年式教师团队</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="xbwz/kygz/xsjl.htm" class="" title="科研工作" target="_blank">科研工作</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/kygz/xsjl.htm">学术交流</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/kygz/kypt.htm">科研平台</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/kygz/kycg.htm">科研成果</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/kygz/xskw.htm">学术刊物</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/kygz/xzzq.htm">下载专区</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="xbwz/rcpy/bkspy/pyfa.htm" class="" title="人才培养" target="_blank">人才培养</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/rcpy/bkspy/pyfa.htm">本科生培养</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/yjspy/ssd2.htm">研究生培养</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/jxjy.htm">继续教育</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/tspx.htm">特色培训</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/jktj.htm">金课推介</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/mdjhsyb.htm">明德计划实验班</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/rcpy/zy_xs.htm">知言·新声</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="" class="" title="党政工团" target="_blank">党政工团</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/dzgt/djgz.htm">党建工作</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/dzgt/txgz.htm">团学工作</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="xbwz/bsh/ldzjj.htm" class="" title="博士后" target="_blank">博士后</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/bsh/ldzjj.htm">流动站简介</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/bsh/gzdt.htm">工作动态</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/bsh/mlbshdsh.htm">明伦博士后读书会</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/bsh/zlxz.htm">资料下载</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="" class="" title="理论学习" target="_blank">理论学习</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/xsdt/ddcxll.htm">党的创新理论</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xsdt/xsdt.htm">学术动态</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="" class="" title="校友风采" target="_blank">校友风采</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/xyfc/xyml.htm">校友名录</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xyfc/xysj.htm">校友事迹</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/xyfc/bnyq.htm">百年院庆</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+
+
+    <li class="am-parent"> <a href="" class="" title="招生就业" target="_blank">招生就业</a>
+      <ul class="am-menu-sub am-collapse  am-avg-sm-2 ">
+
+        <li class=""> <a href="xbwz/zsjy/bkzs.htm">本科招生</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/zsjy/yjszs.htm">研究生招生</a> </li>
+        
+       
+
+        <li class=""> <a href="xbwz/zsjy/jy.htm">就业</a> </li>
+        
+       
+      </ul>
+    </li>
+  
+
+</ul>
+</nav>
+<!-- 首页大图 -->
+<div class="banner">
+
+<div style="top: 50px; position: absolute; z-index: 9999;display:none"><a href="xbwz/sy/gyxp.htm" style="text-decoration: none;">
+<script language="JavaScript">
+
+Date.prototype.format = function(fmt) { 
+     var o = { 
+        "M+" : this.getMonth()+1,                 //月份 
+        "d+" : this.getDate(),                    //日 
+        "h+" : this.getHours(),                   //小时 
+        "m+" : this.getMinutes(),                 //分 
+        "s+" : this.getSeconds(),                 //秒 
+        "q+" : Math.floor((this.getMonth()+3)/3), //季度 
+        "S"  : this.getMilliseconds()             //毫秒 
+    }; 
+    if(/(y+)/.test(fmt)) {
+            fmt=fmt.replace(RegExp.$1, (this.getFullYear()+"").substr(4 - RegExp.$1.length)); 
+    }
+     for(var k in o) {
+        if(new RegExp("("+ k +")").test(fmt)){
+             fmt = fmt.replace(RegExp.$1, (RegExp.$1.length==1) ? (o[k]) : (("00"+ o[k]).substr((""+ o[k]).length)));
+         }
+     }
+    return fmt; 
+}   
+
+var inputyearjs279209js=2023
+var inputmonthjs279209js=3
+var inputdayjs279209js=3
+var inputhourjs279209js=22
+var inputminjs279209js=40
+var targerdayjs279209js=new Date(inputyearjs279209js, inputmonthjs279209js-1, inputdayjs279209js, inputhourjs279209js, inputminjs279209js, 0);
+var currentdayjs279209js = new Date();
+var currentdayjs279209js_f = new Date();
+var currentdayjs279209js_k = new Date();
+var currentdayjs279209js_j = new Date();
+var currentdayjs279209js_sc = currentdayjs279209js_f.getTime() - (currentdayjs279209js_k.getTime()+currentdayjs279209js_j.getTime())/2;
+
+var count=(targerdayjs279209js.getTime()-currentdayjs279209js.getTime());
+if(count<0)count=0;
+function getIPjs279209js() { 
+    $.post(
+        '/system/resource/code/onlinecounter/onlineip.jsp',
+        function(data)
+        {
+            currentdayjs279209js_f = new Date(data.res.replace(/-/g,"/"));
+            currentdayjs279209js_j = new Date();
+            currentdayjs279209js_sc = currentdayjs279209js_f.getTime() - (currentdayjs279209js_k.getTime()+currentdayjs279209js_j.getTime())/2;
+            countdownGetTime();
+        },
+        "json"
+    );
+}
+function countdownGetTime()
+{
+    try
+    {
+        currentdayjs279209js=new Date();
+        
+       
+
+        count=(targerdayjs279209js.getTime()-currentdayjs279209js.getTime()-currentdayjs279209js_sc);
+
+        var days=Math.floor(count/(1000*60*60*24));      //Math.floor(a/b)向下取整
+        var hours=Math.floor(count/(1000*60*60))-days*24;
+        var mins=Math.floor(count/(1000*60))-days*24*60-hours*60;
+        var secs=Math.floor(count/(1000))-days*24*60*60-hours*60*60-mins*60;
+        var h = hours.toString();
+        var m = mins.toString();
+        var s = secs.toString();
+        if(h.length ==1){
+            h = '0'+h;
+        }
+        if(m.length ==1){
+            m = '0'+m;
+        }
+       if(s.length ==1){
+           s = '0'+s;
+        }
+         // document.getElementById("currenttimejs279209js").innerHTML=currentdayjs279209js.format("hh:mm:ss");
+        document.getElementById("currenttimejs279209js").innerHTML=h+":"+m+":"+s;
+        if(count>0)
+        {  
+            days = days -1;
+            document.getElementById("displayDayjs279209js").innerHTML=days+'天';
+        }
+        
+        if(count>0)
+        {
+            setTimeout("countdownGetTime( )",1000)
+        }
+    }
+    catch(e)
+    {
+    }
+}
+</script>
+<table> 
+
+    <tbody><tr>
+        <td>
+              <table align="center">
+                    <tbody><tr>
+                        <td class="titlestyle279209">&nbsp;&nbsp;&nbsp;100周年院庆</td>
+                    </tr>
+              </tbody></table>
+        </td>
+    </tr>
+
+    <tr>
+
+        <td>
+            <table align="center" style="width: 100%; display: none;"> 
+                <tbody><tr>
+                    <td align="center" class="timefontstyle279209">   
+                        <span id="displayDayjs279209js">206天</span>
+                    </td>
+
+                </tr>
+                <tr>
+                <td align="center" class="timefontstyle279209">
+                 <table>
+                    <tbody><tr>
+                       <td align="center">  <span class="titlestyle279209" id="currenttimejs279209js">07:15:43</span>  </td>
+                    </tr>
+              </tbody></table>
+                       
+                </td>
+                </tr>
+            </tbody></table>
+        </td>
+    </tr>
+</tbody></table>
+<script>
+getIPjs279209js();
+</script></a></div>
+
+  <div class="am-slider am-slider-a2" data-am-widget="slider">
+    <ul class="am-slides">    <script language="javascript" src="/system/resource/js/dynclicks.js"></script><li>
+<a href="images/tupianyi.jpg"> 
+        <img alt="" src="images/banner96.png">
+      </li>
+ </a>    
+<li>
+<a href=""> 
+        <img alt="" src="images/zahshi.jpg">
+      </li>
+ </a>    
+<li>
+<a href=""> 
+        <img alt="" src="images/chengli.jpg">
+      </li>
+ </a>    
+<li>
+<a href=""> 
+        <img alt="" src="images/xl.png">
+      </li>
+ </a>    
+</ul>
+  </div>
+</div>
+<!-- 首页大图结束 -->
+
+<div class="cont" style="background: rgb(153, 25, 25);">
+
+  <!-- 优秀工程切换 -->
+ <!--  新增新闻通知开始 -->
+ <div class="c_bkc" style="background: rgb(153, 25, 25); height: auto !important;">
+    <div class="jz" style="background: rgb(255, 255, 255); margin: 10px auto; padding: 0px 10px 25px;"> 
+      <!-- 文院关注 -->
+      <div class="jsjlq ">
+
+  <div class="div_news">
+    <div class="title wow fadeInUp animated animated" data-wow-delay=".3s" style="margin: 20px 0px 55px; visibility: visible; animation-name: fadeInUp; animation-delay: 0.3s;">
+      <h3>文院关注</h3>
+      <label></label>
+      <span>NEWS INFORMATION</span> 
+      <a class="ywfr r" href="xbwz/sy/wygz.htm" target="_blank" style="right: 30px; bottom: 20px; color: rgb(126, 126, 126); position: absolute; z-index: 15;">更多+</a>
+      </div>
+    <div class="wrap"> 
+
+
+      <div class="news_rt item frt wow fadeInUp animated animated" data-wow-delay=".3s" style="visibility: visible; animation-name: fadeInUp; animation-delay: 0.3s;">
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script>  <ul class="jsllb  ">
+
+<li> <a title="文学院举办2026-2027学年第一学期入团仪式" class="l cdwzzx" href="info/1213/31511.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>文学院举办2026-2027学年第一学期入团仪式</a> <span class="r">2026-12-26</span> </li>
+ 
+
+<li> <a title="笃学全会精神 砺行文苑担当 ——文学院汉语言文学本科第三、第四党支部联合开展主题党日活动" class="l cdwzzx" href="info/1213/31471.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>笃学全会精神 砺行文苑担当 ——文学院汉语言文学本科第三、第四</a> <span class="r">2026-12-24</span> </li>
+ 
+
+<li> <a title="文学院词学研究中心举办“夷门问学”第十三期研究生教研活动" class="l cdwzzx" href="info/1213/31461.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>文学院词学研究中心举办“夷门问学”第十三期研究生教研活动</a> <span class="r">2026-12-23</span> </li>
+ 
+
+<li> <a title="在喜马拉雅的风里，读懂中文的分量 ——我的尼泊尔中文教学手记" class="l cdwzzx" href="info/1213/31451.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>在喜马拉雅的风里，读懂中文的分量 ——我的尼泊尔中文教学手记</a> <span class="r">2026-12-22</span> </li>
+ 
+
+<li> <a title="文学院举办“情暖冬至，饺香四溢”主题活动" class="l cdwzzx" href="info/1213/31441.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>文学院举办“情暖冬至，饺香四溢”主题活动</a> <span class="r">2026-12-21</span> </li>
+ 
+
+<li> <a title="文学院获评2026年度国家社科基金申报先进单位" class="l cdwzzx" href="info/1213/31431.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【文院关注】</span>文学院获评2026年度国家社科基金申报先进单位</a> <span class="r">2026-12-21</span> </li>
+ 
+</ul><script>_showDynClickBatch(['dynclicks_u4_31511','dynclicks_u4_31471','dynclicks_u4_31461','dynclicks_u4_31451','dynclicks_u4_31441','dynclicks_u4_31431'],[31511,31471,31461,31451,31441,31431],"wbnews", 1340482082)</script>
+</div>
+      <div class="clear"></div>
+    </div>
+  </div>          
+
+
+
+      </div>
+      <!-- 文院关注结束 -->
+
+ <!-- 通知公告开始 -->
+      <div class="jsjls index-news">
+            <div class="title wow fadeInUp animated animated" data-wow-delay=".3s" style="margin: 20px 0px 55px; visibility: visible; animation-name: fadeInUp; animation-delay: 0.3s;">
+      <h3>通知公告</h3>
+      <label></label>
+      <span>NOTICE</span> 
+      <a class="ywfr r" href="xbwz/sy/tzgg.htm" target="_blank" style="right: 10px; bottom: 20px; color: rgb(126, 126, 126); position: absolute; z-index: 15;">更多+</a>
+      </div>
+        <div class="right">
+
+
+          <div class="right-lists">
+
+ <ul class="jsllb  ">
+
+
+<li> <a title="河南大学文学院2026年“茉莉花杯”国际中文教育教学技能大赛暨第四届全国国际中文教育教学技能大赛选拔赛通知" class="l cdwzzx" href="info/1211/29611.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>河南大学文学院2026年“茉莉花杯”国际中文教育教学技能大赛暨第</a> <span class="r">2026-09-30</span> </li> 
+
+
+<li> <a title="河南大学文学院2027年接收推免生（含直博生）复试成绩公示" class="l cdwzzx" href="info/1211/29511.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>河南大学文学院2027年接收推免生（含直博生）复试成绩公示</a> <span class="r">2026-09-23</span> </li> 
+
+
+<li> <a title="河南大学文学院2027年接收推免生（含直博生）复试名单公示" class="l cdwzzx" href="info/1211/29481.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>河南大学文学院2027年接收推免生（含直博生）复试名单公示</a> <span class="r">2026-09-22</span> </li> 
+
+
+<li> <a title="国际中文教育专业学位授权点 建设年度报告（2025年）" class="l cdwzzx" href="info/1211/29461.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>国际中文教育专业学位授权点 建设年度报告（2025年）</a> <span class="r">2026-09-20</span> </li> 
+
+
+<li> <a title="河南大学文学院2027年接收推免生（含直博生）工作实施细则" class="l cdwzzx" href="info/1211/29451.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>河南大学文学院2027年接收推免生（含直博生）工作实施细则</a> <span class="r">2026-09-18</span> </li> 
+
+
+<li> <a title="中国语言文学学位授权点建设年度报告(2025年)" class="l cdwzzx" href="info/1211/29361.htm" target="_blank"><span style="color:#990100;    font-weight: bolder;">【通知公告】</span>中国语言文学学位授权点建设年度报告(2025年)</a> <span class="r">2026-09-11</span> </li> 
+</ul><script>_showDynClickBatch(['dynclicks_u5_29611','dynclicks_u5_29511','dynclicks_u5_29481','dynclicks_u5_29461','dynclicks_u5_29451','dynclicks_u5_29361'],[29611,29511,29481,29461,29451,29361],"wbnews", 1340482082)</script>
+</div></div>
+
+      </div>
+       <!-- 通知公告结束 -->
+  <div style="clear: both;"></div>
+
+    </div>
+  </div>
+<!--  新增新闻通知end -->
+<!-- 文学院简介 -->
+  <div class="div_about">
+    <div class="title wow fadeInUp animated" data-wow-delay=".1s" style="margin: 30px 0px 55px; text-align: center; visibility: hidden; animation-name: none; animation-delay: 0.1s;">
+      <h3 style="padding-left: 0px;display:none">文学院简介</h3>
+      <label style="margin: 15px auto 0px;"></label>
+      <span style="padding-left: 0px;display:none">ABOUT US</span> </div>
+    <div class="about wow fadeInUp animated" data-wow-delay=".2s" style="visibility: hidden; animation-name: none; animation-delay: 0.2s;">
+      <div class="img" style="background: url(skin/images/wxyjj.jpg) no-repeat center / cover;"><img src="skin/images/wxyjj.png"></div>
+      <div class="wrap wow fadeInUp animated" data-wow-delay=".3s" style="visibility: hidden; animation-name: none; animation-delay: 0.3s;">
+        <div class="tit">
+          <h3>文学院简介</h3>
+        </div>
+        <div class="text">
+          <p>
+
+
+
+
+
+<script language="javascript" src="/system/resource/js/ajax.js"></script><script language="javascript">_getBatchClickTimes('null',1340482082,'wbnews','u6')</script>
+<script>function seeContenta6(contentid,size,displayid){	document.getElementById(contentid).innerHTML = '[';	for(var i=0;i<=size;i++){		var allcontentid = contentid+(i+1);		if(allcontentid==displayid){			document.getElementById(contentid).innerHTML += " <span id='"+allcontentid+"' name='"+allcontentid+"'  >"+(i+1)+"</span> ";			document.getElementById(displayid).style.display = 'block';		}else{			document.getElementById(contentid).innerHTML += " <span style='cursor:pointer' id='"+allcontentid+"' name='"+allcontentid+"' onclick=seeContenta6('"+contentid+"','"+size+"','"+allcontentid+"')  >"+(i+1)+"</span> ";			document.getElementById(allcontentid).style.display = 'none';		}	}	document.getElementById(contentid).innerHTML += ']';}</script>
+<script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<script>_addDynClicks('wbnews',1340482082,7865)</script>
+<div id="vsb_content_7865_u61"><div id="vsb_content"><p style="text-align: justify; text-indent: 32px; line-height: 1.5em;"><span Microsoft YaHei";" style="font-size: 16px; font-family: 微软雅黑, ">百年文脉，薪火相传。河南大学文学院创建于1923年，其前身是中州大学文科的中国文学系，首任主任为著名哲学家冯友兰。中国语言文学是河南省创建最早的中文学科，一百年来，文学院始终秉持以文化人，赓续文脉的理念，延揽一大批优秀学人，如郭绍虞、董作宾、嵇文甫、段凌辰、李笠、罗根泽、刘盼遂、缪钺、楚图南、姜亮夫、高亨、范文澜、朱芳圃、张长弓、李嘉言、万曼、任访秋、于安澜、华钟彦、高文、张振犁等，为国家培养13万余名优秀中文人才，著名甲骨文专家石璋如、考古学家尹达、历史学家白寿彝，著名作家周而复等都是其中杰出代表。</span></p>
+<p style="text-align: justify; text-indent: 32px; line-height: 1.5em;"><span Microsoft YaHei";" style="font-size: 16px; font-family: 微软雅黑, ">文学院学科积淀深厚，拥有中国语言文学一级学科博士点、硕士点，设有博士后科研流动站。其中，中国语言文学被列入河南省国家“双一流”倍增学科，中国语言文学、戏剧与影视文学、汉语言文化国际教育为河南省重点学科。学院建有中国文学跨学科史料整理与研究中心等科研平台，办有中文学术期刊《汉语言文学研究》和《圣经文学研究》（CSSCI来源集刊）。</span></p>
+<p style="text-align: justify; text-indent: 32px; line-height: 1.5em;"><span Microsoft YaHei";" style="font-size: 16px; font-family: 微软雅黑, ">文学院专业特色鲜明，拥有汉语言文学、汉语国际教育、戏剧影视文学3个本科专业。其中，汉语言文学专业...</span></p></div></div>
+</p>
+          <div class="btn"><a href="info/1218/7865.htm" target=""><span>more</span></a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- 文学院简介end -->
+  <!-- 六板块 -->
+  <div class="c_bkd" style="background: rgb(153, 25, 25);">
+    <div class="jz"> <div class="jsjl" style="padding-right: 5px;">
+        <div class="jsllbt"> <span class="zwbtz l">
+学习贯彻党的二十大精神</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/xxgcddesdjs.htm" target=""></a> </div>
+        <ul class="jsllb  " style="padding-right: 15px;">
+
+<li> <a title="笃学全会精神 砺行文苑担当 ——文学院汉语言文学本科第三、第四党支部联合开展主题党日活动" class="l cdwzzx" href="info/1303/31501.htm" target="_blank">笃学全会精神 砺行文苑担当 ——文学院汉语…</a> <span class="r">12-24</span> </li>
+
+<li> <a title="文学院各团支部开展党的二十届五中全会精神主题团日活动" class="l cdwzzx" href="info/1303/31361.htm" target="_blank">文学院各团支部开展党的二十届五中全会精神…</a> <span class="r">12-16</span> </li>
+
+<li> <a title="文学院行政党支部开展党的二十届五中全会精神专题学习推进会" class="l cdwzzx" href="info/1303/31301.htm" target="_blank">文学院行政党支部开展党的二十届五中全会精…</a> <span class="r">12-11</span> </li>
+
+<li> <a title="文学院举办2026年秋季学期新发展党员入党仪式" class="l cdwzzx" href="info/1303/31271.htm" target="_blank">文学院举办2026年秋季学期新发展党员入党仪…</a> <span class="r">12-11</span> </li>
+
+<li> <a title="文学院开展学习贯彻党的二十届五中全会精神专题宣讲会" class="l cdwzzx" href="info/1303/31181.htm" target="_blank">文学院开展学习贯彻党的二十届五中全会精神…</a> <span class="r">12-09</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u8_31501','dynclicks_u8_31361','dynclicks_u8_31301','dynclicks_u8_31271','dynclicks_u8_31181'],[31501,31361,31301,31271,31181],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+      <div class="jsjl">
+        <div class="jsllbt"> <span class="zwbtz l">
+社团风采</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/stfc.htm" target=""></a> </div>
+        <ul class="jsllb  ">
+
+<li> <a title="影视协会 | 爱的棱镜：未来的爱情、可能的爱情" class="l cdwzzx" href="info/1302/30461.htm" target="_blank">影视协会 | 爱的棱镜：未来的爱情、可能的爱情</a> <span class="r">11-04</span> </li>
+
+<li> <a title="影视协会 | 河南大学文学院与“春华秋实教育发展协会”开展交流座谈" class="l cdwzzx" href="info/1302/30131.htm" target="_blank">影视协会 | 河南大学文学院与“春华秋实教育发</a> <span class="r">10-08</span> </li>
+
+<li> <a title="影视协会 铁塔文学社 | 文学院举行鹿先森乐队《十万》新书分享会" class="l cdwzzx" href="info/1302/29701.htm" target="_blank">影视协会 铁塔文学社 | 文学院举行鹿先森乐队《</a> <span class="r">09-25</span> </li>
+
+<li> <a title="马克思主义研究会 | 第四届高校青年马克思主义论坛 ——“马克思主义与现代中国”分论坛成功举办" class="l cdwzzx" href="info/1302/29661.htm" target="_blank">马克思主义研究会 | 第四届高校青年马克思主义</a> <span class="r">06-02</span> </li>
+
+<li> <a title="马克思主义研究会 | 第四届高校青年马克思主义论坛——“党建引领与学生社团建设”分论坛成功举办" class="l cdwzzx" href="info/1302/29671.htm" target="_blank">马克思主义研究会 | 第四届高校青年马克思主义</a> <span class="r">06-02</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u10_30461','dynclicks_u10_30131','dynclicks_u10_29701','dynclicks_u10_29661','dynclicks_u10_29671'],[30461,30131,29701,29661,29671],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+
+      <div class="jsjl">
+        <div class="jsllbt"> <span class="zwbtz l">
+我在河大读中文</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/dzw.htm" target=""></a> </div>
+        <ul class="jsllb  ">
+
+<li> <a title="征稿" class="l cdwzzx" href="info/1216/10397.htm" target="_blank">征稿</a> <span class="r">11-21</span> </li>
+
+<li> <a title="王大桥：当代美学的理论前沿与学科进路" class="l cdwzzx" href="info/1216/30111.htm" target="_blank">王大桥：当代美学的理论前沿与学科进路</a> <span class="r">06-01</span> </li>
+
+<li> <a title="汪涌豪：文学史研究的边界" class="l cdwzzx" href="info/1216/30101.htm" target="_blank">汪涌豪：文学史研究的边界</a> <span class="r">05-08</span> </li>
+
+<li> <a title="朱万曙：古代文学研究方法漫谈" class="l cdwzzx" href="info/1216/30091.htm" target="_blank">朱万曙：古代文学研究方法漫谈</a> <span class="r">03-13</span> </li>
+
+<li> <a title="杨萌芽：张之洞与近代‘中体西用’思想" class="l cdwzzx" href="info/1216/30081.htm" target="_blank">杨萌芽：张之洞与近代‘中体西用’思想</a> <span class="r">12-23</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u12_10397','dynclicks_u12_30111','dynclicks_u12_30101','dynclicks_u12_30091','dynclicks_u12_30081'],[10397,30111,30101,30091,30081],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+
+      <div class="jsjl">
+        <div class="jsllbt"> <span class="zwbtz l">
+试墨ONLINE</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/sm.htm" target=""></a> </div>
+        <ul class="jsllb  ">
+
+<li> <a title="写在书边上的人" class="l cdwzzx" href="info/1281/30471.htm" target="_blank">写在书边上的人</a> <span class="r">11-04</span> </li>
+
+<li> <a title="窑变" class="l cdwzzx" href="info/1281/26731.htm" target="_blank">窑变</a> <span class="r">05-30</span> </li>
+
+<li> <a title="春   芽——什么是“间在论”——论金惠敏当代对话理论的新发展（李勇）读后感" class="l cdwzzx" href="info/1281/26231.htm" target="_blank">春   芽——什么是“间在论”——论金惠敏当代</a> <span class="r">05-11</span> </li>
+
+<li> <a title="全球化时代的中国哲学——读金惠敏间在对话论有感" class="l cdwzzx" href="info/1281/26221.htm" target="_blank">全球化时代的中国哲学——读金惠敏间在对话论有</a> <span class="r">05-11</span> </li>
+
+<li> <a title="从“道生一”开言——金惠敏教授新哲学体系之华山论剑" class="l cdwzzx" href="info/1281/26211.htm" target="_blank">从“道生一”开言——金惠敏教授新哲学体系之华</a> <span class="r">05-11</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u14_30471','dynclicks_u14_26731','dynclicks_u14_26231','dynclicks_u14_26221','dynclicks_u14_26211'],[30471,26731,26231,26221,26211],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+      <div class="jsjl">
+        <div class="jsllbt"> <span class="zwbtz l">
+党纪学习教育</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/djxxjy.htm" target=""></a> </div>
+        <ul class="jsllb  ">
+
+<li> <a title="笃学全会精神 砺行文苑担当 ——文学院汉语言文学本科第三、第四党支部联合开展主题党日活动" class="l cdwzzx" href="info/1301/31491.htm" target="_blank">笃学全会精神 砺行文苑担当 ——文学院汉语言文</a> <span class="r">12-24</span> </li>
+
+<li> <a title="文学院各团支部开展党的二十届五中全会精神主题团日活动" class="l cdwzzx" href="info/1301/31351.htm" target="_blank">文学院各团支部开展党的二十届五中全会精神主题</a> <span class="r">12-16</span> </li>
+
+<li> <a title="文学院行政党支部开展党的二十届五中全会精神专题学习推进会" class="l cdwzzx" href="info/1301/31291.htm" target="_blank">文学院行政党支部开展党的二十届五中全会精神专</a> <span class="r">12-11</span> </li>
+
+<li> <a title="文学院举办2026年秋季学期新发展党员入党仪式" class="l cdwzzx" href="info/1301/31261.htm" target="_blank">文学院举办2026年秋季学期新发展党员入党仪式</a> <span class="r">12-11</span> </li>
+
+<li> <a title="文学院开展学习贯彻党的二十届五中全会精神专题宣讲会" class="l cdwzzx" href="info/1301/31171.htm" target="_blank">文学院开展学习贯彻党的二十届五中全会精神专题</a> <span class="r">12-09</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u16_31491','dynclicks_u16_31351','dynclicks_u16_31291','dynclicks_u16_31261','dynclicks_u16_31171'],[31491,31351,31291,31261,31171],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+      <div class="jsjl">
+        <div class="jsllbt"> <span class="zwbtz l">
+古韵新篇</span> <span class="ywfb l"></span> <a class="ywfr r" href="xbwz/sy/gyxp.htm" target=""></a> </div>
+        <ul class="jsllb  ">
+
+<li> <a title="澳门大学徐杰教授到文学院作学术报告" class="l cdwzzx" href="info/1300/31421.htm" target="_blank">澳门大学徐杰教授到文学院作学术报告</a> <span class="r">12-21</span> </li>
+
+<li> <a title="“明伦·学术”第二百三十四讲——王海丹：从语言能力到互动能力：二语教学中的语用与真实沟通" class="l cdwzzx" href="info/1300/31231.htm" target="_blank">“明伦·学术”第二百三十四讲——王海丹：</a> <span class="r">12-11</span> </li>
+
+<li> <a title="“明伦·学术”第二百三十五讲：上海师范大学吴夏平教授为我院师生作学术讲座" class="l cdwzzx" href="info/1300/31201.htm" target="_blank">“明伦·学术”第二百三十五讲：上海师范大</a> <span class="r">12-09</span> </li>
+
+<li> <a title="明伦·学术第二百三十二讲：中国鲁迅研究会会长黄乔生为我院师生作学术讲座" class="l cdwzzx" href="info/1300/31001.htm" target="_blank">明伦·学术第二百三十二讲：中国鲁迅研究会</a> <span class="r">11-19</span> </li>
+
+<li> <a title="“明伦·学术”第二百三十一讲" class="l cdwzzx" href="info/1300/30781.htm" target="_blank">“明伦·学术”第二百三十一讲</a> <span class="r">11-17</span> </li>
+
+<script>_showDynClickBatch(['dynclicks_u18_31421','dynclicks_u18_31231','dynclicks_u18_31201','dynclicks_u18_31001','dynclicks_u18_30781'],[31421,31231,31201,31001,30781],"wbnews", 1340482082)</script>
+</ul>
+      </div>
+
+      <div style="height: 10px; clear: both;"></div>
+    </div>
+  </div>
+  <!--    六板块end -->
+<!-- 河大读中文 -->
+  <div class="div_about" style="display: none;">
+    <div class="title wow fadeInUp animated" data-wow-delay=".1s" style="text-align: center; visibility: hidden; animation-name: none; animation-delay: 0.1s;">
+      <h3 style="padding-left: 0px;">我在河大读中文</h3>
+      <label style="margin: 15px auto 0px;"></label>
+      <span>WRITING</span> </div>
+
+   <div class="section gry-bg" id="index-blog">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12">
+
+          <div class="row">
+            <div class="blog-posts show-arrows horizontal-slider" data-slider-dots="0" data-slider-infinite="1" data-slider-speed="300" data-scroll_amount="4" data-slides_count="4">
+            <a class="ywfr r" href="xbwz/sy/dzw.htm" target="" style="top: -30px; right: 20px; display: block; position: absolute;">更多&gt;&gt;</a>
+            
+
+
+
+<div class="post-item col-md-3">
+                <div class="post-image"> <a title="征稿" href="info/1216/10397.htm" target="_blank"> <img alt="征稿" src=" skin/images/byt.png"> <i class="fa fa-book post-icon"></i> </a> </div>
+                <article class="post-content main-border">
+                  <div class="post-info-container">
+                    <div class="post-info">
+                      <h2>征稿</h2>
+                      <ul class="post-meta">
+                        <li class="meta-user"><i class="fa fa-user"></i>By: <a></a></li>
+                        <li class="meta_date"><i class="fa fa-clock-o"></i>2022-11-21</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="desc">河南大学文学院官方网站自2015年10月1日起面向文学院全体学生长期征稿，内容文体不限，字数不限，可为散文、诗歌、微小说、书评、影评、学术创作等作品。作品内容必须积极向上且为...</p>
+                </article>
+              </div>
+
+ 
+
+
+
+<div class="post-item col-md-3">
+                <div class="post-image"> <a title="王大桥：当代美学的理论前沿与学科进路" href="info/1216/30111.htm" target="_blank"> <img alt="王大桥：当代美学的理论前沿与学科进路" src=" skin/images/byt.png"> <i class="fa fa-book post-icon"></i> </a> </div>
+                <article class="post-content main-border">
+                  <div class="post-info-container">
+                    <div class="post-info">
+                      <h2>王大桥：当代美学的理...</h2>
+                      <ul class="post-meta">
+                        <li class="meta-user"><i class="fa fa-user"></i>By: <a>李汭昱 责任编辑：王金珠</a></li>
+                        <li class="meta_date"><i class="fa fa-clock-o"></i>2026-06-01</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="desc">2026年5月30日晚，河南大学文学院“明伦·学术”第214讲在文学院二楼A209会议室顺利举行。本次讲座特邀兰州大学文学院王大桥教授主讲，讲座主题为“当代美学的理论前沿与学科进路”...</p>
+                </article>
+              </div>
+
+ 
+
+
+
+<div class="post-item col-md-3">
+                <div class="post-image"> <a title="汪涌豪：文学史研究的边界" href="info/1216/30101.htm" target="_blank"> <img alt="汪涌豪：文学史研究的边界" src=" skin/images/byt.png"> <i class="fa fa-book post-icon"></i> </a> </div>
+                <article class="post-content main-border">
+                  <div class="post-info-container">
+                    <div class="post-info">
+                      <h2>汪涌豪：文学史研究的边界</h2>
+                      <ul class="post-meta">
+                        <li class="meta-user"><i class="fa fa-user"></i>By: <a>文学院 责任编辑：王金珠</a></li>
+                        <li class="meta_date"><i class="fa fa-clock-o"></i>2026-05-08</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="desc">5月7日上午，复旦大学中文系教授、博士生导师、《复旦学报》主编汪涌豪应邀为我院师生开展题为“文学史研究的边界”的学术讲座。本次讲座由文学院副院长杨波教授主持。讲座中，汪...</p>
+                </article>
+              </div>
+
+ 
+
+
+
+<div class="post-item col-md-3">
+                <div class="post-image"> <a title="朱万曙：古代文学研究方法漫谈" href="info/1216/30091.htm" target="_blank"> <img alt="朱万曙：古代文学研究方法漫谈" src=" skin/images/byt.png"> <i class="fa fa-book post-icon"></i> </a> </div>
+                <article class="post-content main-border">
+                  <div class="post-info-container">
+                    <div class="post-info">
+                      <h2>朱万曙：古代文学研究...</h2>
+                      <ul class="post-meta">
+                        <li class="meta-user"><i class="fa fa-user"></i>By: <a>周亚兵 责任编辑：王金珠</a></li>
+                        <li class="meta_date"><i class="fa fa-clock-o"></i>2026-03-13</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="desc">3月12日，河南大学文学院“明伦·学术”讲座第一百九十三讲在出版社二楼会议室顺利举行。本次讲座特邀长江学者特聘教授、中国人民大学博士生导师朱万曙教授，以“古代文学研究方法...</p>
+                </article>
+              </div>
+
+ 
+
+
+
+<div class="post-item col-md-3">
+                <div class="post-image"> <a title="杨萌芽：张之洞与近代‘中体西用’思想" href="info/1216/30081.htm" target="_blank"> <img alt="杨萌芽：张之洞与近代‘中体西用’思想" src=" skin/images/byt.png"> <i class="fa fa-book post-icon"></i> </a> </div>
+                <article class="post-content main-border">
+                  <div class="post-info-container">
+                    <div class="post-info">
+                      <h2>杨萌芽：张之洞与近代...</h2>
+                      <ul class="post-meta">
+                        <li class="meta-user"><i class="fa fa-user"></i>By: <a>文学院 责任编辑：王金珠</a></li>
+                        <li class="meta_date"><i class="fa fa-clock-o"></i>2025-12-23</li>
+                      </ul>
+                    </div>
+                  </div>
+                  <p class="desc">12月21日上午，“百年学术与学人”系列讲座第十一讲在文学院一楼大教室举行。河南大学党委副书记杨萌芽主讲“张之洞与近代‘中体西用’思想”。讲座由河南大学文学院副院长杨波主...</p>
+                </article>
+              </div>
+
+ 
+
+<script>_showDynClickBatch(['dynclicks_u19_10397','dynclicks_u19_30111','dynclicks_u19_30101','dynclicks_u19_30091','dynclicks_u19_30081'],[10397,30111,30101,30091,30081],"wbnews", 1340482082)</script>
+</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> 
+
+
+  </div>
+
+<!-- 河大读中文end -->
+<div class="fudong">   
+</SCRIPT></div>
+
+<!-- 名园展示end -->
+  <div class="c_bke c_kxkx">
+    <div class="jz">
+      <div class="c_bkebt"> <span class="zwbtz l">友情链接 /</span>  
+      <ul class="lsjl"><script language="javascript" src="/system/resource/js/openlink.js"></script><li><a title="" href="http://wxy.bnu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70257)">北京师范大学文学院</a> </li>
+         
+<li><a title="" href="https://chinese.pku.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70255)">北京大学中文系</a> </li>
+         
+<li><a title="" href="https://www.zhongwen.tsinghua.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70533)">清华大学中国语言文学</a> </li>
+         
+<li><a title="" href="http://chinese.fudan.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70256)">复旦大学中国语言文学</a> </li>
+         
+<li><a title="" href="https://chin.nju.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70259)">南京大学文学院</a> </li>
+         
+<li><a title="" href="http://chinese.whu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70258)">武汉大学文学院</a> </li>
+         
+<li><a title="" href="https://www.henu.edu.cn/" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 70534)">河南大学</a> </li>
+         
+<li><a title="" href="https://edu.wlxt.cn" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 1340482082, 113314)">未来学堂教育案例系统</a> </li>
+         
+</ul>
+     </div>
+    </div>
+  </div>
+<!-- 友情链接end -->
+</div>
+<!-- 底部 -->
+<div class="foot">
+  <div class="jz">
+     <img alt="" src="skin/img/yao_foot.png">
+   
+  </div>
+ 
+</div>
+<!-- 底部end -->
+<script src="skin/js/app.js"></script>
+<!-- 读书 -->
+<script type="text/javascript" src="skin/js/script.js"></script>
+<script src="skin/js/js.js"></script>
+<!-- 读书 -->
+
+
+</body></html>

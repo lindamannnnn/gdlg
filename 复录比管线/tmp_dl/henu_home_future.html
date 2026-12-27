@@ -1,0 +1,788 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta name="format-detection" content="telephone=no" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,minimum-scale=1,maximum-scale=1,initial-scale=1,user-scalable=no" />
+    <title>河南大学未来技术学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="河南大学未来技术学院">
+<META Name="keywords" Content="河南大学未来技术学院" />
+
+    <!-- Bootstrap -->
+    <link href="css/animate.min.css" rel="stylesheet">
+    <link href="css/bootstrap.css" rel="stylesheet">
+    <link href="css/slick.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e7a475153535742000400014156 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|mobile|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1913154908)</script>
+</head>
+<body>
+  <div class="modal-box">
+    <div class="modal-back"></div>
+   
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu0 .qwss{}
+    #appu0 .tj{
+        position: absolute;
+        right: 0;
+        background: #1567b1;
+        top: 0;
+        width: 60px;
+        height: 54px;
+        border: none;
+        border-radius: 0;
+        padding: 0;
+        background: #1567b1 url(images/icon02.png) no-repeat center;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError" class="search-box-c">
+            <input type="text" class="qwss form-control" placeholder="搜索" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit">
+            <input class="tj btn btn-search-" name="submit_button" type="button" value="" v-on:click="onSubmit()"/>
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1913154908";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+  </div>
+  <div class="tbxl">
+  <div class="header">
+    <div class="container clearfix">
+      <div class="pull-left logo">
+<a href="index.htm"><img src="images/logo202306282.png"></a></div>
+      <div class="header-right pull-right">
+        <script language="javascript" src="/system/resource/js/dynclicks.js"></script><script language="javascript" src="/system/resource/js/openlink.js"></script> 
+   <a href="https://www.henu.edu.cn/" class="home-a" onclick="_addDynClicks(&#34;wburl&#34;, 1913154908, 86740)">学校主页</a> 
+<span>|</span><a class="search-a" role="button">搜索</a>
+      </div>
+    </div>
+    <div class="menu-button">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+  </div>
+  <div class="nav-box">
+    <div class="container"><ul class="nav-list clearfix text-center">
+
+ <li>
+          <a href="index.htm">学院首页</a>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="xygk/xyjj.htm">学院概况</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="xygk/xyjj.htm">学院简介</a></li>
+
+           <li><a href="xygk/lsyg.htm">历史沿革</a></li>
+
+           <li><a href="xygk/xrld.htm" target="_blank">现任领导</a></li>
+
+           <li><a href="xygk/jgsz.htm">机构设置</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="xwdt/tzgg.htm">新闻动态</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="xwdt/tzgg.htm">通知公告</a></li>
+
+           <li><a href="xwdt/zhxw.htm">综合新闻</a></li>
+
+           <li><a href="xwdt/hdyg.htm">活动预告</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="rydw1/gwtd.htm">人员队伍</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="rydw1/gwtd.htm">顾问团队</a></li>
+
+           <li><a href="rydw1/gccrc.htm">高层次人才</a></li>
+
+           <li><a href="rydw1/jsml.htm">教授名录</a></li>
+
+           <li><a href="rydw1/zzjs.htm">在职教师</a></li>
+
+           <li><a href="rydw1/jzjs.htm">兼职教师</a></li>
+
+           <li><a href="rydw1/kzjs.htm">客座教授</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="rcpy/bkspy.htm">人才培养</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="rcpy/bkspy.htm">本科生培养</a></li>
+
+           <li><a href="rcpy/yjspy.htm">研究生培养</a></li>
+
+           <li><a href="rcpy/xsgz.htm">学生工作</a></li>
+
+           <li><a href="rcpy/sjsx.htm">实践实训</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="kxyj/xsjl.htm">科学研究</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="kxyj/cxtd.htm">创新团队</a></li>
+
+           <li><a href="kxyj/pttj.htm">平台条件</a></li>
+
+           <li><a href="kxyj/kycg.htm">科研成果</a></li>
+
+           <li><a href="kxyj/xsjl.htm">学术交流</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="zsjy/bks.htm">招生就业</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="zsjy/bks.htm">本科生</a></li>
+
+           <li><a href="zsjy/yjs.htm">研究生</a></li>
+
+           <li><a href="zsjy/sjpt.htm">实践平台</a></li>
+
+           <li><a href="zsjy/jysz.htm">就业深造</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="">社会服务</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="shfw/gnhz.htm">国内合作</a></li>
+
+           <li><a href="shfw/cgzh.htm">成果转化</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="dzgt/zzjs.htm">党政工团</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="dzgt/zzjs.htm">组织建设</a></li>
+
+           <li><a href="dzgt/llxx.htm">理论学习</a></li>
+
+           <li><a href="dzgt/dtgz.htm">党团工作</a></li>
+
+           <li><a href="dzgt/ghgz.htm">工会工作</a></li>
+           </ul>
+          
+        </li>
+
+ 
+
+ <li>
+          <a href="info/1009/4654.htm">人才招聘</a><span class="nav-click"><span class="caret"></span></span>
+           <ul class="nav-down">
+
+           <li><a href="rczp/lxwm.htm">联系我们</a></li>
+           </ul>
+          
+        </li>
+
+ 
+</ul></div>
+  </div>
+  </div>
+      <div class="banner"> 
+          
+                <div><a href="images/fengmian.png" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 1021963)"><img src="images/fengmian.png"></a></div>
+                
+                <div><a href="http://future.henu.edu.cn/info/1009/1262.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74488)"><img src="images/mingyuyuanzhang.jpg"></a></div>
+                
+                <div><a href="http://future.henu.edu.cn/info/1033/1146.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74590)"><img src="images/PRL0801.png"></a></div>
+                
+                <div><a href="#" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74182)"><img src="images/banner.png"></a></div>
+                
+       
+ </div> 
+  <div class="page-one">
+    <div class="container">
+      <div class="title text-center wow fadeInUp">   
+</SCRIPT></div>
+      <div class="clearfix">
+        <div class="pull-left one-left wow fadeInUp">
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><ul class="news-ul clearfix">
+
+ <li>
+              <a href="info/1009/4654.htm" class="img-hide">
+                <div class="news-ul-img img-hide"><img src="/__local/2/07/01/ABD5763E04A7A643BECCA45EC72_07DCC907_87575.jpg"></div>
+                <div class="news-ul-bottom">
+                  <div class="news-ul-date">2025.03.07</div>
+                  <div class="news-ul-tt">河南大学未来技术学院（量子信息） 诚聘海内外英才</div>
+                </div>
+              </a>
+            </li>
+
+
+ 
+
+ <li>
+              <a href="https://mp.weixin.qq.com/s/_rcs96nPYXLjAmBwUUA2lg" class="img-hide">
+                <div class="news-ul-img img-hide"><img src="/__local/1/70/26/8508F7315CBAF0C8AF6C335E1DE_9EB06985_E530.jpg"></div>
+                <div class="news-ul-bottom">
+                  <div class="news-ul-date">2026.12.24</div>
+                  <div class="news-ul-tt">清风润未来 青春守廉洁 ——我院开展廉洁文化教育月系列活动</div>
+                </div>
+              </a>
+            </li>
+
+
+ 
+
+ <li>
+              <a href="https://mp.weixin.qq.com/s/Tlc3S3HAM7RbKs6eDaocRA" class="img-hide">
+                <div class="news-ul-img img-hide"><img src="/__local/4/C9/19/2011E9B3E753409D1C8EF3818D2_3A48F88B_C0FB.jpg"></div>
+                <div class="news-ul-bottom">
+                  <div class="news-ul-date">2026.12.15</div>
+                  <div class="news-ul-tt">喜报｜实现新突破！我院研究生团队荣获中国国际大学生创新大赛(2026)河南赛区选拔赛一等奖</div>
+                </div>
+              </a>
+            </li>
+
+
+ 
+
+ <li>
+              <a href="https://mp.weixin.qq.com/s/U1zPTgSi4PWhoIFQ5hbFZw" class="img-hide">
+                <div class="news-ul-img img-hide"><img src="/__local/5/99/2F/41CBE287C5887D6A01D752C437A_AB40B06D_A7BE.jpg"></div>
+                <div class="news-ul-bottom">
+                  <div class="news-ul-date">2026.12.04</div>
+                  <div class="news-ul-tt">筑梦青春，规划启航｜未来技术学院全国大学生职业规划大赛院赛圆满结束</div>
+                </div>
+              </a>
+            </li>
+
+
+ 
+</ul><script>_showDynClickBatch(['dynclicks_u6_4654','dynclicks_u6_9114','dynclicks_u6_9104','dynclicks_u6_9094'],[4654,9114,9104,9094],"wbnews", 1913154908)</script>
+</div>
+        <ul class="one-right pull-right wow fadeInUp">
+
+ 
+
+
+<li>
+            <a href="info/1009/4654.htm" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>07</span><br>2025.03</div>
+              <div class="one-right-box">河南大学未来技术学院（量子信息） 诚聘海内外英才</div>
+            </a>
+          </li>
+
+ 
+
+
+<li>
+            <a href="https://mp.weixin.qq.com/s/_rcs96nPYXLjAmBwUUA2lg" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>24</span><br>2026.12</div>
+              <div class="one-right-box">清风润未来 青春守廉洁 ——我院开展廉洁文化教育月系列活动</div>
+            </a>
+          </li>
+
+ 
+
+
+<li>
+            <a href="https://mp.weixin.qq.com/s/Tlc3S3HAM7RbKs6eDaocRA" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>15</span><br>2026.12</div>
+              <div class="one-right-box">喜报｜实现新突破！我院研究生团队荣获中国国际大学生创新大赛(2026)河南赛区选拔赛一等奖</div>
+            </a>
+          </li>
+
+ 
+
+
+<li>
+            <a href="https://mp.weixin.qq.com/s/U1zPTgSi4PWhoIFQ5hbFZw" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>04</span><br>2026.12</div>
+              <div class="one-right-box">筑梦青春，规划启航｜未来技术学院全国大学生职业规划大赛院赛圆满结束</div>
+            </a>
+          </li>
+
+ 
+
+
+<li>
+            <a href="https://mp.weixin.qq.com/s/6W1RSnjTmOEXv5TUzQFuJg" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>03</span><br>2026.12</div>
+              <div class="one-right-box">未来技术学院（量子信息）召开2027年度国家自然科学基金申报启动会</div>
+            </a>
+          </li>
+
+ 
+
+
+<li>
+            <a href="https://mp.weixin.qq.com/s/ryEpWmBJk9YV2NMb0tfoUg" class="clearfix">
+              <div class="pull-left one-right-date text-right"><span>03</span><br>2026.12</div>
+              <div class="one-right-box">未来技术学院举办“未来科技论坛”</div>
+            </a>
+          </li>
+
+ 
+<script>_showDynClickBatch(['dynclicks_u7_4654','dynclicks_u7_9114','dynclicks_u7_9104','dynclicks_u7_9094','dynclicks_u7_9084','dynclicks_u7_9064'],[4654,9114,9104,9094,9084,9064],"wbnews", 1913154908)</script>
+</ul>
+      </div>
+      <div class="row one-row">
+        <div class="col-xs-6">
+
+<div class="title wow fadeInUp">通知公告<a href="xwdt/tzgg.htm">查看更多</a></div>
+          <ul class="zh-ul wow fadeInUp">
+
+ <li>
+              <a href="info/1008/8314.htm" class="clearfix">
+                <div class="pull-left zh-ul-date text-center"><span>18</span><br>2026-09</div>
+                <div class="zh-ul-right">
+                  <div class="zh-ul-tt txt-elise">河南大学未来技术学院 2027年接收推免生工作实施细则</div>
+                  <div class="zh-ul-p"></div>
+                </div>
+              </a>
+            </li>
+
+ 
+
+ <li>
+              <a href="info/1008/8154.htm" class="clearfix">
+                <div class="pull-left zh-ul-date text-center"><span>30</span><br>2026-06</div>
+                <div class="zh-ul-right">
+                  <div class="zh-ul-tt txt-elise">关于未来技术学院2027年硕士研究生招生考试科目调整的通知</div>
+                  <div class="zh-ul-p">关于未来技术学院2027年硕士研究生招生考试科目调整的通知各位考生：根据招生政策，结合学科发展需要和实际情况，经研究决定，我校拟对2027年硕士研究生招生考试科目进行调整。为方便考生提前做好复习准备，现将考试科目调整情况说明如下：物理学（专业代码070200）专业业务课二《光学、电磁学（一）》（826）调整为《普通物理学》（826）。参考书目：《普通物理学》程守沫、江之永编（高等教育出版社，第6版）（注：考察光学、力学、...</div>
+                </div>
+              </a>
+            </li>
+
+ 
+
+ <li>
+              <a href="info/1008/1355.htm" class="clearfix">
+                <div class="pull-left zh-ul-date text-center"><span>06</span><br>2023-11</div>
+                <div class="zh-ul-right">
+                  <div class="zh-ul-tt txt-elise">河南大学未来技术学院（量子信息）面向海内外诚聘优秀人才</div>
+                  <div class="zh-ul-p">河南大学简介河南大学是一所办学历史悠久、学科门类齐全、专业特色鲜明、文化底蕴深厚的国家“双一流”建设高校。现有开封明伦校区、金明校区和郑州龙子湖校区。学校有全日制在校生近5万人、教职工4700多人，教师中有专（兼）职院士、学部委员29人，国家杰青、“万人计划”等领军人才38人。当前，河南大学正处于“双一流”“双航母”战略叠加的发展机遇期，奋力建设研究型、综合性、国际化一流大学，担当国家创新高地和全国...</div>
+                </div>
+              </a>
+            </li>
+
+ 
+</ul><script>_showDynClickBatch(['dynclicks_u8_8314','dynclicks_u8_8154','dynclicks_u8_1355'],[8314,8154,1355],"wbnews", 1913154908)</script>
+</div>
+        <div class="col-xs-6">
+
+<div class="title wow fadeInUp">科学研究<a href="http://future.henu.edu.cn/kxyj/kycg.htm">查看更多</a></div>
+  <div class="yj-box wow fadeInUp">
+ <div class="yj-box-top img-hide"><a href="info/1033/7344.htm"><img src="/__local/A/46/30/AE7AA7DAAF76C9292C51BAB1E6D_05EC0D31_4C3BD.jpg"></a></div>
+  
+  
+  
+
+ <div class="yj-back">
+  <a href="info/1033/7344.htm" class="yj-box-link">
+                <div class="yj-box-date text-center"><span>17</span><br>2026.03</div>
+                <div class="zh-ul-tt txt-elise">我院曹瑞瑞副教授团队在Advanced Functional Materials上发表最新研究成果</div>
+                <div class="zh-ul-p"> 便携设备与传感器的协同实现了对人体健康与活动的远程持续监测，有力支撑了物联网在健康领域的发展。然而，随着传感器功能不断强化，其功耗急剧攀升，而电池容量受物理极限制约，导致设备需频繁充电，严重影响了数据采集的连续性。基于塞贝克效应的可穿戴热电发电机(TEG)能够将人体散发的热量直接转换为电能，为低功耗传感器提供持续电力，逐渐成为构建自供电系统的理想途径之一。然而，现有TEG普遍存在热电转换效率低、穿戴热舒适性差的核心瓶颈，...</div>
+              </a>
+
+
+
+ 
+  <ul class="yj-box-ul">
+ <li>
+                  <a href="info/1033/6274.htm">
+                    <div class="yj-box-date-a">2025.11.12</div>
+                    <div class="yj-box-tt txt-elise">未来技术学院陈石团队在Advanced Materials上发表最新研究成果</div>
+                  </a>
+                </li>
+ <li>
+                  <a href="info/1033/6034.htm">
+                    <div class="yj-box-date-a">2025.09.22</div>
+                    <div class="yj-box-tt txt-elise">未来技术学院陈石团队在Nature Communications上发表最新研究成果</div>
+                  </a>
+                </li>
+   </ul>
+            </div>
+          </div>
+<script>_showDynClickBatch(['dynclicks_u9_7344','dynclicks_u9_6274','dynclicks_u9_6034'],[7344,6274,6034],"wbnews", 1913154908)</script>
+</div>
+      </div>
+    </div>
+  </div>
+  <div class="page-tow">
+    <div class="container">
+      <div class="tow-title wow fadeInUp">人才培养</div>
+      <div class="row jy-box wow fadeInUp">        <div class="col-xs-4">
+           
+          <a href="rcpy/bkspy.htm" class="jy-one text-center" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74185)"><span><img src="images/icon-jy01.png"></span><br>本科生培养</a>
+       
+  </div>
+  
+      <div class="col-xs-4 clearfix">
+       
+          <div><a href="rcpy/yjspy.htm" class="jy-tow text-center" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74186)"><span><img src="images/icon-jy02.png"></span><br>研究生培养</a>  </div>
+          <div><a href="zsjy/jysz.htm" class="jy-three text-center" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74187)"><span><img src="images/icon-jy03.png"></span><br>就业创业</a>  </div>
+       
+  </div>
+  
+      <div class="col-xs-4">
+       
+         <div> <a href="zsjy/bks.htm" class="jy-four text-center" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74189)"><span><img src="images/icon-jy05.png"></span><br>招生信息</a>  </div>
+         <div> <a href="rcpy/xsgz.htm" class="jy-five text-center" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74188)"><span><img src="images/icon-jy04.png"></span><br>学子风采</a>  </div>
+       
+  </div>
+</div>
+      <div class="clearfix tow-bottom">
+        <div class="pull-left title-width wow fadeInUp"><div class="tow-title">学术交流</div></div>
+        <div class="row-bottom-right wow fadeInUp">
+
+<a href="kxyj/kycg.htm" class="slick-more"><span>查看更多</span></a>
+          <div class="img-slick">
+
+  <div><a class="img-hide" href="info/1034/9014.htm"><img src="/__local/D/3B/E6/D3AE98715A43FA0A783F2C33C0D_3EE7F066_28E2C.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/8064.htm"><img src="/__local/2/5F/7A/6FE13447013D545F5979E7143FE_11C0B36B_4C83E.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/6484.htm"><img src="/__local/E/E5/0E/F2386263A7CEC97C39ABA58D4AA_CBC7FF6B_D527.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/6474.htm"><img src="/__local/D/25/33/CE2CA963F23EE1ABA3ED803B811_DA8C1364_EEB2.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/6154.htm"><img src="/__local/A/B5/1B/E1F34EA523559A51202DAF2028E_43A71F9B_F3BE.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/5984.htm"><img src="/__local/5/08/F9/7126C854CB8CEC642F8F781A398_797E0573_30C28.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/5824.htm"><img src="/__local/1/86/E7/4FF91B22D82FFF6B89BAC699EC2_A523B6B3_26A55.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/5774.htm"><img src="/__local/4/F9/61/80746BAE2F905CBBC8BEE74D753_1B14AE56_5352C.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/5234.htm"><img src="/__local/B/1F/A8/8A00045628C2892608AF0E930FA_00485596_DFDB.jpg"></a></div>
+
+
+  <div><a class="img-hide" href="info/1034/4754.htm"><img src="/__local/D/38/FF/4E8037FE17C4E8853C60519804A_4C63D122_DB5A.jpg"></a></div>
+
+</div><script>_showDynClickBatch(['dynclicks_u11_9014','dynclicks_u11_8064','dynclicks_u11_6484','dynclicks_u11_6474','dynclicks_u11_6154','dynclicks_u11_5984','dynclicks_u11_5824','dynclicks_u11_5774','dynclicks_u11_5234','dynclicks_u11_4754'],[9014,8064,6484,6474,6154,5984,5824,5774,5234,4754],"wbnews", 1913154908)</script>
+</div>
+      </div>
+      
+
+<div class="img-slick-bottom wow fadeInUp">
+
+<div>
+          <a role="button"><span><img src="/__local/D/3B/E6/D3AE98715A43FA0A783F2C33C0D_3EE7F066_28E2C.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/2/5F/7A/6FE13447013D545F5979E7143FE_11C0B36B_4C83E.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/E/E5/0E/F2386263A7CEC97C39ABA58D4AA_CBC7FF6B_D527.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/D/25/33/CE2CA963F23EE1ABA3ED803B811_DA8C1364_EEB2.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/A/B5/1B/E1F34EA523559A51202DAF2028E_43A71F9B_F3BE.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/5/08/F9/7126C854CB8CEC642F8F781A398_797E0573_30C28.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/1/86/E7/4FF91B22D82FFF6B89BAC699EC2_A523B6B3_26A55.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/4/F9/61/80746BAE2F905CBBC8BEE74D753_1B14AE56_5352C.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/B/1F/A8/8A00045628C2892608AF0E930FA_00485596_DFDB.jpg"></span></a>
+        </div>
+
+ 
+
+<div>
+          <a role="button"><span><img src="/__local/D/38/FF/4E8037FE17C4E8853C60519804A_4C63D122_DB5A.jpg"></span></a>
+        </div>
+
+ 
+ </div><script>_showDynClickBatch(['dynclicks_u12_9014','dynclicks_u12_8064','dynclicks_u12_6484','dynclicks_u12_6474','dynclicks_u12_6154','dynclicks_u12_5984','dynclicks_u12_5824','dynclicks_u12_5774','dynclicks_u12_5234','dynclicks_u12_4754'],[9014,8064,6484,6474,6154,5984,5824,5774,5234,4754],"wbnews", 1913154908)</script>
+ 
+      <div class="friends-box clearfix wow fadeInUp">
+        <div class="friends-tt">友情链接</div>
+        <div class="friends-a">
+    <a href="https://sias.ustc.edu.cn/main.htm" onclick="_addDynClicks(&#34;wburl&#34;, 1913154908, 86741)">中国科学技术大学未来技术学院</a>
+    <span>|</span>
+    <a href="http://www.quantumcas.ac.cn/main.htm" onclick="_addDynClicks(&#34;wburl&#34;, 1913154908, 86742)">中科院量子信息与量子科技创新研究院</a>
+    <span>|</span>
+    <a href="http://www.baqis.ac.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1913154908, 86743)">北京量子信息科学研究院</a>
+    <span>|</span>
+    <a href="https://cqi.tsinghua.edu.cn/" onclick="_addDynClicks(&#34;wburl&#34;, 1913154908, 86744)">清华大学量子信息中心</a>
+    
+</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">
+    <div class="container">
+      <div class="clearfix">
+        <div class="pull-left logo-b">     
+          
+            
+                        <a href="index.htm" onclick="_addDynClicks(&#34;wbimage&#34;, 1913154908, 74190)">
+                           
+                            <img src="images/logo202306282.png">
+                        </a>  
+                    
+       
+</div>
+        <div class="pull-left footer-center"><script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p>地址：中国 河南 郑州.明理路北段379号河南大学（郑州校区）</p>
+<p>邮编：450046</p>
+<p>电子邮件：hdfuture@126.com</p>
+<p>联系电话：0371-27537976</p>
+<p><br></p></div>
+        <div class="pull-right footer-right text-center">     
+        
+               
+                 <div class="pull-left"><img src="images/weixin.jpg"><br>官方微信号</div>
+               
+               
+      
+</div>
+      </div>
+      <div class="footer-bottom text-center"><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p><span>河南大学未来技术学院 版权所有 Copyright © 2023</span><a href="https://beian.miit.gov.cn/#/Integrated/index" target="_blank"><span>豫ICP备05002499号-1</span> &nbsp; &nbsp; <span>豫公网安备 41020302000011号</span></a></p></div>
+    </div>
+
+  </div>
+</body>
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/common.js"></script>
+<script src="js/slick.js"></script>
+<script src="js/wow.min.js"></script>
+
+<script type="text/javascript">
+if (!(/msie [6|7|8|9]/i.test(navigator.userAgent))){
+  new WOW().init();
+};
+
+    $('.banner').slick({
+        infinite: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:true,
+    });
+    $('.img-slick').slick({
+        infinite: true,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        autoplay: true,
+        centerMode: false,
+        arrows:true,
+        dots:true,
+        asNavFor:$('.img-slick-bottom')
+    });
+    $('.img-slick-bottom').slick({
+        infinite: true,
+        slidesToShow: 6,
+        slidesToScroll: 1,
+        autoplay: true,
+        focusOnSelect: true,
+        centerMode: false,
+        arrows:true,
+        dots:true,
+        asNavFor:$('.img-slick'),
+   responsive: [
+    {
+      breakpoint: 1023,
+      settings: {
+centerMode: false,
+  slidesToShow: 4,
+  slidesToScroll: 1,
+  dots:true,
+      }
+    }
+  ],
+   responsive: [
+    {
+      breakpoint: 768,
+      settings: {
+centerMode: false,
+  slidesToShow: 2,
+  slidesToScroll: 1,
+  dots:true,
+      }
+    }
+  ],
+    });
+
+</script>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

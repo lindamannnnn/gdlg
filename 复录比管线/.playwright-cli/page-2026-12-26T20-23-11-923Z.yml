@@ -1,0 +1,319 @@
+- generic [active] [ref=f25e1]:
+  - generic [ref=f25e3]:
+    - generic [ref=f25e4]:
+      - link [ref=f25e7] [cursor=pointer]:
+        - /url: /main.htm
+        - generic [ref=f25e9]:
+          - text: 外国语学院
+          - paragraph [ref=f25e10]: SCHOOL OF FOREIGN STUDIES
+      - generic [ref=f25e12]:
+        - list [ref=f25e14]:
+          - listitem [ref=f25e15]:
+            - link "EN" [ref=f25e16] [cursor=pointer]:
+              - /url: /2017xj/list.htm
+          - listitem [ref=f25e17]:
+            - link "学校主页" [ref=f25e18] [cursor=pointer]:
+              - /url: http://www.zuel.edu.cn/
+        - table [ref=f25e22]:
+          - rowgroup [ref=f25e23]:
+            - row [ref=f25e24]:
+              - cell [ref=f25e25]:
+                - textbox [ref=f25e26]: 请输入关键字...
+              - cell [ref=f25e27]:
+                - button "Submit" [ref=f25e28] [cursor=pointer]
+    - generic:
+      - generic:
+        - generic:
+          - list:
+            - listitem [ref=f25e29]:
+              - link "首页" [ref=f25e30] [cursor=pointer]:
+                - /url: /main.htm
+            - listitem [ref=f25e31]:
+              - link "学院概况" [ref=f25e32] [cursor=pointer]:
+                - /url: /10304/list.htm
+            - listitem [ref=f25e33]:
+              - link "机构设置" [ref=f25e34] [cursor=pointer]:
+                - /url: /10305/list.htm
+            - listitem [ref=f25e35]:
+              - link "师资队伍" [ref=f25e36] [cursor=pointer]:
+                - /url: /10306/list.htm
+            - listitem [ref=f25e37]:
+              - link "人才培养" [ref=f25e38] [cursor=pointer]:
+                - /url: /10307/list.htm
+            - listitem [ref=f25e39]:
+              - link "科学研究" [ref=f25e40] [cursor=pointer]:
+                - /url: /10308/list.htm
+            - listitem [ref=f25e41]:
+              - link "合作交流" [ref=f25e42] [cursor=pointer]:
+                - /url: /10309/list.htm
+            - listitem [ref=f25e43]:
+              - link "出国留学" [ref=f25e44] [cursor=pointer]:
+                - /url: /cglx/list.htm
+            - listitem [ref=f25e45]:
+              - link "实验中心" [ref=f25e46] [cursor=pointer]:
+                - /url: /yysyzx/list.htm
+            - listitem [ref=f25e47]:
+              - link "校友之家" [ref=f25e48] [cursor=pointer]:
+                - /url: /10310/list.htm
+            - listitem [ref=f25e49]:
+              - link "导学思政" [ref=f25e50] [cursor=pointer]:
+                - /url: /10311/list.htm
+            - listitem [ref=f25e51]:
+              - link "三全育人" [ref=f25e52] [cursor=pointer]:
+                - /url: /sqyrztwz/list.htm
+  - generic [ref=f25e56]:
+    - heading "中南财经政法大学2026年翻译硕士（非全日制）研究生调剂复试工作实施细则" [level=1] [ref=f25e57]
+    - heading [level=2]
+    - paragraph [ref=f25e58]:
+      - text: 发布者：张小虎发布时间：2026-04-01
+      - generic [ref=f25e59]: 浏览次数：1320
+    - generic [ref=f25e62]:
+      - paragraph [ref=f25e63]:
+        - generic [ref=f25e64]:
+          - text: 根据教育部《
+          - generic [ref=f25e65] [cursor=pointer]: "202"
+        - text: "6"
+        - generic [ref=f25e66]: 年全国硕士研究生招生工作管理规定》（教学〔202
+        - text: 5〕2号）、
+        - generic [ref=f25e67]: 《关于做好202
+        - generic [ref=f25e68]: "6"
+        - generic [ref=f25e69]: 年全国硕士研究生招生复试录取工作的通知》（教学司〔202
+        - generic [ref=f25e70]: "6"
+        - generic [ref=f25e71]: 〕
+        - generic [ref=f25e72]: "3"
+        - generic [ref=f25e73]: 号）
+        - generic [ref=f25e74]: 和《关于做好202
+        - text: "6"
+        - generic [ref=f25e75]: 年湖北省硕士研究生复试录取工作的通知》（鄂招办〔202
+        - text: 6〕5号）等文件精神，按照《
+        - link "中南财经政法大学2026年硕士研究生招生复试录取方法" [ref=f25e76] [cursor=pointer]:
+          - /url: http://www.yjsc.wust.edu.cn/Article.aspx?ID=3569
+          - generic [ref=f25e77]: 中南财经政法大学202
+          - generic [ref=f25e78]: "6"
+          - generic [ref=f25e79]: 年硕士研究生
+          - generic [ref=f25e80]: 招生
+          - generic [ref=f25e81]: 复试
+          - generic [ref=f25e82]: 录取
+          - generic [ref=f25e83]: 方法
+        - text: 》的要求，特制定
+        - generic [ref=f25e84]: 中南财经政法大学2026年翻译硕士（非全日制）研究生调剂复试工作实施细则。
+      - paragraph [ref=f25e85]: 一、指导思想
+      - paragraph [ref=f25e86]:
+        - generic [ref=f25e87]: 以习近平新时代中国特色社会主义思想为指导，全面贯彻党的二十大和二十届历次全会精神，深入学习贯彻全国教育大会精神，坚持综合评价、择优录取，突出学科特色和需求，确保复试录取质量；严格规范考核流程，做到政策透明、程序公正、结果公开，维护考生的合法权益，切实做好202
+        - text: 6年硕士研究生调剂复试录取各项工作。
+      - paragraph [ref=f25e88]: 二、组织领导及监督
+      - paragraph [ref=f25e89]: （一）学院成立研究生招生委员会，全面负责本单位硕士研究生招生复试录取工作，配合学校研究生院完成招生录取工作。
+      - paragraph [ref=f25e90]: （二）学院成立复试监督巡视组，负责对本单位复试全过程进行监督及巡视检查，公开有关信息，受理考生申诉并及时妥善处理。
+      - paragraph [ref=f25e91]: （三）学院成立复试工作小组，在学院研究生招生委员会指导下开展复试工作。
+      - paragraph [ref=f25e92]: 三、复试工作基本政策
+      - paragraph [ref=f25e93]: 学院严格按照学校下达的招生计划（含各专项计划）及相关要求开展招生录取工作。
+      - heading "（一）拟招生计划数" [level=3] [ref=f25e94]:
+        - text: （一）
+        - strong [ref=f25e95]:
+          - generic [ref=f25e96]: 拟招生计划数
+      - table [ref=f25e97]:
+        - rowgroup [ref=f25e98]:
+          - row [ref=f25e99]:
+            - cell [ref=f25e100]:
+              - paragraph [ref=f25e101]:
+                - strong [ref=f25e102]: 学习形式
+            - cell [ref=f25e103]:
+              - paragraph [ref=f25e104]:
+                - strong [ref=f25e105]: 专业名称
+            - cell [ref=f25e106]:
+              - paragraph [ref=f25e107]:
+                - strong [ref=f25e108]: 拟调剂招生计划数
+            - cell [ref=f25e109]:
+              - paragraph [ref=f25e110]:
+                - strong [ref=f25e111]: 备注
+          - row [ref=f25e112]:
+            - cell [ref=f25e113]:
+              - paragraph [ref=f25e114]: 非全日制
+            - cell [ref=f25e115]:
+              - paragraph [ref=f25e116]: 0551 翻译硕士（法商笔译方向）
+            - cell [ref=f25e117]:
+              - paragraph [ref=f25e118]: "6"
+            - cell [ref=f25e119]:
+              - paragraph [ref=f25e120]: 如果招生指标有变化，以实际招生指标为准。
+      - paragraph [ref=f25e121]
+      - heading "（二）调剂专业学术要求" [level=3] [ref=f25e122]:
+        - strong [ref=f25e123]:
+          - generic [ref=f25e124]: （二）调剂专业学术要求
+      - paragraph [ref=f25e125]:
+        - generic [ref=f25e126]: 1.符合教育部2026年专业学位调剂的相关政策；
+      - paragraph [ref=f25e127]:
+        - generic [ref=f25e128]: 2.符合中南财经政法大学2026年招收攻读硕士学位研究生章程的报名条件；
+      - paragraph [ref=f25e129]:
+        - generic [ref=f25e130]: 3.不受理同等学力、小语种、专项计划考生的调剂申请；
+      - paragraph [ref=f25e131]:
+        - generic [ref=f25e132]: 4.调剂学科专业具体要求
+      - paragraph [ref=f25e133]
+      - table [ref=f25e134]:
+        - rowgroup [ref=f25e135]:
+          - row [ref=f25e136]:
+            - cell [ref=f25e137]:
+              - paragraph [ref=f25e138]:
+                - strong [ref=f25e139]: 学科专业
+            - cell [ref=f25e140]:
+              - paragraph [ref=f25e141]:
+                - strong [ref=f25e142]: 拟接收第一志愿报考专业
+            - cell [ref=f25e143]:
+              - paragraph [ref=f25e144]:
+                - strong [ref=f25e145]: 初试成绩基本要求
+            - cell [ref=f25e146]:
+              - paragraph [ref=f25e147]:
+                - strong [ref=f25e148]: 复试考生
+              - paragraph [ref=f25e149]:
+                - strong [ref=f25e150]: 遴选原则
+          - row [ref=f25e151]:
+            - cell [ref=f25e152]:
+              - paragraph [ref=f25e153]: 0551翻译（法商笔译）【非全日制】
+            - cell [ref=f25e154]:
+              - paragraph [ref=f25e155]: 0502 外国语言文学055101 英语笔译
+              - paragraph [ref=f25e156]: 055102 英语口译
+            - cell "1.满足我院2026年英语笔译（非全日制）专业复试分数线（390分） 2.单科≧48（满分=100分）；单科≧72（满分＞100分）" [ref=f25e157]:
+              - paragraph [ref=f25e158]:
+                - text: "1."
+                - generic [ref=f25e159]: 满足我院2026年英语笔译（非全日制）专业复试分数线（390分）
+              - paragraph [ref=f25e160]: 2.单科≧48（满分=100分）；单科≧72（满分＞100分）
+            - cell [ref=f25e161]:
+              - paragraph [ref=f25e162]: 按初试总成绩从高到低遴选
+      - paragraph [ref=f25e163]
+      - paragraph [ref=f25e164]
+      - paragraph [ref=f25e165]:
+        - strong [ref=f25e166]:
+          - generic [ref=f25e167]: （三）差额比例
+      - paragraph [ref=f25e168]:
+        - strong [ref=f25e169]:
+          - generic [ref=f25e170]: 拟录取调剂考生人数与调剂复试人数约为1：3，
+        - strong [ref=f25e171]:
+          - generic [ref=f25e172]: 合格生源比例不足的，按实际合格生源数组织复试。
+      - paragraph [ref=f25e173]: 四、申请调剂办法
+      - paragraph [ref=f25e174]:
+        - generic [ref=f25e175]: （一）考生登录“全国硕士生调剂服务系统”填报调剂志愿（https://yz.chsi.com.cn/yztj/）→学院审核→审核通过发出复试通知→考生登录全国调剂系统进行复试确认→学院组织考生复试并确定拟录取名单→网上发出拟录取通知→考生网上确认。以上环节缺一不可。
+      - paragraph [ref=f25e176]:
+        - generic [ref=f25e177]: （二）调剂系统开放时间：调剂申请系统
+        - generic [ref=f25e178]: 开放起止时间为202
+        - generic [ref=f25e179]: "6"
+        - generic [ref=f25e180]: 年4月8日上午8：00-4月9日上午9：00。开放时间如有
+        - generic [ref=f25e181]: 变化，将另行通知。调剂系统关闭后，学院将根据符合调剂条件考生的初试总分按照从高到低遴选进入复试的考生，在调剂系统中发出复试通知，考生登录全国调剂系统在限定时间内进行复试确认。申请调剂考生能否参加我校复试以在“全国硕士生调剂服务系统”确认信息为准。
+      - paragraph [ref=f25e182]:
+        - strong [ref=f25e183]:
+          - generic [ref=f25e184]: 预计4月
+        - strong [ref=f25e185]:
+          - generic [ref=f25e186]: "9"
+        - strong [ref=f25e187]:
+          - generic [ref=f25e188]: 日开始复试、录取。
+        - generic [ref=f25e189]: 请考生密切关注我院网站通知，保持报名时填写的电话、邮件等通讯方式畅通。如联系方式有变更，请及时与学院联系。
+      - paragraph [ref=f25e190]: 五、复试安排
+      - paragraph [ref=f25e191]: （一）复试方式
+      - paragraph [ref=f25e192]: 学院采用线上复试方式。
+      - paragraph [ref=f25e193]: （二）诚信复试承诺
+      - paragraph [ref=f25e194]: 考生须签订《诚信复试承诺书》，确保提交材料真实有效、复试全程恪守诚信。考生本人签名的《诚信复试承诺书》应与资格审核材料一并提交。
+      - paragraph [ref=f25e195]: （三）资格审查
+      - paragraph [ref=f25e196]:
+        - generic [ref=f25e197]: 所有参加复试的考生（含少数民族骨干计划考生、退役大学生士兵计划考生）资格审查统一到学院办理。资格审查的具体要求及所需材料，详见中南财经政法大学研究生招生网《关于2026年硕士研究生复试资格审查的通知》（https://yzb.zuel.edu.cn/2026/0320/c4639a425008/page.htm）。
+      - paragraph [ref=f25e198]: 注：考生须签订《诚信复试承诺书》，确保提交材料真实有效、复试全程恪守诚信，考生本人签名的《诚信复试承诺书》应与资格审核材料一并提交。资格审查未通过者不予复试。
+      - paragraph [ref=f25e199]:
+        - generic [ref=f25e200]: 资格审查时间：202
+        - text: 6年4月9日
+      - paragraph [ref=f25e201]:
+        - text: 资格审查方式：
+        - link "扫描电子版发送至邮箱znd_wgyxy@zuel.edu.cn" [ref=f25e202] [cursor=pointer]:
+          - /url: mailto:%E6%89%AB%E6%8F%8F%E7%94%B5%E5%AD%90%E7%89%88%E5%8F%91%E9%80%81%E8%87%B3%E9%82%AE%E7%AE%B1znd_wgyxy@zuel.edu.cn
+      - paragraph [ref=f25e204]: （四）缴纳复试费
+      - paragraph [ref=f25e205]:
+        - generic [ref=f25e206]: 考生在资格审查通过后，应缴纳复试费，复试费标准为100元/人。缴费后因各种原因未参加复试者，已支付的复试费不退。
+      - paragraph [ref=f25e207]: 报考我院非全日制考生满足在职定向就业生的相关要求方可调剂；须在录取前签订定向就业协议，未签订者不予录取。
+      - paragraph [ref=f25e208]: （五）复试时间及地点
+      - paragraph [ref=f25e209]:
+        - text: 外国语学院调剂
+        - generic [ref=f25e210]: 复试工作安排在2
+        - text: 026年4月9日
+        - generic [ref=f25e211]: （预计4月9日10：00-14：00线上复试，具体时间另行通知）。
+      - paragraph [ref=f25e212]: （六）复试考核内容
+      - paragraph [ref=f25e213]: 思想政治品德、专业知识、综合素质和能力、外语听说能力。
+      - paragraph [ref=f25e214]: （七）成绩计算方法
+      - paragraph [ref=f25e215]:
+        - generic [ref=f25e216]: 总成绩=初试成绩
+        - text: /5×70%+复试成绩×30%。初试、复试的成绩转化为百分制后，原则上按7:3的比例加权相加，得出总成绩。总成绩按四舍五入规则保留至小数点后2位。
+      - paragraph [ref=f25e217]: （八）复试分值
+      - paragraph [ref=f25e218]:
+        - text: 1.综合考核:主要对考生的知识结构、综合素质和能力、外语听说能力等进行测试。
+        - generic [ref=f25e219]: 综合考核满分100分，具体结构为：专业知识广度深度35分、外语听力口语35分、综合素质30分。每位考生面试时间一般不少于20分钟。
+      - paragraph [ref=f25e220]: 2.资格审查、思想政治品德考核工作，在复试阶段完成，由学院组织进行。
+      - paragraph
+      - paragraph
+      - paragraph
+      - paragraph
+      - paragraph
+      - paragraph [ref=f25e221]: 六、录取
+      - paragraph [ref=f25e222]: （一）学校根据招生计划、复试录取办法以及考生初试和复试成绩、思想政治和品德情况、身心健康状况等择优确定拟录取考生名单。按总成绩从高到低排序进行录取。若总成绩相等，按初试成绩从高到低排序依次录取；若初试成绩相等，按业务课一成绩从高到低排序依次录取；如业务课一成绩相等，按业务课二成绩从高到低排序依次录取；如业务课二成绩相等，按政治与外语成绩之和从高到低排序依次录取。
+      - paragraph [ref=f25e223]:
+        - generic [ref=f25e224]: （二）复试成绩低于满分60%为不合格。
+      - paragraph [ref=f25e225]:
+        - text: （三）
+        - generic [ref=f25e226]: 未参加复试的考生视为弃权，不予录取；复试成绩不合格的考生，不予录取；思想政治品德考核作为复试录取参考，不作量化计入复试总成绩，但思想政治品德考核不合格者不予录取
+        - text: 。
+      - paragraph [ref=f25e227]: （四）报考我院非全日制考生满足在职定向就业生的相关要求方可调剂；须在录取前签订定向就业协议，未签订者不予录取。
+      - paragraph [ref=f25e228]: 七、信息公开公示
+      - paragraph [ref=f25e229]:
+        - generic [ref=f25e230]: 拟录取名单在学院（中心）网站公示，公示期不少于5个工作日；考生如有异议，请于公示期内向报考学院提出申诉。学院公示结束后，学校统一在研究生院网站公示，公示期不少于
+        - text: 7日。
+      - paragraph [ref=f25e231]:
+        - generic [ref=f25e232]: （一）复试工作应认真贯彻“公开、公平、公正”的原则，准确把握客观标准，严格把好复试质量关。
+        - generic [ref=f25e233]: 加强复试工作相关人员的考务纪律管理，落实回避要求，强化考务培训，自觉接受社会监督，营造招生工作的公开、公平、公正的环境。
+      - paragraph [ref=f25e234]:
+        - generic [ref=f25e235]: （二）落实“一岗多控、多岗监督”机制，学校纪检监察部门和各学院复试监督巡视组全程参与复试及录取过程的监督工作。对违反招生政策和纪律的行为，学校将按有关规定严肃处理。
+      - paragraph [ref=f25e236]:
+        - text: （三
+        - generic [ref=f25e237]: ）考生负有遵守报考条件的责任。教育部《2026年全国硕士研究生招生工作管理规定》明确规定“考生填报的报名信息与报考条件不符的，不得准予考试、录取，随时发现、随时处理。报考点和招生单位发现有考生伪造、变造证件时，应立即向公安机关报案。”“考生因网报信息填写错误、填报虚假信息而造成不能考试（含初试、复试）或录取的，后果由考生本人承担。”学校严格遵守执行国家相关政策规定。凡参加我校复试的考生，均视为已承诺遵守这些政策规定。
+      - paragraph [ref=f25e238]:
+        - generic [ref=f25e239]: （四）对在复试过程中有违规行为的考生，一经查实，即按国家有关规定严肃处理，取消录取资格，记入考生考试诚信档案。入学后3个月内，学校将按《中南财经政法大学研究生学籍管理办法》有关要求，对考生进行全面复查。复查不合格的，取消学籍；情节严重的，移交有关部门调查处理。
+      - paragraph [ref=f25e240]: 八、其他
+      - paragraph [ref=f25e241]:
+        - text: （一）
+        - generic [ref=f25e242]: 其他未尽事宜以教育部《2026年全国硕士研究生招生工作管理规定》（教学〔2025〕2号）等文件的相关规定为准。
+      - paragraph [ref=f25e243]:
+        - generic [ref=f25e244]: （二）本细则由外国语学院负责解释。其他未尽事宜请密切关注学院官网和QQ群通知，以免贻误。报名我院翻译硕士（非全日制）调剂的考生请加QQ咨询群：
+        - text: 1095692550，备注专业+姓名。
+      - paragraph [ref=f25e245]
+      - paragraph [ref=f25e246]:
+        - generic [ref=f25e247]: 学院咨询电话：027-8838
+        - text: 5246；
+      - paragraph [ref=f25e248]:
+        - generic [ref=f25e249]: 监督电话：027-8838
+        - text: 5007；
+      - paragraph [ref=f25e250]:
+        - generic [ref=f25e251]:
+          - text: 申诉邮箱：
+          - generic [ref=f25e252] [cursor=pointer]: znd_wgyxy@zuel.edu.cn
+        - link:
+          - /url: mailto:jw@zuel.edu.cn
+      - paragraph [ref=f25e253]:
+        - text: 外国语
+        - generic [ref=f25e254]: 学院
+      - paragraph [ref=f25e255]:
+        - generic [ref=f25e256]: 2026年4月1日
+      - paragraph [ref=f25e257]
+      - paragraph [ref=f25e258]
+  - generic [ref=f25e261]:
+    - list [ref=f25e265]:
+      - listitem [ref=f25e266]:
+        - link "◆书记信箱" [ref=f25e269] [cursor=pointer]:
+          - /url: /2026/0920/c10341a439340/page.htm
+      - listitem [ref=f25e270]:
+        - link "◆院长信箱" [ref=f25e273] [cursor=pointer]:
+          - /url: /2026/0920/c10341a439341/page.htm
+    - generic [ref=f25e274]:
+      - generic [ref=f25e275]:
+        - paragraph [ref=f25e276]:
+          - generic [ref=f25e277]:
+            - text: 版权所有：
+            - link "中南财经政法大学外国语学院" [ref=f25e278] [cursor=pointer]:
+              - /url: https://webplus.zuel.edu.cn
+          - text: 邮编：430073联系电话：027-88385007
+        - paragraph [ref=f25e279]: 地址：武汉市东湖新技术开发区中南财经政法大学南湖校区文波楼
+      - generic:
+        - paragraph [ref=f25e281]: 网站总访问人数：
+        - paragraph [ref=f25e285]: 网站今日访问人数：

@@ -1,0 +1,487 @@
+- generic [active] [ref=f22e1]:
+  - generic [ref=f22e4]:
+    - link "返回会计学院首页" [ref=f22e8] [cursor=pointer]:
+      - /url: /main.htm
+    - generic [ref=f22e9]:
+      - generic [ref=f22e10]:
+        - list [ref=f22e13]:
+          - listitem [ref=f22e14]:
+            - link "旧版网站" [ref=f22e15] [cursor=pointer]:
+              - /url: https://kjxy.zuel.edu.cn/_t718/
+        - generic [ref=f22e18]:
+          - textbox "Search" [ref=f22e20]
+          - button "Submit" [ref=f22e22] [cursor=pointer]
+      - list [ref=f22e26]:
+        - listitem [ref=f22e27]:
+          - link "首页" [ref=f22e28] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/main.htm
+        - listitem [ref=f22e29]:
+          - link "学生发展" [ref=f22e30] [cursor=pointer]:
+            - /url: /15650/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "招生公告":
+                - /url: /15672/list.htm
+            - listitem:
+              - link "学生活动":
+                - /url: /15673/list.htm
+            - listitem:
+              - link "学生风采":
+                - /url: /xsfc/list.htm
+            - listitem:
+              - link "学生就业":
+                - /url: /15675/list.htm
+        - listitem [ref=f22e31]:
+          - link "学士学位" [ref=f22e32] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16198/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16198/list.htm
+            - listitem:
+              - link "教育动态":
+                - /url: /16199/list.htm
+            - listitem:
+              - link "专业介绍":
+                - /url: /16200/list.htm
+            - listitem:
+              - link "辅修双学位":
+                - /url: /16201/list.htm
+        - listitem [ref=f22e33]:
+          - link "专业学位" [ref=f22e34] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16205/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: https://kjxy.zuel.edu.cn/_t718/10165/list.htm
+            - listitem:
+              - link "专业学位硕士":
+                - /url: http://mpacc.zuel.edu.cn/
+            - listitem:
+              - link "专业学位博士":
+                - /url: http://mpacc.zuel.edu.cn/
+        - listitem [ref=f22e35]:
+          - link "学术学位" [ref=f22e36] [cursor=pointer]:
+            - /url: http://kjxy.zuel.edu.cn/16202/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "公告通知":
+                - /url: /16202/list.htm
+            - listitem:
+              - link "学术学位硕士":
+                - /url: /16203/list.htm
+            - listitem:
+              - link "学术学位博士":
+                - /url: /16204/list.htm
+        - listitem [ref=f22e37]:
+          - link "师资与科研" [ref=f22e38] [cursor=pointer]:
+            - /url: /15651/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "在岗职工":
+                - /url: /zgzg/list.htm
+            - listitem:
+              - link "科研动态":
+                - /url: /16208/list.htm
+            - listitem:
+              - link "学术讲座":
+                - /url: /16209/list.htm
+            - listitem:
+              - link "科研机构":
+                - /url: /16207/list.htm
+            - listitem:
+              - link "《会计论坛》":
+                - /url: /16210/list.htm
+        - listitem [ref=f22e39]:
+          - link "校友与合作" [ref=f22e40] [cursor=pointer]:
+            - /url: /15654/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "校友新闻":
+                - /url: /16213/list.htm
+            - listitem:
+              - link "社会捐赠":
+                - /url: /16214/list.htm
+        - listitem [ref=f22e41]:
+          - link "产教融合" [ref=f22e42] [cursor=pointer]:
+            - /url: /15684/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "项目介绍":
+                - /url: /xmjs/list.htm
+            - listitem:
+              - link "公告通知":
+                - /url: /crgg/list.htm
+            - listitem:
+              - link "融合动态":
+                - /url: /rhdt/list.htm
+        - listitem [ref=f22e43]:
+          - link "党建文化" [ref=f22e44] [cursor=pointer]:
+            - /url: /15655/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "标杆院系":
+                - /url: /16215/list.htm
+            - listitem:
+              - link "支部风采":
+                - /url: /16216/list.htm
+        - listitem [ref=f22e45]:
+          - link "关于学院" [ref=f22e46] [cursor=pointer]:
+            - /url: /15656/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "院长寄语":
+                - /url: /16192/list.htm
+            - listitem:
+              - link "学院简介":
+                - /url: /16193/list.htm
+            - listitem:
+              - link "文化标识":
+                - /url: /16194/list.htm
+            - listitem:
+              - link "组织机构":
+                - /url: /16196/list.htm
+            - listitem:
+              - link "联系我们":
+                - /url: /16197/list.htm
+  - generic [ref=f22e52]:
+    - generic [ref=f22e53]:
+      - heading "通知公告" [level=3] [ref=f22e54]
+      - generic [ref=f22e56]:
+        - link "首页" [ref=f22e57] [cursor=pointer]:
+          - /url: /main.htm
+        - generic [ref=f22e58]: /
+        - link "通知公告" [ref=f22e59] [cursor=pointer]:
+          - /url: /15661/list.htm
+    - generic [ref=f22e62]:
+      - heading "中南财经政法大学会计学院2026年非全日制会计硕士招生调剂公告" [level=1] [ref=f22e63]
+      - heading [level=2]
+      - generic [ref=f22e64]:
+        - paragraph [ref=f22e65]:
+          - text: 发布时间：2026-03-31
+          - generic [ref=f22e66]: 浏览次数：2542
+          - text: 文章来源：会计学院
+        - generic [ref=f22e67]:
+          - generic [ref=f22e68]: "分享至:"
+          - link "" [ref=f22e69] [cursor=pointer]:
+            - /url: "javascript:"
+          - link "" [ref=f22e70] [cursor=pointer]:
+            - /url: https://service.weibo.com/share/share.php?url=https%3A%2F%2Fkjxy.zuel.edu.cn%2F2026%2F0331%2Fc15661a426016%2Fpage.htm&title=%E4%B8%AD%E5%8D%97%E8%B4%A2%E7%BB%8F%E6%94%BF%E6%B3%95%E5%A4%A7%E5%AD%A6%E4%BC%9A%E8%AE%A1%E5%AD%A6%E9%99%A22026%E5%B9%B4%E9%9D%9E%E5%85%A8%E6%97%A5%E5%88%B6%E4%BC%9A%E8%AE%A1%E7%A1%95%E5%A3%AB%E6%8B%9B%E7%94%9F%E8%B0%83%E5%89%82%E5%85%AC%E5%91%8A&pic=https%3A%2F%2Fkjxy.zuel.edu.cn%2F_upload%2Ftpl%2F03%2F9f%2F927%2Ftemplate927%2Fimages%2Flogo.png&appkey=
+      - generic [ref=f22e71]:
+        - generic [ref=f22e73]:
+          - paragraph [ref=f22e74]:
+            - generic [ref=f22e75]: 根据中南财经政法大学会计学院2026年硕士研究生招生计划和第一志愿上线情况，我院非全日制会计硕士（专业代码：125300）将面向全国考生接受调剂招生，现公告如下。
+          - paragraph [ref=f22e76]:
+            - generic [ref=f22e77]:
+              - generic [ref=f22e78]:
+                - strong [ref=f22e79]: 一、
+                - strong [ref=f22e80]: 我院
+              - strong [ref=f22e82]: "2026"
+              - strong [ref=f22e84]: 年专业学位培养特色改革
+          - paragraph [ref=f22e85]:
+            - generic [ref=f22e86]: 为深化产教融合、赋能行业发展，我院联合政府相关部门及多家大型知名企业，启动2026年专业学位培养特色改革。计划面向2026级会计硕士选拔优秀学生，聚焦三大核心方向设立特色实验班，精准培养复合型高端会计人才；同步谋划三大审计特色方向，构建“会计+审计”全链条人才培养体系。
+          - paragraph [ref=f22e87]:
+            - generic [ref=f22e88]:
+              - strong [ref=f22e89]: "1."
+              - strong [ref=f22e91]: 财务数智化方向
+          - paragraph [ref=f22e92]:
+            - generic [ref=f22e93]: 采用订单式培养模式，聚焦AI编程、财务数据分析、智能财务产品设计等核心能力，打造兼具会计专业素养与数智技术应用能力的复合型人才，定向对接大型国有企业、头部民营企业财务自动化和智能化建设核心岗位。
+          - paragraph [ref=f22e94]:
+            - generic [ref=f22e95]:
+              - strong [ref=f22e96]: "2."
+              - strong [ref=f22e98]: 商业智能管理方向
+          - paragraph [ref=f22e99]:
+            - generic [ref=f22e100]: 依托大数据与AI技术，聚焦预算管理、业务流程再造、风险管控、绩效优化等核心业务，培养具备智能管理思维的复合型会计人才，定向输送至政府部门、大型国有企业、头部民营企业财务智能化储备干部岗位。
+          - paragraph [ref=f22e101]:
+            - generic [ref=f22e102]:
+              - strong [ref=f22e103]: "3."
+              - strong [ref=f22e105]: 会计国际治理方向
+          - paragraph [ref=f22e106]: 订单式培养适配大型出海企业需求的国际化会计人才，深耕国际法、国际会计准则、国际财务报告披露等专业领域，强化跨文化融合、海外政策制度适配能力，定向对接大型国有企业、头部民营企业海外财务储备干部岗位。
+          - paragraph [ref=f22e107]:
+            - generic [ref=f22e108]:
+              - text: 同步谋划复合型审计人才培养赛道，精准对接行业刚需岗位：（1
+              - generic [ref=f22e109]:
+                - text: ）
+                - strong [ref=f22e110]: 智能审计方向
+                - text: ，面向国有企业、头部民营企业内部审计岗位，培养数智化审计人才；（
+              - text: "2"
+              - generic [ref=f22e111]:
+                - text: ）
+                - strong [ref=f22e112]: 国家审计方向
+                - text: ，面向各级审计机关工作人员岗位，培养专业化国家审计人才；（
+              - text: "3"
+              - generic [ref=f22e113]:
+                - text: ）
+                - strong [ref=f22e114]: 监察侦审方向
+                - text: ，面向纪律监察、经济检查、经济侦查等部门审计岗位，培养复合型监察审计人才。
+          - paragraph [ref=f22e115]:
+            - generic [ref=f22e116]:
+              - strong [ref=f22e117]: 二、
+              - strong [ref=f22e118]: 非全日制会计专业学位硕士调剂情况说明
+          - paragraph [ref=f22e119]:
+            - generic [ref=f22e120]: 请有意申请我院非全日制会计硕士调剂的考生在2026年4月8日12:00前加入调剂复试QQ群1091117482，并及时关注后续通知。
+          - paragraph [ref=f22e121]:
+            - generic [ref=f22e122]:
+              - strong [ref=f22e123]: （
+              - strong [ref=f22e124]: 一
+              - strong [ref=f22e125]: ）
+              - strong [ref=f22e126]: 调剂计划数和要求
+          - table [ref=f22e127]:
+            - rowgroup [ref=f22e133]:
+              - row [ref=f22e134]:
+                - cell [ref=f22e135]:
+                  - paragraph [ref=f22e136]:
+                    - strong [ref=f22e138]: 类别
+                - cell [ref=f22e139]:
+                  - paragraph [ref=f22e140]:
+                    - strong [ref=f22e142]: 计划数
+                - cell [ref=f22e143]:
+                  - paragraph [ref=f22e144]:
+                    - strong [ref=f22e146]: 一志愿报考专业
+                - cell [ref=f22e147]:
+                  - paragraph [ref=f22e148]:
+                    - strong [ref=f22e150]: 分数线
+              - row [ref=f22e151]:
+                - cell [ref=f22e152]:
+                  - paragraph [ref=f22e153]: 普通计划
+                - cell "约20人" [ref=f22e154]:
+                  - paragraph [ref=f22e155]:
+                    - generic [ref=f22e156]: 约20人
+                - cell "会计（1253） 审计（1257） 工商管理（1251） 公共管理（1252） 旅游管理（1254） 图书情报（1255） 工程管理（1256）" [ref=f22e157]:
+                  - paragraph [ref=f22e158]:
+                    - generic [ref=f22e159]: 会计（1253）
+                  - paragraph [ref=f22e160]:
+                    - generic [ref=f22e161]: 审计（1257）
+                  - paragraph [ref=f22e162]:
+                    - generic [ref=f22e163]: 工商管理（1251）
+                  - paragraph [ref=f22e164]:
+                    - generic [ref=f22e165]: 公共管理（1252）
+                  - paragraph [ref=f22e166]:
+                    - generic [ref=f22e167]: 旅游管理（1254）
+                  - paragraph [ref=f22e168]:
+                    - generic [ref=f22e169]: 图书情报（1255）
+                  - paragraph [ref=f22e170]:
+                    - generic [ref=f22e171]: 工程管理（1256）
+                - cell "总分199分， 管综102分，英语（二）51分" [ref=f22e172]:
+                  - paragraph [ref=f22e173]:
+                    - generic [ref=f22e174]: 总分199分，
+                  - paragraph [ref=f22e175]:
+                    - generic [ref=f22e176]:
+                      - text: 管综102分
+                      - generic [ref=f22e177]: ，英语（二）
+                      - text: 51分
+          - paragraph [ref=f22e178]: 注：如果招生指标有变化，以实际招生指标为准。
+          - paragraph [ref=f22e179]:
+            - generic [ref=f22e180]:
+              - strong [ref=f22e181]: （
+              - strong [ref=f22e182]: 二
+              - strong [ref=f22e183]: ）
+              - strong [ref=f22e184]: 调剂流程
+          - paragraph [ref=f22e185]:
+            - generic [ref=f22e186]: 1.申请。所有申请调剂考生须通过“全国硕士生招生调剂服务系统”进行申请。我院的调剂申请窗口开放时间为12小时，调剂申请窗口开放时间为4月8日00:00-12:00。如有变化，另行通知。
+          - paragraph [ref=f22e187]:
+            - generic [ref=f22e188]:
+              - text: "2."
+              - generic [ref=f22e189]: 复试通知与确认。调剂申请窗口开放时间结束后，我院将对符合调剂条件的考生，按初试总分从高到低确定复试名单，并通过调剂系统向考生发出复试通知，考生应及时确认复试信息。
+          - paragraph [ref=f22e190]:
+            - generic [ref=f22e191]: 3.复试。复试于2026年4月8日12时起通过腾讯会议进行。复试采取线上面试形式进行，双机位模式（具体操作方法见附件）。在调剂服务系统接受复试通知的考生，届时将有工作人员联系进入指定腾讯会议。请考生密切关注学院官网及QQ群（群号：1091117482）通知，并保持联系方式畅通。
+          - paragraph [ref=f22e192]:
+            - generic [ref=f22e193]: 4.拟录取通知与确认。复试结束后，我院将根据复试录取办法择优确定拟录取名单，并通过调剂系统向考生发出拟录取通知，请考生及时确认拟录取通知。
+          - paragraph [ref=f22e194]:
+            - generic [ref=f22e195]:
+              - strong [ref=f22e196]: （
+              - strong [ref=f22e197]: 三
+              - strong [ref=f22e198]: ）
+              - strong [ref=f22e199]: 复试内容与缴费
+          - paragraph [ref=f22e200]:
+            - generic [ref=f22e201]: 1.复试内容和分值：复试总分220分，复试科目包含政治、专业和英语等。复试参考书见学校研究生招生网《中南财经政法大学2026年招收攻读硕士学位研究生章程》中的附件4：2026年硕士研究生复试参考书目https://yzb.zuel.edu.cn/2025/0930/c4640a407019/page.htm。
+          - paragraph [ref=f22e202]:
+            - generic [ref=f22e203]:
+              - text: "2."
+              - generic [ref=f22e204]: 成绩计算方法：总成绩
+              - text: =初试成绩×70%+复试成绩×30%
+              - generic [ref=f22e205]: 。初试、复试的成绩转化为百分制后，原则上按
+              - text: 7:3的比例加权相加，得出总成绩。总成绩按四舍五入规则保留至小数点后2位。
+          - paragraph [ref=f22e206]:
+            - generic [ref=f22e207]: 3.复试缴费：取得调剂复试资格的考生，须统一缴纳复试费，缴费方式另行通知。第一志愿报考我校且已缴纳复试费的考生无需重复缴费。缴费成功后方可参加复试，缴费后未参加复试者不予退费。
+          - paragraph [ref=f22e208]:
+            - generic [ref=f22e209]:
+              - strong [ref=f22e210]: （
+              - strong [ref=f22e211]: 四
+              - strong [ref=f22e212]: ）
+              - strong [ref=f22e213]: 资格审查
+          - paragraph [ref=f22e214]:
+            - generic [ref=f22e215]: 资格审查具体要求及所需材料详见中南财经政法大学研究生招生网《关于2026年硕士研究生复试资格审查的通知》（https://yzb.zuel.edu.cn/2026/0320/c4639a425008/page.htm）。
+          - paragraph [ref=f22e216]:
+            - generic [ref=f22e217]: 请考生将资格审查材料扫描为一个PDF文件，以“姓名+身份证号后四位”命名，于2026年4月8日12:00前发送至邮箱kjxy-zyxw@zuel.edu.cn。资格审查未通过者不予参加复试。凡提供虚假信息或证明材料者，一经查实，取消复试或拟录取资格。
+          - paragraph [ref=f22e218]:
+            - generic [ref=f22e219]:
+              - strong [ref=f22e220]: （
+              - strong [ref=f22e221]: 五
+              - strong [ref=f22e222]: ）
+              - strong [ref=f22e223]: 拟录取与公示
+          - paragraph [ref=f22e224]:
+            - generic [ref=f22e225]: 1.录取要求：复试成绩低于满分60%为不合格。
+          - paragraph [ref=f22e226]:
+            - generic [ref=f22e227]: 2.录取规则：按总成绩从高到低排序择优录取。总成绩相同者，按初试成绩从高到低排序；初试成绩相同者，按管理类联考综合能力成绩从高到低排序。
+          - paragraph [ref=f22e228]:
+            - generic [ref=f22e229]: 3.拟录取人数与复试人数约为1:3。
+          - paragraph [ref=f22e230]:
+            - generic [ref=f22e231]: 4.拟录取名单确定后将在我院网站公示。
+          - paragraph [ref=f22e232]:
+            - generic [ref=f22e233]:
+              - strong [ref=f22e234]: （
+              - strong [ref=f22e235]: 六
+              - strong [ref=f22e236]: ）
+              - strong [ref=f22e237]: 奖学金政策
+          - paragraph [ref=f22e238]:
+            - generic [ref=f22e239]:
+              - text: 根据我校《中南财经政法大学研究生科研与实践奖励办法》的规定，非全日制会计硕士（MPAcc
+              - generic [ref=f22e240]: ）可以申请参加学校研究生科研与实践奖的评定。学院层面，学院制定了《会计学院非全日制硕士专业学位研究生奖学金设置与评定办法》，专设高额度的非全日制会计硕士（
+              - text: MPAcc）“博文”系列奖学金。
+          - table [ref=f22e241]:
+            - rowgroup [ref=f22e245]:
+              - row [ref=f22e246]:
+                - cell [ref=f22e247]:
+                  - paragraph [ref=f22e248]: 奖学金类别
+                - cell [ref=f22e249]:
+                  - paragraph [ref=f22e250]: 奖励内容
+              - row [ref=f22e251]:
+                - cell [ref=f22e252]:
+                  - paragraph [ref=f22e253]: 博文学业典范奖学金
+                - cell "遴选30位学生赴境外高水平大学和知名企业短期研学，学院承担人均不超过20000元的相关费用。" [ref=f22e254]:
+                  - paragraph [ref=f22e255]:
+                    - generic [ref=f22e256]: 遴选30位学生赴境外高水平大学和知名企业短期研学，学院承担人均不超过20000元的相关费用。
+              - row [ref=f22e257]:
+                - cell [ref=f22e258]:
+                  - paragraph [ref=f22e259]: 博文实践创新奖学金
+                - cell "奖励在教学案例开发和MPAcc学生案例大赛中取得优异成绩的学生，奖励金额5000-20000元不等。" [ref=f22e260]:
+                  - paragraph [ref=f22e261]:
+                    - generic [ref=f22e262]: 奖励在教学案例开发和MPAcc学生案例大赛中取得优异成绩的学生，奖励金额5000-20000元不等。
+          - paragraph [ref=f22e263]:
+            - generic [ref=f22e264]:
+              - strong [ref=f22e265]: （
+              - strong [ref=f22e266]: 七
+              - strong [ref=f22e267]: ）
+              - strong [ref=f22e268]: 补充说明
+          - paragraph [ref=f22e269]:
+            - generic [ref=f22e270]: 1.中南财经政法大学非全日制会计硕士按“定向就业”招生录取，请各位考生在拟录取通知发布后一周内签订定向培养合同（合同文本电子版见附件），个人和单位须签字盖章。
+          - paragraph [ref=f22e271]:
+            - generic [ref=f22e272]: 2.非全日制会计硕士不接受学生的档案、户口和党团组织关系。不提供学生宿舍。
+          - paragraph [ref=f22e273]:
+            - generic [ref=f22e274]: 3.非全日制会计硕士的学习形式为周末授课。
+          - paragraph [ref=f22e275]:
+            - generic [ref=f22e276]: 4.非全日制会计硕士的基本学制为2年，总学费为17.8万元（分学年2次缴纳）。
+          - paragraph [ref=f22e277]:
+            - generic [ref=f22e278]: 5.非全日制会计硕士招生完整信息请查看我院网页中南财经政法大学会计学院中南财经政法大学会计学院2026年非全日制会计硕士（MPAcc）招生简章：https://kjxy.zuel.edu.cn/2025/1009/c15661a407145/page.htm
+          - paragraph [ref=f22e279]
+          - paragraph [ref=f22e280]:
+            - generic [ref=f22e281]: 请考生及时关注我院网站（https://kjxy.zuel.edu.cn/）及QQ群通知，保持联系方式畅通。
+          - paragraph [ref=f22e282]:
+            - generic [ref=f22e283]: 办公地址：中南财经政法大学会计学院文瀚楼东403。
+          - paragraph [ref=f22e284]:
+            - generic [ref=f22e285]: 咨询电话：027-88387513
+          - paragraph [ref=f22e286]:
+            - generic [ref=f22e287]: 咨询邮箱：kjxy-zyxw@zuel.edu.cn
+          - paragraph [ref=f22e288]:
+            - generic [ref=f22e289]: 监督电话：027-88386515
+          - paragraph [ref=f22e290]:
+            - generic [ref=f22e291]: 申诉邮箱：kjxy@zuel.edu.cn
+          - paragraph [ref=f22e292]: 会计学院
+          - paragraph [ref=f22e293]:
+            - generic [ref=f22e294]:
+              - generic [ref=f22e295]: 2026年3月31
+              - text: 日
+          - paragraph [ref=f22e296]
+          - generic [ref=f22e297]:
+            - paragraph [ref=f22e298]:
+              - link "附件1：中南财经政法大学2026年硕士研究生考生诚信复试承诺书" [ref=f22e300] [cursor=pointer]:
+                - /url: /_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/3ee72ed0-e208-4681-8d0b-9a94f6baa486.doc
+            - paragraph [ref=f22e301]:
+              - link "附件2：中南财经政法大学硕士研究生复试政审函调表" [ref=f22e303] [cursor=pointer]:
+                - /url: /_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/cb8ab3ed-5e70-4253-b53e-4dda32866d67.doc
+            - paragraph [ref=f22e304]:
+              - link "附件3：中南财经政法大学硕士研究生复试素质和能力考核登记表" [ref=f22e306] [cursor=pointer]:
+                - /url: /_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/2d555a90-3ea8-452f-87d5-7bdcdc11458b.doc
+            - paragraph [ref=f22e307]:
+              - link "附件4：非全日制硕士学位研究生定向培养协议" [ref=f22e309] [cursor=pointer]:
+                - /url: /_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/9dc24526-6e97-4066-b4fb-ced5243deb03.docx
+            - paragraph [ref=f22e310]:
+              - link "腾讯会议双机位操作说明" [ref=f22e312] [cursor=pointer]:
+                - /url: /_upload/article/files/45/4f/8535811f4d1b816c706abf0f37b9/d28cbf5c-adb8-49c1-87f1-5fd19c57dcfe.pdf
+        - generic [ref=f22e315]:
+          - generic: 上一篇：
+          - generic: 下一篇：
+  - generic [ref=f22e320]:
+    - generic [ref=f22e323]:
+      - paragraph [ref=f22e324]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号文瀚楼
+      - paragraph [ref=f22e325]: 邮编：430073
+      - paragraph [ref=f22e326]: 电话：027-88386515
+      - paragraph [ref=f22e327]: 邮箱：kjxy@zuel.edu.cn
+    - generic [ref=f22e328]:
+      - generic [ref=f22e329]:
+        - heading "服务指南" [level=3] [ref=f22e331]
+        - generic:
+          - paragraph [ref=f22e332]:
+            - link "学年论文" [ref=f22e333] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn/
+          - paragraph [ref=f22e334]:
+            - link "毕业实习" [ref=f22e335] [cursor=pointer]:
+              - /url: http://kjxylwsx.zuel.edu.cn:8080/
+          - paragraph [ref=f22e336]:
+            - link "教师维护" [ref=f22e337] [cursor=pointer]:
+              - /url: http://webplus.zuel.edu.cn/_web/_platform/_teacherHome/web/login.jsp
+          - paragraph [ref=f22e338]:
+            - link "毕业论文" [ref=f22e339] [cursor=pointer]:
+              - /url: http://zuel.co.cnki.net/
+          - paragraph [ref=f22e340]:
+            - link "下载中心" [ref=f22e341] [cursor=pointer]:
+              - /url: http://kjxy.zuel.edu.cn/cyxz/list.htm
+      - generic [ref=f22e342]:
+        - heading "友情链接" [level=3] [ref=f22e344]
+        - generic:
+          - paragraph [ref=f22e345]:
+            - link "中南财经政法大学" [ref=f22e346] [cursor=pointer]:
+              - /url: https://www.zuel.edu.cn/
+          - paragraph [ref=f22e347]:
+            - link "中国注册会计师协会" [ref=f22e348] [cursor=pointer]:
+              - /url: https://www.cicpa.org.cn/
+          - paragraph [ref=f22e349]:
+            - link "财政部会计准则委员会" [ref=f22e350] [cursor=pointer]:
+              - /url: https://www.casc.org.cn/
+          - paragraph [ref=f22e351]:
+            - link "北京大学光华管理学院" [ref=f22e352] [cursor=pointer]:
+              - /url: https://www.gsm.pku.edu.cn/index.htm
+          - paragraph [ref=f22e353]:
+            - link "厦门大学管理学院" [ref=f22e354] [cursor=pointer]:
+              - /url: https://sm.xmu.edu.cn/
+      - list [ref=f22e356]:
+        - listitem [ref=f22e357]:
+          - generic [ref=f22e360]:
+            - generic [ref=f22e361]: “中南大会计学院”
+            - generic [ref=f22e362]: 微信二维码
+        - listitem [ref=f22e363]:
+          - generic [ref=f22e366]:
+            - generic [ref=f22e367]: “政府会计PLUS”
+            - generic [ref=f22e368]: 微信二维码
+        - listitem [ref=f22e369]:
+          - generic [ref=f22e372]:
+            - generic [ref=f22e373]: “湖北省医疗保障改革发展研究院”
+            - generic [ref=f22e374]: 微信二维码
+        - listitem [ref=f22e375]:
+          - generic [ref=f22e378]:
+            - generic [ref=f22e379]: “中国会计史文博馆”
+            - generic [ref=f22e380]: 微信二维码
+        - listitem [ref=f22e381]:
+          - generic [ref=f22e384]:
+            - generic [ref=f22e385]: “会漾青年”
+            - generic [ref=f22e386]: 微信二维码

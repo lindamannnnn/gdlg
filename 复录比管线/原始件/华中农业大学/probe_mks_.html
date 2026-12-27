@@ -1,0 +1,1039 @@
+﻿<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <!-- 为移动设备添加 viewport -->
+        <meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1.0,maximum-scale=1.0,user-scalable=no">
+        <meta name="renderer" content="webkit">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+        <title>马克思主义学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="马克思主义学院">
+<META Name="keywords" Content="马克思主义学院,华中农业大学,华中农大" />
+
+        <link rel="stylesheet" href="css/swiper.css" />
+        <link rel="stylesheet" href="css/common.css" />
+        <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+        <script type="text/javascript" src="js/jquery.js"></script>
+        <script type="text/javascript" src="js/swiper.js"></script>
+        <script src="js/common.js"></script>
+    <!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:7765626265723230747f465553525742000400034351 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,1676530688)</script>
+</head>
+    <body class="indexPage">
+      <div class="inpageTop">
+            <div class="w1220 clearfix">
+                <div class="fl">欢迎来到华中农业大学马克思主义学院<span>现在时间是：<em class="timeD"></em></span></div>
+                <div class="fr"><!-- 3.1.3版本 -->
+
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><script language="javascript" src="/system/resource/openapp/search/js/containsHtmlTags.js"></script><script language="javascript" src="/system/resource/openapp/search/layui/layui.js"></script>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+        
+        <input type="text" placeholder="SEARCH"  autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit"/>
+                        <button class="btn" type="submit" v-on:click="onSubmit()"></button>
+        
+         
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "1676530688";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu0 = document.querySelector("#appu0");
+   if (appElementu0 && appElementu0.__vue__) {
+
+   } else {
+      $("#divu0").html($("#htmlu0").text());
+      var appOwner = "1676530688";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou0 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu0(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu0();
+        }
+      };
+
+      function onSubmitu0(e) {
+        queryInfou0.query.keyWord= $("#appu0  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou0.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script></div>
+            </div>
+        </div>
+        <script>
+            getDate()
+            function getDate() {
+                var timezone = 8;
+                var offset_GMT = new Date().getTimezoneOffset();
+                var nowDate = new Date().getTime();
+                var today = new Date(nowDate + offset_GMT * 60 * 1000 + timezone * 60 * 60 * 1000);
+                var date = today.getFullYear() + "-" + twoDigits(today.getMonth() + 1) + "-" + twoDigits(today.getDate());
+                var time = twoDigits(today.getHours()) + ":" + twoDigits(today.getMinutes()) + ":" + twoDigits(today.getSeconds());
+                $(".timeD").html(date + '  ' + time);
+            }
+            
+            function twoDigits(val) {
+                if (val < 10) return "0" + val;
+                return val;
+            }
+            $(function() {
+                setInterval(getDate, 1000);
+            });
+        </script>
+        <!--header-->
+        <div class="header">
+            <div class="w1220 headerBox">
+                <a class="logo" href="index.htm"><img src="images/logo.png" /></a>
+                <!--手机端导航图标-->
+                <div class="navIcon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <!--pc端搜索框-->
+                <!-- <div class="searchbox">
+                    <form>
+                        <input type="text" placeholder="输入关键字" />
+                        <button class="btn" type="submit">提交</button>
+                    </form>
+                </div> -->
+                <!--pc端搜索框结束-->
+            </div>
+        </div>
+        <!--end-->
+        <!--导航-->
+        <div class="navBox">
+          <!--手机端搜索框-->
+            <div class="searchbox">
+               <!-- 3.1.3版本 -->
+
+
+
+<div id="divu1"></div>
+<script type="text/html" id="htmlu1">
+    <div id="appu1">
+        <div v-if="!isError">
+        
+    
+
+  
+                    <input type="text"  placeholder="输入关键字" autocomplete=off v-model=query.keyWord @keyup.enter="onSubmit" />
+                    <button class="btn" type="submit" align="absmiddle" style="cursor: hand"  v-on:click="onSubmit()">提交</button>
+                
+
+        
+            
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu1").html($("#htmlu1").text());
+</script>
+<script>
+    var appOwner = "1676530688";
+    var token = gettoken(10);
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu1",
+        data: function () {
+            return {
+                query: {
+                    keyWord: "",//搜索关键词
+                    owner: appOwner,
+                    token: token,
+                    urlPrefix: urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function () {
+            var _this = this;
+            // _this.init();
+        },
+        methods: {
+            init: function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type: "get",
+                    success: function (response) {
+                        if (response.code == "0000") {
+                        } else if (response.code == "220") {
+                            _this.isError = true;
+                            console.log(response);
+                        } else if (!response.code) {
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function (response) {
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit: function (e) {
+                var url = "/aop_views/search/modules/resultpc/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if (url.indexOf("?") > -1) {
+                    url = url.split("?")[0];
+                }
+                if (query.keyWord) {
+                    var query = new Base64().encode(JSON.stringify(query));
+                    window.open(url + "?query=" + query);
+                } else {
+                    alert("请填写搜索内容")
+                }
+            },
+        }
+    })
+</script>
+
+<script>
+   var appElementu1 = document.querySelector("#appu1");
+   if (appElementu1 && appElementu1.__vue__) {
+
+   } else {
+      $("#divu1").html($("#htmlu1").text());
+      var appOwner = "1676530688";   
+      var urlPrefix = "/aop_component/";
+      var ifLogin="";
+      var token = ifLogin=='true'?gettoken(10, true).trim():'tourist';
+      if (containsHtmlTags(token) || !token) { 
+         token = 'tourist';
+      }
+      jQuery.support.cors = true;
+      $.ajaxSetup({
+        beforeSend: function (request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+      });
+      var queryInfou1 = {
+        query: {
+            keyWord: "",//搜索关键词
+            owner: appOwner,
+            token: token,
+            urlPrefix: urlPrefix,
+            lang:"i18n_zh_CN"
+        },
+        isError: false
+      };
+      function keyUpFunu1(e){
+        var theEvent = e || window.event;
+        var keyCode = theEvent.keyCode || theEvent.which || theEvent.charCode;
+        if(keyCode == 13){
+          onSubmitu1();
+        }
+      };
+
+      function onSubmitu1(e) {
+        queryInfou1.query.keyWord= $("#appu1  .qwss").val();
+        
+        var url = "/aop_views/search/modules/resultpc/soso.html";      
+        if ("10" == "1" || "10" == "2") {
+           url = "" + url;
+        }
+        var query = queryInfou1.query;
+        if (url.indexOf("?") > -1) {
+            url = url.split("?")[0];
+        }
+        if (query.keyWord) {
+            var query = new Base64().encode(JSON.stringify(query));
+            window.open(url + "?query=" + query);
+        } else {
+            alert("请填写搜索内容")
+        }
+      };
+   }
+</script>
+               
+            </div>
+            <!--手机端搜索框结束-->
+                    <div class="w1220">
+                <ul class="nav">
+                                    <li class="on">
+                        <a href="index.htm">首页</a>  
+                    </li>                   
+                    <li>
+                        <a href="gk/xyjj.htm">概况</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="gk/xyjj.htm">学院简介</a></dd>
+                            <dd><a href="gk/jgsz.htm">机构设置</a></dd>
+                            <dd><a href="gk/xrld.htm">现任领导</a></dd>
+                            <dd><a href="gk/lrld.htm">历任领导</a></dd>
+                            <dd><a href="gk/xybgs.htm">学院办公室</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="xz/jsml.htm">学者</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="xz/jsml.htm">教师名录</a></dd>
+                            <dd><a href="xz/jzjs.htm">兼职教授</a></dd>
+                            <dd><a href="xz/rxjs.htm">荣休教师</a></dd>
+                            <dd><a href="xz/dsjj.htm">导师简介</a></dd>
+                            <dd><a href="xz/dwjs.htm">队伍建设</a></dd>
+                            <dd><a href="xz/jsfc.htm">教师风采</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="xk/xkjs.htm">学科</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="xk/xkjs.htm">学科介绍</a></dd>
+                            <dd><a href="xk/xkdjs.htm">学科点建设</a></dd>
+                            <dd><a href="xk/xktd.htm">学科团队</a></dd>
+                            <dd><a href="xk/shfw.htm">社会服务</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="xs/xsdt.htm">学术</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="xs/xsdt.htm">学术动态</a></dd>
+                            <dd><a href="xs/xscg.htm">学术成果</a></dd>
+                            <dd><a href="xs/xsjl.htm">学术交流</a></dd>
+                            <dd><a href="xs/jdjj.htm">精读精讲</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="jx/szkjx.htm">教学</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="jx/szkjx.htm">思政课教学</a></dd>
+                            <dd><a href="jx/yjsjy.htm">研究生教育</a></dd>
+                            <dd><a href="jx/jxgl.htm">教学管理</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="xs1/xgdt.htm">学生</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="xs1/xgdt.htm">学工动态</a></dd>
+                            <dd><a href="xs1/xsyd.htm">学生园地</a></dd>
+                            <dd><a href="xs1/xzfc.htm">学子风采</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="dj/_sc_gz.htm">党建</a>  
+                        <em>+</em>                       
+                        <dl class="sub_nav">
+                            <dd><a href="dj/djdt.htm">党建动态</a></dd>
+                            <dd><a href="dj/xxddesd.htm">学习党的二十大</a></dd>
+                            <dd><a href="dj/dsjy.htm">党史教育</a></dd>
+                            <dd><a href="dj/_sc_gz.htm">“双创”工作</a></dd>
+                            <dd><a href="dj/jdjj.htm">精读精讲</a></dd>
+                            <dd><a href="dj/dwzx.htm">党务在线</a></dd>
+                            <dd><a href="dj/jgzj.htm">教工之家</a></dd>
+                        </dl>
+                    </li>                   
+                    <li>
+                        <a href="xz1.htm">下载</a>  
+                    </li>                   
+                    <li>
+                        <a href="yzxx.htm">院长信箱</a>  
+                    </li>                   
+                </ul>
+            </div>
+        
+
+
+        </div>
+        <!--end-->
+        <script>
+            var windowWidth = $(window).width();
+            if(windowWidth > 1200){
+                //PC端 二级显示&隐藏
+                $(".nav li").hover(
+                    function(){
+                        $(this).children('.sub_nav').stop(true,true).slideDown('fast');
+                },
+                    function(){
+                        $(this).children('.sub_nav').stop(true,true).slideUp('fast');
+                        
+                    }
+                )
+            }else{
+                $(".nav li em").click(function(){
+                  var dl = $(this).siblings('.sub_nav');
+                  if(dl.css("display")=="none"){
+                        $(this).siblings('.sub_nav').slideDown();
+                        $(this).parent('li').siblings('li').find('.sub_nav').slideUp();
+                        $(this).parent('li').siblings('li').find('em').html("+");
+                        $(this).html("-");
+                   }else{
+                        $(this).siblings('.sub_nav').slideUp();
+                        $(this).html("+");
+                                
+                    }
+                });
+            }
+            $(".navIcon").click(function(){
+                var navStat = $(".navBox").css('display');
+                if(navStat == 'none'){
+                    $(".navBox").slideDown();
+                    $(this).addClass('on');
+                }else{
+                    $(".navBox").slideUp();
+                    $(this).removeClass('on');
+                }
+            })
+        </script>
+        
+        <!--banner-->
+        <div class="banner">
+            <div class="swiper-wrapper">
+                       <script language="javascript" src="/system/resource/js/dynclicks.js"></script><div class="swiper-slide">
+       <a href="" style="background-image: url(images/20/11/weixintupian_20261104191023_197_119.jpg);"></a>
+</div>
+<div class="swiper-slide">
+       <a href="" style="background-image: url(images/weixintupian_20261022161740_185_119.jpg);"></a>
+</div>
+<div class="swiper-slide">
+       <a href="" style="background-image: url(images/20/11/weixintupian_20260629154004_13_119.jpg);"></a>
+</div>
+
+               
+            </div>
+            <div class="btn swiper-pagination"></div>
+        </div>
+        <script>
+            var banner = new Swiper('.banner', {
+                loop:true,
+                speed: 800,
+                autoplay: {
+                    delay: 6000,
+                    disableOnInteraction: false,
+                },
+                pagination: {
+                    el: '.swiper-pagination',
+                    clickable: true,
+                },
+            });
+        </script>
+        <!--end-->
+        
+        <div class="w1220">
+            <!--part1-->
+            <div class="partOne clearfix">
+                <div class="left fl">
+                    <div class="indexTitle clearfix">
+                        <div class="title fl clearfix">
+                            <b>新闻眼</b>
+                            <em>News</em>
+                        </div>
+                        <a class="more fr tran300" href="xwy.htm">查看更多 ></a>
+                    </div>
+                    <div class="indexNew clearfix">
+                        <div class="picBox fl">
+                            <div class="swiper-wrapper">
+                                
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><div class="swiper-slide pic">
+       <a href="info/1033/17808.htm">
+          <em style="background-image: url(/__local/8/83/93/A78E2CDC1CECFA300928C4CEAF8_2295099C_56198.jpg);"></em>
+          <p class="TXTovehid">马克思主义学院学子在2026年“狮子山杯”新生羽毛球赛中勇夺桂冠</p>
+       </a>
+</div>
+<div class="swiper-slide pic">
+       <a href="info/1033/17678.htm">
+          <em style="background-image: url(/__local/D/F3/F8/E54C3C0DF697C00E12BDF0BD5ED_9F423B0C_457F2.jpeg);"></em>
+          <p class="TXTovehid">【南湖新闻网】马克思主义学院赴塔里木大学等单位调研并走访看望校友</p>
+       </a>
+</div>
+<div class="swiper-slide pic">
+       <a href="info/1033/17528.htm">
+          <em style="background-image: url(/__local/2/4C/C4/3F13EEEED8C15E41991E0CB9447_6A8E58CD_648EA.png?e=.png);"></em>
+          <p class="TXTovehid">【南湖新闻网】马克思主义学院召开第42个教师节座谈会</p>
+       </a>
+</div>
+<div class="swiper-slide pic">
+       <a href="info/1033/17258.htm">
+          <em style="background-image: url(/__local/C/E5/17/5505F877F0CE4D573C1D9271A66_D375E10A_137FEF.png);"></em>
+          <p class="TXTovehid">马院组织2026级研究生开展入学教育系列活动</p>
+       </a>
+</div>
+<script>_showDynClickBatch(['dynclicks_u4_17808','dynclicks_u4_17678','dynclicks_u4_17528','dynclicks_u4_17258'],[17808,17678,17528,17258],"wbnews", 1676530688)</script>
+
+                                      
+                            </div>
+                            <div class="btn swiper-pagination"></div>
+                        </div>
+                        <ul class="textBox fr">
+
+<li class="on">
+      <a href="info/1033/18788.htm">
+         <div class="tit">
+           <h3 class="TXTovehid tran300">【南湖网】青春，为强国建设担当——校领导走进课堂讲授思政课</h3>
+           <i class="tran300">12-25</i>
+         </div>
+         <div class="txt TXTovehid-two tran300">南湖新闻网讯（记者 吴晗 通讯员 李圣希 张亚哲 孟巍峰）为深入学习贯彻党的二十届五中全会精神，全面落实全国教育大会精神，台账式推进新时代立德树人工程，推动思政课改革创新走深走实，本学期，校领导按照教学安排分别走进课堂、走上讲台、走入学生，结合授课班级的学科背景、专业特点，围绕粮食安全、全国两会、农业强国等主题，为2026级本科生讲授专题思政课，与同学们面对面交流、心贴心解惑。姚江林讲授思政课（记者 徐行 摄）...</div>
+      </a>
+</li>
+<li>
+      <a href="info/1033/18658.htm">
+         <div class="tit">
+           <h3 class="TXTovehid tran300">【校园要闻】学校党的二十届五中全会精神“精读精讲”宣讲团开展专题集体备课</h3>
+           <i class="tran300">12-03</i>
+         </div>
+         <div class="txt TXTovehid-two tran300">南湖新闻网讯（通讯员 吴斌）近日，学校党的二十届五中全会精神“精读精讲”宣讲团围绕9个专题开展集体备课。校党委书记姚江林，校长严建兵，校党委副书记王世杰、李向东，校党委副书记、纪委书记赵凯，校党委常委、副校长郭刚奇、青平、杨少波、李大鹏、张拥军等校领导分别参加各专题小组备课，与宣讲团成员共同研讨宣讲提纲、打磨讲稿课件，交流体会，发挥示范领学作用。备课会上，校领导班子成员带头认领重点主题、结合分管工作和办学治校实际，...</div>
+      </a>
+</li>
+<li>
+      <a href="info/1033/18638.htm">
+         <div class="tit">
+           <h3 class="TXTovehid tran300">马克思主义学院举办研究生博阅读书会 —《资本论》阅读与写作研讨会</h3>
+           <i class="tran300">12-03</i>
+         </div>
+         <div class="txt TXTovehid-two tran300">2026年11月24日，马克思主义学院研究生博阅《资本论》导读课程读书分享会在一教107教室举办。本次活动分为读书分享、专家点评与交流研讨三个环节。会议由刘奕文老师主持，并邀请学院专家与师生共同研讨。读书分享环节，八位同学依次进行分享。黄潇湘同学以“数字拜物教的劳动二重性阐释”为题，从数据崇拜、算法崇拜、算力崇拜入手，指出数字拜物教是商品拜物教在数字时代的新形式，主张回到劳动二重性中寻求解释。王治琳同学从大头针工场讲到手机与AI，...</div>
+      </a>
+</li>
+<li>
+      <a href="info/1033/18598.htm">
+         <div class="tit">
+           <h3 class="TXTovehid tran300">周可教授做客青马论坛：马克思的生产力概念新释</h3>
+           <i class="tran300">12-01</i>
+         </div>
+         <div class="txt TXTovehid-two tran300">2026年11月26日，马克思主义学院第231期青马论坛在新人文楼714举行。武汉大学哲学学院教授、博士生导师周可受邀做“马克思的生产力概念新释”专题讲座。讲座由院长梁伟军主持。周可教授指出，20世纪二三十年代苏俄学者关于马克思主义生产力概念的传统定义影响深远，这一定义主要依据马克思《资本论》中的相关论述，但是存在一定程度的片面解读，也引发了国外学者的批评。从马克思生产力概念的形成来看，他集中批判了德国经济学家李斯特的生产力理论，...</div>
+      </a>
+</li>
+<li>
+      <a href="info/1033/18578.htm">
+         <div class="tit">
+           <h3 class="TXTovehid tran300">【荆楚网】“襄”荟思政大课共研粮食安全，2026年城乡大中小学思政教育一体化交流会召开</h3>
+           <i class="tran300">12-01</i>
+         </div>
+         <div class="txt TXTovehid-two tran300">荆楚网（湖北日报网）讯（通讯员 张琪 周丹）11月27日至29日，“襄”荟思政大课、共研粮食安全——2026年城乡大中小学思政教育一体化交流会在华中农业大学襄阳校区召开。来自全国各地的大中小学教育管理工作者、教育研究工作者、一线教师和学生代表150余人参加会议，围绕粮食安全主题，就城乡大中小学思政教育一体化建设深入交流。湖北省襄阳市襄州区副区长赵凯博、张健，长江工程职业技术学院纪委书记刘合强，华中农业大学发展规划部部长、...</div>
+      </a>
+</li>
+<script>_showDynClickBatch(['dynclicks_u5_18788','dynclicks_u5_18658','dynclicks_u5_18638','dynclicks_u5_18598','dynclicks_u5_18578'],[18788,18658,18638,18598,18578],"wbnews", 1676530688)</script>
+</ul>
+                    </div>
+                    <script>
+                        var picBox = new Swiper('.picBox', {
+                            speed: 800,
+                            autoplay: {
+                                delay: 4000,
+                                disableOnInteraction: false,
+                            },
+                            pagination: {
+                                el: '.picBox .swiper-pagination',
+                                clickable: true,
+                            },
+                        });
+                        
+                        $('.partOne .textBox li').mouseover(function(){
+                            $(this).addClass('on')
+                            $(this).siblings('li').removeClass('on')
+                        })
+                    </script>
+                </div>
+                <!--公告-->
+                <div class="right fr">
+
+<div class="indexTitle clearfix">
+                        <div class="title fl clearfix">
+                            <b>公告栏</b>
+                            <em>Bulletin<br>board</em>
+                        </div>
+                        <a class="more fr tran300" href="ggl.htm">查看更多 &gt;</a>
+                    </div>
+                    <ul class="indexNotice">
+                        
+<li>
+                            <a class="clearfix" href="info/1034/10048.htm">
+                                <div class="data">
+                                    <b class="tran300">01</b>
+                                    <span class="tran300">2026-09</span>
+                                </div>
+                                <h3 class="tran300 TXTovehid-two">华中农业大学马克思主义学院2026年专任教师招聘公告</h3>
+                            </a>
+                        </li>
+                        
+<li>
+                            <a class="clearfix" href="info/1034/18218.htm">
+                                <div class="data">
+                                    <b class="tran300">05</b>
+                                    <span class="tran300">2026-11</span>
+                                </div>
+                                <h3 class="tran300 TXTovehid-two">2026年湖北省科学社会主义学会年会暨“中国式现代化及湖北支点建设”...</h3>
+                            </a>
+                        </li>
+                        
+<li>
+                            <a class="clearfix" href="info/1034/15608.htm">
+                                <div class="data">
+                                    <b class="tran300">27</b>
+                                    <span class="tran300">2026-04</span>
+                                </div>
+                                <h3 class="tran300 TXTovehid-two">马院获评湖北省社科联第三届网评大赛“优秀组织单位”</h3>
+                            </a>
+                        </li>
+                        
+<li>
+                            <a class="clearfix" href="info/1034/15578.htm">
+                                <div class="data">
+                                    <b class="tran300">27</b>
+                                    <span class="tran300">2026-04</span>
+                                </div>
+                                <h3 class="tran300 TXTovehid-two">马院一作品入选第二届大学生实践类思政作品入库成果展播活动</h3>
+                            </a>
+                        </li>
+                        
+</ul><script>_showDynClickBatch(['dynclicks_u6_10048','dynclicks_u6_18218','dynclicks_u6_15608','dynclicks_u6_15578'],[10048,18218,15608,15578],"wbnews", 1676530688)</script>
+</div>
+            </div>
+            <!--end-->
+            
+            <!--part2-->
+            <div class="partTwo">    <a href="#">
+   <img src="images/ad3.jpg">
+</a>
+                
+<a href="#">
+   <img src="images/ad2.jpg">
+</a>
+                
+<a href="#">
+   <img src="images/ad1.jpg">
+</a>
+                
+</div>
+            <!--end-->
+            
+            <!--part3-->
+            <div class="partThree">
+                <div class="item">
+
+<div class="indexTitle clearfix">
+                        <div class="title fl clearfix">
+                            <b>党建动态</b>
+                            <em>Party Building<br>Trends</em>
+                        </div>
+                        <a class="more fr tran300" href="dj/djdt.htm">查看更多 &gt;</a>
+                    </div>
+                    <ul class="indexNewBox">
+                    
+                       <li>
+                            <a href="info/1061/18748.htm">
+                                <h3 class="tran300 TXTovehid">马院研究生第一党支部孙琪栋荣获学校2026年研究生党支部书记素质能力大赛一等奖</h3>
+                                <i>12-17</i>
+                            </a>
+                        </li>
+                    
+                       <li>
+                            <a href="info/1061/18738.htm">
+                                <h3 class="tran300 TXTovehid">马院研究生第一党支部受邀参加第二届地球物理学科学生党建与思政工作高质量发展研讨会</h3>
+                                <i>12-14</i>
+                            </a>
+                        </li>
+                    
+                       <li>
+                            <a href="info/1061/18688.htm">
+                                <h3 class="tran300 TXTovehid">马克思主义学院研究生第一党支部与教工第五支部师生赴武汉科学技术馆开展特色党建活动</h3>
+                                <i>12-09</i>
+                            </a>
+                        </li>
+                    
+                       <li>
+                            <a href="info/1061/18558.htm">
+                                <h3 class="tran300 TXTovehid">马院研究生第一党支部开展十一月主题党日活动</h3>
+                                <i>11-27</i>
+                            </a>
+                        </li>
+                    
+                       <li>
+                            <a href="info/1061/18548.htm">
+                                <h3 class="tran300 TXTovehid">马院研究生第一党支部开展十月主题党日活动</h3>
+                                <i>11-26</i>
+                            </a>
+                        </li>
+</ul><script>_showDynClickBatch(['dynclicks_u8_18748','dynclicks_u8_18738','dynclicks_u8_18688','dynclicks_u8_18558','dynclicks_u8_18548'],[18748,18738,18688,18558,18548],"wbnews", 1676530688)</script>
+</div>
+                
+                <div class="item">
+
+<div class="indexTitle clearfix">
+                        <div class="title fl clearfix">
+                            <b>学术动态</b>
+                            <em>Academic<br>trends</em>
+                        </div>
+                        <a class="more fr tran300" href="xs/xsdt.htm">查看更多 &gt;</a>
+                    </div>
+                    <ul class="indexNewBox">
+                        <li>
+                            <a href="info/1017/18698.htm">
+                                <h3 class="tran300 TXTovehid">【科研工作坊】彭雷霆教授阐释数智时代与精神生活共同富裕</h3>
+                                <i>12-07</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1019/18608.htm">
+                                <h3 class="tran300 TXTovehid">周可教授做客青马论坛：马克思的生产力概念新释</h3>
+                                <i>12-01</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1017/18458.htm">
+                                <h3 class="tran300 TXTovehid">邓纯东院长做客青马论坛：习近平党建思想是新时代党的建设的根本遵循</h3>
+                                <i>11-24</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1019/18448.htm">
+                                <h3 class="tran300 TXTovehid">深研党性理论 铸魂思政课堂——党的二十届五中全会精神融入思政课教学专题辅导顺利举办</h3>
+                                <i>11-23</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1017/18318.htm">
+                                <h3 class="tran300 TXTovehid">汪行福教授做客青马论坛 如何讲述一个完整的资本主义故事——从马克思到弗雷泽</h3>
+                                <i>11-15</i>
+                            </a>
+                        </li>
+</ul><script>_showDynClickBatch(['dynclicks_u9_18698','dynclicks_u9_18608','dynclicks_u9_18458','dynclicks_u9_18448','dynclicks_u9_18318'],[18698,18608,18458,18448,18318],"wbnews", 1676530688)</script>
+</div>
+                
+                <div class="item">
+
+<div class="indexTitle clearfix">
+                        <div class="title fl clearfix">
+                            <b>教学动态</b>
+                            <em>Teaching<br>Trends</em>
+                        </div>
+                        <a class="more fr tran300" href="jx/szkjx.htm">查看更多 &gt;</a>
+                    </div>
+                    <ul class="indexNewBox">
+                        <li>
+                            <a href="info/1021/18798.htm">
+                                <h3 class="tran300 TXTovehid">【南湖网】青春，为强国建设担当——校领导走进课堂讲授思政课</h3>
+                                <i>12-25</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1022/18778.htm">
+                                <h3 class="tran300 TXTovehid">启微・读书沙龙举办2026年第七期读书分享活动</h3>
+                                <i>12-24</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1022/18728.htm">
+                                <h3 class="tran300 TXTovehid">【荆楚网】回望峥嵘岁月 赓续抗战精神 华中农大师生冬日访武大</h3>
+                                <i>12-16</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1022/18718.htm">
+                                <h3 class="tran300 TXTovehid">“学术晚茶”系列活动：如何寻找“真问题”           ——论文选题与写作漫谈</h3>
+                                <i>12-16</i>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="info/1022/18708.htm">
+                                <h3 class="tran300 TXTovehid">马克思主义学院举办2026年研究生学术创新论坛</h3>
+                                <i>12-14</i>
+                            </a>
+                        </li>
+</ul><script>_showDynClickBatch(['dynclicks_u10_18798','dynclicks_u10_18778','dynclicks_u10_18728','dynclicks_u10_18718','dynclicks_u10_18708'],[18798,18778,18728,18718,18708],"wbnews", 1676530688)</script>
+</div>
+            </div>
+            <!--end-->
+            
+            <!--part4-->
+            <div class="partFour">
+
+<div class="indexTitle clearfix">
+                    <div class="title fl clearfix">
+                        <b>专题</b>
+                        <em>special</em>
+                    </div>
+                    <a class="more fr tran300" href="zt.htm">查看更多 &gt;</a>
+                </div>
+                <div class="specialBox">
+                    <ul class="swiper-wrapper">
+                        
+                        <li class="swiper-slide">
+                            <a class="tran300" href="info/1035/8487.htm" style="background-image: url(/__local/0/50/41/45C4DA375350637E29EA166A5DA_42A94318_8802.jpg);"></a>
+                        </li>
+                        
+                        <li class="swiper-slide">
+                            <a class="tran300" href="dj/xxddesd.htm" style="background-image: url(/__local/E/65/F5/736AACE90F83450D2F7C056C12E_7CCCB440_1B1F9.jpg);"></a>
+                        </li>
+                        
+                        <li class="swiper-slide">
+                            <a class="tran300" href="xs/jdjj.htm" style="background-image: url(/__local/A/C5/A7/99666E37327CDDEE0EDB8E0CFDE_65571CC5_19C9D.jpg);"></a>
+                        </li>
+                        
+                        <li class="swiper-slide">
+                            <a class="tran300" href="dj/dsjy.htm" style="background-image: url(/__local/7/77/6E/FD453CA8257F898CACE03F30A65_2907615C_E23C.jpg);"></a>
+                        </li>
+                        
+                        <li class="swiper-slide">
+                            <a class="tran300" href="http://mks.hzau.edu.cn/jx/szkjx.htm" style="background-image: url(/__local/B/FD/F8/AC70549777DB9FB418FDE7F77C0_D7FDCE38_E9C3.jpg);"></a>
+                        </li>
+                        
+</ul>
+                    <div class="btn swiper-pagination"></div>
+                </div>
+                <script>
+                    var specialBox = new Swiper('.specialBox', {
+                        speed:800,
+                        slidesPerView: 4,
+                        spaceBetween: 20,
+                        autoplay: {
+                            delay: 5000,
+                            disableOnInteraction: false,
+                        },
+                        pagination: {
+                            el: '.specialBox .swiper-pagination',
+                            clickable: true,
+                        },
+                        breakpoints: {
+                            767: {
+                                slidesPerView: 2,
+                                spaceBetween: 10,
+                            },
+                            }
+                        });
+                </script><script>_showDynClickBatch(['dynclicks_u11_8487','dynclicks_u11_6213','dynclicks_u11_5307','dynclicks_u11_1836','dynclicks_u11_1834'],[8487,6213,5307,1836,1834],"wbnews", 1676530688)</script>
+</div>
+            <!--end-->
+            
+        </div>
+        
+        <!--尾部-->
+        <div class="footer">
+            <div class="w1220 clearfix">
+                <div class="fl left">
+                    <img src="images/foorLogo.png" />
+                </div>
+                <div class="fr right">
+                    <div class="footNav"><a href="index.htm">首页</a>
+<a href="gk/xyjj.htm">概况</a>
+<a href="xz/jsml.htm">学者</a>
+<a href="xk/xkjs.htm">学科</a>
+<a href="xs/xsdt.htm">学术</a>
+<a href="jx/szkjx.htm">教学</a>
+<a href="xs1/xgdt.htm">学生</a>
+<a href="dj/_sc_gz.htm">党建</a>
+<a href="xz1.htm">下载</a>
+<a href="yzxx.htm">院长信箱</a>
+</div>
+                    <div class="p"><script language="javascript" src="/system/resource/js/news/mp4video.js"></script>
+<p><span>地址：湖北省武汉市洪山区狮子山街1号新人文社科楼&nbsp;&nbsp;</span> <span><span><span>邮箱：my2012@mail.hzau.edu.cn</span></span></span> <span><span><span>电话：027-87280964</span></span></span></p></div>
+                    <div class="p">
+                        <span><!-- 版权内容请在本组件"内容配置-版权"处填写 -->
+<p>©2012-2020 &nbsp;&nbsp;版权所有&nbsp;&nbsp; 华中农业大学马克思主义学院</p></span>
+                    </div>
+                    
+                    <div class="selectBox"><script language="javascript" src="/system/resource/js/openlink.js"></script>友情链接：
+                        <div class="item" id="selected">
+                            <span>华中农业大学</span>
+                            <ul>
+<li><a target="_blank" href="http://www.hzau.edu.cn">华中农业大学</a></li>
+                                
+<li><a target="_blank" href="http://lib.hzau.edu.cn/">图书馆</a></li>
+                                
+</ul>
+                        </div></div>
+                </div>
+            </div>
+        </div>
+        <script>
+            $('.selectBox .item span').click(function(){
+                $(this).siblings('ul').slideToggle('fast')
+            })
+            $('.selectBox .item ul li a').click(function(){
+                var text = $(this).html()
+                $(this).parents('ul').siblings('span').html(text)
+                $(this).parents('ul').slideUp()
+            })
+            $(document).bind("click", function(e) {
+                var e = e || window.event; //事件对象，兼容IE
+                var target = e.target || e.srcElement; //源对象，兼容火狐和IE
+                while (target) {
+                    if (target.id && target.id == "selected") { //循环判断至根节点，防止点击的是#selected和它的子元素
+                        return;
+                    }
+                    target = target.parentNode;
+                }
+                $("#selected ul").slideUp(); //点击的不是#selected和它的子元素，隐藏下拉菜单
+            })
+        </script>
+        <!--end-->
+        
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

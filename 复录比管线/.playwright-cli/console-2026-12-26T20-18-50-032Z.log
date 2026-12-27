@@ -1,0 +1,6 @@
+[     200ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://law.zuel.edu.cn/favicon.ico:1
+[     313ms] [ERROR] Refused to apply style from 'https://law.zuel.edu.cn/_upload/tpl/03/a6/934/template934/css/page.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://law.zuel.edu.cn/2026/0408/c16281a426718/page.htm:1
+[     315ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://law.zuel.edu.cn/_upload/tpl/03/a6/934/template934/js/page.js:1
+[     458ms] [ERROR] Refused to apply style from 'https://law.zuel.edu.cn/_upload/tpl/03/a6/934/template934/css/page.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://law.zuel.edu.cn/2026/0408/c16281a426718/page.htm:1
+[     459ms] [LOG] https://law.zuel.edu.cn/2026/0408/c16281a426718/page.htm @ https://law.zuel.edu.cn/2026/0408/c16281a426718/page.htm:2
+[     462ms] [ERROR] Refused to execute script from 'https://law.zuel.edu.cn/_upload/tpl/03/a6/934/template934/js/page.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://law.zuel.edu.cn/2026/0408/c16281a426718/page.htm:1

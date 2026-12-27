@@ -1,0 +1,11 @@
+{
+ "rows_produced": 0,
+ "fushi": 0,
+ "luqu": 0,
+ "status": "skip",
+ "problems": [
+  "skip: 复试端/录取端学院公示均已过公示期撤下。对研究生院hub页提取的47个复试端+46个录取端学院链接做全量并发探测，几乎全部返回'公示已结束'或404;",
+  "仅历史学院(92编号)/马院(126编号)2个单端残页存活,无法双端配对;",
+  "原始件: 原始件/西南大学/hub_fushi.html + hub_luqu.html; 链接清单: tmp_dl/swu_links.json"
+ ]
+}

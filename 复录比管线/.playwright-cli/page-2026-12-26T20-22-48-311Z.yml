@@ -1,0 +1,119 @@
+- generic [active] [ref=f24e1]:
+  - generic [ref=f24e4]:
+    - link "返回MPA中心首页" [ref=f24e7] [cursor=pointer]:
+      - /url: /main.htm
+    - list [ref=f24e14]:
+      - listitem [ref=f24e15]:
+        - link "首页" [ref=f24e16] [cursor=pointer]:
+          - /url: /main.htm
+      - listitem [ref=f24e17]:
+        - link "中心概况" [ref=f24e18] [cursor=pointer]:
+          - /url: http://mpa.zuel.edu.cn/zxjj_12342/list.htm
+      - listitem [ref=f24e19]:
+        - link "师资队伍" [ref=f24e20] [cursor=pointer]:
+          - /url: http://mpa.zuel.edu.cn/dsdw/list.htm
+      - listitem [ref=f24e21]:
+        - link "新闻动态" [ref=f24e22] [cursor=pointer]:
+          - /url: /xwdt/list.htm
+      - listitem [ref=f24e23]:
+        - link "招生动态" [ref=f24e24] [cursor=pointer]:
+          - /url: /1014/list.htm
+      - listitem [ref=f24e25]:
+        - link "学位论文" [ref=f24e26] [cursor=pointer]:
+          - /url: /11353/list.htm
+      - listitem [ref=f24e27]:
+        - link "中心风采" [ref=f24e28] [cursor=pointer]:
+          - /url: /zxfc/list.htm
+      - listitem [ref=f24e29]:
+        - link "下载中心" [ref=f24e30] [cursor=pointer]:
+          - /url: /11354/list.htm
+  - generic [ref=f24e34]:
+    - heading "公共管理学院（MPA中心）2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f24e35]
+    - heading [level=2]
+    - paragraph [ref=f24e36]:
+      - text: 发布者：郭源泉发布时间：2026-04-01
+      - generic [ref=f24e37]: 浏览次数：6740
+    - generic [ref=f24e40]:
+      - paragraph [ref=f24e41]: 各位考生：
+      - paragraph [ref=f24e42]:
+        - generic [ref=f24e43]:
+          - text: 按教育部和学校
+          - generic [ref=f24e44]: "2026"
+          - text: 年硕士研究生招生复试工作相关要求，经公共管理学院(MPA中心)组织复试，报学院招生委员会会议审议并通过，现将公共管理学院（MPA中心）
+          - generic [ref=f24e45]: "2026"
+          - text: 年硕士研究生招生复试成绩及拟录取名单进行公示，详见附件。
+      - paragraph [ref=f24e46]:
+        - text: 公示时间：
+        - generic [ref=f24e47]: "2026"
+        - text: 年4月1日
+        - generic [ref=f24e48]: "- 2026"
+        - text: 年4月8日
+      - paragraph [ref=f24e49]:
+        - generic [ref=f24e50]: 联系电话：027-88386783
+      - paragraph [ref=f24e51]:
+        - generic [ref=f24e52]: 如有异议，请在公示期内以书面形式提出申请并发送至邮箱：ggxy@zuel.edu.cn
+      - paragraph [ref=f24e53]: 监督电话：027-88386936
+      - paragraph [ref=f24e54]
+      - paragraph [ref=f24e55]:
+        - generic [ref=f24e56]:
+          - text: 附件：
+          - link "中南财经政法大学公共管理学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f24e58] [cursor=pointer]:
+            - /url: /_upload/article/files/db/d0/b00ccf794f5fad1a80316be3c7ae/d388a43c-227b-4636-bc42-65f16f15e497.pdf
+      - paragraph [ref=f24e59]
+      - paragraph [ref=f24e60]
+      - paragraph [ref=f24e61]
+      - paragraph [ref=f24e62]
+      - paragraph [ref=f24e63]: 公共管理学院（MPA中心）
+      - paragraph [ref=f24e64]: 2026年4月1日
+      - paragraph [ref=f24e65]
+  - generic [ref=f24e67]:
+    - generic [ref=f24e68]:
+      - heading "查询服务：" [level=3] [ref=f24e70]
+      - list [ref=f24e73]:
+        - listitem [ref=f24e74]:
+          - link "论无优—学位论文检测机器人" [ref=f24e79] [cursor=pointer]:
+            - /url: https://zuel.lun51.com/yjs
+        - listitem [ref=f24e80]:
+          - link "中国专业学位案例中心" [ref=f24e85] [cursor=pointer]:
+            - /url: https://case.cdgdc.edu.cn/index/enterIndex.do
+        - listitem [ref=f24e86]:
+          - link "全国MPA教指委" [ref=f24e91] [cursor=pointer]:
+            - /url: http://www.mpa.org.cn
+        - listitem [ref=f24e92]:
+          - link "中国高等教育学生信息网" [ref=f24e97] [cursor=pointer]:
+            - /url: https://www.chsi.com.cn/
+        - listitem [ref=f24e98]:
+          - link "中国研究生招生信息网" [ref=f24e103] [cursor=pointer]:
+            - /url: https://yz.chsi.com.cn/
+    - generic [ref=f24e104]:
+      - heading "相关查询：" [level=3] [ref=f24e106]
+      - list [ref=f24e109]:
+        - listitem [ref=f24e110]:
+          - link "学校首页" [ref=f24e115] [cursor=pointer]:
+            - /url: http://www.zuel.edu.cn/
+        - listitem [ref=f24e116]:
+          - link "学院首页" [ref=f24e121] [cursor=pointer]:
+            - /url: http://ggglxy.zuel.edu.cn/
+        - listitem [ref=f24e122]:
+          - link "档案馆、校史馆" [ref=f24e127] [cursor=pointer]:
+            - /url: http://archive.zuel.edu.cn/
+        - listitem [ref=f24e128]:
+          - link "图书馆" [ref=f24e133] [cursor=pointer]:
+            - /url: http://library.zuel.edu.cn/
+        - listitem [ref=f24e134]:
+          - link "学生大厅" [ref=f24e139] [cursor=pointer]:
+            - /url: https://a.zuel.edu.cn/taskcenter/workflow/index
+        - listitem [ref=f24e140]:
+          - link "校研究生院" [ref=f24e145] [cursor=pointer]:
+            - /url: http://yjsy.zuel.edu.cn/
+    - generic [ref=f24e146]:
+      - list [ref=f24e148]:
+        - listitem [ref=f24e149]:
+          - generic [ref=f24e150]:
+            - link "微信公众号" [ref=f24e152] [cursor=pointer]:
+              - /url: /2021/1209/c11359a287131/page.htm
+            - link "微信公众号" [ref=f24e155] [cursor=pointer]:
+              - /url: /2021/1209/c11359a287131/page.htm
+      - generic [ref=f24e156]:
+        - paragraph [ref=f24e157]: 地址：湖北省武汉市武昌区武珞路114号 中南楼802站点电话：027-88386783
+        - paragraph [ref=f24e158]: 中南财经政法大学MPA教育 中心版权所有

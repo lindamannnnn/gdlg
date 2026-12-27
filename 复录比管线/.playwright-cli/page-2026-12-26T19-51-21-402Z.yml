@@ -1,0 +1,172 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - generic [ref=f11e5]:
+      - link "返回金融学院首页" [ref=f11e8] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f11e9]:
+        - paragraph [ref=f11e10]: 贡献金融新知 培养业界精英
+        - paragraph [ref=f11e11]: 引领金融实践 推动社会发展
+      - generic [ref=f11e12]:
+        - generic [ref=f11e14]:
+          - link "书记、院长信..." [ref=f11e15] [cursor=pointer]:
+            - /url: /sjwyzxx/list.htm
+          - link "English" [ref=f11e16] [cursor=pointer]:
+            - /url: https://finance.zuel.edu.cn/finance_english/
+        - generic [ref=f11e17] [cursor=pointer]
+    - list [ref=f11e30]:
+      - listitem [ref=f11e31]:
+        - link "首页" [ref=f11e32] [cursor=pointer]:
+          - /url: http://finance.zuel.edu.cn/main.htm
+      - listitem [ref=f11e33]:
+        - link "学院概况" [ref=f11e34] [cursor=pointer]:
+          - /url: /1089/list.htm
+      - listitem [ref=f11e35]:
+        - link "师资团队" [ref=f11e36] [cursor=pointer]:
+          - /url: http://finance.zuel.edu.cn/zrjs/list.htm
+      - listitem [ref=f11e37]:
+        - link "人才培养" [ref=f11e38] [cursor=pointer]:
+          - /url: /rcpy/list.htm
+      - listitem [ref=f11e39]:
+        - link "科学研究" [ref=f11e40] [cursor=pointer]:
+          - /url: /1093/list.htm
+      - listitem [ref=f11e41]:
+        - link "国际交流" [ref=f11e42] [cursor=pointer]:
+          - /url: /1094/list.htm
+      - listitem [ref=f11e43]:
+        - link "学生天地" [ref=f11e44] [cursor=pointer]:
+          - /url: /1095/list.htm
+      - listitem [ref=f11e45]:
+        - link "党建工团" [ref=f11e46] [cursor=pointer]:
+          - /url: /1096/list.htm
+      - listitem [ref=f11e47]:
+        - link "校友之窗" [ref=f11e48] [cursor=pointer]:
+          - /url: /1098/list.htm
+  - generic [ref=f11e55]:
+    - heading "中南财经政法大学金融学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f11e56]
+    - heading [level=2]
+    - paragraph [ref=f11e57]:
+      - text: 发布者：王秀景发布时间：2026-04-01
+      - generic [ref=f11e58]: 浏览次数：10379
+    - generic [ref=f11e61]:
+      - paragraph [ref=f11e62]:
+        - generic [ref=f11e63]: 各位考生：
+      - paragraph [ref=f11e67]:
+        - generic [ref=f11e68]: 按照教育部及学校
+        - generic [ref=f11e72]: "2026"
+        - generic [ref=f11e74]: 年硕士研究生招生复试工作相关要求，经我院组织专家复试，报招生领导小组审议并通过，现将
+        - generic [ref=f11e78]: "2026"
+        - generic [ref=f11e80]: 年硕士研究生复试考试成绩及拟录取情况公示如下（拟录取名单详见附件，不含推免生）：
+      - paragraph [ref=f11e84]:
+        - generic [ref=f11e85]: 如有异议，请在公示期内以书面形式向金融学院研究生工作办公室（文泉楼南
+        - generic [ref=f11e89]: "415"
+        - generic [ref=f11e91]: 办公室）反映并发送至工作邮箱。
+      - paragraph [ref=f11e95]:
+        - generic [ref=f11e96]: 公示时间：
+        - generic [ref=f11e100]: "2026"
+        - generic [ref=f11e102]: 年
+        - generic [ref=f11e106]: "4"
+        - generic [ref=f11e108]: 月
+        - generic [ref=f11e112]: "1"
+        - generic [ref=f11e114]: 日—
+        - generic [ref=f11e118]: "2026"
+        - generic [ref=f11e120]: 年
+        - generic [ref=f11e124]: "4"
+        - generic [ref=f11e126]: 月
+        - generic [ref=f11e130]: "8"
+        - generic [ref=f11e132]: 日
+      - paragraph [ref=f11e136]:
+        - generic [ref=f11e137]: 联系人：王老师
+      - paragraph [ref=f11e141]:
+        - generic [ref=f11e142]: 联系电话：
+        - generic [ref=f11e146]: 027-88386612
+      - paragraph [ref=f11e148]:
+        - generic [ref=f11e149]: 工作邮箱：znjinrong2019@163.com
+      - paragraph [ref=f11e151]
+      - paragraph [ref=f11e152]:
+        - link "附件：金融学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f11e155] [cursor=pointer]:
+          - /url: /_upload/article/files/a2/bd/71613edc4209b21cb331adb51f1f/b19441ed-42a3-4286-9cd4-b59d5a40c878.pdf
+      - paragraph [ref=f11e156]
+      - paragraph [ref=f11e157]
+      - paragraph [ref=f11e158]:
+        - generic [ref=f11e159]: 中南财经政法大学金融学院
+      - paragraph [ref=f11e163]:
+        - generic [ref=f11e164]: "2026"
+        - generic [ref=f11e166]: 年
+        - generic [ref=f11e170]: "4"
+        - generic [ref=f11e172]: 月
+        - generic [ref=f11e176]: "1"
+        - generic [ref=f11e178]: 日
+      - paragraph [ref=f11e182]
+  - generic [ref=f11e183]:
+    - generic [ref=f11e185]:
+      - generic [ref=f11e187]:
+        - generic [ref=f11e188]: 学院简介
+        - paragraph [ref=f11e190]: 中南财经政法大学金融学院是新中国最早的金融、投资人才培养基地之一。金融学科为国家重点学科，也是中南财经政法大学“双一流”建设的重要支撑学科。2014年，金融学院被授予“全国教育系统先进集体”荣誉称号。2019年，金融学院获批为教育部第二批“三全育人”综合改革试点院（系）。
+      - generic [ref=f11e191]:
+        - generic [ref=f11e192]: 站点导航
+        - list [ref=f11e193]:
+          - listitem [ref=f11e194]:
+            - link "学院概况 >" [ref=f11e195] [cursor=pointer]:
+              - /url: /1089/list.htm
+          - listitem [ref=f11e196]:
+            - link "师资团队 >" [ref=f11e197] [cursor=pointer]:
+              - /url: " http://finance.zuel.edu.cn/1108/list.htm"
+          - listitem [ref=f11e198]:
+            - link "人才培养 >" [ref=f11e199] [cursor=pointer]:
+              - /url: /rcpy/list.htm
+          - listitem [ref=f11e200]:
+            - link "科学研究 >" [ref=f11e201] [cursor=pointer]:
+              - /url: /1093/list.htm
+          - listitem [ref=f11e202]:
+            - link "国际交流 >" [ref=f11e203] [cursor=pointer]:
+              - /url: /1094/list.htm
+          - listitem [ref=f11e204]:
+            - link "学生天地 >" [ref=f11e205] [cursor=pointer]:
+              - /url: /1095/list.htm
+          - listitem [ref=f11e206]:
+            - link "党建工团 >" [ref=f11e207] [cursor=pointer]:
+              - /url: /1096/list.htm
+          - listitem [ref=f11e208]:
+            - link "校友之窗 >" [ref=f11e209] [cursor=pointer]:
+              - /url: /1098/list.htm
+      - generic [ref=f11e210]:
+        - generic [ref=f11e211]: 快速通道
+        - list [ref=f11e212]:
+          - listitem [ref=f11e213]:
+            - link "实验中心 >" [ref=f11e214] [cursor=pointer]:
+              - /url: /1170/list.htm
+          - listitem [ref=f11e215]:
+            - link "图书资料 >" [ref=f11e216] [cursor=pointer]:
+              - /url: /1171/list.htm
+          - listitem [ref=f11e217]:
+            - link "在线课程 >" [ref=f11e218] [cursor=pointer]:
+              - /url: /1172/list.htm
+          - listitem [ref=f11e219]:
+            - link "教学团队 >" [ref=f11e220] [cursor=pointer]:
+              - /url: /1173/list.htm
+          - listitem [ref=f11e221]:
+            - link "国家级双语示范课程 >" [ref=f11e222] [cursor=pointer]:
+              - /url: /1175/list.htm
+          - listitem [ref=f11e223]:
+            - link "国际投资研究所 >" [ref=f11e224] [cursor=pointer]:
+              - /url: http://finance.zuel.edu.cn/iiri/
+      - generic [ref=f11e226]:
+        - generic [ref=f11e227]: 联系我们
+        - list [ref=f11e228]:
+          - listitem [ref=f11e229]:
+            - generic [ref=f11e230]: 
+            - text: 中南财经政法大学金融学院
+          - listitem [ref=f11e231]:
+            - generic [ref=f11e232]: 
+            - text: 湖北省武汉市东湖新技术开发区南湖大道182号中南财经政法大学（南湖校区）文泉楼南413室
+          - listitem [ref=f11e233]:
+            - generic [ref=f11e234]: 
+            - text: 办公电话（意见反馈）：027-88386770
+          - listitem [ref=f11e235]:
+            - generic [ref=f11e236]: 
+            - text: 电子邮箱（意见反馈）：goalzhang@zuel.edu.cn
+          - paragraph [ref=f11e237]:
+            - button " 微信" [ref=f11e238] [cursor=pointer]:
+              - generic [ref=f11e239]: 
+              - text: 微信
+    - paragraph [ref=f11e241]: Copyright © 2024中南财经政法大学金融学院All Rights Reserved.

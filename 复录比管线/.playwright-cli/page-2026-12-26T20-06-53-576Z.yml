@@ -1,0 +1,188 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e4]:
+    - generic [ref=f7e6]:
+      - link [ref=f7e7] [cursor=pointer]:
+        - /url: https://www.zuel.edu.cn/
+      - link "返回国际法学院首页" [ref=f7e9] [cursor=pointer]:
+        - /url: /main.htm
+    - generic [ref=f7e10]:
+      - generic [ref=f7e11]:
+        - generic [ref=f7e14]:
+          - generic:
+            - textbox "请输入关键词..."
+          - button "Submit" [ref=f7e16] [cursor=pointer]
+        - link "EN" [ref=f7e18] [cursor=pointer]:
+          - /url: http://sil.zuel.edu.cn/sil_en/main.htm
+        - link "学校主页" [ref=f7e21] [cursor=pointer]:
+          - /url: http://www.zuel.edu.cn/
+      - list [ref=f7e23]:
+        - listitem [ref=f7e24]:
+          - link "首页" [ref=f7e25] [cursor=pointer]:
+            - /url: http://sil.zuel.edu.cn/main.htm
+        - listitem [ref=f7e26]:
+          - link "学院概况" [ref=f7e27] [cursor=pointer]:
+            - /url: /xygk/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院简介":
+                - /url: /xyjj/list.htm
+            - listitem:
+              - link "现任领导":
+                - /url: /xrld/list.htm
+            - listitem:
+              - link "院徽院训":
+                - /url: /yhyx/list.htm
+        - listitem [ref=f7e28]:
+          - link "师资队伍" [ref=f7e29] [cursor=pointer]:
+            - /url: /szdw/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院教师":
+                - /url: /xyjs1/list.htm
+              - emphasis
+            - listitem:
+              - link "党政管理":
+                - /url: /dzgl/list.htm
+            - listitem:
+              - link "学工队伍":
+                - /url: /xgtd/list.htm
+        - listitem [ref=f7e30]:
+          - link "学院新闻" [ref=f7e31] [cursor=pointer]:
+            - /url: /xyxw/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "综合新闻":
+                - /url: /zhxw/list.htm
+            - listitem:
+              - link "通知公告":
+                - /url: /xygg/list.htm
+            - listitem:
+              - link "讲座预告":
+                - /url: /jzyg/list.htm
+        - listitem [ref=f7e32]:
+          - link "党群动态" [ref=f7e33] [cursor=pointer]:
+            - /url: /dqdt/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院党建":
+                - /url: /djgz/list.htm
+        - listitem [ref=f7e34]:
+          - link "人才培养" [ref=f7e35] [cursor=pointer]:
+            - /url: /rcpy/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "本科生":
+                - /url: /17169/list.htm
+            - listitem:
+              - link "研究生":
+                - /url: /17170/list.htm
+        - listitem [ref=f7e36]:
+          - link "学术教科" [ref=f7e37] [cursor=pointer]:
+            - /url: /xsjk/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "科研动态":
+                - /url: /kydt/list.htm
+        - listitem [ref=f7e38]:
+          - link "学生工作" [ref=f7e39] [cursor=pointer]:
+            - /url: /xsgz/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学生活动":
+                - /url: /xshd/list.htm
+              - emphasis
+            - listitem:
+              - link "学生成果":
+                - /url: /xscg/list.htm
+        - listitem [ref=f7e40]:
+          - link "国际交流" [ref=f7e41] [cursor=pointer]:
+            - /url: /gjjl/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "合作项目":
+                - /url: /17173/list.htm
+            - listitem:
+              - link "来华留学":
+                - /url: /17174/list.htm
+            - listitem:
+              - link "相关文件":
+                - /url: /17175/list.htm
+        - listitem [ref=f7e42]:
+          - link "校友工作" [ref=f7e43] [cursor=pointer]:
+            - /url: /xygz/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "校友活动":
+                - /url: /xyhd/list.htm
+        - listitem [ref=f7e44]:
+          - link "书记、院长信箱" [ref=f7e45] [cursor=pointer]:
+            - /url: /sjwyzxx/list.htm
+        - listitem [ref=f7e46]:
+          - link "111基地" [ref=f7e47] [cursor=pointer]:
+            - /url: /111jd/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "基地简介":
+                - /url: /jdjj/list.htm
+            - listitem:
+              - link "基地研究员":
+                - /url: /jdyjy/list.htm
+  - generic [ref=f7e53]:
+    - generic:
+      - generic:
+        - list [ref=f7e54]:
+          - listitem [ref=f7e55] [cursor=pointer]:
+            - link "分享" [ref=f7e57]:
+              - /url: javascript:void(0)
+        - generic [ref=f7e58]:
+          - generic [ref=f7e59] [cursor=pointer]
+          - generic [ref=f7e60] [cursor=pointer]
+          - generic [ref=f7e61] [cursor=pointer]
+          - generic [ref=f7e62] [cursor=pointer]
+    - generic [ref=f7e63]:
+      - heading "国际法学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f7e64]
+      - heading [level=2]
+      - paragraph [ref=f7e65]:
+        - text: 发布者：高鹏翔发布时间：2026-04-01
+        - generic [ref=f7e66]: 浏览次数：1703
+      - generic [ref=f7e69]:
+        - paragraph [ref=f7e70]: 各位考生：
+        - paragraph [ref=f7e71]: 按照教育部和学校2026年硕士研究生招生复试工作相关要求，经过学院组织复试，并报学院研究生招生委员会审核通过，现将我院2026年硕士研究生复试成绩及拟录取名单（不含推免生）进行公示（具体见附件）。
+        - paragraph [ref=f7e72]: 公示期为2026年4月1日—2026年4月8日。
+        - paragraph [ref=f7e73]: 如有异议，请以书面形式向文治楼607办公室反映。
+        - paragraph [ref=f7e74]: 联系电话：027-88387573
+        - paragraph [ref=f7e75]: 联系邮箱：sy-gjfxy@zuel.edu.cn
+        - paragraph [ref=f7e76]
+        - paragraph [ref=f7e77]: 国际法学院
+        - paragraph [ref=f7e78]: 2026年4月1日
+  - generic [ref=f7e81]:
+    - generic [ref=f7e82]:
+      - generic [ref=f7e84]:
+        - link [ref=f7e85] [cursor=pointer]:
+          - /url: https://www.zuel.edu.cn/
+        - link "返回国际法学院首页" [ref=f7e87] [cursor=pointer]:
+          - /url: /main.htm
+      - generic [ref=f7e90]:
+        - generic [ref=f7e91]: 联系方式
+        - generic [ref=f7e92]:
+          - paragraph [ref=f7e93]:
+            - generic [ref=f7e94]: 联系电话：
+            - text: 027-88387573
+          - paragraph [ref=f7e95]:
+            - generic [ref=f7e96]: 联系邮箱：
+            - text: sy-gjfxy@zuel.edu.cn
+          - paragraph [ref=f7e97]:
+            - generic [ref=f7e98]: 联系地址：
+            - text: 湖北省武汉市东湖新技术开发区南湖大道182号
+      - generic [ref=f7e99]: 微信公众号
+    - paragraph [ref=f7e104]: Copyright © 2025中南财经政法大学国际法学院 All Rights Reserved.

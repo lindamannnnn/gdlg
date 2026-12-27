@@ -1,0 +1,112 @@
+- generic [active] [ref=f17e1]:
+  - generic [ref=f17e3]:
+    - generic [ref=f17e4]:
+      - link [ref=f17e7] [cursor=pointer]:
+        - /url: /_t783/main.htm
+        - generic [ref=f17e9]:
+          - text: 外国语学院
+          - paragraph [ref=f17e10]: SCHOOL OF FOREIGN STUDIES
+      - generic [ref=f17e12]:
+        - list [ref=f17e14]:
+          - listitem [ref=f17e15]:
+            - link "EN" [ref=f17e16] [cursor=pointer]:
+              - /url: /_t783/2017xj/list.htm
+          - listitem [ref=f17e17]:
+            - link "学校主页" [ref=f17e18] [cursor=pointer]:
+              - /url: http://www.zuel.edu.cn/
+        - table [ref=f17e21]:
+          - rowgroup [ref=f17e22]:
+            - row [ref=f17e23]:
+              - cell [ref=f17e24]:
+                - textbox [ref=f17e25]: 请输入关键字
+              - cell [ref=f17e26]:
+                - button "Submit" [ref=f17e27] [cursor=pointer]
+    - generic:
+      - generic:
+        - generic:
+          - list:
+            - listitem [ref=f17e28]:
+              - link "首页" [ref=f17e29] [cursor=pointer]:
+                - /url: /main.htm
+            - listitem [ref=f17e30]:
+              - link "学院概况" [ref=f17e31] [cursor=pointer]:
+                - /url: /_t783/10304/list.htm
+            - listitem [ref=f17e32]:
+              - link "机构设置" [ref=f17e33] [cursor=pointer]:
+                - /url: /_t783/10305/list.htm
+            - listitem [ref=f17e34]:
+              - link "师资队伍" [ref=f17e35] [cursor=pointer]:
+                - /url: /_t783/10306/list.htm
+            - listitem [ref=f17e36]:
+              - link "人才培养" [ref=f17e37] [cursor=pointer]:
+                - /url: /_t783/10307/list.htm
+            - listitem [ref=f17e38]:
+              - link "科学研究" [ref=f17e39] [cursor=pointer]:
+                - /url: /_t783/10308/list.htm
+            - listitem [ref=f17e40]:
+              - link "合作交流" [ref=f17e41] [cursor=pointer]:
+                - /url: /_t783/10309/list.htm
+            - listitem [ref=f17e42]:
+              - link "校友之家" [ref=f17e43] [cursor=pointer]:
+                - /url: /_t783/10310/list.htm
+            - listitem [ref=f17e44]:
+              - link "导学思政" [ref=f17e45] [cursor=pointer]:
+                - /url: /_t783/10311/list.htm
+  - generic [ref=f17e49]:
+    - heading "中南财经政法大学外国语学院2026年硕士研究生招生拟录取名单公示" [level=1] [ref=f17e50]
+    - heading [level=2]
+    - paragraph [ref=f17e51]:
+      - text: 发布者：袁笑雨发布时间：2026-03-31
+      - generic [ref=f17e52]: 浏览次数：4211
+    - generic [ref=f17e55]:
+      - paragraph [ref=f17e56]: 各位考生：
+      - paragraph [ref=f17e57]:
+        - generic [ref=f17e58]: 按照教育部及学校202
+        - text: "6"
+        - generic [ref=f17e59]: 年硕士研究生招生复试工作相关要求，经外国语学院组织复试，报学院研究生招生委员会议审议并通过，现将我院202
+        - text: 6年硕士研究生招生拟录取名单（不含推免生）进行公示，详见附件。
+      - paragraph [ref=f17e60]
+      - paragraph [ref=f17e61]:
+        - generic [ref=f17e62]: 公示时间：202
+        - text: 6年3月31
+        - generic [ref=f17e63]: 日- 202
+        - text: "6"
+        - generic [ref=f17e64]: 年4月7
+        - text: 日
+      - paragraph [ref=f17e65]:
+        - generic [ref=f17e66]: 联系电话：027-88385246
+      - paragraph [ref=f17e67]:
+        - generic [ref=f17e68]:
+          - text: 如有异议，请在公示期内以书面形式提出申请并发送至邮箱：
+          - generic [ref=f17e69]: znd_wgyxy@zuel.edu.cn
+      - paragraph [ref=f17e70]:
+        - generic [ref=f17e71]: 监督电话：027-88385007
+      - paragraph [ref=f17e72]
+      - paragraph [ref=f17e73]:
+        - link "中南财经政法大学外国语学院2026年硕士研究生入学考试拟录取名单.pdf" [ref=f17e75] [cursor=pointer]:
+          - /url: /_upload/article/files/1c/15/7814b9e546d1a75033ff8b93c98b/d460a735-87c0-4686-a74d-cd4a5b095215.pdf
+      - paragraph [ref=f17e76]
+      - paragraph [ref=f17e77]
+      - paragraph [ref=f17e78]
+      - paragraph [ref=f17e79]: 外国语学院
+      - paragraph [ref=f17e80]: 2026年3月31日
+  - generic [ref=f17e83]:
+    - list [ref=f17e87]:
+      - listitem [ref=f17e88]:
+        - link "◆书记信箱" [ref=f17e91] [cursor=pointer]:
+          - /url: /_t783/2026/0920/c10341a439340/page.htm
+      - listitem [ref=f17e92]:
+        - link "◆院长信箱" [ref=f17e95] [cursor=pointer]:
+          - /url: /_t783/2026/0920/c10341a439341/page.htm
+    - generic [ref=f17e96]:
+      - generic [ref=f17e97]:
+        - paragraph [ref=f17e98]:
+          - generic [ref=f17e99]:
+            - text: 版权所有：
+            - link "中南财经政法大学外国语学院" [ref=f17e100] [cursor=pointer]:
+              - /url: http://webplus.znufe.edu.cn/
+          - text: 邮编：430073联系电话：027-88385007
+        - paragraph [ref=f17e101]: 地址：武汉市东湖新技术开发区中南财经政法大学南湖校区文波楼
+      - generic:
+        - paragraph [ref=f17e103]: 网站总访问人数：
+        - paragraph [ref=f17e107]: 网站今日访问人数：

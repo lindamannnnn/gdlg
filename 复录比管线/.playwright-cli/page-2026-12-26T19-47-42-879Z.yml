@@ -1,0 +1,248 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link "返回公共管理学院首页" [ref=f1e8] [cursor=pointer]:
+        - /url: /main.htm
+      - generic [ref=f1e10]:
+        - list [ref=f1e14]:
+          - listitem [ref=f1e15]:
+            - link "学校主页" [ref=f1e16] [cursor=pointer]:
+              - /url: http://www.zuel.edu.cn
+          - listitem [ref=f1e17]:
+            - link "EN" [ref=f1e18] [cursor=pointer]:
+              - /url: https://english.zuel.edu.cn/
+          - listitem [ref=f1e19]:
+            - link "书记、院长信箱" [ref=f1e20] [cursor=pointer]:
+              - /url: /yzxxwsjxx/list.htm
+        - generic [ref=f1e23]:
+          - generic:
+            - textbox "请输入关键词..."
+          - button "Submit" [ref=f1e25] [cursor=pointer]
+    - list [ref=f1e29]:
+      - listitem [ref=f1e30]:
+        - link "首页" [ref=f1e31] [cursor=pointer]:
+          - /url: http://ggglxy.zuel.edu.cn/main.htm
+      - listitem [ref=f1e32]:
+        - link "学院概况" [ref=f1e33] [cursor=pointer]:
+          - /url: /xygk_18731/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学院简介":
+              - /url: /18751/list.htm
+          - listitem:
+            - link "组织机构":
+              - /url: /18754/list.htm
+          - listitem:
+            - link "历任领导":
+              - /url: /18790/list.htm
+          - listitem:
+            - link "现任领导":
+              - /url: /18791/list.htm
+          - listitem:
+            - link "院长寄语":
+              - /url: /18752/list.htm
+      - listitem [ref=f1e34]:
+        - link "师资队伍" [ref=f1e35] [cursor=pointer]:
+          - /url: /szdw_18732/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "行政管理系":
+              - /url: /18756/list.htm
+          - listitem:
+            - link "劳动与社会保障系":
+              - /url: /18757/list.htm
+          - listitem:
+            - link "城市经济管理系":
+              - /url: /18758/list.htm
+          - listitem:
+            - link "应急与公共人力资源管理系":
+              - /url: /18759/list.htm
+          - listitem:
+            - link "行政教辅":
+              - /url: /xzjf_18810/list.htm
+      - listitem [ref=f1e36]:
+        - link "党群建设" [ref=f1e37] [cursor=pointer]:
+          - /url: /18733/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "学院党建":
+              - /url: /18771/list.htm
+          - listitem:
+            - link "工会活动":
+              - /url: /18772/list.htm
+      - listitem [ref=f1e38]:
+        - link "人才培养" [ref=f1e39] [cursor=pointer]:
+          - /url: /18734/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "本科生教育":
+              - /url: /18792/list.htm
+          - listitem:
+            - link "研究生教育":
+              - /url: /18793/list.htm
+      - listitem [ref=f1e40]:
+        - link "科学研究" [ref=f1e41] [cursor=pointer]:
+          - /url: /18735/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "科研动态":
+              - /url: /18774/list.htm
+          - listitem:
+            - link "学术活动":
+              - /url: /18776/list.htm
+          - listitem:
+            - link "科研机构":
+              - /url: /18773/list.htm
+      - listitem [ref=f1e42]:
+        - link "交流合作" [ref=f1e43] [cursor=pointer]:
+          - /url: /18736/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "交流活动":
+              - /url: /18782/list.htm
+          - listitem:
+            - link "合作项目":
+              - /url: /18784/list.htm
+      - listitem [ref=f1e44]:
+        - link "学生工作" [ref=f1e45] [cursor=pointer]:
+          - /url: /18737/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "工作动态":
+              - /url: /18785/list.htm
+          - listitem:
+            - link "通知公告":
+              - /url: /18800/list.htm
+          - listitem:
+            - link "办事指南":
+              - /url: /18789/list.htm
+      - listitem [ref=f1e46]:
+        - link "校友工作" [ref=f1e47] [cursor=pointer]:
+          - /url: /18738/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "校友活动":
+              - /url: /xyhd/list.htm
+      - listitem [ref=f1e48]:
+        - link "社会服务" [ref=f1e49] [cursor=pointer]:
+          - /url: /shfw/list.htm
+        - emphasis
+        - list:
+          - listitem:
+            - link "培训动态":
+              - /url: /pxdt_18804/list.htm
+  - generic [ref=f1e55]:
+    - generic [ref=f1e56]:
+      - generic [ref=f1e57]:
+        - link "首页" [ref=f1e58] [cursor=pointer]:
+          - /url: /main.htm
+        - generic [ref=f1e59]: ">"
+        - link "老网站" [ref=f1e60] [cursor=pointer]:
+          - /url: /lwz/list.htm
+        - generic [ref=f1e61]: ">"
+        - link "通知公告" [ref=f1e62] [cursor=pointer]:
+          - /url: /11203/list.htm
+      - heading "老网站" [level=3] [ref=f1e63]
+    - generic [ref=f1e65]:
+      - heading "老网站" [level=3] [ref=f1e67]
+      - list [ref=f1e71]:
+        - listitem [ref=f1e72]:
+          - link "网站首页" [ref=f1e73] [cursor=pointer]:
+            - /url: /main.htm
+        - listitem [ref=f1e75]:
+          - link "学院概况" [ref=f1e76] [cursor=pointer]:
+            - /url: /xygk/list.htm
+        - listitem [ref=f1e78]:
+          - link "师资队伍" [ref=f1e79] [cursor=pointer]:
+            - /url: /11194/list.htm
+        - listitem [ref=f1e81]:
+          - link "本科生教育" [ref=f1e82] [cursor=pointer]:
+            - /url: /11195/list.htm
+        - listitem [ref=f1e84]:
+          - link "研究生教育" [ref=f1e85] [cursor=pointer]:
+            - /url: /11196/list.htm
+        - listitem [ref=f1e87]:
+          - link "科学研究" [ref=f1e88] [cursor=pointer]:
+            - /url: /11197/list.htm
+        - listitem [ref=f1e90]:
+          - link "党群工作" [ref=f1e91] [cursor=pointer]:
+            - /url: /965/list.htm
+        - listitem [ref=f1e93]:
+          - link "学生天地" [ref=f1e94] [cursor=pointer]:
+            - /url: /11198/list.htm
+        - listitem [ref=f1e96]:
+          - link "廿年院庆" [ref=f1e97] [cursor=pointer]:
+            - /url: /11200/list.htm
+        - listitem [ref=f1e99]:
+          - link "国际交流" [ref=f1e100] [cursor=pointer]:
+            - /url: /963/list.htm
+        - listitem [ref=f1e102]:
+          - link "banner图" [ref=f1e103] [cursor=pointer]:
+            - /url: /bannert/list.htm
+        - listitem [ref=f1e105]:
+          - link "新闻动态" [ref=f1e106] [cursor=pointer]:
+            - /url: /995/list.htm
+        - listitem [ref=f1e108]:
+          - link "特色栏目" [ref=f1e109] [cursor=pointer]:
+            - /url: /tslm/list.htm
+        - listitem [ref=f1e111]:
+          - link "通知公告" [ref=f1e112] [cursor=pointer]:
+            - /url: /11203/list.htm
+        - listitem [ref=f1e114]:
+          - link "党建动态" [ref=f1e115] [cursor=pointer]:
+            - /url: /11204/list.htm
+        - listitem [ref=f1e117]:
+          - link "综合引用" [ref=f1e118] [cursor=pointer]:
+            - /url: /szdw/list.htm
+        - listitem [ref=f1e120]:
+          - link "顶部导航" [ref=f1e121] [cursor=pointer]:
+            - /url: /dbdh/list.htm
+        - listitem [ref=f1e123]:
+          - link "底部链接" [ref=f1e124] [cursor=pointer]:
+            - /url: /dblj/list.htm
+        - listitem [ref=f1e126]:
+          - link "老网站栏目" [ref=f1e127] [cursor=pointer]:
+            - /url: /lwzlm/list.htm
+        - listitem [ref=f1e129]:
+          - link "飘窗" [ref=f1e130] [cursor=pointer]:
+            - /url: /pc/list.htm
+        - listitem [ref=f1e132]:
+          - link "微信网站" [ref=f1e133] [cursor=pointer]:
+            - /url: /wxwz/list.htm
+    - generic [ref=f1e139]:
+      - heading "中南财经政法大学公共管理学院2026年硕士研究生招生复试成绩及拟录取名单公示" [level=1] [ref=f1e140]
+      - heading [level=2]
+      - paragraph [ref=f1e142]:
+        - text: 发布时间：2026-04-01
+        - generic [ref=f1e143]: 浏览次数：2508
+        - text: 文章来源：公共管理学院
+      - generic [ref=f1e146]:
+        - paragraph [ref=f1e147]: 各位考生：
+        - paragraph [ref=f1e148]: 按照教育部及学校2026年硕士研究生招生复试工作相关要求，经我院组织专家复试，报学院研究生招生委员会审议并通过，现将2026年硕士研究生复试考试成绩及拟录取情况公示如下：
+        - paragraph [ref=f1e149]: 我院2026年拟录取学术型硕士研究生31名（不含推免生），其中包括少数民族骨干计划硕士研究生5名、退役大学生士兵计划硕士研究生1名，拟录取名单详见附件。
+        - paragraph [ref=f1e150]: 如有异议，请在公示期内以书面形式向公共管理学院研究生办公室（文瀚北803办公室）反映。
+        - paragraph [ref=f1e151]: 公示时间：2026年4月1日—4月8日
+        - paragraph [ref=f1e152]: 联系人：魏老师
+        - paragraph [ref=f1e153]: 联系电话：027-88386282（非节假日）
+        - paragraph [ref=f1e154]:
+          - link "附件：中南财经政法大学公共管理学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f1e157] [cursor=pointer]:
+            - /url: /_upload/article/files/14/da/bcae898749569fd76e75d6f7cb7a/fc0da4af-b21b-4dab-a6a5-5275c0fe4903.pdf
+        - paragraph [ref=f1e158]
+        - paragraph [ref=f1e159]: 公共管理学院
+        - paragraph [ref=f1e160]: 2026年4月1日
+        - paragraph [ref=f1e161]
+  - generic [ref=f1e168]:
+    - heading "联系我们" [level=3] [ref=f1e170]
+    - generic [ref=f1e172]:
+      - paragraph [ref=f1e173]: 版权所有：中南财经政法大学公共管理学院
+      - paragraph [ref=f1e174]: 邮编：430073 电话：027-88386936
+      - paragraph [ref=f1e175]: 邮箱：ggglxy@zuel.edu.cn
+      - paragraph [ref=f1e176]: 地址：湖北省武汉市东湖新技术开发区南湖大道182号文瀚楼

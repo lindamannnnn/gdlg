@@ -1,0 +1,225 @@
+- generic [active] [ref=f22e1]:
+  - generic [ref=f22e4]:
+    - generic [ref=f22e6]:
+      - link [ref=f22e7] [cursor=pointer]:
+        - /url: https://www.zuel.edu.cn/
+      - link "返回经济贸易学院首页" [ref=f22e9] [cursor=pointer]:
+        - /url: /main.htm
+    - generic [ref=f22e10]:
+      - list [ref=f22e12]:
+        - listitem [ref=f22e13]:
+          - link "学院概况" [ref=f22e14] [cursor=pointer]:
+            - /url: /xygk/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院简介":
+                - /url: /xyjj/list.htm
+            - listitem:
+              - link "学院领导":
+                - /url: /xrld/list.htm
+            - listitem:
+              - link "联系我们":
+                - /url: /lxwm/list.htm
+        - listitem [ref=f22e15]:
+          - link "党群工作" [ref=f22e16] [cursor=pointer]:
+            - /url: /dqgz/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "学院党建":
+                - /url: /xydj/list.htm
+            - listitem:
+              - link "基层党建":
+                - /url: /xszb/list.htm
+            - listitem:
+              - link "工会活动":
+                - /url: /ghhd/list.htm
+        - listitem [ref=f22e17]:
+          - link "师资队伍" [ref=f22e18] [cursor=pointer]:
+            - /url: http://jmxy.zuel.edu.cn/szll/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "专任教师":
+                - /url: /szll/list.htm
+            - listitem:
+              - link "行政教辅":
+                - /url: /xzjf/list.htm
+            - listitem:
+              - link "兼职教师":
+                - /url: /jzjs/list.htm
+            - listitem:
+              - link "荣休教师":
+                - /url: /rxjs/list.htm
+        - listitem [ref=f22e19]:
+          - link "科学研究" [ref=f22e20] [cursor=pointer]:
+            - /url: /xsky/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "科教通知":
+                - /url: /kjtz/list.htm
+            - listitem:
+              - link "教研动态":
+                - /url: /jydt/list.htm
+            - listitem:
+              - link "科研成果":
+                - /url: /kycg/list.htm
+        - listitem [ref=f22e21]:
+          - link "人才培养" [ref=f22e22] [cursor=pointer]:
+            - /url: /rcpy/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "本科生":
+                - /url: /bks/list.htm
+              - emphasis
+            - listitem:
+              - link "研究生":
+                - /url: /yjs/list.htm
+              - emphasis
+        - listitem [ref=f22e23]:
+          - link "学生工作" [ref=f22e24] [cursor=pointer]:
+            - /url: /txgz/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "工作通知":
+                - /url: /gztz/list.htm
+            - listitem:
+              - link "学生活动":
+                - /url: /xshd/list.htm
+            - listitem:
+              - link "学习发展":
+                - /url: /xxfz/list.htm
+            - listitem:
+              - link "学子风采":
+                - /url: /xzfc/list.htm
+            - listitem:
+              - link "班级风采":
+                - /url: /bjfc/list.htm
+        - listitem [ref=f22e25]:
+          - link "校友工作" [ref=f22e26] [cursor=pointer]:
+            - /url: /xygz/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "校友活动":
+                - /url: /xyhd/list.htm
+            - listitem:
+              - link "校友风采":
+                - /url: /xyfc/list.htm
+            - listitem:
+              - link "校友名录":
+                - /url: /xyml/list.htm
+            - listitem:
+              - link "校友报到":
+                - /url: /xybd/list.htm
+        - listitem [ref=f22e27]:
+          - link "国际交流" [ref=f22e28] [cursor=pointer]:
+            - /url: /gjjl/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "合作项目":
+                - /url: /hzxm/list.htm
+            - listitem:
+              - link "来华留学":
+                - /url: /lhlx/list.htm
+            - listitem:
+              - link "出国出境":
+                - /url: /cgcj/list.htm
+        - listitem [ref=f22e29]:
+          - link "招生就业" [ref=f22e30] [cursor=pointer]:
+            - /url: /zszl/list.htm
+          - emphasis
+          - list:
+            - listitem:
+              - link "本科招生":
+                - /url: /bkzs/list.htm
+            - listitem:
+              - link "研究生招生":
+                - /url: /yjszs/list.htm
+            - listitem:
+              - link "就业动态":
+                - /url: /jydt_17905/list.htm
+        - listitem [ref=f22e31]:
+          - link "书记/院长信箱" [ref=f22e32] [cursor=pointer]:
+            - /url: /sjwyzxx/list.htm
+      - generic [ref=f22e35]:
+        - generic:
+          - textbox "请输入关键词..."
+        - button "Submit" [ref=f22e37] [cursor=pointer]
+  - generic [ref=f22e43]:
+    - generic:
+      - generic:
+        - list [ref=f22e44]:
+          - listitem [ref=f22e45] [cursor=pointer]:
+            - link "分享" [ref=f22e47]:
+              - /url: javascript:void(0)
+        - generic [ref=f22e48]:
+          - generic [ref=f22e49] [cursor=pointer]
+          - generic [ref=f22e50] [cursor=pointer]
+          - generic [ref=f22e51] [cursor=pointer]
+          - generic [ref=f22e52] [cursor=pointer]
+    - generic [ref=f22e53]:
+      - heading "中南财经政法大学经济贸易学院2026年硕士研究生复试成绩及拟录取名单公示" [level=1] [ref=f22e54]
+      - heading [level=2]
+      - paragraph [ref=f22e55]:
+        - text: 发布者：江为民发布时间：2026-04-01
+        - generic [ref=f22e56]: 浏览次数：5434
+      - generic [ref=f22e59]:
+        - paragraph [ref=f22e60]: 各位考生：
+        - paragraph [ref=f22e61]:
+          - generic [ref=f22e62]: 按照教育部和学校2026年硕士研究生招生复试工作相关要求，经过学院组织复试，并报学院研究生招生委员会审核通过，现将我院2026年硕士研究生复试成绩及拟录取名单（不含推免生）进行公示（具体见附件）。
+        - paragraph [ref=f22e63]: 公示期为：2026年4月1日-4月8日。
+        - paragraph [ref=f22e64]: 考生如有异议，请在公示期内以书面形式反馈。
+        - paragraph [ref=f22e65]: 联系地址：文泉楼北506-1经济贸易学院学生工作办公室。
+        - paragraph [ref=f22e66]: 联系电话：027-88387159。
+        - paragraph [ref=f22e67]: 联系邮箱：jmyjszs@163.com。
+        - paragraph [ref=f22e68]:
+          - generic [ref=f22e69]:
+            - text: 附件：
+            - link "中南财经政法大学经济贸易学院2026年硕士研究生入学考试拟录取信息汇总表.pdf" [ref=f22e71] [cursor=pointer]:
+              - /url: /_upload/article/files/70/01/658ae5cb4907bd775240ea62f1a1/817a2550-9b94-44c5-861f-7385222a139c.pdf
+        - paragraph [ref=f22e72]: 经济贸易学院
+        - paragraph [ref=f22e73]: 2026年4月1日
+        - paragraph [ref=f22e74]
+  - generic [ref=f22e77]:
+    - generic [ref=f22e78]:
+      - generic [ref=f22e80]:
+        - link [ref=f22e81] [cursor=pointer]:
+          - /url: https://www.zuel.edu.cn/
+        - link "返回经济贸易学院首页" [ref=f22e83] [cursor=pointer]:
+          - /url: /main.htm
+      - generic [ref=f22e84]:
+        - generic [ref=f22e85]:
+          - generic [ref=f22e86]: 联系方式
+          - generic [ref=f22e87]:
+            - paragraph [ref=f22e88]:
+              - generic [ref=f22e89]: 联系电话：
+              - text: 027-88387156
+            - paragraph [ref=f22e90]:
+              - generic [ref=f22e91]: 联系邮箱：
+              - text: jmxy@zuel.edu.cn
+            - paragraph [ref=f22e92]:
+              - generic [ref=f22e93]: 联系地址：
+              - text: 湖北省武汉市东湖新技术开发区南湖大道182号
+        - generic [ref=f22e94]:
+          - generic [ref=f22e95]: 友情链接
+          - generic [ref=f22e96]:
+            - paragraph [ref=f22e97]:
+              - link "中华人民共和国教育部" [ref=f22e98] [cursor=pointer]:
+                - /url: http://www.moe.gov.cn/index.html
+            - paragraph [ref=f22e99]:
+              - link "中华人民共和国财政部" [ref=f22e100] [cursor=pointer]:
+                - /url: https://www.mof.gov.cn/index.htm
+            - paragraph [ref=f22e101]:
+              - link "中华人民共和国司法部" [ref=f22e102] [cursor=pointer]:
+                - /url: https://www.moj.gov.cn/
+            - paragraph [ref=f22e103]:
+              - link "湖北省教育厅" [ref=f22e104] [cursor=pointer]:
+                - /url: https://jyt.hubei.gov.cn/
+      - generic [ref=f22e105]: 微信公众号
+    - paragraph [ref=f22e110]: Copyright © 2025中南财经政法大学经济贸易学院 All Rights Reserved.

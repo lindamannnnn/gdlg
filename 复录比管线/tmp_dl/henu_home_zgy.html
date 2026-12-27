@@ -1,0 +1,1152 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>河南大学哲学与公共管理学院</title><meta name="pageType" content="1">
+<meta name="pageTitle" content="河南大学哲学与公共管理学院">
+<META Name="keywords" Content="河南大学哲学与公共管理学院" />
+
+
+<meta name="description" content="站点描述">
+<meta http-equiv="X-UA-Compatible" content="IE=edge, chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<!--[if lt IE 9]> <script type="text/javascript" src="skin/js/html5.js"></script> <![endif]-->
+<!--[if lt IE 9]> <script src="skin/js/html5shiv.js"></script> 
+<script src="skin/js/respond.min.js"></script>
+ <![endif]-->
+<script type="text/javascript" src="skin/js/jquery.min.js"></script>
+<link rel="stylesheet" href="skin/lib/wow/animate.css"><!-- 这个负责缓慢加载 -->
+<link rel="stylesheet" href="skin/lib/swiper/swiper-bundle.min.css"><!-- 这个负责切换图片 -->
+<link rel="stylesheet" media="screen" type="text/css" href="skin/css/global.css"><!-- 自定义的内容 -->
+<link rel="stylesheet" media="screen" type="text/css" href="skin/css/style.css">
+<link rel="stylesheet" media="screen" type="text/css" href="skin/css/all.min.css"> <!--  这个是加载字体的 -->
+<script type="text/javascript" src="skin/js/main.js"></script>
+
+<!--Announced by Visual SiteBuilder 9-->
+<script language="javascript" src="_sitegray/_sitegray.js"></script>
+<!-- CustomerNO:77656262657232307e7a475153535742000400014156 -->
+<link rel="stylesheet" type="text/css" href="index.vsb.css" />
+<script type="text/javascript" src="/system/resource/js/vsbscreen.min.js" id="_vsbscreen" devices="pc|mobile|pad"></script>
+<script type="text/javascript" src="/system/resource/js/counter.js"></script>
+<script type="text/javascript">_jsq_(1001,'/index.jsp',-1,2130788008)</script>
+</head>
+<body>
+<!-------------------------------------- 头部开始 --------------------------------------> 
+<div class="header clear">
+  <div class="container">
+    <div class="logo "><a rel="nofollow" href=""><img src="skin/images/mcgh/logo.png" alt=""></a><div class="jbwz"><a>书记院长信箱：hdzgy@henu.edu.cn</a><div class="search">
+
+
+<script language="javascript" src="/system/resource/js/base64.js"></script><script language="javascript" src="/system/resource/js/jquery/jquery-latest.min.js"></script><script language="javascript" src="/system/resource/vue/vue.js"></script><script language="javascript" src="/system/resource/vue/bluebird.min.js"></script><script language="javascript" src="/system/resource/vue/axios.js"></script><script language="javascript" src="/system/resource/vue/polyfill.js"></script><script language="javascript" src="/system/resource/vue/token.js"></script><LINK href="/system/resource/vue/static/element/index.css" type="text/css" rel="stylesheet"><script language="javascript" src="/system/resource/vue/static/element/index.js"></script><script language="javascript" src="/system/resource/vue/static/public.js"></script><style>
+    #appu0 .qwss{
+        height: 31px;
+        font-size: 12px;
+        min-width: 190px;
+        max-width: 600px;
+        width: 60%;
+        margin-top: -15px;
+        outline: none;
+        padding-left: 10px;
+        border-radius: 2px;
+        border: 1px solid #e4e7ed;}
+    #appu0 .tj{
+        padding-left: 6px;
+        letter-spacing: 5px;
+        color: white;
+        min-width: 53px;
+        max-width: 150px;
+        height: 32px;
+        border: 0;
+        border-radius: 2px;
+        background-color: #1890FF;
+        position: relative;
+        top: 1px;
+        width: 20%;
+        margin-top: -15px;}
+</style>
+<div id="divu0"></div>
+<script type="text/html" id="htmlu0">
+    <div id="appu0">
+        <div v-if="!isError">
+            <input type="text" class="qwss"  placeholder="全文搜索" autocomplete=off  v-model=query.keyWord @keyup.enter="onSubmit" >
+            <input class="tj" name="submit_button" type="button" value="提交" v-on:click="onSubmit()"  />
+        </div>
+        <div v-if="isError" style="color: #b30216; font-size:18px;text-align: center;padding:20px;">
+            应用维护中！
+        </div>
+    </div>
+</script>
+<script>
+    $("#divu0").html($("#htmlu0").text());
+</script>
+<script>
+    var appOwner = "2130788008";
+    var token = 'tourist';
+    var urlPrefix = "/aop_component/";
+
+    jQuery.support.cors = true;
+    $.ajaxSetup({
+        beforeSend:function(request, settings) {
+            request.setRequestHeader("Authorization", token);
+            request.setRequestHeader("owner", appOwner);
+        }
+    });
+
+    new Vue({
+        el: "#appu0",
+        data: function() {
+            return {
+                query:{
+                    keyWord:"",//搜索关键词
+                    owner:appOwner,
+                    token:token,
+                    urlPrefix:urlPrefix,
+                    lang:"i18n_zh_CN"
+                },
+                isError: false
+            }
+        },
+        mounted: function() {
+            var _this = this;
+            // _this.init();
+        },
+        methods:{
+            init:function(){
+                $.ajax({
+                    url: "/aop_component//webber/search/test",
+                    type:"get",
+                    success: function(response){
+                        if(response.code=="0000"){
+                        }else if(response.code =="220"){
+                            _this.isError = true;
+                            console.log(response);
+                        }else if(!response.code){
+                            _this.isError = true;
+                            console.log(response);
+                        }
+                    },
+                    error: function(response){
+                        _this.isError = true;
+                    }
+                });
+            },
+            onSubmit:function(e){
+                var url = "/aop_views/search/modules/resultpcall/soso.html";
+                if ("10" == "1" || "10" == "2") {
+                    url = "" + url;
+                }
+                var _this = this;
+                var query = _this.query;
+                if(url.indexOf("?")>-1){
+                    url =url.split("?")[0];
+                }
+                if(query.keyWord){
+                    var query=new Base64().encode(JSON.stringify(query));
+                    window.open(url+"?query="+query);
+                }else{alert("请填写搜索内容")}
+            },
+
+        }
+    })
+</script></div></div></div>
+    
+    
+  </div>
+  <div class="menuw">
+  <div class="container">
+   <div class="menu ">
+      <ul class="nav">        <li><a href="index.htm" title="首页" target="_self">首页</a>
+        </li>
+        
+        
+
+        
+        
+        <li><a href="xxgk/xyjj.htm" title="学院概况" target="_self">学院概况</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="xxgk/xyjj.htm">学院简介</a>
+            </li>
+
+            <li>
+              <a href="xxgk/xrld.htm">现任领导</a>
+            </li>
+
+            <li>
+              <a href="xxgk/yhyx.htm">院徽院训</a>
+            </li>
+
+            <li>
+              <a href="xxgk/jgsz.htm">机构设置</a>
+            </li>
+
+            <li>
+              <a href="xxgk/lxwm.htm">联系我们</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="xkjs/zdxk.htm" title="学科建设" target="_self">学科建设</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="xkjs/zdxk.htm">重点学科</a>
+            </li>
+
+            <li>
+              <a href="xkjs/xwsqdqk.htm">学位授权点情况</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="szdw/js.htm" title="师资队伍" target="_self">师资队伍</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="szdw/gccrc.htm">高层次人才</a>
+            </li>
+
+            <li>
+              <a href="szdw/js.htm">教授</a>
+            </li>
+
+            <li>
+              <a href="szdw/fjs.htm">副教授</a>
+            </li>
+
+            <li>
+              <a href="szdw/js1.htm">讲师</a>
+            </li>
+
+            <li>
+              <a href="szdw/xzry.htm">行政人员</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="kxyj/xswyh.htm" title="科学研究" target="_self">科学研究</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="kxyj/xswyh.htm">学术委员会</a>
+            </li>
+
+            <li>
+              <a href="kxyj/xsjg.htm">学术机构</a>
+            </li>
+
+            <li style="line-height: 25px;white-space: normal;">
+              <a href="kxyj/hndxdfzlyjzx.htm">河南大学地方治理研究中心</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="xyjyjx/bksjy.htm" title="教育教学" target="_self">教育教学</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="xyjyjx/bksjy.htm">本科生教育</a>
+            </li>
+
+            <li>
+              <a href="xyjyjx/yjsjy.htm">研究生教育</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="zsjy/bkszs.htm" title="招生就业" target="_self">招生就业</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="zsjy/bkszs.htm">本科生招生</a>
+            </li>
+
+            <li>
+              <a href="zsjy/yjszs.htm">研究生招生</a>
+            </li>
+
+            <li>
+              <a href="zsjy/jyxx.htm">就业信息</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="MPA/MPAjy.htm" title="MPA" target="_self">MPA</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="MPA/MPAjy.htm">MPA教育</a>
+            </li>
+
+            <li>
+              <a href="MPA/MPAzs.htm">MPA招生</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="jxjy.htm" title="继续教育" target="_self">继续教育</a>
+        </li>
+        
+        
+
+        
+        
+        <li><a href="dtgz/djdt.htm" title="党团工作" target="_self">党团工作</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="dtgz/ddcxllxx.htm">党的创新理论学习</a>
+            </li>
+
+            <li>
+              <a href="dtgz/djdt.htm">党建动态</a>
+            </li>
+
+            <li>
+              <a href="dtgz/twjg.htm">团委机构</a>
+            </li>
+
+            <li>
+              <a href="dtgz/pphd.htm">品牌活动</a>
+            </li>
+
+            <li>
+              <a href="dtgz/tzb.htm">挑战杯</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="xyzj/zmxy.htm" title="校友之家" target="_self">校友之家</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="xyzj/zmxy.htm">知名校友</a>
+            </li>
+
+            <li>
+              <a href="xyzj/xydt.htm">校友动态</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+        <li><a href="xyxw/xysd.htm" title="学院新闻" target="_self">学院新闻</a>
+            <div class="navchild">
+          <ul class=" wow fadeInUp">
+
+            <li>
+              <a href="xyxw/xysd.htm">学院速递</a>
+            </li>
+
+            <li>
+              <a href="xyxw/tzgg.htm">通知公告</a>
+            </li>
+
+            <li>
+              <a href="xyxw/kycg.htm">科研成果</a>
+            </li>
+
+            <li>
+              <a href="xyxw/xsjz.htm">学术讲座</a>
+            </li>
+
+            <li>
+              <a href="xyxw/xyfc.htm">学院风采</a>
+            </li>
+          </ul>
+        </div>
+        
+        </li>
+        
+        
+
+        
+        
+</ul>
+    
+      <div style="clear: both;"></div>
+    </div>
+  </div>
+  </div>
+  <div class="clear"></div>
+</div>
+ 
+<!-- 头部结束 --> 
+<!-- 内容开始 -->
+<style>
+video{width:100%;}
+</style>
+<div class="mainer">
+
+<!--图片切换-->
+<div class="swiper" id="swiper1">
+        <script language="javascript" src="/system/resource/js/dynclicks.js"></script><div class="swiper-wrapper">
+<div class="swiper-slide"><img src="images/25/12/26/2tn81efewk/冯友兰先生.png" class="img-responsive"></div>
+        
+<div class="swiper-slide"><img src="images/25/12/22/1kn0vt8z2a/1216青春感2.png" class="img-responsive"></div>
+        
+</div>
+    <!-- 如果需要分页器 -->
+    <div class="swiper-pagination"></div>
+   
+    
+</div>
+<!-- 第一块 新闻公告 -->
+<section class="wp_xwgg">
+    <div class="container">
+        <div class="xwsd wp-lg-9 wp-sm-12 wp-xs-12 wow fadeInUp animated">
+           <div class="ititle ">
+             <div class="title">新闻速递</div>
+             <div class="more"> <a href="xyxw/xysd.htm" target="_blank">更多&gt;&gt;</a>  </div>
+           </div>
+           <div class="xwsd-cont">
+            
+             
+             
+             <div class="list">
+                <ul class="main2-news-list">
+
+<script language="javascript" src="/system/resource/js/centerCutImg.js"></script><script language="javascript" src="/system/resource/js/ajax.js"></script><li class="" data-slide="0">
+  <a href="info/1146/56016.htm" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">我院举办第四届“哲思明理，经世善治”学术沙龙 </div> <span class="news-list-title-data">2026-12-24</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<li class="" data-slide="0">
+  <a href="info/1146/55986.htm" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">河南大学第二届研究生公共管理案例大赛圆满落幕 </div> <span class="news-list-title-data">2026-12-23</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<li class="" data-slide="0">
+  <a href="info/1146/55976.htm" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">我院荣获2026年度国家社科基金申报先进单位 </div> <span class="news-list-title-data">2026-12-22</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<li class="" data-slide="0">
+  <a href="https://mp.weixin.qq.com/s/OCbGoRoULGSPfaeQfnvRCw" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">行政管理专业2026年度“国家治理剧场”暨“全球治理与地方治理”辩论联赛落幕 </div> <span class="news-list-title-data">2026-12-21</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<li class="" data-slide="0">
+  <a href="https://mp.weixin.qq.com/s/GUIdQTSG8ZDhBvHl28HxEg" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">喜报 | 我院学子在第二十届全国大学生文化旅游与会展竞赛喜获佳绩 </div> <span class="news-list-title-data">2026-12-20</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<li class="" data-slide="0">
+  <a href="https://mp.weixin.qq.com/s/Xh9iYPvjaNtyIeRt-iSoUw" target="_blank">
+       <div class="news-list-item">
+         <div class="news-list-text">
+         <div class="news-list-title"><div class="news-list-title-title">喜报 | 我院李强老师入选2026年度河南省青年骨干教师培养计划 </div> <span class="news-list-title-data">2026-12-18</span></div>
+         
+          </div>
+          </div>
+    </a>
+ </li>
+                    
+<script>_showDynClickBatch(['dynclicks_u3_56016','dynclicks_u3_55986','dynclicks_u3_55976','dynclicks_u3_55926','dynclicks_u3_55916','dynclicks_u3_55906'],[56016,55986,55976,55926,55916,55906],"wbnews", 2130788008)</script>
+</ul>
+                         
+             </div>
+             
+             <div class="slider">
+                <div class="swiper" id="swiper2">
+                   <div class="swiper-wrapper">
+
+<div class="swiper-slide">
+    <a href="info/1146/56016.htm" title="我院举办第四届“哲思明理，经世善治”学术沙龙" target="_blank">
+    <img src="/__local/B/85/FE/66AEE96BB5EAA1B6C33012F504D_E7B16958_D400.jpg">
+     <div class="top"><h5 class="overfloat-dot">我院举办第四届“哲思明理，经世善治”学术沙龙</h5>  </div>
+     </a>
+</div>
+                   
+<div class="swiper-slide">
+    <a href="info/1146/55986.htm" title="河南大学第二届研究生公共管理案例大赛圆满落幕" target="_blank">
+    <img src="/__local/3/26/82/37B74A15C80980590C1F70047E1_96F41F3B_2BC81.jpg">
+     <div class="top"><h5 class="overfloat-dot">河南大学第二届研究生公共管理案例大赛圆满落幕</h5>  </div>
+     </a>
+</div>
+                   
+<div class="swiper-slide">
+    <a href="info/1146/55976.htm" title="我院荣获2026年度国家社科基金申报先进单位" target="_blank">
+    <img src="/__local/0/0A/CF/FBD59D6D0C3BDCB1547175B8B82_DB9DF5FD_2FC2A.jpg">
+     <div class="top"><h5 class="overfloat-dot">我院荣获2026年度国家社科基金申报先进单位</h5>  </div>
+     </a>
+</div>
+                   
+<div class="swiper-slide">
+    <a href="https://mp.weixin.qq.com/s/OCbGoRoULGSPfaeQfnvRCw" title="行政管理专业2026年度“国家治理剧场”暨“全球治理与地方治理”辩论联赛落幕" target="_blank">
+    <img src="/__local/C/C5/C6/45C5807C9A551F91A39367211C7_56D9745E_15889.jpg">
+     <div class="top"><h5 class="overfloat-dot">行政管理专业2026年度“国家治理剧场”暨“全球治理与地方治...</h5>  </div>
+     </a>
+</div>
+                   
+<div class="swiper-slide">
+    <a href="https://mp.weixin.qq.com/s/GUIdQTSG8ZDhBvHl28HxEg" title="喜报 | 我院学子在第二十届全国大学生文化旅游与会展竞赛喜获佳绩" target="_blank">
+    <img src="/__local/8/B7/B1/C71C2DAD0B924B94D875D5359A1_AFEBE2F0_C5B9.jpg">
+     <div class="top"><h5 class="overfloat-dot">喜报 | 我院学子在第二十届全国大学生文化旅游与会展竞赛喜获...</h5>  </div>
+     </a>
+</div>
+                   
+<div class="swiper-slide">
+    <a href="https://mp.weixin.qq.com/s/Xh9iYPvjaNtyIeRt-iSoUw" title="喜报 | 我院李强老师入选2026年度河南省青年骨干教师培养计划" target="_blank">
+    <img src="/__local/7/A6/49/5E40D95FDEA97BC2B0698DD8ED6_865682A9_10188.jpg">
+     <div class="top"><h5 class="overfloat-dot">喜报 | 我院李强老师入选2026年度河南省青年骨干教师培养计划</h5>  </div>
+     </a>
+</div>
+                   
+<script>_showDynClickBatch(['dynclicks_u4_56016','dynclicks_u4_55986','dynclicks_u4_55976','dynclicks_u4_55926','dynclicks_u4_55916','dynclicks_u4_55906'],[56016,55986,55976,55926,55916,55906],"wbnews", 2130788008)</script>
+</div>
+                   <!-- 如果需要分页器 -->
+                      <div class="swiper-pagination"></div>
+                </div>
+   
+             </div>
+            
+
+           </div>
+
+        </div>
+        <div class="tzgg wp-lg-3 wp-sm-12 wp-xs-12 wow fadeInUp animated">
+          <div class="ititle ">
+             <div class="title">通知公告</div>
+             <div class="more"> <a href="xyxw/tzgg.htm" target="_blank">更多&gt;&gt;</a>  </div>
+           </div>
+          <div class="tzgg-cont">
+            <div class="notice-list">
+                <ul>
+
+<li>
+   <a href="https://mp.weixin.qq.com/s/urQMDv-vlDmwMPodPJUuwQ" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">07</div>
+          <div class="notice-year-month">2026-11</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">会议通知 | 第三届分析现象学学术研讨会</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<li>
+   <a href="info/1147/56006.htm" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">24</div>
+          <div class="notice-year-month">2026-12</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">教学工作坊│智慧教学：课程改革与教学创新专题研讨会</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<li>
+   <a href="https://mp.weixin.qq.com/s/rI6u2SUVVgxSl6Ux7fQ9sQ" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">21</div>
+          <div class="notice-year-month">2026-12</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">活动议程丨河南大学-浙江大学哲学拔尖学生学术论坛</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<li>
+   <a href="info/1147/55546.htm" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">20</div>
+          <div class="notice-year-month">2026-11</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">讲座预告 | Cornelis de Waal: Peirce, Pragmatism, and the Problem of Curiosity</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<li>
+   <a href="info/1147/54646.htm" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">02</div>
+          <div class="notice-year-month">2026-11</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">2026年河南大学哲学与公共管理学院“启明星”工程入选名单公示</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<li>
+   <a href="https://mp.weixin.qq.com/s/l2I_MMVI4h6mfnAp2EQ-JQ" target="_blank" title="">
+      <div class="notice-date">
+        <div class="notice-day">30</div>
+          <div class="notice-year-month">2026-10</div>
+          </div>
+          <div class="notice-box">
+          <div class="notice-excerpt">河南大学第二十三届大学生学术节征稿通知</div>
+                       </div>
+                    </a>
+                  </li>
+                  
+<script>_showDynClickBatch(['dynclicks_u5_54766','dynclicks_u5_56006','dynclicks_u5_55956','dynclicks_u5_55546','dynclicks_u5_54646','dynclicks_u5_54716'],[54766,56006,55956,55546,54646,54716],"wbnews", 2130788008)</script>
+</ul>
+            </div>
+
+
+          </div>
+        </div>
+    </div>
+</section>
+<!-- 第二块 -->
+<section class="wp_ztky">
+    <div class="container">
+       <div class="ztjz wp-lg-8 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+          <div class="ititle ">
+             <div class="title">学术讲座</div>
+             <div class="more"> <a href="xyxw/xsjz.htm" target="_blank">更多&gt;&gt;</a>  </div>
+           </div>
+
+           <div id="wp_news_w24"> 
+              <ul class="news_list">
+
+<li class="news ">
+  <div class="news_title"><a href="info/1149/55776.htm" target="_blank" title="萧延中：毛泽东的话语权力与政治修辞">萧延中：毛泽东的话语权力与政治修辞</a></div>
+    <div class="news_icon1">主讲人：萧延中</div>
+     <div class="news_icon2">时间：2026年12月12日 19：00</div>
+     <div class="news_icon3">地点：哲学与公共管理学院第二会议室</div>
+ </li>
+                
+                
+<li class="news ">
+  <div class="news_title"><a href="info/1149/55746.htm" target="_blank" title="岳经纶：共同富裕视域下中国社会政策的创新发展">岳经纶：共同富裕视域下中国社会政策的创新发展</a></div>
+    <div class="news_icon1">主讲人：岳经纶</div>
+     <div class="news_icon2">时间：2026年12月9日 15：00</div>
+     <div class="news_icon3">地点：哲学与公共管理学院第一会议室</div>
+ </li>
+                
+                
+<li class="news ">
+  <div class="news_title"><a href="info/1149/55496.htm" target="_blank" title="Cornelis de Waal: Peirce, Pragmatism, and the Problem of Curiosity">Cornelis de Waal: Peirce, Pragmatism, and the Problem of Curiosity</a></div>
+    <div class="news_icon1">主讲人：Cornelis de Waal</div>
+     <div class="news_icon2">时间：2026年11月29日 9：00</div>
+     <div class="news_icon3">地点：哲学与公共管理学院第二会议室</div>
+ </li>
+                
+                
+<li class="news ">
+  <div class="news_title"><a href="info/1149/55486.htm" target="_blank" title="赵晓峰：三大社会形态交汇交融与文明乡风培育的前景">赵晓峰：三大社会形态交汇交融与文明乡风培育的前景</a></div>
+    <div class="news_icon1">主讲人：赵晓峰</div>
+     <div class="news_icon2">时间：2026年11月22日 8：30</div>
+     <div class="news_icon3">地点：金明校区金明综合楼1301</div>
+ </li>
+                
+                
+<script>_showDynClickBatch(['dynclicks_u6_55776','dynclicks_u6_55746','dynclicks_u6_55496','dynclicks_u6_55486'],[55776,55746,55496,55486],"wbnews", 2130788008)</script>
+</ul>             
+            </div>
+
+
+       </div>
+       <div class="kycg wp-lg-4 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+         <div class="ititle ">
+             <div class="title">科研成果</div>
+             <div class="more"> <a href="kxyj/kycg.htm" target="_blank">更多&gt;&gt;</a>  </div>
+          </div>
+          <div id="wp_news_w25"> 
+
+              <ul class="news_list clearfix">
+
+<li class="news n1 clearfix">
+                  <div class="news_title"><a href="info/1124/55966.htm" target="_blank" title="成果推介 | 栗桢：Moral Function in Prescriptive Art: A Moralist Approach to the Ethical-Artistic Value Interaction（《规定性艺术中的道德功能：伦理—艺术价值互动的道德主义进路》）">成果推介 | 栗桢：Moral Function in Prescriptive Art:</a></div>
+                  <div class="news_time">2026-12-22</div>
+                </li>
+                
+                
+<li class="news n1 clearfix">
+                  <div class="news_title"><a href="info/1124/54246.htm" target="_blank" title="我院5项课题入选2026年国家社会科学基金年度项目立项名单">我院5项课题入选2026年国家社会科学基金年度项目立项名</a></div>
+                  <div class="news_time">2026-10-14</div>
+                </li>
+                
+                
+<li class="news n1 clearfix">
+                  <div class="news_title"><a href="info/1124/53966.htm" target="_blank" title="成果推介｜周靖：《符号哲学认识论论引》">成果推介｜周靖：《符号哲学认识论论引》</a></div>
+                  <div class="news_time">2026-09-22</div>
+                </li>
+                
+                
+<li class="news n1 clearfix">
+                  <div class="news_title"><a href="info/1124/53836.htm" target="_blank" title="喜报|立项！我院田馨滦老师获批国家自然科学基金青年项目">喜报|立项！我院田馨滦老师获批国家自然科学基金青年项</a></div>
+                  <div class="news_time">2026-09-16</div>
+                </li>
+                
+                
+<li class="news n1 clearfix">
+                  <div class="news_title"><a href="info/1124/53686.htm" target="_blank" title="我院两项成果喜获河南省宣传思想文化工作优秀奖（社会科学类）">我院两项成果喜获河南省宣传思想文化工作优秀奖（社会科</a></div>
+                  <div class="news_time">2026-09-02</div>
+                </li>
+                
+                
+<script>_showDynClickBatch(['dynclicks_u7_55966','dynclicks_u7_54246','dynclicks_u7_53966','dynclicks_u7_53836','dynclicks_u7_53686'],[55966,54246,53966,53836,53686],"wbnews", 2130788008)</script>
+</ul>
+          </div>
+       </div>
+    </div>
+</section>
+<!-- 第三块 -->
+<section class="wp_xsjy">
+    <div class="container">
+      <div class="xshd wp-lg-6 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+         <div class="ititle ">
+             <div class="title">学术活动</div>
+             <div class="more"> <a href="xshd.htm" target="_blank">更多&gt;&gt;</a>  </div>
+          </div>
+          <div id="wp_news_w26"> 
+
+              <ul class="news_list">
+
+<li class="news">
+                  <div class="news_img">
+                    <a href="https://mp.weixin.qq.com/s/urQMDv-vlDmwMPodPJUuwQ" title="会议通知 | 第三届分析现象学学术研讨会" target="_blank">
+                     <img src="/__local/3/D3/DC/0B2AB0915DF072C4954FE08ABB5_30ADEFA7_51E02.jpg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="https://mp.weixin.qq.com/s/urQMDv-vlDmwMPodPJUuwQ" target="_blank">会议通知 | 第三届分析现象学学术研讨会</a></div>
+                    <div class="news_text"><a href="https://mp.weixin.qq.com/s/urQMDv-vlDmwMPodPJUuwQ" target="_blank" style="display:none"></a></div>
+                    <div class="news_time">2026-11-07</div>
+                  </div>
+                </li>
+
+                
+<li class="news">
+                  <div class="news_img">
+                    <a href="info/1835/55846.htm" title="华东师范大学萧延中教授为我院师生作学术讲座" target="_blank">
+                     <img src="/__local/5/90/42/12DADE3B275D0A168BFA27F1228_5D55B3DF_99728.jpeg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="info/1835/55846.htm" target="_blank">华东师范大学萧延中教授为我院师生作学术讲座</a></div>
+                    <div class="news_text"><a href="info/1835/55846.htm" target="_blank" style="display:none">12月12日晚，应我院邀请，华东师范大学政治学系萧延中教授作了题为“毛泽东的话语权力与政治修辞”的学术讲座，讲座由何云峰教授主持，公共管理和政治学专业部分师生参加。讲座围绕“毛泽东怎样说话”这一命题展开。首先，萧延中教授借助福柯的理论，同时参考索绪尔关于语言与言语的区分、弗洛伊德的无意识理论，指出话语的支配力恰恰源于...</a></div>
+                    <div class="news_time">2026-12-15</div>
+                  </div>
+                </li>
+
+                
+<li class="news">
+                  <div class="news_img">
+                    <a href="info/1835/55826.htm" title="中山大学岳经纶教授为我院师生作学术讲座" target="_blank">
+                     <img src="/__local/3/4B/77/320F0B9716A8D1107B7775FB4CB_CB3E4EA5_9666.jpeg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="info/1835/55826.htm" target="_blank">中山大学岳经纶教授为我院师生作学术讲座</a></div>
+                    <div class="news_text"><a href="info/1835/55826.htm" target="_blank" style="display:none">12月9日下午，应我院邀请，中山大学政治与公共事务管理学院岳经纶教授作了题为“共同富裕视域下中国社会政策的创新发展”的学术讲座。此次讲座由我院凌文豪教授主持，公共管理和政治学专业相关师生参加了本次学术交流活动。讲座中，岳经纶教授首先从共同富裕的政策语境切入，指出社会政策研究需要回答“福利如何分配、为何不均”这一基本问...</a></div>
+                    <div class="news_time">2026-12-11</div>
+                  </div>
+                </li>
+
+                
+<script>_showDynClickBatch(['dynclicks_u8_54756','dynclicks_u8_55846','dynclicks_u8_55826'],[54756,55846,55826],"wbnews", 2130788008)</script>
+</ul>             
+            </div>
+
+      </div>
+      <div class="jyjx wp-lg-6 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+         <div class="ititle ">
+             <div class="title">教育教学</div>
+             <div class="more"> <a href="xyjyjx/kcypy.htm" target="_blank">更多&gt;&gt;</a>  </div>
+          </div>
+          <div id="wp_news_w26"> 
+
+              <ul class="news_list ">
+
+<li class="news">
+                  <div class="news_img">
+                    <a href="info/1239/55876.htm" title="田野课堂|我院“青春博物馆”志愿服务项目依托北宋东京城顺天门遗址博物馆持续推进" target="_blank">
+                     <img src="/__local/F/2F/69/E1FB1BCF2511E29F8366AA01B5F_D8987CC5_17E2F.jpg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="info/1239/55876.htm" target="_blank">田野课堂|我院“青春博物馆”志愿服务项目依托北宋...</a></div>
+                    <div class="news_text"><a href="info/1239/55876.htm" target="_blank" style="display:none">为深入贯彻落实立德树人根本任务，深化本科教育教学改革，我院“青春博物馆”志愿服务项目依托北宋东京城顺天门遗址博物馆持续推进。</a></div>
+                    <div class="news_time">2026-12-17</div>
+                  </div>
+                </li>
+
+                
+<li class="news">
+                  <div class="news_img">
+                    <a href="info/1239/55526.htm" title="行政管理专业2026年度“全球治理与地方治理”辩论联赛合辑" target="_blank">
+                    <img src="image/mrzg16.jpg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="info/1239/55526.htm" target="_blank">行政管理专业2026年度“全球治理与地方治理”辩论...</a></div>
+                    <div class="news_text"><a href="info/1239/55526.htm" target="_blank" style="display:none">行政管理专业2026年度“全球治理与地方治理”辩论联赛开幕行政管理专业2026年度“全球治理与地方治理”辩论联赛第二轮比赛行政管理专业2026年度“全球治理与地方治理”辩论联赛第三轮比赛行政管理专业2026年度“全球治理与地方治理”辩论联赛第四轮比赛行政管理专业2026年度“全球治理与地方治理”辩论联赛第五轮比赛行政管理专业2026年度...</a></div>
+                    <div class="news_time">2026-11-24</div>
+                  </div>
+                </li>
+
+                
+<li class="news">
+                  <div class="news_img">
+                    <a href="info/1239/54346.htm" title="我院举办智慧教学工作坊" target="_blank">
+                     <img src="/__local/5/FC/43/CC64B2A5AA87AD037FFB02FEAE0_95184D14_3EF9F.jpg">
+                    </a>
+                  </div>
+                  <div class="news_content">
+                    <div class="news_title"><a href="info/1239/54346.htm" target="_blank">我院举办智慧教学工作坊</a></div>
+                    <div class="news_text"><a href="info/1239/54346.htm" target="_blank" style="display:none">为进一步推进智慧课堂建设，深化数字化教学改革，提升教师信息化教学能力，9月24日下午，我院在第二会议室召开智慧教学工作坊专题会议，副院长刘辉及学院教师代表参与本次培训。本次活动围绕智慧教学技术应用与课堂实践操作展开，助力教师提升专业教学技能。活动伊始，刘辉介绍本次培训的技术支持团队成员，阐述开展智慧教学工作坊的重要意...</a></div>
+                    <div class="news_time">2026-09-26</div>
+                  </div>
+                </li>
+
+                
+<script>_showDynClickBatch(['dynclicks_u9_55876','dynclicks_u9_55526','dynclicks_u9_54346'],[55876,55526,54346],"wbnews", 2130788008)</script>
+</ul>
+          </div>
+      </div>
+    </div>
+</section>
+<!-- 第五块 -->
+<section class="wp_sqzs">
+    <div class="container">
+        <div class="sqyr wp-lg-6 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+         <div class="ititle ">
+             <div class="title">三全育人</div>
+             <div class="more"> <a href="sqyr.htm" target="_blank">更多&gt;&gt;</a>  </div>
+          </div>
+          <div class="wp_news_w24"> 
+              <ul class="news_list">
+
+<li class="news ">
+                  <div class="news_title"><a href="https://mp.weixin.qq.com/s/OCbGoRoULGSPfaeQfnvRCw" target="_blank" title="行政管理专业2026年度“国家治理剧场”暨“全球治理与地方治理”辩论联赛落幕">行政管理专业2026年度“国家治理剧场”暨“全球治理与地方治理”辩论...</a></div>
+                  <div class="news_icon1">2026/12/21</div>
+                  
+                </li>
+                
+                
+<li class="news ">
+                  <div class="news_title"><a href="https://mp.weixin.qq.com/s/GUIdQTSG8ZDhBvHl28HxEg" target="_blank" title="喜报 | 我院学子在第二十届全国大学生文化旅游与会展竞赛喜获佳绩">喜报 | 我院学子在第二十届全国大学生文化旅游与会展竞赛喜获佳绩</a></div>
+                  <div class="news_icon1">2026/12/20</div>
+                  
+                </li>
+                
+                
+<li class="news ">
+                  <div class="news_title"><a href="https://mp.weixin.qq.com/s/0VRcIpVvaT2Br6Hx_0YeQQ" target="_blank" title="田野课堂 | 我院持续推进“青春博物馆”志愿服务项目">田野课堂 | 我院持续推进“青春博物馆”志愿服务项目</a></div>
+                  <div class="news_icon1">2026/12/14</div>
+                  
+                </li>
+                
+                
+<li class="news ">
+                  <div class="news_title"><a href="info/1845/55816.htm" target="_blank" title="我院“政青春”育人工程亮相河南省高校学生工作风采展">我院“政青春”育人工程亮相河南省高校学生工作风采展</a></div>
+                  <div class="news_icon1">2026/12/11</div>
+                  
+                </li>
+                
+                
+<li class="news ">
+                  <div class="news_title"><a href="https://mp.weixin.qq.com/s/kVPfdGLc3E_dyazkOfozrw" target="_blank" title="我院开展“两弹一星”精神志愿宣讲团系列活动">我院开展“两弹一星”精神志愿宣讲团系列活动</a></div>
+                  <div class="news_icon1">2026/11/27</div>
+                  
+                </li>
+                
+                
+<li class="news ">
+                  <div class="news_title"><a href="info/1845/55726.htm" target="_blank" title="我院举办第十期&quot;书记有约&quot;暨&quot;启明星&quot;工程座谈会">我院举办第十期"书记有约"暨"启明星"工程座谈会</a></div>
+                  <div class="news_icon1">2026/11/27</div>
+                  
+                </li>
+                
+                
+<script>_showDynClickBatch(['dynclicks_u10_55936','dynclicks_u10_55946','dynclicks_u10_55866','dynclicks_u10_55816','dynclicks_u10_55606','dynclicks_u10_55726'],[55936,55946,55866,55816,55606,55726],"wbnews", 2130788008)</script>
+</ul>             
+            </div>
+
+        </div>
+        <div class="zsjy wp-lg-6 wp-sm-6 wp-xs-12 wow fadeInUp animated">
+         <div class="ititle ">
+             <div class="title">招生就业</div>
+             <div class="more"> <a href="zsjy/bkszs.htm" target="_blank">更多&gt;&gt;</a>  </div>
+          </div>
+           <div class="zsjy_cont">
+             <ul>
+
+<li><span>2026/10/09</span><a href="info/1128/54076.htm" target="_self" title="哲学与公共管理学院2027年硕士研究生招生目录">哲学与公共管理学院2027年硕士研究生招生目录</a></li>
+          
+<li><span>2026/07/20</span><a href="info/1128/53066.htm" target="_self" title="关于哲学与公共管理学院硕士研究生入学考试（初试） 考试科目及参考书目变更的通知">关于哲学与公共管理学院硕士研究生入学考试（初</a></li>
+          
+<li><span>2026/07/09</span><a href="info/1128/52976.htm" target="_self" title="河南大学哲学与公共管理学院研究生一级学科及专业介绍">河南大学哲学与公共管理学院研究生一级学科及专</a></li>
+          
+<li><span>2026/06/30</span><a href="info/1127/53766.htm" target="_self" title="我院深入平顶山市开展本科招生宣传工作">我院深入平顶山市开展本科招生宣传工作</a></li>
+          
+<li><span>2026/06/25</span><a href="info/1128/52996.htm" target="_self" title="哲学与公共管理学院硕士研究生社会工作专业介绍">哲学与公共管理学院硕士研究生社会工作专业介绍</a></li>
+          
+<li><span>2026/06/25</span><a href="info/1128/52986.htm" target="_self" title="哲学与公共管理学院硕士研究生学科教学（思政）专业介绍">哲学与公共管理学院硕士研究生学科教学（思政）</a></li>
+          
+<script>_showDynClickBatch(['dynclicks_u11_54076','dynclicks_u11_53066','dynclicks_u11_52976','dynclicks_u11_53766','dynclicks_u11_52996','dynclicks_u11_52986'],[54076,53066,52976,53766,52996,52986],"wbnews", 2130788008)</script>
+</ul>
+
+           </div> 
+        </div>
+
+    </div>
+</section>
+<!-- 第五块 -->
+<section class="wp_zt">
+    <div class="container">
+        <div class="ititle ">
+             <div class="title">专题栏目</div>
+             
+        </div>
+        <div class="row wow fadeInUp animated">    <div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="dtgz/ddcxllxx.htm" class="kzx" title="党的创新理论学习" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1019182)"> <img src="images/z1.jpg" class="img-responsive">
+          <span class="img-txt">党的创新理论学习</span>
+           </a>
+          </div>
+          
+<div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="info/1147/13100.htm" class="kzx" title="人才招聘" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1019550)"> <img src="images/rencai_07.png" class="img-responsive">
+          <span class="img-txt">人才招聘</span>
+           </a>
+          </div>
+          
+<div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="MPA/MPAjy.htm" class="kzx" title="MPA" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1019180)"> <img src="images/z3.jpg" class="img-responsive">
+          <span class="img-txt">MPA</span>
+           </a>
+          </div>
+          
+<div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="jxjy.htm" class="kzx" title="继续教育" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1019179)"> <img src="images/z4.jpg" class="img-responsive">
+          <span class="img-txt">继续教育</span>
+           </a>
+          </div>
+          
+<div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="zsjy/jyxx.htm" class="kzx" title="就业信息" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1019178)"> <img src="images/jy.jpg" class="img-responsive">
+          <span class="img-txt">就业信息</span>
+           </a>
+          </div>
+          
+<div class="wp-lg-2 wp-sm-4  wp-xs-6">   
+          <a href="xyzj/zmxy.htm" class="kzx" title="校友之家" target="_blank" onclick="_addDynClicks(&#34;wbimage&#34;, 2130788008, 1022169)"> <img src="images/xyzj.jpg" class="img-responsive">
+          <span class="img-txt">校友之家</span>
+           </a>
+          </div>
+          
+</div>
+
+
+
+    </div>
+</section>
+<!-- 第六块 -->
+<section class="wp_foot">
+    <div class="container">
+      <div class="sknr">
+        <div class="fotlogo wp-lg-3 wp-sm-12 wp-xs-12">
+          <img src="skin/images/mcgh/logo.png" alt="">
+        </div>
+        <div class="lxfs wp-lg-4 wp-sm-12 wp-xs-12">
+         <div class="bt">常用链接 ：</div>
+         <ul><script language="javascript" src="/system/resource/js/openlink.js"></script><li><a href="http://www.moe.gov.cn/index.html" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107866)">教育部</a></li>
+         
+<li><a href="https://jyt.henan.gov.cn/" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107867)">河南省教育厅</a></li>
+         
+<li><a href="https://www.henu.edu.cn/" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107868)">河南大学</a></li>
+         
+<li><a href="https://lib.henu.edu.cn/" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107869)">图书馆</a></li>
+         
+<li><a href="https://www.cnki.net/" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107870)">中国知网</a></li>
+         
+<li><a href="https://skc.henu.edu.cn/" title="" target="_blank" onclick="_addDynClicks(&#34;wburl&#34;, 2130788008, 107871)">人文社科研究院</a></li>
+         
+</ul>
+        </div>
+        <div class="dz wp-lg-2 wp-sm-12 wp-xs-12">
+         <div class="bt">联系方式：</div>
+         <span>电话：0371-23885565</span>
+         <span>邮箱：zgyxzb@henu.edu.cn</span>
+         <span>地址：中国 开封 金明大道 </span>
+        </div>
+        <div class="wxlogo wp-lg-1 wp-sm-12 wp-xs-12" style="display:none">
+         <img src="skin/images/mcgh/wx.jpg" alt="" style="display:none">
+         <p>扫码关注我们</p>
+        </div>
+      </div>
+     <div class="clear"></div>
+    </div>
+
+    
+</section>
+<section class="banq">
+  <div class="container">
+     <div class="bq"><span>@版权归哲学与公共管理学院所有</span></div>
+
+    </div>
+   
+</section>
+
+</div>
+<!-- 内容结束 --> 
+    
+</SCRIPT>
+<script src="skin/js/jquery-1.10.1.min.js"></script>
+<script src="skin/lib/swiper/swiper-bundle.min.js"></script><!-- 负责切换 -->
+ <script src="skin/lib/wow/wow.min.js"></script><!-- 负责缓慢加载 -->
+<script>  
+
+  var mySwiper1 = new Swiper('#swiper1',{
+     autoplay: {
+           delay: 15000,//五秒且一次
+           disableOnInteraction: false,
+    },
+    
+    centeredSlides: true,
+    speed:1000,//切换速度
+    spaceBetween:30,//在slide之间设置距离（单位px）。
+    effect : 'fade',
+    fadeEffect: {
+    crossFade: true,
+    }, // 初始效果为滑动
+     loop:true,
+    // 如果需要分页器
+     pagination: {
+        el: '.swiper-pagination',
+        clickable: true,
+      //   renderBullet: function (index, className) {
+      //     return '<span class="' + className + '">' + (index + 1) + '</span>';
+      //   },
+      // renderBullet: function (index, className) {
+      //     switch(index){
+      //       case 0:text='壹';break;
+      //       case 1:text='贰';break;
+      //       case 2:text='叁';break;
+      //       case 3:text='肆';break;
+      //       case 4:text='伍';break;
+      //     }
+      //     return '<span class="' + className + '">' + text + '</span>';
+      //   },
+  },
+  });
+  // 新闻速递
+    var mySwiper2 = new Swiper('#swiper2',{
+      autoplay: {
+       delay: 10000,//10秒切换一次
+      },
+      speed:2000,//切换速度
+      loop: true,
+     pagination: {
+      el: '.swiper-pagination',
+      clickable :true,
+      },
+    
+  });
+  //鼠标放那个 图片自动显示那个
+  $('.xwsd-cont .list').on('mouseenter','.main2-news-list li',function(e){
+  var $this=$(this)
+  var index=$this.index()-2;
+  console.log(index);
+  $('.xwsd-cont .list').find('.main2-news-list li').removeClass('hover-active active');
+  $this.addClass('hover-active active');
+  $('.xwsd-cont .swiper-pagination .swiper-pagination-bullet').eq(index).click();
+});
+ 
+  </script>
+</body> 
+
+</html>

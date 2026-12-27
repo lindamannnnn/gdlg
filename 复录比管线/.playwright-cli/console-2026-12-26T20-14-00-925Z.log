@@ -1,0 +1,7 @@
+[     252ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cjs.zuel.edu.cn/favicon.ico:1
+[     372ms] [ERROR] Refused to apply style from 'https://cjs.zuel.edu.cn/_upload/tpl/03/b2/946/template946/css/page.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://cjs.zuel.edu.cn/2026/0401/c17544a426226/page.htm:1
+[     375ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cjs.zuel.edu.cn/_upload/tpl/03/b2/946/template946/js/page.js:1
+[     596ms] [ERROR] Refused to apply style from 'https://cjs.zuel.edu.cn/_upload/tpl/03/b2/946/template946/css/page.css' because its MIME type ('text/html') is not a supported stylesheet MIME type, and strict MIME checking is enabled. @ https://cjs.zuel.edu.cn/2026/0401/c17544a426226/page.htm:1
+[     597ms] [LOG] https://cjs.zuel.edu.cn/2026/0401/c17544a426226/page.htm @ https://cjs.zuel.edu.cn/2026/0401/c17544a426226/page.htm:2
+[     599ms] [ERROR] Refused to execute script from 'https://cjs.zuel.edu.cn/_upload/tpl/03/b2/946/template946/js/page.js' because its MIME type ('text/html') is not executable, and strict MIME type checking is enabled. @ https://cjs.zuel.edu.cn/2026/0401/c17544a426226/page.htm:1
+[     623ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cjs.zuel.edu.cn/_upload/tpl/03/b2/946/template946/images/footbg.png:1

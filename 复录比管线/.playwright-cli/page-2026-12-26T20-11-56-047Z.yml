@@ -1,0 +1,126 @@
+- generic [active] [ref=f19e1]:
+  - table [ref=f19e16]:
+    - rowgroup [ref=f19e17]:
+      - row [ref=f19e18]:
+        - cell [ref=f19e19]:
+          - textbox [ref=f19e20]: 请输入关键字...
+        - cell [ref=f19e21]:
+          - button "Submit" [ref=f19e22] [cursor=pointer]
+  - list [ref=f19e29]:
+    - listitem [ref=f19e30]:
+      - link "首页" [ref=f19e31] [cursor=pointer]:
+        - /url: http://xwcb.zuel.edu.cn/
+    - listitem [ref=f19e34]:
+      - link "学院概况" [ref=f19e35] [cursor=pointer]:
+        - /url: /6904/list.htm
+    - listitem [ref=f19e38]:
+      - link "党建工作" [ref=f19e39] [cursor=pointer]:
+        - /url: /6905/list.htm
+    - listitem [ref=f19e42]:
+      - link "教学教务" [ref=f19e43] [cursor=pointer]:
+        - /url: /6907/list.htm
+    - listitem [ref=f19e46]:
+      - link "科学研究" [ref=f19e47] [cursor=pointer]:
+        - /url: /6908/list.htm
+    - listitem [ref=f19e50]:
+      - link "学生工作" [ref=f19e51] [cursor=pointer]:
+        - /url: /6909/list.htm
+    - listitem [ref=f19e54]:
+      - link "招生就业" [ref=f19e55] [cursor=pointer]:
+        - /url: /6906/list.htm
+    - listitem [ref=f19e58]:
+      - link "实验中心" [ref=f19e59] [cursor=pointer]:
+        - /url: /6910/list.htm
+    - listitem [ref=f19e62]:
+      - link "国际交流" [ref=f19e63] [cursor=pointer]:
+        - /url: /6911/list.htm
+    - listitem [ref=f19e66]:
+      - link "社会合作" [ref=f19e67] [cursor=pointer]:
+        - /url: /6912/list.htm
+    - listitem [ref=f19e70]:
+      - link "校友之家" [ref=f19e71] [cursor=pointer]:
+        - /url: /6913/list.htm
+    - listitem [ref=f19e74]:
+      - link "媒体报道" [ref=f19e75] [cursor=pointer]:
+        - /url: /6914/list.htm
+    - listitem [ref=f19e78]:
+      - link "书记、院长信箱" [ref=f19e79] [cursor=pointer]:
+        - /url: /sjxxwyzxx/list.htm
+  - generic [ref=f19e85]:
+    - heading "中南财经政法大学新闻与文化传播学院2026年硕士研究生招生补录名单公示" [level=1] [ref=f19e86]
+    - paragraph [ref=f19e87]:
+      - text: 发布者：邹贤帅发布时间：2026-04-08
+      - generic [ref=f19e88]: 浏览次数：1794
+    - generic [ref=f19e91]:
+      - paragraph [ref=f19e92]: 各位考生：
+      - paragraph [ref=f19e93]: 根据学校最新下达的招生计划，我院新增1个全日制专硕（非专项）招生指标。
+      - paragraph [ref=f19e94]: 经学院研究生招生委员会研究讨论，根据招生考试总成绩由高到低排序依次补录，现将追加拟录取名单予以公示（详见附件）。
+      - paragraph [ref=f19e95]: 如有异议，请以书面形式实名向学院研究生工作办公室（南湖校区文波426）反映。
+      - paragraph [ref=f19e96]: 公示时间：2026年4月8日-2026年4月14日（共5个工作日）
+      - paragraph [ref=f19e97]: 联系电话：027-88386393
+      - paragraph [ref=f19e98]:
+        - text: 电子邮箱：
+        - link "2427309546@qq.com" [ref=f19e99] [cursor=pointer]:
+          - /url: mailto:2427309546@qq.com
+      - paragraph [ref=f19e100]: 新闻与文化传播学院
+      - paragraph [ref=f19e101]: 2026年4月8日
+      - paragraph [ref=f19e102]
+      - paragraph [ref=f19e103]
+      - paragraph [ref=f19e104]:
+        - iframe [ref=f19e105]:
+          - generic [ref=f20e3]:
+            - generic [ref=f20e6]:
+              - generic [ref=f20e7]:
+                - button "切换侧栏" [ref=f20e8]
+                - button "查找" [ref=f20e10]
+                - generic [ref=f20e11]:
+                  - button "上一页" [disabled] [ref=f20e12]
+                  - button "下一页" [disabled] [ref=f20e14]
+                - spinbutton "页面" [ref=f20e15]: "0"
+                - generic [ref=f20e16]: / 0
+              - generic [ref=f20e17]:
+                - button "演示模式" [ref=f20e18]
+                - button "打开" [ref=f20e19]
+                - button "打印" [ref=f20e20]
+                - link "当前在看":
+                  - /url: "#"
+                - button "工具" [ref=f20e22]
+              - generic [ref=f20e23]:
+                - generic [ref=f20e24]:
+                  - button "缩小" [ref=f20e25]
+                  - button "放大" [ref=f20e27]
+                - combobox "缩放" [ref=f20e29]:
+                  - option "自动缩放" [selected]
+                  - option "实际大小"
+                  - option "适合页面"
+                  - option "适合页宽"
+                  - option "50%"
+                  - option "75%"
+                  - option "100%"
+                  - option "125%"
+                  - option "150%"
+                  - option "200%"
+                  - option "300%"
+                  - option "400%"
+            - list:
+              - generic "转到第一页"
+              - generic "转到最后一页"
+              - generic "顺时针旋转"
+              - generic "逆时针旋转"
+  - generic [ref=f19e107]:
+    - generic [ref=f19e108]:
+      - generic:
+        - generic [ref=f19e111]:
+          - paragraph [ref=f19e112]
+          - paragraph [ref=f19e114]: 官方新媒体平台
+        - generic [ref=f19e116]:
+          - paragraph [ref=f19e117]: 联系电话：027-88385067 传真：027-88385067
+          - paragraph [ref=f19e118]:
+            - text: 地址：湖北省武汉市东湖新技术开发区南湖大道182号
+            - generic [ref=f19e119]: 中南财经政法大学新闻与文化传播学院
+          - paragraph [ref=f19e120]: 邮编：430073
+        - generic [ref=f19e121]:
+          - generic [ref=f19e122]: "---学生常用链接---"
+          - generic [ref=f19e126]: "---教师常用链接---"
+          - generic [ref=f19e130]: "---兄弟学院链接---"
+    - generic [ref=f19e134]: 版权所有：中南财经政法大学新闻与文化传播学院
